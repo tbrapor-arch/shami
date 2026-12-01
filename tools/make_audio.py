@@ -1,6 +1,6 @@
 """Generate one MP3 per dialogue line with Microsoft neural voices (edge-tts).
 Usage: python3 tools/make_audio.py lessons/W01.yaml
-Shami lines are sent without vowel marks (tested: the ar-SY voices read plain text best);
+Shami lines are sent without vowel marks (tested: the Levantine neural voices read plain text best);
 MSA lines (lang: msa) keep their vowels."""
 import asyncio, os, re, ssl, sys, yaml, edge_tts
 import edge_tts.communicate as _c
@@ -8,7 +8,7 @@ ca = os.environ.get("SSL_CERT_FILE") or "/root/.ccr/ca-bundle.crt"
 if os.path.exists(ca): _c._SSL_CTX = ssl.create_default_context(cafile=ca)
 MSA_MALE, MSA_FEMALE = "ar-SA-HamedNeural", "ar-SA-ZariyahNeural"
 # words spelt as in MSA but said differently: respelt for the voice only
-SAY = {"صغير": "زغير"}
+SAY = {}
 TASHKIL = re.compile(r"[ً-ْٰ]")
 async def one(text, cast, path):
     if os.path.exists(path) and os.path.getsize(path) > 0: return
@@ -28,7 +28,7 @@ async def main(src):
         lines = {x["id"]: x.get("lines", []) for x in d["lessons"]}
         for i, sd in enumerate(L.get("sides", []), 1):
             who = lines[sd["ref"][0]][sd["ref"][1] - 1]["who"]
-            male = d["cast"][who]["voice"] == "ar-SY-LaithNeural"
+            male = d["cast"][who]["voice"] in ("ar-SY-LaithNeural", "ar-LB-RamiNeural")
             msa = {"voice": MSA_MALE if male else MSA_FEMALE}
             jobs.append(one(sd["msa"]["ar"].replace("ٰ", "ا"), msa, f"audio/{L['id']}/m{i:02d}.mp3"))
     for k in range(0, len(jobs), 6): await asyncio.gather(*jobs[k:k+6])
