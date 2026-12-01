@@ -2,6 +2,7 @@
 
 > **Being rewritten for Beiruti Lebanese (December 2026).** Below is still the Syrian v0.3 plan. The shape,
 > pacing and bridge format carry over; dialect choices, voices and story setting will change.
+> The Syrian lessons (weeks 1–4) are archived at commit `0ef6bab`.
 
 A 100-lesson course in **Damascene Arabic** (الشامي), in the Assimil manner, for English-speaking learners who
 already read Arabic script. Explanations in English.
