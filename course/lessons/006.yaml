@@ -1,0 +1,85 @@
+n: 6
+title: {en: "Do you have a line?", ar: "عِنْدك خطّ؟", tr: "3índak xaʈʈ?"}
+setting: >-
+  The next morning. Adam wants to call his mother in Paris.
+dialogue:
+- who: rami
+  ar: عِنْدك خطّ لِبْناني؟
+  tr: 3índak xaʈʈ libnēni?
+  en: Do you have a Lebanese line?
+- who: adam
+  ar: لأ، ما عِنْدي. عِنْدي بسّ خطّ فْرِنْساوي.
+  tr: laʔ, ma 3índi. 3índi bass xaʈʈ frinsēwi.
+  en: No, I don't. I've only got a French line.
+- who: rami
+  ar: ما في مِشْكْلِة. معي خطّ تاني.
+  tr: ma fī míškli. má3i xaʈʈ tēni.
+  en: No problem. I've got another line on me.
+- who: adam
+  ar: معك؟
+  tr: má3ak?
+  en: You have one on you?
+- who: rami
+  ar: أيْه. تْفضّل!
+  tr: ē. tfáɖɖal!
+  en: Yes. Here you are!
+- who: adam
+  ar: مرْسي كْتير!
+  tr: "^Fmerci ktīr!"
+  en: Thanks a lot!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {عِنْدك|3índak} you have (to a man), literally "at you". "Have" is {عِنْد|3ind} "at" with the endings you know:
+    {عِنْدي|3índi} I have, {عِنْدك|3índak} you have (m), {عِنْدِك|3índik} you have (f).
+- line: 1
+  at: 2
+  text: >-
+    {خطّ|xaʈʈ} line: a phone line, a SIM card. A word of one syllable has no accent. The adjective comes after
+    its noun: {خطّ لِبْناني|xaʈʈ libnēni} a Lebanese line.
+- line: 2
+  at: 3
+  text: >-
+    {ما عِنْدي|ma 3índi} I don't have, with {ما|ma} "not" as in ma fī (lesson 5).
+- line: 2
+  at: 5
+  text: >-
+    {بسّ|bass} only, just, here; in lesson 5 it meant "but". Placed before what it limits: {بسّ خطّ فْرِنْساوي|bass
+    xaʈʈ frinsēwi} only a French line.
+- line: 3
+  at: 3
+  text: >-
+    {ما في مِشْكْلِة|ma fī míškli} no problem, literally "there is no problem". {مِشْكْلِة|míškli} problem.
+- line: 3
+  at: 4
+  text: >-
+    {معي|má3i} I have (on me, with me), from {مع|ma3} with. 3índi is what you own; má3i is what you have with you
+    right now: money in your pocket, a SIM card in your bag. {معك|má3ak} you have on you (m), {معِك|má3ik} (f).
+- line: 3
+  at: 6
+  text: >-
+    {تاني|tēni} another, other; also "second".
+- line: 5
+  at: 2
+  text: >-
+    {تْفضّل|tfáɖɖal} here you are, please (take it, come in, sit down). Said to a man; to a woman {تْفضّلي|tfáɖɖali}.
+- line: 6
+  at: 1
+  text: >-
+    {مرْسي|^Fmerci} thank you, from French. Lebanese mix French and English words into Arabic all the time.
+    {مرْسي كْتير|^Fmerci ktīr} thanks a lot.
+words:
+- {ar: "عِنْدي", tr: "3índi", en: "I have"}
+- {ar: "خطّ", tr: "xaʈʈ", en: "line, SIM card"}
+- {ar: "مِشْكْلِة", tr: "míškli", en: "problem"}
+- {ar: "معي", tr: "má3i", en: "I have (on me)"}
+- {ar: "مع", tr: "ma3", en: "with"}
+- {ar: "تاني", tr: "tēni", en: "another, other"}
+- {ar: "تْفضّل", tr: "tfáɖɖal", en: "here you are, please"}
+- {ar: "مرْسي", tr: "^Fmerci", en: "thank you"}
+practice:
+- {en: "Do you have a French line (to a woman)?", ar: "عِنْدِك خطّ فْرِنْساوي؟", tr: "3índik xaʈʈ frinsēwi?"}
+- {en: "No, I don't have one.", ar: "لأ، ما عِنْدي.", tr: "laʔ, ma 3índi."}
+- {en: "I have another line on me.", ar: "معي خطّ تاني.", tr: "má3i xaʈʈ tēni."}
+- {en: "No problem!", ar: "ما في مِشْكْلِة!", tr: "ma fī míškli!"}

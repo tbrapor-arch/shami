@@ -1,0 +1,89 @@
+n: 1
+title: {en: "Hello!", ar: "مرْحبا!", tr: "márɧaba!"}
+setting: >-
+  Beirut airport, the arrivals hall. Adam grew up in Paris and is in Lebanon for the first time. A young man is
+  holding a sign with his name on it.
+dialogue:
+- who: rami
+  ar: مرْحبا! إنْتَ آدم؟
+  tr: márɧaba! ínta ādam?
+  en: Hello! Are you Adam?
+- who: adam
+  ar: أيْه، أنا آدم. وإنْتَ رامي؟
+  tr: ē, ána ādam. w ínta rāmi?
+  en: Yes, I'm Adam. And you're Rāmi?
+- who: rami
+  ar: أيْه، أنا رامي، اِبِن عمّك.
+  tr: ē, ána rāmi, íbin 3ámmak.
+  en: Yes, I'm Rāmi, your cousin.
+- who: rami
+  ar: أهْلا وسهْلا بْلِبْنان!
+  tr: áhla w sáhla b-libnēn!
+  en: Welcome to Lebanon!
+- who: adam
+  ar: أهْلا فيك!
+  tr: áhla fīk!
+  en: Thank you! (literally "welcome to you")
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {مرْحبا|márɧaba} hello: the everyday greeting, at any time of day and to anyone. The accent on á shows the
+    stressed syllable: MÁR-ɧa-ba. In the transcription a word with no accent is stressed on its long vowel
+    (ā, ē, ī, ō, ū), or it has only one syllable.
+- line: 1
+  at: 2
+  text: >-
+    {إنْتَ|ínta} you, said to a man. To a woman: {إنْتي|ínti}. Lebanese Arabic makes this difference in "you" and in
+    many other words; you will see it in almost every lesson.
+- line: 1
+  at: 3
+  text: >-
+    {إنْتَ آدم؟|ínta ādam?} literally "you Adam?". There is no verb "to be" in the present: two words side by side
+    make the sentence. A yes-or-no question is the same sentence with the voice rising at the end.
+- line: 2
+  at: 1
+  text: >-
+    {أيْه|ē} yes. The spelling أيْه is the usual one; you will also see أيْ.
+- line: 2
+  at: 4
+  text: >-
+    {و|w} and. In Arabic script it is joined to the next word ({وإنْتَ|w ínta}); in the transcription it stands
+    apart. Before a consonant it is often said u: both are heard.
+- line: 3
+  at: 5
+  text: >-
+    {اِبِن عمّك|íbin 3ámmak} your cousin. {اِبِن|íbin} son, {عمّ|3amm} uncle on the father's side, and -ak "your"
+    (to a man): "son of your uncle". Lebanese name a cousin by the side of the family: {اِبِن خال|íbin xāl} is the
+    son of an uncle on the mother's side.
+- line: 4
+  at: 2
+  text: >-
+    {أهْلا وسهْلا|áhla w sáhla} welcome! You hear it at every door, in every shop and on every arrival.
+- line: 4
+  at: 3
+  text: >-
+    {بْلِبْنان|b-libnēn} in Lebanon. {بْـ|b-} "in" is written joined to the next word. Notice the ē of
+    {لِبْنان|libnēn}: in Beirut the long ā of the spelling is often said ē. The transcription always shows what you
+    say.
+- line: 5
+  at: 2
+  text: >-
+    {أهْلا فيك|áhla fīk} the answer to áhla w sáhla, said to a man; to a woman {أهْلا فيكي|áhla fīki}.
+    Literally "welcome in you": the welcome is sent back.
+words:
+- {ar: "مرْحبا", tr: "márɧaba", en: "hello"}
+- {ar: "إنْتَ", tr: "ínta", en: "you (to a man)"}
+- {ar: "إنْتي", tr: "ínti", en: "you (to a woman)"}
+- {ar: "أنا", tr: "ána", en: "I"}
+- {ar: "أيْه", tr: "ē", en: "yes"}
+- {ar: "و", tr: "w", en: "and"}
+- {ar: "اِبِن عمّ", tr: "íbin 3amm", en: "cousin (son of an uncle on the father's side)"}
+- {ar: "أهْلا وسهْلا", tr: "áhla w sáhla", en: "welcome"}
+- {ar: "أهْلا فيك", tr: "áhla fīk", en: "thank you (answer to \"welcome\")"}
+- {ar: "لِبْنان", tr: "libnēn", en: "Lebanon"}
+practice:
+- {en: "Are you Rāmi?", ar: "إنْتَ رامي؟", tr: "ínta rāmi?"}
+- {en: "Yes, I'm Adam.", ar: "أيْه، أنا آدم.", tr: "ē, ána ādam."}
+- {en: "Welcome to Lebanon!", ar: "أهْلا وسهْلا بْلِبْنان!", tr: "áhla w sáhla b-libnēn!"}
+- {en: "And you (to a woman)?", ar: "وإنْتي؟", tr: "w ínti?"}

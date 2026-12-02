@@ -1,0 +1,103 @@
+# The plan of the 100 lessons. Every 7th lesson is a revision. Titles of lessons not yet written are provisional.
+# Levels: 1–35 ≈ A1 · 36–70 ≈ A2 · 71–100 ≈ B1. Second wave from lesson 50.
+lessons:
+- {n: 1, en: "Hello!", grammar: "ána, ínta, ínti; no verb “to be”"}
+- {n: 2, en: "Where are you from?", grammar: "ísmi, ísmak, ísmik; min wēn?"}
+- {n: 3, en: "How are you?", grammar: "kīfak / kīfik; mnīɧ / mnīɧa"}
+- {n: 4, en: "My family", grammar: "háyda / háydi; -i, -ak, -ik"}
+- {n: 5, en: "Where's the bathroom?", grammar: "wēn, hōn, hunīk; fī / ma fī"}
+- {n: 6, en: "Do you have a line?", grammar: "3índi, ma 3índi, má3i"}
+- {n: 7, en: "Revision 1", review: true}
+- {n: 8, en: "A coffee, please", grammar: "báddi + noun; 1–10"}
+- {n: 9, en: "I want to go", grammar: "báddi + verb"}
+- {n: 10, en: "What are you doing?", grammar: "3am + verb"}
+- {n: 11, en: "I like it", grammar: "b- + verb, singular"}
+- {n: 12, en: "Do you speak Arabic?", grammar: "b- + verb; ma + verb"}
+- {n: 13, en: "I'm not tired", grammar: "miš; adjectives m / f"}
+- {n: 14, en: "Revision 2", review: true}
+- {n: 15, en: "Yesterday", grammar: "perfect, sound verbs"}
+- {n: 16, en: "Where did you go?", grammar: "perfect, hollow verbs"}
+- {n: 17, en: "How much?", grammar: "11–100; ʔaddē, kam"}
+- {n: 18, en: "What time is it?", grammar: "the clock"}
+- {n: 19, en: "I can, I have to", grammar: "fíyi, fīk; lēzim"}
+- {n: 20, en: "Come here!", grammar: "imperative; ma t-"}
+- {n: 21, en: "Revision 3", review: true}
+- {n: 22, en: "Tomorrow", grammar: "raɧ; days of the week"}
+- {n: 23, en: "We and they", grammar: "plural persons, present"}
+- {n: 24, en: "What did they say?", grammar: "plural persons, perfect"}
+- {n: 25, en: "In the taxi", grammar: "3a, prepositions of place"}
+- {n: 26, en: "I saw him", grammar: "object suffixes on verbs"}
+- {n: 27, en: "For you, with me", grammar: "prepositions with suffixes"}
+- {n: 28, en: "Revision 4", review: true}
+- {n: 29, en: "It was", grammar: "kēn; kēn fī, kēn 3índi"}
+- {n: 30, en: "I think that", grammar: "ínnu"}
+- {n: 31, en: "The one who", grammar: "yálli"}
+- {n: 32, en: "If you want", grammar: "íza"}
+- {n: 33, en: "Bigger, better", grammar: "comparatives"}
+- {n: 34, en: "At the restaurant", grammar: "tába3; construct -it"}
+- {n: 35, en: "Revision 5", review: true}
+- {n: 36, en: "Teach me", grammar: "Measure II"}
+- {n: 37, en: "I'm learning", grammar: "Measure V"}
+- {n: 38, en: "At work", grammar: "Measure VIII"}
+- {n: 39, en: "When I was little", grammar: "kēn + imperfect"}
+- {n: 40, en: "Two years already", grammar: "ʂárli, bá3dni, ma 3ād"}
+- {n: 41, en: "At the doctor's", grammar: "it hurts me"}
+- {n: 42, en: "Revision 6", review: true}
+- {n: 43, en: "Help me", grammar: "Measure III"}
+- {n: 44, en: "Give it to me", grammar: "second object yēh; the -l- forms"}
+- {n: 45, en: "He started to", grammar: "bállaš, ɖall, ríji3, ʂār + verb"}
+- {n: 46, en: "Before and after", grammar: "ʔábil ma, ba3d ma, lámma"}
+- {n: 47, en: "At the bakery", grammar: "unit nouns; dual; plurals"}
+- {n: 48, en: "Clothes", grammar: "colours"}
+- {n: 49, en: "Revision 7", review: true}
+- {n: 50, en: "An invitation", grammar: "hospitality phrases"}
+- {n: 51, en: "The weather"}
+- {n: 52, en: "She told me", grammar: "reported speech"}
+- {n: 53, en: "On the phone", grammar: "four-letter verbs"}
+- {n: 54, en: "Renting a flat"}
+- {n: 55, en: "While he was…", grammar: "kēn 3am"}
+- {n: 56, en: "Revision 8", review: true}
+- {n: 57, en: "At the bank", grammar: "Measure X"}
+- {n: 58, en: "An appointment", grammar: "dates; ordinals"}
+- {n: 59, en: "At the hairdresser"}
+- {n: 60, en: "Happy, upset", grammar: "Measure VII"}
+- {n: 61, en: "The best", grammar: "superlatives"}
+- {n: 62, en: "A day out", grammar: "karmēl, ɧátta + verb"}
+- {n: 63, en: "Revision 9", review: true}
+- {n: 64, en: "If I were you", grammar: "law + kēn"}
+- {n: 65, en: "Even if", grammar: "ma3 ínnu, ɧátta law"}
+- {n: 66, en: "Only", grammar: "ma … ílla"}
+- {n: 67, en: "In my opinion", grammar: "bi-ráʔyi + ínnu"}
+- {n: 68, en: "No, thank you", grammar: "polite refusals"}
+- {n: 69, en: "Merci, okay", grammar: "French and English words"}
+- {n: 70, en: "Revision 10", review: true}
+- {n: 71, en: "What's he like?", grammar: "describing people"}
+- {n: 72, en: "A wedding", grammar: "Measure VI"}
+- {n: 73, en: "A story", grammar: "kēn + perfect"}
+- {n: 74, en: "The news at dinner"}
+- {n: 75, en: "The village"}
+- {n: 76, en: "A recipe", grammar: "verbal nouns"}
+- {n: 77, en: "Revision 11", review: true}
+- {n: 78, en: "The old days"}
+- {n: 79, en: "At the café", grammar: "putting the object first"}
+- {n: 80, en: "A game of cards", grammar: "exclamations"}
+- {n: 81, en: "Another accent"}
+- {n: 82, en: "Leaving or staying"}
+- {n: 83, en: "An argument", grammar: "giving opinions"}
+- {n: 84, en: "Revision 12", review: true}
+- {n: 85, en: "A TV series", grammar: "idioms"}
+- {n: 86, en: "At the gym"}
+- {n: 87, en: "A trip abroad"}
+- {n: 88, en: "If only", grammar: "yā rēt"}
+- {n: 89, en: "Proverbs"}
+- {n: 90, en: "Housework", grammar: "xálli + object"}
+- {n: 91, en: "Revision 13", review: true}
+- {n: 92, en: "A formal meeting", grammar: "polite register"}
+- {n: 93, en: "A quarrel"}
+- {n: 94, en: "Making up", grammar: "apologies"}
+- {n: 95, en: "The last day"}
+- {n: 96, en: "Goodbye", grammar: "farewells and blessings"}
+- {n: 97, en: "A letter home"}
+- {n: 98, en: "Revision 14", review: true}
+- {n: 99, en: "Coming back"}
+- {n: 100, en: "Welcome back"}

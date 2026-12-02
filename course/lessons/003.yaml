@@ -1,0 +1,80 @@
+n: 3
+title: {en: "How are you?", ar: "كيفك؟", tr: "kīfak?"}
+setting: >-
+  Abu Rāmi's flat in Achrafieh, in east Beirut. Rāmi's mother, Imm Rāmi, opens the door.
+dialogue:
+- who: imm_rami
+  ar: آدم! أهْلا وسهْلا حبيبي! كيفك؟
+  tr: ādam! áhla w sáhla ɧabībi! kīfak?
+  en: Adam! Welcome, dear! How are you?
+- who: adam
+  ar: مْنيح، الحمْدِالله. وإنْتي كيفِك؟
+  tr: mnīɧ, -lɧamdílla. w ínti kīfik?
+  en: Fine, thank God. And how are you?
+- who: imm_rami
+  ar: مْنيحة. إنْتَ تعْبان؟
+  tr: mnīɧa. ínta ta3bēn?
+  en: Fine. Are you tired?
+- who: adam
+  ar: شْوَيّ.
+  tr: šwayy.
+  en: A little.
+- who: rami
+  ar: ماما، آدم تعْبان كْتير!
+  tr: māma, ādam ta3bēn ktīr!
+  en: Mum, Adam is very tired!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {حبيبي|ɧabībi} my dear, literally "my beloved". Lebanese use it all the time, with family, friends, even in
+    shops. To a woman: {حبيبْتي|ɧabībti}.
+- line: 1
+  at: 5
+  text: >-
+    {كيفك؟|kīfak?} how are you? (to a man). {كيف|kīf} how, with the ending -ak "you" that you know from ísmak.
+    To a woman {كيفِك؟|kīfik?} (line 2).
+- line: 2
+  at: 1
+  text: >-
+    {مْنيح|mnīɧ} well, fine, good. A woman answers {مْنيحة|mnīɧa} (line 3): adjectives take -a or -i in the
+    feminine. After ɧ the ending is -a.
+- line: 2
+  at: 2
+  text: >-
+    {الحمْدِالله|-lɧamdílla} thank God, literally "praise (be) to God". It follows "fine" almost every time, from
+    believers and non-believers alike. The hyphen in -l shows the article al- "the" after a vowel or at the start;
+    you will meet it in lesson 5.
+- line: 3
+  at: 3
+  text: >-
+    {تعْبان|ta3bēn} tired. Again no verb: {إنْتَ تعْبان؟|ínta ta3bēn?} "you tired?". A woman would be asked
+    {إنْتي تعْبانِة؟|ínti ta3bāni?}.
+- line: 4
+  at: 1
+  text: >-
+    {شْوَيّ|šwayy} a little, a bit. Alone it is a whole answer; it also goes after an adjective: {تعْبان شْوَيّ|ta3bēn
+    šwayy} a bit tired.
+- line: 5
+  at: 1
+  text: >-
+    {ماما|māma} Mum. Children of any age call their mother this.
+- line: 5
+  at: 4
+  text: >-
+    {كْتير|ktīr} very, after an adjective: {تعْبان كْتير|ta3bēn ktīr} very tired. You will meet it again as "a lot".
+words:
+- {ar: "حبيبي", tr: "ɧabībi", en: "my dear (to a man)"}
+- {ar: "حبيبْتي", tr: "ɧabībti", en: "my dear (to a woman)"}
+- {ar: "كيف", tr: "kīf", en: "how"}
+- {ar: "مْنيح", tr: "mnīɧ", en: "fine, good, well"}
+- {ar: "الحمْدِالله", tr: "-lɧamdílla", en: "thank God"}
+- {ar: "تعْبان", tr: "ta3bēn", en: "tired"}
+- {ar: "شْوَيّ", tr: "šwayy", en: "a little"}
+- {ar: "ماما", tr: "māma", en: "Mum"}
+- {ar: "كْتير", tr: "ktīr", en: "very"}
+practice:
+- {en: "How are you (to a woman)?", ar: "كيفِك؟", tr: "kīfik?"}
+- {en: "Fine, thank God.", ar: "مْنيح، الحمْدِالله.", tr: "mnīɧ, -lɧamdílla."}
+- {en: "Are you tired (to a man)?", ar: "إنْتَ تعْبان؟", tr: "ínta ta3bēn?"}
+- {en: "I'm a little tired.", ar: "أنا تعْبان شْوَيّ.", tr: "ána ta3bēn šwayy."}

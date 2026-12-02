@@ -1,2 +1,10 @@
+app/dist/
+_site/
 preview/
 __pycache__/
+*.pyc
+# copyrighted formats that must never land here
+*.pdf
+*.epub
+*.mp3
+*.m4a

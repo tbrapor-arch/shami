@@ -1,0 +1,87 @@
+n: 5
+title: {en: "Where's the bathroom?", ar: "ويْن الحمّام؟", tr: "wēn ilɧammēm?"}
+setting: >-
+  Rāmi shows Adam round the flat.
+dialogue:
+- who: adam
+  ar: ويْن الحمّام؟
+  tr: wēn ilɧammēm?
+  en: Where's the bathroom?
+- who: rami
+  ar: هوْن، حدّ المطْبخ.
+  tr: hōn, ɧadd ilmáʈbax.
+  en: Here, next to the kitchen.
+- who: adam
+  ar: وويْن أوضْتي؟
+  tr: w wēn ūɖti?
+  en: And where's my room?
+- who: rami
+  ar: أوضْتك هونيك.
+  tr: ūɖtak hunīk.
+  en: Your room is over there.
+- who: adam
+  ar: في كهْربا؟
+  tr: fī káhraba?
+  en: Is there electricity?
+- who: rami
+  ar: هلّق ما في. بسّ في موْتوْر.
+  tr: hállaʔ ma fī. bass fī ^Fmoteur.
+  en: Not right now. But there's a generator.
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {الحمّام|ilɧammēm} the bathroom. {الـ|il-} "the" is joined to its noun. After a consonant (here the n of wēn)
+    it is said il; after a vowel or at the start of a sentence only the l is heard: {المطْبخ|-lmáʈbax}. In this
+    course the article is written as Lingualism writes it: il after a consonant, -l otherwise.
+- line: 2
+  at: 1
+  text: >-
+    {هوْن|hōn} here; {هونيك|hunīk} there, over there (line 4).
+- line: 2
+  at: 3
+  text: >-
+    {حدّ المطْبخ|ɧadd ilmáʈbax} next to the kitchen. {حدّ|ɧadd} next to, beside; {مطْبخ|máʈbax} kitchen. Before
+    most consonants the l of the article becomes that consonant, but not before m: ilmáʈbax.
+- line: 3
+  at: 2
+  text: >-
+    {أوضْتي|ūɖti} my room, from {أوضة|ūɖa} room. The final ة (said -a or -i) becomes t before an ending:
+    ūɖa → ūɖti my room, {أوضْتك|ūɖtak} your room (line 4).
+- line: 5
+  at: 1
+  text: >-
+    {في|fī} there is, there are. {في كهْربا؟|fī káhraba?} is there electricity? The answer: {في|fī} there is, or
+    {ما في|ma fī} there isn't. {ما|ma} is "not".
+- line: 5
+  at: 2
+  text: >-
+    {كهْربا|káhraba} electricity. In Lebanon the state supply is cut for many hours a day, and most buildings
+    are connected to a neighbourhood generator, paid for by monthly subscription.
+- line: 6
+  at: 1
+  text: >-
+    {هلّق|hállaʔ} now, right now. It is spelled with ق but said with ʔ, like many words in Beirut: the old q has
+    become a catch in the throat.
+- line: 6
+  at: 6
+  text: >-
+    {موْتوْر|^Fmoteur} generator, from French moteur. The small F marks a French word said the French way.
+words:
+- {ar: "الحمّام", tr: "ilɧammēm", en: "the bathroom"}
+- {ar: "هوْن", tr: "hōn", en: "here"}
+- {ar: "هونيك", tr: "hunīk", en: "there"}
+- {ar: "حدّ", tr: "ɧadd", en: "next to"}
+- {ar: "مطْبخ", tr: "máʈbax", en: "kitchen"}
+- {ar: "أوضة", tr: "ūɖa", en: "room"}
+- {ar: "في", tr: "fī", en: "there is, there are"}
+- {ar: "ما", tr: "ma", en: "not"}
+- {ar: "كهْربا", tr: "káhraba", en: "electricity"}
+- {ar: "هلّق", tr: "hállaʔ", en: "now"}
+- {ar: "بسّ", tr: "bass", en: "but"}
+- {ar: "موْتوْر", tr: "^Fmoteur", en: "generator"}
+practice:
+- {en: "Where's the kitchen?", ar: "ويْن المطْبخ؟", tr: "wēn ilmáʈbax?"}
+- {en: "My room is here.", ar: "أوضْتي هوْن.", tr: "ūɖti hōn."}
+- {en: "There's no electricity.", ar: "ما في كهْربا.", tr: "ma fī káhraba."}
+- {en: "Is there a bathroom over there?", ar: "في حمّام هونيك؟", tr: "fī ɧammēm hunīk?"}
