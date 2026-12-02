@@ -20,6 +20,20 @@ Tabs: **Lessons** (the 100 lessons, next lesson, lesson page with numbered note 
 transcription / vowel marks / English on and off), **Words** (every word taught, searchable), **Review** (new words
 of finished lessons at 1, 3, 7, 16, 35 days), **Settings** (display, progress file).
 
+## Sync and the optional private module
+Settings › Sync between devices (published app only): paste a GitHub **fine-grained token** with *Gists: Read and
+write*. Progress is kept in a secret gist (`shami-progress.json`) and merged when the app opens and a few seconds after
+each change (earliest finish date per lesson; for done / not done the latest change wins; latest review per word).
+The token stays in that browser and is sent only to GitHub.
+
+The app can also load an extra module from the owner's private repo: a **Library** tab appears only on a device whose
+token can read that repo (*Contents: Read-only* on it). Nothing of the module is in this repo or in the published page.
+Loader (`Priv` in `app/index.template.html`): the private repo's `module/index.json` lists files with content hashes;
+`app.css`, `app.js` and the data files are fetched through the GitHub API, cached in the browser by hash (works offline),
+then `window.ShamiPrivate.init(loader)` / `.route(hash)` are called; `window.SHAMI` gives the module the page's helpers.
+`tools/site.py` puts a Content Security Policy in the published page (only the page's own script, by hash, and blob:
+scripts; network only to GitHub's API), so neither the page nor a module may use inline `on…=` handlers.
+
 ## Layout
 | Path | What |
 |---|---|

@@ -160,6 +160,7 @@ table.words td.e{color:var(--ink);font-size:14px}
   <a href="#home" data-t="home"><span class="ic">▦</span>Lessons</a>
   <a href="#words" data-t="words"><span class="ic">ض</span>Words</a>
   <a href="#review" data-t="review"><span class="ic">↻</span>Review<span class="badge" id="due" hidden></span></a>
+  <a href="#lib" data-t="lib" id="libtab" hidden><span class="ic">ك</span>Library</a>
   <a href="#settings" data-t="settings"><span class="ic">⚙</span>Settings</a>
 </nav>
 <script>
@@ -172,9 +173,13 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const MARKS=/[ً-ْٰ]/g;
 /* ---------- storage (per device) ---------- */
 const KEY="shami.v1";
-let S={done:{},deck:{},prefs:{tr:true,vowels:true,en:true},last:1,journal:[]};
+let S={done:{},marks:{},deck:{},prefs:{tr:true,vowels:true,en:true},last:1,journal:[]};
 try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x)S=Object.assign(S,x);S.prefs=Object.assign({tr:true,vowels:true,en:true},S.prefs)}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(typeof Sync!=="undefined")Sync.soon()}
+// small settings kept apart from the progress (token, sync state): never synced, never in the progress file
+const ls={get(k,d){try{const v=localStorage.getItem("shami."+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("shami."+k,JSON.stringify(v))}catch(e){}}};
+const HOSTED=location.protocol==="https:";
+if(!S.marks)S.marks={};
 const today=()=>new Date().toISOString().slice(0,10);
 const addDays=(d,n)=>{const x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
 /* ---------- text helpers ---------- */
@@ -208,12 +213,12 @@ function noteSheet(l,k){
   const n=l.notes[k];sheetNav={l,k};
   openSheet(`<div class="hd"><span class="nm">${k+1}</span><span class="muted">Lesson ${l.n} · line ${n.line}</span><span class="sp"></span>
     <button class="ib" id="np" ${k?"":"disabled"} aria-label="Previous note">‹</button><button class="ib" id="nn" ${k<l.notes.length-1?"":"disabled"} aria-label="Next note">›</button>
-    <button class="ib" onclick="closeSheet()" aria-label="Close">✕</button></div><div class="body">${rich(n.text)}</div>`);
+    <button class="ib" data-close aria-label="Close">✕</button></div><div class="body">${rich(n.text)}</div>`);
   $("#np").onclick=()=>noteSheet(l,k-1);$("#nn").onclick=()=>noteSheet(l,k+1);
 }
 function wordSheet(a,t){
   const g=gloss(a);
-  openSheet(`<div class="hd"><span class="sp"></span><button class="ib" onclick="closeSheet()" aria-label="Close">✕</button></div>
+  openSheet(`<div class="hd"><span class="sp"></span><button class="ib" data-close aria-label="Close">✕</button></div>
    <div class="big">${esc(arTxt(a.replace(/[،؛؟.!]/g,"")))}</div><div class="bigt">${trHtml(t.replace(/[,;?.!]+$/,""))}</div>
    ${g?`<div class="gl"><span class="ca">${esc(arTxt(g.ar))}</span> <span class="ct">${trHtml(g.tr)}</span> — ${esc(g.en)}</div><div class="src">New word of lesson ${g.lesson}</div>`
       :`<div class="src">Explained in the notes of the lesson.</div>`}`);
@@ -227,12 +232,12 @@ function home(){
   let g="";PLAN.forEach(p=>{
     if((p.n-1)%7===0)g+=`<div class="week">Week ${(p.n-1)/7+1}</div>`;
     const w=!!L[p.n];
-    g+=`<button class="tile ${p.review?"rev":""} ${w?"":"off"} ${S.done[p.n]?"done":""}" ${w?`onclick="location.hash='#lesson-${p.n}'"`:"disabled"}>
+    g+=`<button class="tile ${p.review?"rev":""} ${w?"":"off"} ${S.done[p.n]?"done":""}" ${w?`data-href="#lesson-${p.n}"`:"disabled"}>
       <span class="n">${p.n}</span><span class="tt">${esc(w?L[p.n].title.en:p.en)}</span></button>`});
   view.innerHTML=`<div class="wrap"><header class="top"><div class="brand"><h1>Shami<span class="ar">شامي</span></h1></div>
     <p>Lebanese Arabic, one lesson a day · ${DATA.lessons.length} of 100 lessons written</p></header>
     <div class="next"><div><div class="k">${S.done[nx]?"Last lesson":"Next lesson"} · ${nx}</div><div class="t">${esc(l.title.en)}</div><div class="a">${esc(arTxt(l.title.ar))}</div></div>
-    <button onclick="location.hash='#lesson-${nx}'">${S.last===nx&&!S.done[nx]?"Resume":"Start"}</button></div>
+    <button data-href="#lesson-${nx}">${S.last===nx&&!S.done[nx]?"Resume":"Start"}</button></div>
     <h2 class="sec">The 100 lessons</h2><div class="grid">${g}</div><p class="muted" style="margin:24px 0">Every 7th lesson is a revision. Greyed lessons are planned, not written yet.</p></div>`;
   if(S.homeY)window.scrollTo(0,S.homeY);
 }
@@ -252,14 +257,14 @@ function lesson(n){
   const words=`<table class="words">${(l.words||[]).map(w=>`<tr><td class="a">${esc(arTxt(w.ar))}</td><td class="t">${trHtml(w.tr)}</td><td class="e">${esc(w.en)}</td></tr>`).join("")}</table>`;
   const pr=(l.practice||[]).map((p,k)=>`<div class="pr" id="pr${k}"><div class="q">${k+1}. ${esc(p.en)}</div>
      <div class="ans"><div class="a">${esc(arTxt(p.ar))}</div><div class="t">${trHtml(p.tr)}</div></div>
-     <button class="btn light sm" onclick="this.parentNode.classList.toggle('open');this.textContent=this.parentNode.classList.contains('open')?'Hide':'Show the Arabic'">Show the Arabic</button></div>`).join("");
+     <button class="btn light sm" data-show>Show the Arabic</button></div>`).join("");
   const tables=(l.review_tables||[]).map(t=>`<div class="tbl"><h4>${esc(t.title)}</h4>${t.note?`<p class="nt">${rich(t.note)}</p>`:""}<table>${t.rows.map(r=>`<tr><td class="a">${esc(arTxt(r[0]))}</td><td class="t">${trHtml(r[1])}</td><td>${rich(r[2])}</td></tr>`).join("")}</table></div>`).join("");
   const done=S.done[n];
   view.innerHTML=`<div class="bar"><div class="wrap"><div class="in">
-      <button class="ib" onclick="location.hash='#home'" aria-label="All lessons">←</button>
+      <button class="ib" data-href="#home" aria-label="All lessons">←</button>
       <div class="ttl">Lesson ${n} · ${esc(l.title.en)}</div>
-      <button class="ib" ${prev?"":"disabled"} onclick="location.hash='#lesson-${prev}'" aria-label="Previous lesson">‹</button>
-      <button class="ib" ${next?"":"disabled"} onclick="location.hash='#lesson-${next}'" aria-label="Next lesson">›</button></div>
+      <button class="ib" ${prev?"":"disabled"} data-href="#lesson-${prev}" aria-label="Previous lesson">‹</button>
+      <button class="ib" ${next?"":"disabled"} data-href="#lesson-${next}" aria-label="Next lesson">›</button></div>
     <div class="chips"><button data-go="s-dlg">${l.review?"Text":"Dialogue"}</button>${tables?'<button data-go="s-tab">Tables</button>':""}<button data-go="s-not">Notes</button><button data-go="s-wds">New words</button><button data-go="s-pr">Practice</button></div></div></div>
     <div class="wrap ${P.tr?"":"hide-tr"} ${P.en?"":"hide-en"}" id="lw">
     <div class="lhead"><div class="num">${l.review?"Revision · ":""}Lesson ${n}</div><div class="a">${esc(arTxt(l.title.ar))}</div><div class="t">${trHtml(l.title.tr)}</div><div class="e">${esc(l.title.en)}</div></div>
@@ -272,13 +277,13 @@ function lesson(n){
     <div class="blk" id="s-wds"><h3>New words</h3>${words}</div>
     <div class="blk" id="s-pr"><h3>Practice · say it in Arabic</h3>${pr}</div>
     <div class="endbox">${done?`<p>Done on ${done}. Its new words are in your review.</p><button class="btn light sm" id="undo">Mark as not done</button> `:`<p>Read it aloud, cover the Arabic and say it again from the English.</p><button class="btn" id="mk">Mark lesson ${n} as done</button>`}
-      ${next?`<div style="margin-top:12px"><button class="btn ${done?"":"light"}" onclick="location.hash='#lesson-${next}'">Next lesson →</button></div>`:""}</div></div>`;
+      ${next?`<div style="margin-top:12px"><button class="btn ${done?"":"light"}" data-href="#lesson-${next}">Next lesson →</button></div>`:""}</div></div>`;
   window.scrollTo(0,0);
   view.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.go);if(t.querySelector("details"))t.querySelector("details").open=true;window.scrollTo({top:t.getBoundingClientRect().top+scrollY-110,behavior:"smooth"})});
   view.querySelectorAll(".tg").forEach(b=>b.onclick=()=>{S.prefs[b.dataset.p]=!S.prefs[b.dataset.p];save();const y=scrollY;lesson(n);window.scrollTo(0,y)});
   $("#s-dlg").onclick=e=>{const m=e.target.closest(".nm");if(m){noteSheet(l,+m.dataset.k);return}const w=e.target.closest(".wd");if(w)wordSheet(w.dataset.a,w.dataset.t)};
-  if($("#mk"))$("#mk").onclick=()=>{S.done[n]=today();(l.words||[]).forEach(w=>{const k=n+"|"+w.ar;if(!S.deck[k])S.deck[k]={box:0,due:today()}});S.journal.unshift([today(),n]);save();lesson(n)};
-  if($("#undo"))$("#undo").onclick=()=>{delete S.done[n];save();lesson(n)};
+  if($("#mk"))$("#mk").onclick=()=>{S.done[n]=today();S.marks[n]=Date.now();(l.words||[]).forEach(w=>{const k=n+"|"+w.ar;if(!S.deck[k])S.deck[k]={box:0,due:today(),t:Date.now()}});S.journal.unshift([today(),n]);save();lesson(n)};
+  if($("#undo"))$("#undo").onclick=()=>{delete S.done[n];S.marks[n]=Date.now();save();lesson(n)};
 }
 function deckCards(){const out=[];DATA.lessons.forEach(l=>(l.words||[]).forEach(w=>{const k=l.n+"|"+w.ar;if(S.deck[k])out.push(Object.assign({k,lesson:l.n},w,S.deck[k]))}));return out}
 function updateDue(){const d=deckCards().filter(c=>c.due<=today()).length,b=$("#due");b.hidden=!d;b.textContent=d}
@@ -301,7 +306,7 @@ function review(){
    <div class="row" id="r1"><button class="btn" id="sh">Show</button></div>
    <div class="row" id="r2" hidden><button class="btn light" id="no">Again</button><button class="btn" id="yes">I knew it</button></div></div></div>`;
   const show=()=>{$("#bk").hidden=false;$("#r1").hidden=true;$("#r2").hidden=false};
-  const grade=ok=>{if(!RV.extra){const d=S.deck[c.k];d.box=ok?Math.min(d.box+1,5):0;d.due=addDays(today(),ok?BOX[d.box]:0);save()}
+  const grade=ok=>{if(!RV.extra){const d=S.deck[c.k];d.box=ok?Math.min(d.box+1,5):0;d.due=addDays(today(),ok?BOX[d.box]:0);d.t=Date.now();save()}
     if(ok){if(!RV.first.has(c.k))RV.ok++}else{RV.first.add(c.k);RV.miss.push(c);RV.q.push(c)}RV.i++;review()};
   $("#sh").onclick=show;$("#no").onclick=()=>grade(false);$("#yes").onclick=()=>grade(true);
   document.onkeydown=e=>{if(location.hash!=="#review")return;if(e.key===" "&&!$("#r1").hidden){e.preventDefault();show()}else if(!$("#r2").hidden&&(e.key==="1"||e.key==="2"))grade(e.key==="2")};
@@ -328,25 +333,117 @@ function settings(){
    <div class="it"><button class="btn light sm" id="ex">Save progress to a file</button><label class="btn light sm" style="padding:5px 12px;border:0">Load a file<input type="file" id="im" accept=".json" hidden></label></div>
    <div class="it"><button class="btn light sm" id="rs" style="color:var(--clay)">Erase all progress</button></div></div>
    ${S.journal.length?`<h2 class="sec">Journal</h2><div class="set">${S.journal.slice(0,30).map(j=>`<div class="it"><span style="flex:1">Lesson ${j[1]} · ${esc(L[j[1]]?L[j[1]].title.en:"")}</span><span class="muted">${j[0]}</span></div>`).join("")}</div>`:""}
+   ${HOSTED?`<h2 class="sec">Sync between devices</h2><div class="set">${Sync.on?`<div class="it"><span style="flex:1">Synced with your GitHub account${ls.get("syncAt",0)?" · last "+new Date(ls.get("syncAt",0)).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):""}${ls.get("syncErr","")?` · <b style="color:var(--clay)">${esc(ls.get("syncErr",""))}</b>`:""}</span></div>
+      <div class="it"><span style="flex:1" class="muted">Private library: ${Priv.on?"open on this device":"not available with this token"}</span></div>
+      <div class="it"><button class="btn light sm" id="syn">Sync now</button><button class="btn light sm" id="sof">Stop syncing on this device</button></div>`
+     :`<div class="it" style="display:block"><p class="muted" style="margin:0 0 8px">Your progress can follow you between phone and computer, kept in a secret gist of your GitHub account.</p>
+      <ol class="muted" style="margin:0 0 10px;padding-left:1.2em"><li>GitHub › Settings › Developer settings › Personal access tokens › <b>Fine-grained tokens</b> › Generate.</li>
+      <li>Account permissions: <b>Gists: Read and write</b>. For the owner's private library, also Repository access › the private repo › <b>Contents: Read-only</b>.</li><li>Paste the token here, on each device.</li></ol>
+      <form id="sfm" style="display:flex;gap:8px"><input id="stk" type="password" autocomplete="off" placeholder="github_pat_…" class="search" style="margin:0;flex:1"><button class="btn sm">Connect</button></form>
+      <p class="muted" style="margin:8px 0 0;font-size:12px">The token is kept in this browser only and sent only to GitHub.</p></div>`}</div>`:""}
    <h2 class="sec">About</h2>
    <p class="muted">Shami is a free course in the Lebanese Arabic of Beirut, in the spirit of the classic "one lesson a day" method. Spelling, word choice and transcription follow Lingualism's Lebanese Arabic books as the reference standard; the dialogues, notes and exercises are written from scratch for this course. Progress is kept on this device only.</p>
    <p class="muted">Transcription: ē ā ī ō ū long vowels · á í ú stressed syllable · 3 = ع · ʔ = ء / ق · ɧ = ح · x = خ · ɣ = غ · š = ش · j = ج · ʂ ɖ ʈ ʐ = ص ض ط ظ · <sup class="F">F</sup> a French word said the French way.</p></div>`;
   view.querySelectorAll("input[data-p]").forEach(c=>c.onchange=()=>{S.prefs[c.dataset.p]=c.checked;save()});
+  if($("#sfm"))$("#sfm").onsubmit=async e=>{e.preventDefault();const t=$("#stk").value.trim();if(!t)return;ls.set("token",t);ls.set("gist","");await Sync.run();if(ls.get("syncErr",""))ls.set("token","");await Priv.check();showLibTab();settings()};
+  if($("#syn"))$("#syn").onclick=async()=>{await Sync.run();await Priv.check();showLibTab();settings()};
+  if($("#sof"))$("#sof").onclick=()=>{ls.set("token","");ls.set("gist","");ls.set("privOn",false);showLibTab();settings()};
   $("#ex").onclick=()=>{const b=new Blob([JSON.stringify(S)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=`shami-progress-${today()}.json`;a.click()};
   $("#im").onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{try{const x=JSON.parse(t);if(!x.done)throw 0;S=Object.assign(S,x);save();settings()}catch(err){alert("This file is not a Shami progress file.")}})};
-  $("#rs").onclick=()=>{if(confirm("Erase all progress on this device?")){S={done:{},deck:{},prefs:S.prefs,last:1,journal:[]};save();settings()}};
+  $("#rs").onclick=()=>{if(confirm("Erase all progress on this device?"+(Sync.on?" (Synced devices keep theirs: stop syncing first to start again from zero.)":""))){S={done:{},marks:{},deck:{},prefs:S.prefs,last:1,journal:[]};save();settings()}};
 }
+// ---------- sync between devices: the progress is kept in a secret gist of the learner's GitHub account.
+// The token stays in this browser. Pull and merge when the app opens, push a few seconds after a change.
+function progressData(){return {v:1,done:S.done,marks:S.marks,deck:S.deck,journal:S.journal,at:Date.now()}}
+function mergeProgress(o){
+  if(!o||typeof o!=="object")return;
+  const om=o.marks||{},od=o.done||{};
+  new Set([...Object.keys(om),...Object.keys(od)]).forEach(n=>{
+    const a=S.marks[n]||0,b=om[n]||0;
+    if(b>a){if(od[n])S.done[n]=S.done[n]&&S.done[n]<od[n]?S.done[n]:od[n];else delete S.done[n];S.marks[n]=b}
+    else if(b===a&&od[n]&&S.done[n]&&od[n]<S.done[n])S.done[n]=od[n];
+    else if(!a&&!b&&od[n]&&!S.done[n])S.done[n]=od[n];
+  });
+  Object.entries(o.deck||{}).forEach(([k,c])=>{if(!S.deck[k]||(c.t||0)>(S.deck[k].t||0))S.deck[k]=c});
+  const seen=new Set(S.journal.map(j=>j.join("|")));(o.journal||[]).forEach(j=>{if(!seen.has(j.join("|")))S.journal.push(j)});
+  S.journal.sort((x,y)=>x[0]<y[0]?1:x[0]>y[0]?-1:0);
+  save();
+}
+const Sync={FILE:"shami-progress.json",timer:null,busy:false,
+  get token(){return ls.get("token","")},get on(){return HOSTED&&!!this.token},
+  async api(path,opts={}){const r=await fetch("https://api.github.com"+path,Object.assign({},opts,{headers:Object.assign({Accept:"application/vnd.github+json",Authorization:"Bearer "+this.token},opts.body?{"Content-Type":"application/json"}:{})}));
+    if(!r.ok)throw new Error(r.status===401?"token refused":r.status===403?"token not allowed to use gists":r.status===404?"not found":"GitHub error "+r.status);return r.status===204?null:r.json()},
+  async gist(){const id=ls.get("gist","");if(id)return id;
+    for(let page=1;page<=5;page++){const list=await this.api(`/gists?per_page=100&page=${page}`);const g=list.find(x=>x.files&&x.files[this.FILE]);if(g){ls.set("gist",g.id);return g.id}if(list.length<100)break}
+    const g=await this.api("/gists",{method:"POST",body:JSON.stringify({public:false,description:"Shami progress",files:{[this.FILE]:{content:JSON.stringify(progressData())}}})});ls.set("gist",g.id);return g.id},
+  snap(){const d=progressData();delete d.at;return JSON.stringify(d)},
+  async pull(){const g=await this.api("/gists/"+await this.gist()),f=g.files[this.FILE];let text=f&&f.content;
+    if(f&&f.truncated){const r=await fetch(f.raw_url);if(!r.ok)throw new Error("GitHub error "+r.status);text=await r.text()}
+    if(!text)return false;const before=this.snap();this.merging=true;try{mergeProgress(JSON.parse(text))}finally{this.merging=false}return this.snap()!==before},
+  async push(){await this.api("/gists/"+await this.gist(),{method:"PATCH",body:JSON.stringify({files:{[this.FILE]:{content:JSON.stringify(progressData())}}})})},
+  async run(){if(!this.on)return false;if(this.busy){this.again=true;return false}
+    clearTimeout(this.timer);this.timer=null;this.busy=true;this.again=false;let ch=false;
+    try{ch=await this.pull();await this.push();ls.set("syncAt",Date.now());ls.set("syncErr","")}catch(e){ls.set("syncErr",String(e.message||e))}finally{this.busy=false}
+    if(this.again){this.again=false;this.soon()}return ch},
+  soon(){if(!this.on||this.merging)return;if(this.busy){this.again=true;return}clearTimeout(this.timer);this.timer=setTimeout(()=>this.run(),4000)},
+};
+document.addEventListener("visibilitychange",()=>{if(!Sync.on)return;
+  if(document.visibilityState==="hidden"){if(Sync.timer)Sync.run();return}
+  if(Date.now()-ls.get("syncAt",0)>120e3)Sync.run().then(ch=>{if(ch)refresh()})});
+function refresh(){if(location.hash==="#review")return;const y=scrollY;route();scrollTo(0,y)}
+// ---------- the owner's private library. Nothing of it is in this public page: the Library tab appears only on a
+// device whose GitHub token can read the private repo; the module and its books come from there (module/ folder).
+const Priv={REPO:"tbrapor-arch/shami-private",DIR:"module/",CACHE:"shami-private",index:null,loaded:null,
+  get on(){return HOSTED&&!!Sync.token&&ls.get("privOn",false)},
+  async check(){if(!Sync.token){ls.set("privOn",false);return false}
+    try{const r=await fetch(`https://api.github.com/repos/${this.REPO}`,{headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+Sync.token},cache:"no-store"});
+      if(r.ok||[401,403,404].includes(r.status))ls.set("privOn",r.ok)}catch(e){}return this.on},
+  async raw(path){const r=await fetch(`https://api.github.com/repos/${this.REPO}/contents/${path.split("/").map(encodeURIComponent).join("/")}?ref=main`,{headers:{Accept:"application/vnd.github.raw",Authorization:"Bearer "+Sync.token},cache:"no-store"});
+    if(!r.ok)throw new Error(r.status===404?"not found: "+path:"GitHub error "+r.status);return r},
+  // a file of the module, kept in the browser cache under its content hash (module/index.json), so it works offline
+  async file(path){const sha=this.index&&this.index.files&&this.index.files[path],key=`https://priv.invalid/${path}?${sha||"x"}`;
+    let c=null;try{c=await caches.open(this.CACHE)}catch(e){}
+    const hit=c&&sha&&await c.match(key);if(hit)return hit;
+    const r=await this.raw(this.DIR+path);if(c&&sha){try{await c.put(key,r.clone())}catch(e){}}return r},
+  async json(path){return (await this.file(path)).json()},
+  async load(){if(this.loaded)return this.loaded;
+    return this.loaded=(async()=>{let c=null;try{c=await caches.open(this.CACHE)}catch(e){}
+      try{const r=await this.raw(this.DIR+"index.json");this.index=await r.clone().json();if(c)await c.put("https://priv.invalid/index.json",r)}
+      catch(e){const hit=c&&await c.match("https://priv.invalid/index.json");if(!hit)throw e;this.index=await hit.json()}
+      const css=document.createElement("style");css.textContent=await (await this.file("app.css")).text();document.head.append(css);
+      const js=await (await this.file("app.js")).text();
+      await new Promise((res,rej)=>{const sc=document.createElement("script");sc.src=URL.createObjectURL(new Blob([js],{type:"text/javascript"}));sc.onload=res;sc.onerror=rej;document.head.append(sc)});
+      if(window.ShamiPrivate)await window.ShamiPrivate.init(this);
+    })().catch(e=>{this.loaded=null;throw e})},
+  async show(h){tabsOn("lib");const here=location.hash;
+    if(!this.on){view.innerHTML=`<div class="wrap"><header class="top"><h1>Library</h1></header><p class="empty">Not available on this device.</p></div>`;return}
+    if(!window.ShamiPrivate)view.innerHTML=`<div class="wrap"><header class="top"><h1>Library</h1></header><p class="empty">Loading…</p></div>`;
+    try{await this.load();if(location.hash===here)window.ShamiPrivate.route(h)}
+    catch(e){view.innerHTML=`<div class="wrap"><header class="top"><h1>Library</h1></header><div class="card"><b>Could not load the private library</b><p class="muted">${esc(e.message||e)}. It needs the internet the first time; after that it works offline.</p><button class="btn light" data-href="#lib">Try again</button></div></div>`}},
+};
+function showLibTab(){$("#libtab").hidden=!Priv.on}
+// what the private module may use from this page
+window.SHAMI={esc,arTxt,trHtml,rich,openSheet,closeSheet,tabsOn,get view(){return view},get prefs(){return S.prefs},save,gloss};
+// one click handler for the whole page: the page may not use inline on…= attributes (Content Security Policy)
+document.addEventListener("click",e=>{
+  const h=e.target.closest("[data-href]");if(h&&!h.disabled){location.hash=h.dataset.href;return}
+  if(e.target.closest("[data-close]")){closeSheet();return}
+  const sh=e.target.closest("[data-show]");if(sh){const p=sh.parentNode;p.classList.toggle("open");sh.textContent=p.classList.contains("open")?"Hide":"Show the Arabic"}
+});
 function route(){
   closeSheet();const h=location.hash||"#home";
   if(location.hash!=="#review")RV=null;
   if(h.startsWith("#lesson-"))lesson(+h.slice(8));
+  else if(h.startsWith("#lib"))Priv.show(h);
   else if(h==="#words")words();else if(h==="#review")review();else if(h==="#settings")settings();else home();
 }
 window.addEventListener("scroll",()=>{if((location.hash||"#home")==="#home")S.homeY=scrollY},{passive:true});
 document.addEventListener("keydown",e=>{const m=(location.hash||"").match(/^#lesson-(\d+)$/);if(!m||$("#sheet").classList.contains("open"))return;
   const ns=DATA.lessons.map(x=>x.n).sort((a,b)=>a-b),i=ns.indexOf(+m[1]);
   if(e.key==="ArrowRight"&&ns[i+1])location.hash="#lesson-"+ns[i+1];if(e.key==="ArrowLeft"&&ns[i-1])location.hash="#lesson-"+ns[i-1]});
-window.addEventListener("hashchange",route);route();
+window.addEventListener("hashchange",route);showLibTab();route();
+if(Sync.token){const was=Priv.on;Priv.check().then(on=>{showLibTab();if(on!==was&&location.hash.startsWith("#lib"))route();if(on)Priv.load().catch(()=>{})})}
+if(Sync.on)Sync.run().then(ch=>{if(ch)refresh()});
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
