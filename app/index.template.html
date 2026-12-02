@@ -276,6 +276,7 @@ function lesson(n){
     <div class="blk" id="s-not"><h3>Notes</h3><details class="notes"><summary>All ${l.notes.length} notes</summary>${notes}</details></div>
     <div class="blk" id="s-wds"><h3>New words</h3>${words}</div>
     <div class="blk" id="s-pr"><h3>Practice · say it in Arabic</h3>${pr}</div>
+    <div id="privx"></div>
     <div class="endbox">${done?`<p>Done on ${done}. Its new words are in your review.</p><button class="btn light sm" id="undo">Mark as not done</button> `:`<p>Read it aloud, cover the Arabic and say it again from the English.</p><button class="btn" id="mk">Mark lesson ${n} as done</button>`}
       ${next?`<div style="margin-top:12px"><button class="btn ${done?"":"light"}" data-href="#lesson-${next}">Next lesson →</button></div>`:""}</div></div>`;
   window.scrollTo(0,0);
@@ -284,6 +285,8 @@ function lesson(n){
   $("#s-dlg").onclick=e=>{const m=e.target.closest(".nm");if(m){noteSheet(l,+m.dataset.k);return}const w=e.target.closest(".wd");if(w)wordSheet(w.dataset.a,w.dataset.t)};
   if($("#mk"))$("#mk").onclick=()=>{S.done[n]=today();S.marks[n]=Date.now();(l.words||[]).forEach(w=>{const k=n+"|"+w.ar;if(!S.deck[k])S.deck[k]={box:0,due:today(),t:Date.now()}});S.journal.unshift([today(),n]);save();lesson(n)};
   if($("#undo"))$("#undo").onclick=()=>{delete S.done[n];S.marks[n]=Date.now();save();lesson(n)};
+  // the owner's private module may add a block (what to read in the books with this lesson)
+  if(Priv.on)Priv.load().then(()=>{const x=$("#privx");if(x&&location.hash==="#lesson-"+n&&window.ShamiPrivate&&window.ShamiPrivate.lessonBlock)x.innerHTML=window.ShamiPrivate.lessonBlock(n)}).catch(()=>{});
 }
 function deckCards(){const out=[];DATA.lessons.forEach(l=>(l.words||[]).forEach(w=>{const k=l.n+"|"+w.ar;if(S.deck[k])out.push(Object.assign({k,lesson:l.n},w,S.deck[k]))}));return out}
 function updateDue(){const d=deckCards().filter(c=>c.due<=today()).length,b=$("#due");b.hidden=!d;b.textContent=d}
