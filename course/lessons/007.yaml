@@ -1,8 +1,13 @@
 n: 7
 review: true
 title: {en: "Revision 1", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week in Beirut already! You can greet, say who you are and where you're from, ask how someone is, point at
+  things and people, and say what there is and what you have. Not bad for six lessons. If some words still escape
+  you, don't worry: they will come back again and again. Today, nothing new to learn: read Adam's message, then go
+  through the recap below.
 setting: >-
-  Adam sends his mother a voice message from his room.
+  Adam sends his mother a voice message from his room, on Tēta's line.
 dialogue:
 - who: adam
   ar: مرْحبا ماما! كيفِك؟
@@ -11,84 +16,97 @@ dialogue:
 - who: adam
   ar: أنا مْنيح، الحمْدِالله، بسّ تعْبان شْوَيّ.
   tr: ána mnīɧ, -lɧamdílla, bass ta3bēn šwayy.
-  en: I'm fine, thank God, but a bit tired.
+  en: I'm fine, thank God, but a little tired.
 - who: adam
   ar: أنا بْبيْروت، بْبيْت عمّي.
   tr: ána b-bērūt, b-bēt 3ámmi.
   en: I'm in Beirut, at my uncle's.
+  lit: I in-Beirut, in-house (of) my-uncle
 - who: adam
-  ar: رامي وندى هوْن كمان. رامي عِنْدو موْتوْر وخطّ تاني!
-  tr: rāmi w náda hōn kamēn. rāmi 3índu ^Fmoteur w xaʈʈ tēni!
-  en: Rāmi and Náda are here too. Rāmi has a generator and a spare line!
+  ar: رامي وندى هوْن كمان. بيْت عمّي حِلو كْتير!
+  tr: rāmi w náda hōn kamēn. bēt 3ámmi ɧílu ktīr!
+  en: Rāmi and Náda are here too. My uncle's flat is really nice!
 - who: adam
   ar: هلّق ما في كهْربا، بسّ في موْتوْر.
   tr: hállaʔ ma fī káhraba, bass fī ^Fmoteur.
   en: There's no electricity right now, but there's the generator.
 - who: adam
-  ar: بوْسِة لبيّي!
-  tr: báwsi la-báyyi!
-  en: A kiss to Dad!
+  ar: وهَيْدا خطّ تيْتة… بوْسِة لبيّي!
+  tr: w háyda xaʈʈ tēta… báwsi la-báyyi!
+  en: And this is Grandma's line… A kiss to Dad!
 notes:
 - line: 3
   at: 3
   text: >-
-    {بْبيْروت|b-bērūt} in Beirut. {بيْروت|bērūt}: in Beirut itself people say bērūt; you will also hear bayrūt.
+    {بْبيْروت|b-bērūt} in Beirut, with the b- "in" of lesson 1. {بيْروت|bērūt}: so say Beirutis; you will also hear
+    bayrūt.
 - line: 3
   at: 4
   text: >-
-    {بْبيْت عمّي|b-bēt 3ámmi} at my uncle's, literally "in the house of my uncle". {بيْت|bēt} house, home. Two nouns
-    side by side mean "the house of": bēt 3ámmi "my uncle's house".
-- line: 4
-  at: 7
-  text: >-
-    {عِنْدو|3índu} he has, from 3ind with -u "him, his". Rāmi's generator is a joke: the generator belongs to the
-    neighbourhood.
+    {بْبيْت عمّي|b-bēt 3ámmi} at my uncle's, literally "in the house of my uncle". {بيْت|bēt} house, home; with two
+    nouns side by side, as in bint xāli (lesson 4).
 - line: 6
-  at: 1
+  at: 4
   text: >-
-    {بوْسِة|báwsi} a kiss. The ending ة is said -i here, as in {مِشْكْلِة|míškli}; after some consonants it is -a
-    ({مْنيحة|mnīɧa}). The Arabic spelling does not tell you which: follow the transcription.
+    {بوْسِة|báwsi} a kiss. The final ة is said -i here, as in míškli (lesson 6), and -a after some consonants, as in
+    mnīɧa (lesson 3). The Arabic spelling doesn't tell you which: follow the transcription.
 - line: 6
-  at: 2
+  at: 5
   text: >-
-    {لبيّي|la-báyyi} to my father. {لـ|la-} to, for, is joined to the next word like {بْـ|b-} in.
-review_tables:
-- title: I, you, he
+    {لبيّي|la-báyyi} to my father: {لـ|la-} to, for, joined to its word like b- "in".
+review_sections:
+- title: "1 I, you, he, she"
+  text: >-
+    You have met the pronouns one by one. Here they are together, with the forms for a man and for a woman.
   rows:
-  - ["أنا", "ána", "I"]
-  - ["إنْتَ", "ínta", "you (m)"]
-  - ["إنْتي", "ínti", "you (f)"]
-- title: The endings "my, your, his"
-  note: >-
-    Joined to a noun or to 3ind "at" and ma3 "with". A final ة becomes t first (ūɖa → ūɖti).
+  - ["أنا", "ána", "I (lesson 1)"]
+  - ["إنْتَ", "ínta", "you, to a man (lesson 1)"]
+  - ["إنْتي", "ínti", "you, to a woman (lesson 3)"]
+- title: "2 My, your, his, her"
+  text: >-
+    The same endings go on nouns (ísmi my name, báyyak your father) and on little words like 3ind "at" and ma3
+    "with". A final ة turns into t before them: ūɖa → ūɖti (lesson 5).
   rows:
   - ["-ي", "-i", "my: إسْمي ísmi, بيّي báyyi, أوضْتي ūɖti"]
-  - ["-ك", "-ak", "your (m): إسْمك ísmak, عِنْدك 3índak"]
-  - ["-ِك", "-ik", "your (f): إسْمِك ísmik, عِنْدِك 3índik"]
-  - ["-و", "-u", "his: عِنْدو 3índu"]
-- title: Having
+  - ["-ك", "-ak", "your, to a man: إسْمك ísmak, عِنْدك 3índak"]
+  - ["-ِك", "-ik", "your, to a woman: إسْمِك ísmik, خيِّك xáyyik"]
+  - ["-و", "-u", "his: عِنْدو 3índu he has"]
+  - ["-ا", "-a", "her: عِنْدا 3índa she has (lesson 6)"]
+- title: "3 Sentences without a verb"
+  text: >-
+    In the present, "to be" is not said: two words side by side are enough. For a question, the voice rises at the
+    end.
   rows:
-  - ["عِنْدي", "3índi", "I have (I own)"]
+  - ["أنا آدم.", "ána ādam.", "I'm Adam. (lesson 1)"]
+  - ["إنْتَ تعْبان؟", "ínta ta3bēn?", "Are you tired? (lesson 3)"]
+  - ["هَيْدا بيّي.", "háyda báyyi.", "This is my father. (lesson 4)"]
+  - ["أوضْتك هونيك.", "ūɖtak hunīk.", "Your room is over there. (lesson 5)"]
+- title: "4 Having, there is"
+  rows:
+  - ["عِنْدي", "3índi", "I have (I own) (lesson 6)"]
   - ["ما عِنْدي", "ma 3índi", "I don't have"]
-  - ["معي", "má3i", "I have (on me)"]
-  - ["في / ما في", "fī / ma fī", "there is / there isn't"]
-- title: Sentences with no verb
-  note: >-
-    In the present, "to be" is not said. The voice rises for a question.
+  - ["معي", "má3i", "I have on me (lesson 6)"]
+  - ["في / ما في", "fī / ma fī", "there is / there isn't (lesson 5)"]
+- title: "5 Two nouns side by side"
+  text: >-
+    "The … of …" needs no little word in between: the first noun is owned by the second.
   rows:
-  - ["أنا آدم.", "ána ādam.", "I'm Adam."]
-  - ["إنْتَ تعْبان؟", "ínta ta3bēn?", "Are you tired?"]
-  - ["هَيْدا بيّي.", "háyda báyyi.", "This is my father."]
-  - ["أوضْتك هونيك.", "ūɖtak hunīk.", "Your room is over there."]
+  - ["بِنْت خالي", "bint xāli", "my uncle's daughter (lesson 4)"]
+  - ["خطّ تيْتة", "xaʈʈ tēta", "Grandma's line (lesson 6)"]
+  - ["بيْت عمّي", "bēt 3ámmi", "my uncle's house (today)"]
+closing: >-
+  That's the first week. From tomorrow, Adam goes out into the city, and you will meet your first verbs. Yálla!
 words:
 - {ar: "بيْروت", tr: "bērūt", en: "Beirut"}
 - {ar: "بيْت", tr: "bēt", en: "house, home"}
-- {ar: "عِنْدو", tr: "3índu", en: "he has"}
 - {ar: "بوْسِة", tr: "báwsi", en: "a kiss"}
 - {ar: "لـ", tr: "la-", en: "to, for"}
-practice:
-- {en: "I'm at my uncle's.", ar: "أنا بْبيْت عمّي.", tr: "ána b-bēt 3ámmi."}
-- {en: "Where's your room (to a woman)?", ar: "ويْن أوضْتِك؟", tr: "wēn ūɖtik?"}
-- {en: "Is this your brother (to a man)?", ar: "هَيْدا خيّك؟", tr: "háyda xáyyak?"}
-- {en: "There's no generator.", ar: "ما في موْتوْر.", tr: "ma fī ^Fmoteur."}
-- {en: "Rāmi has a French line.", ar: "رامي عِنْدو خطّ فْرِنْساوي.", tr: "rāmi 3índu xaʈʈ frinsēwi."}
+exercise1:
+- {ar: "أنا بْبيْت عمّي.", tr: "ána b-bēt 3ámmi.", en: "I'm at my uncle's."}
+- {ar: "ويْن أوضْتِك؟", tr: "wēn ūɖtik?", en: "Where's your room (to a woman)?"}
+- {ar: "هَيْدا خيّك؟", tr: "háyda xáyyak?", en: "Is this your brother (to a man)?"}
+- {ar: "رامي عِنْدو خطّ فْرِنْساوي.", tr: "rāmi 3índu xaʈʈ frinsēwi.", en: "Rāmi has a French line."}
+exercise2:
+- {en: "There's no generator.", ar: "ما في موْتوْر.", tr: "ma fī ^Fmoteur.", gaps: [1, 2]}
+- {en: "My uncle's house is very nice.", ar: "بيْت عمّي حِلو كْتير.", tr: "bēt 3ámmi ɧílu ktīr.", gaps: [1, 2]}
+- {en: "A kiss to Grandma!", ar: "بوْسِة لتيْتة!", tr: "báwsi la-tēta!", gaps: [1, 2]}

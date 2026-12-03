@@ -105,6 +105,16 @@ table.words td.e{color:var(--ink);font-size:14px}
 .pr .ans{margin-top:8px;display:none}
 .pr.open .ans{display:block}
 .pr .ans .a{font-family:var(--ar);font-size:25px;direction:rtl;text-align:right}
+.exa{display:flex;flex-wrap:wrap;direction:rtl;gap:2px 10px;margin:6px 0 2px}
+.exa .wd{cursor:default}.exa .wd .a{font-size:24px}
+.wd.gap .a,.wd.gap .t{color:var(--clay);letter-spacing:2px}
+.pr .ans .en1{font-size:15px;margin-top:6px}
+.lit{font-size:13px;color:var(--mut);font-style:italic;margin-top:2px}
+.intro{font-size:15px;background:var(--cedar2);border-radius:14px;padding:12px 14px;margin:14px 0 4px}
+.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:10px 12px;margin:12px 0;font-size:15px}
+.box h4{margin:0 0 4px;font-size:15px}.box p{margin:0}
+.box.cul{border-left-color:var(--clay)}
+.closing{text-align:center;font-size:16px;color:var(--cedar);font-weight:700;margin:26px 8px 0}
 .pr .ans .t{font-family:var(--trf);color:var(--tr);text-align:right}
 .btn{border:0;background:var(--cedar);color:#fff;border-radius:999px;padding:9px 18px;font-weight:700}
 .btn.light{background:var(--cedar2);color:var(--cedar)}
@@ -117,7 +127,8 @@ table.words td.e{color:var(--ink);font-size:14px}
 .tbl .nt{font-size:14px;color:var(--mut);margin:0 0 6px}
 .tbl table{width:100%;border-collapse:collapse}
 .tbl td{padding:5px 6px;border-top:1px solid var(--line);font-size:14px}
-.tbl td.a{font-family:var(--ar);font-size:21px;direction:rtl;text-align:right}
+.tbl td.a{font-family:var(--ar);font-size:21px;direction:rtl;text-align:right;white-space:nowrap}
+bdi.ca{unicode-bidi:isolate}
 .tbl td.t{font-family:var(--trf);color:var(--tr);white-space:nowrap}
 /* sheet */
 .veil{position:fixed;inset:0;background:rgba(29,39,36,.28);z-index:40;display:none}
@@ -185,8 +196,13 @@ const addDays=(d,n)=>{const x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);r
 /* ---------- text helpers ---------- */
 function arTxt(a){return S.prefs.vowels?a:a.replace(MARKS,"")}
 function trHtml(t){return esc(t).replace(/\^F/g,'<sup class="F">F</sup>')}
-function rich(text){ // {Arabic|transcription} and ^F in notes
-  return esc(text).replace(/\{([^{}|]*)\|([^{}]*)\}/g,(m,a,t)=>`<span class="ca">${esc(arTxt(a.replace(/&amp;/g,"&")))}</span> <span class="ct">${t.replace(/\^F/g,'<sup class="F">F</sup>')}</span>`).replace(/\^F/g,'<sup class="F">F</sup>');
+function rich(text){ // {Arabic|transcription} cites, ^F, and Arabic words left bare in English text (isolated so the order stays right)
+  const F=x=>x.replace(/\^F/g,'<sup class="F">F</sup>');
+  return String(text).split(/(\{[^{}|]*\|[^{}]*\})/).map(part=>{
+    const m=part.match(/^\{([^{}|]*)\|([^{}]*)\}$/);
+    if(m)return `<bdi class="ca">${esc(arTxt(m[1]))}</bdi> <span class="ct">${F(esc(m[2]))}</span>`;
+    return F(esc(part)).replace(/[\u0600-\u06FF][\u0600-\u06FF\u064B-\u0652\u0670 ]*/g,r=>{const k=r.trimEnd();return `<bdi class="ca">${arTxt(k)}</bdi>${r.slice(k.length)}`});
+  }).join("");
 }
 /* ---------- glossary: every listed word, found from any form in a line ---------- */
 const bare=a=>a.replace(MARKS,"").replace(/[ـ،؛؟.!:"“”()…]/g,"").replace(/[أإآ]/g,"ا").replace(/ى/g,"ي").trim();
@@ -252,32 +268,40 @@ function lesson(n){
   const P=S.prefs;
   const dlg=l.dialogue.map((ln,li)=>{const c=CAST[ln.who]||{};
     return `<div class="line"><div class="who">${trHtml(c.tr||ln.who)}<span class="ar">${esc(c.ar||"")}</span></div>${ln.stage?`<div class="stage">${esc(ln.stage)}</div>`:""}
-      ${sentHtml(ln,l,li)}<div class="en">${esc(ln.en)}</div></div>`}).join("");
+      ${sentHtml(ln,l,li)}<div class="en">${esc(ln.en)}${ln.lit?`<div class="lit">literally: ${esc(ln.lit)}</div>`:""}</div></div>`}).join("");
   const notes=(l.notes||[]).map((n,k)=>`<div class="note"><span class="nm">${k+1}</span>${rich(n.text)}</div>`).join("");
   const words=`<table class="words">${(l.words||[]).map(w=>`<tr><td class="a">${esc(arTxt(w.ar))}</td><td class="t">${trHtml(w.tr)}</td><td class="e">${esc(w.en)}</td></tr>`).join("")}</table>`;
-  const pr=(l.practice||[]).map((p,k)=>`<div class="pr" id="pr${k}"><div class="q">${k+1}. ${esc(p.en)}</div>
-     <div class="ans"><div class="a">${esc(arTxt(p.ar))}</div><div class="t">${trHtml(p.tr)}</div></div>
-     <button class="btn light sm" data-show>Show the Arabic</button></div>`).join("");
-  const tables=(l.review_tables||[]).map(t=>`<div class="tbl"><h4>${esc(t.title)}</h4>${t.note?`<p class="nt">${rich(t.note)}</p>`:""}<table>${t.rows.map(r=>`<tr><td class="a">${esc(arTxt(r[0]))}</td><td class="t">${trHtml(r[1])}</td><td>${rich(r[2])}</td></tr>`).join("")}</table></div>`).join("");
+  // exercise 1: read the Arabic, translate; exercise 2: fill in the missing words (one dot per letter, as in Assimil)
+  const exSent=(x,gaps)=>`<div class="exa">${x.w.map((w,i)=>gaps&&gaps.includes(i+1)?`<span class="wd gap"><span class="a">${"·".repeat(Math.max(2,w[0].replace(MARKS,"").replace(/[،؛؟.!…:]/g,"").length))}</span><span class="t">${"·".repeat(Math.max(2,w[1].replace(/[,;?.!…:]/g,"").length))}</span></span>`:`<span class="wd"><span class="a">${esc(arTxt(w[0]))}</span><span class="t">${trHtml(w[1])}</span></span>`).join("")}</div>`;
+  const ex1=(l.exercise1||[]).map((x,k)=>`<div class="pr"><div class="q">${k+1}.</div>${exSent(x)}
+     <div class="ans"><div class="en1">${esc(x.en)}</div></div><button class="btn light sm" data-show="Show the translation">Show the translation</button></div>`).join("");
+  const ex2=(l.exercise2||[]).map((x,k)=>`<div class="pr"><div class="q">${k+1}. ${esc(x.en)}</div>${exSent(x,x.gaps)}
+     <div class="ans">${exSent(x)}</div><button class="btn light sm" data-show="Show the answer">Show the answer</button></div>`).join("");
+  const tables=(l.review_sections||[]).map(t=>`<div class="tbl"><h4>${esc(t.title)}</h4>${t.text?`<p class="nt">${rich(t.text)}</p>`:""}${t.rows?`<table>${t.rows.map(r=>`<tr><td class="a">${esc(arTxt(r[0]))}</td><td class="t">${trHtml(r[1])}</td><td>${rich(r[2])}</td></tr>`).join("")}</table>`:""}</div>`).join("");
+  const boxes=(l.boxes||[]).map(b=>`<div class="box"><h4>${esc(b.title)}</h4><p>${rich(b.text)}</p></div>`).join("");
   const done=S.done[n];
   view.innerHTML=`<div class="bar"><div class="wrap"><div class="in">
       <button class="ib" data-href="#home" aria-label="All lessons">←</button>
       <div class="ttl">Lesson ${n} · ${esc(l.title.en)}</div>
       <button class="ib" ${prev?"":"disabled"} data-href="#lesson-${prev}" aria-label="Previous lesson">‹</button>
       <button class="ib" ${next?"":"disabled"} data-href="#lesson-${next}" aria-label="Next lesson">›</button></div>
-    <div class="chips"><button data-go="s-dlg">${l.review?"Text":"Dialogue"}</button>${tables?'<button data-go="s-tab">Tables</button>':""}<button data-go="s-not">Notes</button><button data-go="s-wds">New words</button><button data-go="s-pr">Practice</button></div></div></div>
+    <div class="chips"><button data-go="s-dlg">${l.review?"Text":"Dialogue"}</button>${tables?'<button data-go="s-tab">Recap</button>':""}<button data-go="s-not">Notes</button><button data-go="s-wds">New words</button><button data-go="s-pr">Exercises</button></div></div></div>
     <div class="wrap ${P.tr?"":"hide-tr"} ${P.en?"":"hide-en"}" id="lw">
     <div class="lhead"><div class="num">${l.review?"Revision · ":""}Lesson ${n}</div><div class="a">${esc(arTxt(l.title.ar))}</div><div class="t">${trHtml(l.title.tr)}</div><div class="e">${esc(l.title.en)}</div></div>
+    ${l.intro?`<div class="intro">${rich(l.intro)}</div>`:""}
     ${l.setting?`<div class="setting">${esc(l.setting)}</div>`:""}
     <div class="tools"><button class="tg ${P.tr?"on":""}" data-p="tr">Transcription</button><button class="tg ${P.vowels?"on":""}" data-p="vowels">Vowel marks</button><button class="tg ${P.en?"on":""}" data-p="en">English</button></div>
     <div id="s-dlg">${dlg}</div>
     <p class="muted" style="margin-top:10px">Tap a word for its meaning, a number for its note.</p>
-    ${tables?`<div class="blk" id="s-tab"><h3>Grammar tables</h3>${tables}</div>`:""}
     <div class="blk" id="s-not"><h3>Notes</h3><details class="notes"><summary>All ${l.notes.length} notes</summary>${notes}</details></div>
+    ${boxes}
+    ${tables?`<div class="blk" id="s-tab"><h3>Recap</h3>${tables}</div>`:""}
+    ${l.culture?`<div class="blk"><h3>Culture</h3><div class="box cul"><p>${rich(l.culture)}</p></div></div>`:""}
     <div class="blk" id="s-wds"><h3>New words</h3>${words}</div>
-    <div class="blk" id="s-pr"><h3>Practice · say it in Arabic</h3>${pr}</div>
+    <div class="blk" id="s-pr"><h3>Exercise 1 · Translate</h3>${ex1}<h3 style="margin-top:22px">Exercise 2 · Fill in the missing words</h3>${ex2}</div>
+    ${l.closing?`<div class="closing">${rich(l.closing)}</div>`:""}
     <div id="privx"></div>
-    <div class="endbox">${done?`<p>Done on ${done}. Its new words are in your review.</p><button class="btn light sm" id="undo">Mark as not done</button> `:`<p>Read it aloud, cover the Arabic and say it again from the English.</p><button class="btn" id="mk">Mark lesson ${n} as done</button>`}
+    <div class="endbox">${done?`<p>Done on ${done}. Its new words are in your review.</p><button class="btn light sm" id="undo">Mark as not done</button> `:`<p>Read it aloud, then cover the Arabic and say it again from the English. Done for today: no need to learn it by heart.</p><button class="btn" id="mk">Mark lesson ${n} as done</button>`}
       ${next?`<div style="margin-top:12px"><button class="btn ${done?"":"light"}" data-href="#lesson-${next}">Next lesson →</button></div>`:""}</div></div>`;
   window.scrollTo(0,0);
   view.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.go);if(t.querySelector("details"))t.querySelector("details").open=true;window.scrollTo({top:t.getBoundingClientRect().top+scrollY-110,behavior:"smooth"})});
@@ -431,7 +455,7 @@ window.SHAMI={esc,arTxt,trHtml,rich,openSheet,closeSheet,tabsOn,get view(){retur
 document.addEventListener("click",e=>{
   const h=e.target.closest("[data-href]");if(h&&!h.disabled){location.hash=h.dataset.href;return}
   if(e.target.closest("[data-close]")){closeSheet();return}
-  const sh=e.target.closest("[data-show]");if(sh){const p=sh.parentNode;p.classList.toggle("open");sh.textContent=p.classList.contains("open")?"Hide":"Show the Arabic"}
+  const sh=e.target.closest("[data-show]");if(sh){const p=sh.parentNode;p.classList.toggle("open");sh.textContent=p.classList.contains("open")?"Hide":(sh.dataset.show||"Show")}
 });
 function route(){
   closeSheet();const h=location.hash||"#home";

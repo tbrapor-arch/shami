@@ -7,79 +7,101 @@ dialogue:
   ar: عِنْدك خطّ لِبْناني؟
   tr: 3índak xaʈʈ libnēni?
   en: Do you have a Lebanese line?
+  lit: at-you line Lebanese
 - who: adam
   ar: لأ، ما عِنْدي. عِنْدي بسّ خطّ فْرِنْساوي.
   tr: laʔ, ma 3índi. 3índi bass xaʈʈ frinsēwi.
   en: No, I don't. I've only got a French line.
 - who: rami
-  ar: ما في مِشْكْلِة. معي خطّ تاني.
-  tr: ma fī míškli. má3i xaʈʈ tēni.
-  en: No problem. I've got another line on me.
+  ar: ما في مِشْكْلِة. معي خطّ تاني. تْفضّل!
+  tr: ma fī míškli. má3i xaʈʈ tēni. tfáɖɖal!
+  en: No problem. I've got another line on me. Here you are!
 - who: adam
-  ar: معك؟
-  tr: má3ak?
-  en: You have one on you?
+  ar: مرْسي كْتير! بسّ خطّ مين هَيْدا؟
+  tr: ^Fmerci ktīr! bass xaʈʈ mīn háyda?
+  en: Thanks a lot! But whose line is this?
+  lit: thanks a-lot! but line (of) who this
 - who: rami
-  ar: أيْه. تْفضّل!
-  tr: ē. tfáɖɖal!
-  en: Yes. Here you are!
+  ar: هَيْدا خطّ تيْتة.
+  tr: háyda xaʈʈ tēta.
+  en: It's Tēta's line.
 - who: adam
-  ar: مرْسي كْتير!
-  tr: "^Fmerci ktīr!"
-  en: Thanks a lot!
+  ar: خطّ تيْتة؟!
+  tr: xaʈʈ tēta?!
+  en: Grandma's line?!
+- who: rami
+  ar: أيْه، ما في مِشْكْلِة… تيْتة عِنْدا خطّ تاني!
+  tr: ē, ma fī míškli… tēta 3índa xaʈʈ tēni!
+  en: Yes, no problem… Tēta has another line!
 notes:
 - line: 1
   at: 1
   text: >-
-    {عِنْدك|3índak} you have (to a man), literally "at you". "Have" is {عِنْد|3ind} "at" with the endings you know:
-    {عِنْدي|3índi} I have, {عِنْدك|3índak} you have (m), {عِنْدِك|3índik} you have (f).
+    {عِنْدك|3índak} you have (to a man), literally "at you". "To have" is {عِنْد|3ind} "at" with the endings you know:
+    {عِنْدي|3índi} I have, 3índak you have (m), {عِنْدِك|3índik} you have (f).
 - line: 1
   at: 2
   text: >-
-    {خطّ|xaʈʈ} line: a phone line, a SIM card. A word of one syllable has no accent. The adjective comes after
-    its noun: {خطّ لِبْناني|xaʈʈ libnēni} a Lebanese line.
+    {خطّ|xaʈʈ} line: a phone line, a SIM card. The adjective comes after its noun: {خطّ لِبْناني|xaʈʈ libnēni} a
+    Lebanese line.
 - line: 2
   at: 3
   text: >-
-    {ما عِنْدي|ma 3índi} I don't have, with {ما|ma} "not" as in ma fī (lesson 5).
+    {ما عِنْدي|ma 3índi} I don't have, with the {ما|ma} "not" of ma fī (lesson 5).
 - line: 2
   at: 5
   text: >-
-    {بسّ|bass} only, just, here; in lesson 5 it meant "but". Placed before what it limits: {بسّ خطّ فْرِنْساوي|bass
+    {بسّ|bass} only, here; in lesson 5 it meant "but". It comes before what it limits: {بسّ خطّ فْرِنْساوي|bass
     xaʈʈ frinsēwi} only a French line.
 - line: 3
   at: 3
   text: >-
-    {ما في مِشْكْلِة|ma fī míškli} no problem, literally "there is no problem". {مِشْكْلِة|míškli} problem.
+    {ما في مِشْكْلِة|ma fī míškli} no problem, literally "there is no problem". {مِشْكْلِة|míškli} problem: here the
+    final ة is said -i.
 - line: 3
   at: 4
   text: >-
-    {معي|má3i} I have (on me, with me), from {مع|ma3} with. 3índi is what you own; má3i is what you have with you
-    right now: money in your pocket, a SIM card in your bag. {معك|má3ak} you have on you (m), {معِك|má3ik} (f).
+    {معي|má3i} I have on me, from {مع|ma3} with. 3índi is what you own; má3i is what you have with you right now.
+    {معك|má3ak} you have on you (m), {معِك|má3ik} (f).
 - line: 3
   at: 6
   text: >-
     {تاني|tēni} another, other; also "second".
-- line: 5
-  at: 2
+- line: 3
+  at: 7
   text: >-
-    {تْفضّل|tfáɖɖal} here you are, please (take it, come in, sit down). Said to a man; to a woman {تْفضّلي|tfáɖɖali}.
-- line: 6
+    {تْفضّل|tfáɖɖal} here you are; please (take it, come in, sit down). To a woman {تْفضّلي|tfáɖɖali}.
+- line: 4
   at: 1
   text: >-
-    {مرْسي|^Fmerci} thank you, from French. Lebanese mix French and English words into Arabic all the time.
-    {مرْسي كْتير|^Fmerci ktīr} thanks a lot.
+    {مرْسي|^Fmerci} thank you, from French; {مرْسي كْتير|^Fmerci ktīr} thanks a lot.
+- line: 4
+  at: 5
+  text: >-
+    {خطّ مين|xaʈʈ mīn} whose line? {مين|mīn} who: "the line of who?". Two nouns side by side again (lesson 4):
+    {خطّ تيْتة|xaʈʈ tēta} Tēta's line (line 5).
+- line: 7
+  at: 6
+  text: >-
+    {عِنْدا|3índa} she has: 3ind with -a "her". The -a ending is new; you will see the whole set in the revision.
+culture: >-
+  In Lebanon most people use prepaid lines from the two operators, and many keep a second line for a relative or for
+  travel. Lending a SIM card within the family is perfectly ordinary, even if it is Grandma's.
 words:
-- {ar: "عِنْدي", tr: "3índi", en: "I have"}
+- {ar: "عِنْد", tr: "3ind", en: "at (3índi: I have)"}
 - {ar: "خطّ", tr: "xaʈʈ", en: "line, SIM card"}
 - {ar: "مِشْكْلِة", tr: "míškli", en: "problem"}
-- {ar: "معي", tr: "má3i", en: "I have (on me)"}
-- {ar: "مع", tr: "ma3", en: "with"}
+- {ar: "مع", tr: "ma3", en: "with (má3i: I have on me)"}
 - {ar: "تاني", tr: "tēni", en: "another, other"}
 - {ar: "تْفضّل", tr: "tfáɖɖal", en: "here you are, please"}
 - {ar: "مرْسي", tr: "^Fmerci", en: "thank you"}
-practice:
-- {en: "Do you have a French line (to a woman)?", ar: "عِنْدِك خطّ فْرِنْساوي؟", tr: "3índik xaʈʈ frinsēwi?"}
-- {en: "No, I don't have one.", ar: "لأ، ما عِنْدي.", tr: "laʔ, ma 3índi."}
-- {en: "I have another line on me.", ar: "معي خطّ تاني.", tr: "má3i xaʈʈ tēni."}
-- {en: "No problem!", ar: "ما في مِشْكْلِة!", tr: "ma fī míškli!"}
+- {ar: "مين", tr: "mīn", en: "who"}
+exercise1:
+- {ar: "عِنْدِك خطّ فْرِنْساوي؟", tr: "3índik xaʈʈ frinsēwi?", en: "Do you have a French line (to a woman)?"}
+- {ar: "لأ، ما عِنْدي.", tr: "laʔ, ma 3índi.", en: "No, I don't."}
+- {ar: "خطّ مين هَيْدا؟", tr: "xaʈʈ mīn háyda?", en: "Whose line is this?"}
+- {ar: "تيْتة عِنْدا خطّ لِبْناني.", tr: "tēta 3índa xaʈʈ libnēni.", en: "Tēta has a Lebanese line."}
+exercise2:
+- {en: "I have another line on me.", ar: "معي خطّ تاني.", tr: "má3i xaʈʈ tēni.", gaps: [1, 3]}
+- {en: "No problem!", ar: "ما في مِشْكْلِة!", tr: "ma fī míškli!", gaps: [1, 2, 3]}
+- {en: "Here you are (to a woman)!", ar: "تْفضّلي!", tr: "tfáɖɖali!", gaps: [1]}

@@ -1,0 +1,102 @@
+n: 10
+title: {en: "What are you doing?", ar: "شو عم تعْمْلي؟", tr: "šū 3am tá3mli?"}
+setting: >-
+  Gemmayzeh, an old neighbourhood of stone stairs and old houses. Tēta lives alone in the family house. For the
+  first time, Adam knocks at her door.
+dialogue:
+- who: teta
+  ar: مين؟
+  tr: mīn?
+  en: Who is it?
+- who: adam
+  ar: أنا، تيْتة! آدم!
+  tr: ána, tēta! ādam!
+  en: It's me, Grandma! Adam!
+- who: teta
+  ar: آدم؟! يا حبيبي! فوت، فوت!
+  tr: ādam?! ya ɧabībi! fūt, fūt!
+  en: Adam?! My darling! Come in, come in!
+  lit: Adam?! O my-beloved! enter, enter
+- who: adam
+  ar: شو عم تعْمْلي، تيْتة؟
+  tr: šū 3am tá3mli, tēta?
+  en: What are you doing, Grandma?
+- who: teta
+  ar: عم بُطْبُخ مُجدّرة.
+  tr: 3am búʈbux mujáddara.
+  en: I'm cooking mujaddara.
+- who: adam
+  ar: مُجدّرة؟ شو يَعْني مُجدّرة؟
+  tr: mujáddara? šū yá3ni mujáddara?
+  en: Mujaddara? What's mujaddara?
+  lit: mujaddara? what it-means mujaddara
+- who: teta
+  ar: يَعْني عدس ورِزّ… وحُبّ!
+  tr: yá3ni 3ádas w rizz… w ɧubb!
+  en: It's lentils and rice… and love!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {مين؟|mīn?} who? (lesson 6). Through a closed door it means "who is it?".
+- line: 3
+  at: 3
+  text: >-
+    {يا حبيبي|ya ɧabībi} my darling. {يا|ya} goes before the person you call or speak to: {يا تيْتة|ya tēta}
+    Grandma!
+- line: 3
+  at: 4
+  text: >-
+    {فوت|fūt} come in! (to a man). It is an order; orders come in lesson 20, so take this one as it is for now.
+- line: 4
+  at: 2
+  text: >-
+    {عم|3am} + a verb: something happening right now. {شو عم تعْمْلي؟|šū 3am tá3mli?} what are you doing (now)?
+    {تعْمْلي|tá3mli} "you do", said to a woman: t- for "you", and -i at the end for a woman. To a man: {شو عم
+    تعْمِل؟|šū 3am tá3mil?}
+- line: 5
+  at: 2
+  text: >-
+    {عم بُطْبُخ|3am búʈbux} I'm cooking. After 3am, Beirutis often say "I" with a b- in front: 3am búʈbux; with
+    the other persons the plain form is more usual: 3am tá3mli. You will hear both.
+- line: 5
+  at: 3
+  text: >-
+    {مُجدّرة|mujáddara} mujaddara (see below).
+- line: 6
+  at: 4
+  text: >-
+    {شو يَعْني…؟|šū yá3ni…?} what does … mean? {يَعْني|yá3ni} it means. On its own it is also "I mean, well…", a
+    word Lebanese drop into every other sentence.
+- line: 7
+  at: 2
+  text: >-
+    {عدس|3ádas} lentils; {رِزّ|rizz} rice (line 7).
+- line: 7
+  at: 4
+  text: >-
+    {حُبّ|ɧubb} love.
+culture: >-
+  Mujaddara is one of the simplest and best-loved dishes of the Levant: lentils and rice (or bulgur) cooked together
+  and topped with onions fried until dark brown. It is cheap, filling and a classic dish for fasting days, when no
+  meat is eaten.
+words:
+- {ar: "يا", tr: "ya", en: "O (before a name: ya tēta)"}
+- {ar: "فوت", tr: "fūt", en: "come in! (to a man)"}
+- {ar: "عم", tr: "3am", en: "(doing) right now"}
+- {ar: "عِمِل", tr: "3ímil", en: "to do, to make"}
+- {ar: "طَبَخ", tr: "ʈábax", en: "to cook"}
+- {ar: "مُجدّرة", tr: "mujáddara", en: "mujaddara (lentils and rice)"}
+- {ar: "يَعْني", tr: "yá3ni", en: "it means; I mean, well"}
+- {ar: "عدس", tr: "3ádas", en: "lentils"}
+- {ar: "رِزّ", tr: "rizz", en: "rice"}
+- {ar: "حُبّ", tr: "ɧubb", en: "love"}
+exercise1:
+- {ar: "شو عم تعْمِل؟", tr: "šū 3am tá3mil?", en: "What are you doing (to a man)?"}
+- {ar: "عم بُطْبُخ رِزّ.", tr: "3am búʈbux rizz.", en: "I'm cooking rice."}
+- {ar: "مين؟ أنا، رامي!", tr: "mīn? ána, rāmi!", en: "Who is it? It's me, Rāmi!"}
+- {ar: "شو يَعْني حبيبي؟", tr: "šū yá3ni ɧabībi?", en: "What does ɧabībi mean?"}
+exercise2:
+- {en: "What are you doing (to a woman)?", ar: "شو عم تعْمْلي؟", tr: "šū 3am tá3mli?", gaps: [2, 3]}
+- {en: "It's lentils and rice.", ar: "يَعْني عدس ورِزّ.", tr: "yá3ni 3ádas w rizz.", gaps: [2, 3]}
+- {en: "Come in!", ar: "فوت!", tr: "fūt!", gaps: [1]}

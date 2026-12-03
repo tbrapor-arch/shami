@@ -1,0 +1,143 @@
+n: 14
+review: true
+title: {en: "Revision 2", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  Two weeks, and you can already ask for what you want, say what you're doing, what you like, what you don't
+  understand. That is a lot! You have met three ways of using a verb: after báddi (plain form), with 3am (right now)
+  and with b- (usually). It is normal to mix them up for a while; the dialogues will sort them out for you. Today,
+  read Adam's message to his father, then the recap.
+setting: >-
+  Evening, in Adam's room. He records a voice message for his father in Paris.
+dialogue:
+- who: adam
+  ar: بابا، مرْحبا! كيفك؟
+  tr: bāba, márɧaba! kīfak?
+  en: Dad, hello! How are you?
+- who: adam
+  ar: أنا مْنيح، ومِش تعْبان.
+  tr: ána mnīɧ, w miš ta3bēn.
+  en: I'm fine, and I'm not tired.
+- who: adam
+  ar: كِلّ يوْم بْشوف شي جْديد بْبيْروت.
+  tr: kill yōm bšūf šī jdīd b-bērūt.
+  en: Every day I see something new in Beirut.
+- who: adam
+  ar: تيْتة حِلْوِة كْتير، والأكِل عِنْدا طيِّب كْتير!
+  tr: tēta ɧílwi ktīr, w ilʔákil 3índa ʈáyyib ktīr!
+  en: Grandma is lovely, and the food at her place is very good!
+  lit: Grandma lovely very, and the-food at-her good very
+- who: adam
+  ar: بْحِبّ بيْروت، بسّ ما بْحِبّ العجْقة!
+  tr: bɧibb bērūt, bass ma bɧibb il3ájʔa!
+  en: I love Beirut, but I don't like the traffic!
+- who: adam
+  ar: بابا… بدّك تِجي لهوْن؟
+  tr: bāba… báddak tíji la-hōn?
+  en: Dad… do you want to come here?
+  lit: Dad… you-want you-come to-here
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {بابا|bāba} Dad, the pair of māma.
+- line: 3
+  at: 3
+  text: >-
+    {بْشوف|bšūf} I see: the b- form of šūf (lesson 9), for what happens every day.
+- line: 3
+  at: 5
+  text: >-
+    {شي جْديد|šī jdīd} something new: {جْديد|jdīd} new.
+- line: 4
+  at: 4
+  text: >-
+    {الأكِل عِنْدا|ilʔákil 3índa} the food at her place: {أكِل|ákil} food, and 3índa "at her" (lesson 6), which also
+    means "at her place", like French chez elle.
+- line: 4
+  at: 6
+  text: >-
+    {طيِّب|ʈáyyib} good, tasty: the same word as "OK" in lesson 9.
+- line: 6
+  at: 3
+  text: >-
+    {بدّك تِجي|báddak tíji} do you want to come? {تِجي|tíji} "you come", plain form after báddak.
+- line: 6
+  at: 4
+  text: >-
+    {لهوْن|la-hōn} here, to this place: la- "to" (lesson 7) + hōn "here".
+review_sections:
+- title: "1 The endings, all together"
+  text: >-
+    In lesson 12 you met -na "our". Here is the set as you know it now; the plural forms will come back in lesson 23.
+  rows:
+  - ["-ي", "-i", "my: بيّي báyyi"]
+  - ["-ك", "-ak", "your (m): بيّك báyyak"]
+  - ["-ِك", "-ik", "your (f): بيِّك báyyik"]
+  - ["-و", "-u", "his: عِنْدو 3índu"]
+  - ["-ا", "-a", "her: عِنْدا 3índa"]
+  - ["-نا", "-na", "our: جارْنا jārna (lesson 12)"]
+  - ["-كُن", "-kun", "your (plural): بدّْكُن báddkun (lesson 8)"]
+- title: "2 báddi + verb: the plain form"
+  text: >-
+    After báddi (and soon after other words), the verb has no b-. Its front letter says who does it: nothing or a
+    vowel for "I", t- for "you" and "she", y- for "he", n- for "we". For a woman add -i, for several people -u.
+  rows:
+  - ["بدّي شوف", "báddi šūf", "I want to see (lesson 9)"]
+  - ["بدّك تْشوف", "báddak tšūf", "you want to see (m)"]
+  - ["بدِّك تْشوفي", "báddik tšūfi", "you want to see (f)"]
+  - ["بدّْكُن تاكْلوا", "báddkun tēklu", "you (all) want to eat (lesson 9)"]
+  - ["يَلّا نِطْلع", "yálla níʈla3", "come on, let's go out (lesson 9)"]
+- title: "3 3am + verb: right now"
+  rows:
+  - ["شو عم تعْمْلي؟", "šū 3am tá3mli?", "what are you doing? (f) (lesson 10)"]
+  - ["عم بُطْبُخ", "3am búʈbux", "I'm cooking: for “I”, often with b-"]
+- title: "4 The b- form: usually, in general"
+  text: >-
+    For habits, tastes and general truths. Before a consonant pair the b- stands alone (bɧibb), before a vowel it
+    joins it (bíšrab, bíɧki).
+  rows:
+  - ["بْحِبّ / بِشْرَب / بِحْكي", "bɧibb / bíšrab / bíɧki", "I like / drink / speak"]
+  - ["بِتْحِبّ / بْتِشْرَب / بْتِحْكي", "bitɧíbb / btíšrab / btíɧki", "you (m) like / drink / speak"]
+  - ["بيحِبّ / بْيِشْرَب / بْيِحْكي", "biɧíbb / byíšrab / byíɧki", "he likes / drinks / speaks"]
+- title: "5 Saying no: ma and miš"
+  rows:
+  - ["ما بِحْكي", "ma bíɧki", "I don't speak: ma before a verb (lesson 12)"]
+  - ["ما في / ما عِنْدي", "ma fī / ma 3índi", "there isn't / I don't have (lessons 5, 6)"]
+  - ["مِش تعْبان", "miš ta3bēn", "not tired: miš before anything else (lesson 13)"]
+- title: "6 Masculine and feminine"
+  text: >-
+    Adjectives follow the noun or the person: -a or -i for the feminine. Words in ة and cities are feminine.
+  rows:
+  - ["مْنيح / مْنيحة", "mnīɧ / mnīɧa", "fine (lesson 3)"]
+  - ["تعْبان / تعْبانِة", "ta3bēn / ta3bāni", "tired (lesson 13)"]
+  - ["حِلو / حِلْوِة", "ɧílu / ɧílwi", "beautiful (lesson 13)"]
+- title: "7 The numbers 1 to 10"
+  rows:
+  - ["واحد، تْنيْن، تْلاتِة", "wāɧad, tnēn, tlēti", "1, 2, 3"]
+  - ["أرْبْعة، خمْسِة، سِتِّة", "árb3a, xámsi, sítti", "4, 5, 6"]
+  - ["سبْعة، تْمانة", "sáb3a, tmēna", "7, 8"]
+  - ["تِسْعة، عشْرة", "tís3a, 3ášra", "9, 10"]
+closing: >-
+  Two weeks! Next week, Adam will tell you what he did yesterday: the past tense. Before that, a good night's sleep.
+words:
+- {ar: "بابا", tr: "bāba", en: "Dad"}
+- {ar: "جْديد", tr: "jdīd", en: "new"}
+- {ar: "أكِل", tr: "ákil", en: "food"}
+- {ar: "إجا", tr: "íja", en: "to come (báddak tíji: do you want to come)"}
+- {ar: "تْلاتِة", tr: "tlēti", en: "three"}
+- {ar: "أرْبْعة", tr: "árb3a", en: "four"}
+- {ar: "خمْسِة", tr: "xámsi", en: "five"}
+- {ar: "سِتِّة", tr: "sítti", en: "six"}
+- {ar: "سبْعة", tr: "sáb3a", en: "seven"}
+- {ar: "تْمانة", tr: "tmēna", en: "eight"}
+- {ar: "تِسْعة", tr: "tís3a", en: "nine"}
+- {ar: "عشْرة", tr: "3ášra", en: "ten"}
+exercise1:
+- {ar: "بِتْحِبّي القهْوِة؟", tr: "bitɧíbbi ilʔáhwi?", en: "Do you like coffee (to a woman)?"}
+- {ar: "بدّي روح عالبحِر هلّق.", tr: "báddi rūɧ 3a-lbáɧir hállaʔ.", en: "I want to go to the sea now."}
+- {ar: "شو عم تعْمِل يا رامي؟", tr: "šū 3am tá3mil ya rāmi?", en: "What are you doing, Rāmi?"}
+- {ar: "ما بِفْهَم، بسّ مِش مِشْكْلِة.", tr: "ma bífham, bass miš míškli.", en: "I don't understand, but it's not a problem."}
+exercise2:
+- {en: "Every day I drink coffee.", ar: "كِلّ يوْم بِشْرَب قهْوِة.", tr: "kill yōm bíšrab ʔáhwi.", gaps: [1, 2, 3]}
+- {en: "Do you want to come here (to a man)?", ar: "بدّك تِجي لهوْن؟", tr: "báddak tíji la-hōn?", gaps: [1, 2, 3]}
+- {en: "Beirut is beautiful, but I don't like the traffic.", ar: "بيْروت حِلْوِة، بسّ ما بْحِبّ العجْقة.", tr: "bērūt ɧílwi, bass ma bɧibb il3ájʔa.", gaps: [2, 4, 5]}

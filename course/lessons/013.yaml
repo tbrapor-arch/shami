@@ -1,0 +1,82 @@
+n: 13
+title: {en: "I'm not tired", ar: "مِش تعْبان", tr: "miš ta3bēn"}
+setting: >-
+  Sunset on the Corniche, the seafront promenade. Adam and Náda walk among joggers, coffee sellers and fishermen.
+dialogue:
+- who: nada
+  ar: آدم، إنْتَ تعْبان؟
+  tr: ādam, ínta ta3bēn?
+  en: Adam, are you tired?
+- who: adam
+  ar: لأ، مِش تعْبان. وإنْتي؟
+  tr: laʔ, miš ta3bēn. w ínti?
+  en: No, I'm not tired. And you?
+- who: nada
+  ar: أنا تعْبانِة شْوَيّ.
+  tr: ána ta3bāni šwayy.
+  en: I'm a little tired.
+- who: adam
+  ar: البحِر حِلو كْتير!
+  tr: -lbáɧir ɧílu ktīr!
+  en: The sea is so beautiful!
+- who: nada
+  ar: وبيْروت؟ حِلْوِة؟
+  tr: w bērūt? ɧílwi?
+  en: And Beirut? Is it beautiful?
+- who: adam
+  stage: A car honks three times behind them.
+  ar: حِلْوِة… بسّ في عجْقة كْتير!
+  tr: ɧílwi… bass fī 3ájʔa ktīr!
+  en: Beautiful… but there's so much traffic!
+- who: nada
+  ar: "أيْه، بيْروت هيْك: حِلْوِة وعجْقة!"
+  tr: "ē, bērūt hēk: ɧílwi w 3ájʔa!"
+  en: "Yes, that's Beirut: beautiful and jammed!"
+  lit: yes, Beirut like-this, beautiful and crowd
+notes:
+- line: 2
+  at: 2
+  text: >-
+    {مِش|miš} not, before an adjective, a noun, a place: {مِش تعْبان|miš ta3bēn} not tired. Before a verb, and
+    before fī and 3índi, it is {ما|ma} (lesson 12: ma bíɧki).
+- line: 3
+  at: 2
+  text: >-
+    {تعْبانِة|ta3bāni} tired, said by a woman. Adjectives add -i (or -a) for a woman: mnīɧ → mnīɧa (lesson 3).
+    Here the ē of ta3bēn also comes back to ā.
+- line: 4
+  at: 1
+  text: >-
+    {البحِر|-lbáɧir} the sea: at the start of a sentence the article is only -l (lesson 5).
+- line: 4
+  at: 2
+  text: >-
+    {حِلو|ɧílu} beautiful, for a masculine word (báɧir); {حِلْوِة|ɧílwi} for a feminine one (line 5). Every noun is
+    masculine or feminine; cities are feminine: bērūt ɧílwi.
+- line: 6
+  at: 4
+  text: >-
+    {عجْقة|3ájʔa} crowd, traffic jam, the bustle of a busy place: a very Beiruti word. {في عجْقة كْتير|fī 3ájʔa
+    ktīr} there's a lot of traffic: ktīr after a noun is "a lot of".
+- line: 7
+  at: 3
+  text: >-
+    {هيْك|hēk} like this, so, that way. {بيْروت هيْك|bērūt hēk} that's how Beirut is.
+culture: >-
+  The Corniche runs for several kilometres along the sea in west Beirut, from the port area to the Pigeon Rocks of
+  Raouché. In the evening it is full of walkers, runners, families, fishermen and sellers of coffee and corn.
+words:
+- {ar: "مِش", tr: "miš", en: "not (before a non-verb)"}
+- {ar: "تعْبانِة", tr: "ta3bāni", en: "tired (f)"}
+- {ar: "حِلْوِة", tr: "ɧílwi", en: "beautiful, nice (f)"}
+- {ar: "عجْقة", tr: "3ájʔa", en: "crowd, traffic jam"}
+- {ar: "هيْك", tr: "hēk", en: "like this, so"}
+exercise1:
+- {ar: "إنْتي تعْبانِة؟", tr: "ínti ta3bāni?", en: "Are you tired (to a woman)?"}
+- {ar: "لأ، مِش تعْبانِة.", tr: "laʔ, miš ta3bāni.", en: "No, I'm not tired (said by a woman)."}
+- {ar: "القهْوِة حِلْوِة كْتير.", tr: "-lʔáhwi ɧílwi ktīr.", en: "The coffee is very good."}
+- {ar: "البيْت مِش حِلو.", tr: "-lbēt miš ɧílu.", en: "The house isn't nice."}
+exercise2:
+- {en: "I'm not tired.", ar: "أنا مِش تعْبان.", tr: "ána miš ta3bēn.", gaps: [2]}
+- {en: "Beirut is beautiful.", ar: "بيْروت حِلْوِة.", tr: "bērūt ɧílwi.", gaps: [2]}
+- {en: "There's a lot of traffic.", ar: "في عجْقة كْتير.", tr: "fī 3ájʔa ktīr.", gaps: [2, 3]}

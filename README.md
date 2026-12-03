@@ -9,14 +9,14 @@ lessons, each a dialogue with notes, new words and practice, and a revision ever
   dialogues, notes and exercises are written from scratch for this course.
 - The story: Adam grew up in Paris and comes to Beirut for the first time, to his uncle's family and his grandmother.
 
-**Status (December 2026):** week 1 written (lessons 1–7). No audio for now.
+**Status (3 December 2026):** weeks 1–2 written (lessons 1–14). No audio for now.
 
 ## The app
 `make app` writes `app/dist/index.html`, one self-contained page that works offline (progress kept in the browser).
 On every push to `main`, `.github/workflows/pages.yml` publishes it on GitHub Pages as an installable app.
 One-time setup: Settings › Pages › Source: GitHub Actions.
 
-Tabs: **Lessons** (the 100 lessons, next lesson, lesson page with numbered note pop-ups, tap a word for its meaning,
+Tabs: **Lessons** (the 100 lessons, next lesson, lesson page with numbered note pop-ups, literal translations, culture notes, two exercises, tap a word for its meaning,
 transcription / vowel marks / English on and off), **Words** (every word taught, searchable), **Review** (new words
 of finished lessons at 1, 3, 7, 16, 35 days), **Settings** (display, progress file).
 
@@ -45,9 +45,7 @@ scripts; network only to GitHub's API), so neither the page nor a module may use
 | `tools/smoke.py` | clicks through every lesson in a phone-sized browser |
 
 ## Writing a lesson
-One file per lesson in `course/lessons/`. In a dialogue line, `ar` and `tr` must have the same number of words (a
-separate `w` "and" counts with the next word, as the Arabic joins و). A note points at a word with `line` and `at`
-(word number in the line, from the right in the Arabic). In notes, cite a word as `{Arabic|transcription}`.
-`^F` before a word marks a French word said the French way (shown as a small F).
+Read `course/STYLE.md` first: the spirit of the method, the conventions, the fields of a lesson file and the story
+so far. Then `python3 tools/lint.py` (or `make lint`) checks the lesson and `make smoke` clicks through the app.
 
 Licences: code MIT (`LICENSE`), course text CC BY-SA 4.0 (`LICENSE-CONTENT.md`), fonts OFL.

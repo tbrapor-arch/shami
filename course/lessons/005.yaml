@@ -1,7 +1,7 @@
 n: 5
 title: {en: "Where's the bathroom?", ar: "ويْن الحمّام؟", tr: "wēn ilɧammēm?"}
 setting: >-
-  Rāmi shows Adam round the flat.
+  Rāmi shows Adam round the flat. It is late, and the lights flicker.
 dialogue:
 - who: adam
   ar: ويْن الحمّام؟
@@ -20,55 +20,70 @@ dialogue:
   tr: ūɖtak hunīk.
   en: Your room is over there.
 - who: adam
-  ar: في كهْربا؟
-  tr: fī káhraba?
-  en: Is there electricity?
+  stage: The lights go out.
+  ar: رامي؟ في كهْربا؟
+  tr: rāmi? fī káhraba?
+  en: Rāmi? Is there any electricity?
+  lit: Rāmi? there-is electricity
 - who: rami
-  ar: هلّق ما في. بسّ في موْتوْر.
-  tr: hállaʔ ma fī. bass fī ^Fmoteur.
-  en: Not right now. But there's a generator.
+  ar: هلّق ما في. بسّ في موْتوْر… بعْد شْوَيّ!
+  tr: hállaʔ ma fī. bass fī ^Fmoteur… ba3d šwayy!
+  en: Not right now. But there's the generator… in a minute!
+  lit: now not there-is. but there-is generator… after a-little
 notes:
 - line: 1
   at: 2
   text: >-
     {الحمّام|ilɧammēm} the bathroom. {الـ|il-} "the" is joined to its noun. After a consonant (here the n of wēn)
-    it is said il; after a vowel or at the start of a sentence only the l is heard: {المطْبخ|-lmáʈbax}. In this
-    course the article is written as Lingualism writes it: il after a consonant, -l otherwise.
+    you say il; at the start of a sentence or after a vowel only the l is heard: -l (lesson 3, -lɧamdílla).
 - line: 2
   at: 1
   text: >-
-    {هوْن|hōn} here; {هونيك|hunīk} there, over there (line 4).
+    {هوْن|hōn} here; {هونيك|hunīk} over there (line 4). Two words to point with, like háyda and háydi.
 - line: 2
   at: 3
   text: >-
-    {حدّ المطْبخ|ɧadd ilmáʈbax} next to the kitchen. {حدّ|ɧadd} next to, beside; {مطْبخ|máʈbax} kitchen. Before
-    most consonants the l of the article becomes that consonant, but not before m: ilmáʈbax.
+    {حدّ المطْبخ|ɧadd ilmáʈbax} next to the kitchen: {حدّ|ɧadd} next to, {مطْبخ|máʈbax} kitchen.
 - line: 3
   at: 2
   text: >-
-    {أوضْتي|ūɖti} my room, from {أوضة|ūɖa} room. The final ة (said -a or -i) becomes t before an ending:
-    ūɖa → ūɖti my room, {أوضْتك|ūɖtak} your room (line 4).
-- line: 5
-  at: 1
-  text: >-
-    {في|fī} there is, there are. {في كهْربا؟|fī káhraba?} is there electricity? The answer: {في|fī} there is, or
-    {ما في|ma fī} there isn't. {ما|ma} is "not".
+    {أوضْتي|ūɖti} my room, from {أوضة|ūɖa} room. Before an ending, the final ة (said -a or -i) turns into a t:
+    ūɖa → ūɖti, {أوضْتك|ūɖtak} your room (line 4). The dot under ɖ marks a "heavy" d, said with the tongue spread
+    and the back of the mouth wide; the vowels around it sound darker.
 - line: 5
   at: 2
   text: >-
-    {كهْربا|káhraba} electricity. In Lebanon the state supply is cut for many hours a day, and most buildings
-    are connected to a neighbourhood generator, paid for by monthly subscription.
+    {في|fī} there is, there are, and {في …؟|fī …?} is there…? The answer: {في|fī} yes, there is, or {ما في|ma fī}
+    there isn't. {ما|ma} is "not" (we'll come back to it).
+- line: 5
+  at: 3
+  text: >-
+    {كهْربا|káhraba} electricity.
 - line: 6
   at: 1
   text: >-
-    {هلّق|hállaʔ} now, right now. It is spelled with ق but said with ʔ, like many words in Beirut: the old q has
-    become a catch in the throat.
+    {هلّق|hállaʔ} now. It is spelled with ق but said with ʔ, like many words in Beirut: the old q has become the
+    catch in the throat of lesson 1.
+- line: 6
+  at: 4
+  text: >-
+    {بسّ|bass} but.
 - line: 6
   at: 6
   text: >-
-    {موْتوْر|^Fmoteur} generator, from French moteur. The small F marks a French word said the French way.
+    {موْتوْر|^Fmoteur} generator, from French moteur. The small F marks a French word said the French way; Lebanese
+    use many of them.
+- line: 6
+  at: 8
+  text: >-
+    {بعْد شْوَيّ|ba3d šwayy} in a moment, literally "after a little". {بعْد|ba3d} after.
+culture: >-
+  Power cuts are part of daily life in Lebanon: the state supply runs only some hours a day, and most buildings are
+  connected to a neighbourhood generator, paid for by a monthly subscription. When the state power goes, there are a
+  few seconds of darkness, then the generator takes over.
 words:
-- {ar: "الحمّام", tr: "ilɧammēm", en: "the bathroom"}
+- {ar: "الـ", tr: "il-", en: "the"}
+- {ar: "حمّام", tr: "ɧammēm", en: "bathroom"}
 - {ar: "هوْن", tr: "hōn", en: "here"}
 - {ar: "هونيك", tr: "hunīk", en: "there"}
 - {ar: "حدّ", tr: "ɧadd", en: "next to"}
@@ -80,8 +95,13 @@ words:
 - {ar: "هلّق", tr: "hállaʔ", en: "now"}
 - {ar: "بسّ", tr: "bass", en: "but"}
 - {ar: "موْتوْر", tr: "^Fmoteur", en: "generator"}
-practice:
-- {en: "Where's the kitchen?", ar: "ويْن المطْبخ؟", tr: "wēn ilmáʈbax?"}
-- {en: "My room is here.", ar: "أوضْتي هوْن.", tr: "ūɖti hōn."}
-- {en: "There's no electricity.", ar: "ما في كهْربا.", tr: "ma fī káhraba."}
-- {en: "Is there a bathroom over there?", ar: "في حمّام هونيك؟", tr: "fī ɧammēm hunīk?"}
+- {ar: "بعْد", tr: "ba3d", en: "after"}
+exercise1:
+- {ar: "ويْن المطْبخ؟", tr: "wēn ilmáʈbax?", en: "Where's the kitchen?"}
+- {ar: "أوضْتي هوْن، حدّ الحمّام.", tr: "ūɖti hōn, ɧadd ilɧammēm.", en: "My room is here, next to the bathroom."}
+- {ar: "ما في كهْربا هلّق.", tr: "ma fī káhraba hállaʔ.", en: "There's no electricity now."}
+- {ar: "في حمّام هونيك؟", tr: "fī ɧammēm hunīk?", en: "Is there a bathroom over there?"}
+exercise2:
+- {en: "Where's my room?", ar: "ويْن أوضْتي؟", tr: "wēn ūɖti?", gaps: [1, 2]}
+- {en: "Your room is over there.", ar: "أوضْتك هونيك.", tr: "ūɖtak hunīk.", gaps: [1, 2]}
+- {en: "There's no electricity, but there's a generator.", ar: "ما في كهْربا، بسّ في موْتوْر.", tr: "ma fī káhraba, bass fī ^Fmoteur.", gaps: [1, 2, 4]}

@@ -1,4 +1,4 @@
-"""Check the lessons before a build: required fields, Arabic and transcription with the same number of words (the app
+"""Check the lessons before a build (the lesson format is described in README.md): required fields, Arabic and transcription with the same number of words (the app
 puts each transcription word under its Arabic word), notes pointing at a real word, cited words written {Arabic|tr},
 and the speakers known in course/cast.yaml.
 Usage: python3 tools/lint.py"""
@@ -33,7 +33,7 @@ def check(root):
             continue
         def err(msg):
             errors.append(f"{name}: {msg}")
-        for k in ("n", "title", "dialogue", "words", "practice"):
+        for k in ("n", "title", "dialogue", "words", "exercise1", "exercise2"):
             if k not in d:
                 err(f"missing '{k}'")
         if d.get("n") not in plan:
@@ -58,10 +58,26 @@ def check(root):
             for c in re.findall(r"\{([^{}]*)\}", txt):
                 if "|" not in c:
                     err(f"note {k}: cited word without transcription: {{{c}}}")
-        for x in d.get("practice", []) + d.get("words", []):
+        for x in d.get("words", []):
             for k in ("ar", "tr", "en"):
                 if not x.get(k):
-                    err(f"practice or word without '{k}': {x}")
+                    err(f"word without '{k}': {x}")
+        for ex in ("exercise1", "exercise2"):
+            for k, x in enumerate(d.get(ex, []), 1):
+                for f in ("ar", "tr", "en"):
+                    if not x.get(f):
+                        err(f"{ex} {k}: missing '{f}'")
+                a, t = words(x.get("ar", ""), x.get("tr", ""))
+                if len(a) != len(t):
+                    err(f"{ex} {k}: {len(a)} Arabic words but {len(t)} in the transcription: {x.get('tr')}")
+                x["w"] = [[p, q] for p, q in zip(a, t)]
+                if ex == "exercise2":
+                    gaps = x.get("gaps") or []
+                    if not gaps or any(not 1 <= g <= len(a) for g in gaps):
+                        err(f"exercise2 {k}: gaps must be word numbers between 1 and {len(a)}")
+        for k in ("practice", "review_tables"):
+            if k in d:
+                err(f"'{k}' is the old format: use exercise1 / exercise2 / review_sections")
         lessons.append(d)
     return errors, lessons
 

@@ -1,8 +1,11 @@
 # Characters of the story. Adam grew up in Paris; his father left Beirut before he was born.
+# A role without "ar" (a passer-by, a waiter) is shown by its English label.
 adam: {ar: آدم, tr: ādam, en: "Adam, mid-twenties, grew up in Paris; in Lebanon for the first time"}
 rami: {ar: رامي, tr: rāmi, en: "Rāmi, Adam's cousin (his father's brother's son), late twenties"}
 nada: {ar: ندى, tr: náda, en: "Náda, Rāmi's sister, a student"}
 imm_rami: {ar: إمّ رامي, tr: imm rāmi, en: "Imm Rāmi, Adam's aunt (his uncle's wife)"}
 abu_rami: {ar: أبو رامي, tr: ábu rāmi, en: "Abu Rāmi, Adam's uncle (his father's brother)"}
-teta: {ar: تيْتة, tr: tēta, en: "Tēta, Adam's grandmother; lives in the old family house"}
-driver: {ar: أبو علي, tr: ábu 3áli, en: "Abu Ali, a taxi driver"}
+teta: {ar: تيْتة, tr: tēta, en: "Tēta, Adam's grandmother; lives alone in the old family house"}
+driver: {ar: أبو علي, tr: ábu 3áli, en: "Abu Ali, a taxi driver, who turns out to be Tēta's neighbour"}
+passenger: {en: "A passenger"}
+waiter: {en: "The waiter"}

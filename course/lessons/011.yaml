@@ -1,0 +1,92 @@
+n: 11
+title: {en: "I like it", ar: "بْحِبّ", tr: "bɧibb"}
+setting: >-
+  Lunch at Tēta's, at the kitchen table.
+dialogue:
+- who: teta
+  ar: كيف المُجدّرة؟ بِتْحِبّ المُجدّرة؟
+  tr: kīf ilmujáddara? bitɧíbb ilmujáddara?
+  en: How's the mujaddara? Do you like mujaddara?
+- who: adam
+  ar: أيْه، بْحِبّ المُجدّرة كْتير!
+  tr: ē, bɧibb ilmujáddara ktīr!
+  en: Yes, I love mujaddara!
+  lit: yes, I-like the-mujaddara a-lot
+- who: teta
+  ar: وشو بْتِشْرَب؟ قهْوِة؟ شاي؟
+  tr: w šū btíšrab? ʔáhwi? šāy?
+  en: And what do you drink? Coffee? Tea?
+- who: adam
+  ar: بِشْرَب شاي، لَوْ سمحْتي.
+  tr: bíšrab šāy, law samáɧti.
+  en: I'll have tea, please.
+  lit: I-drink tea, if you-allowed
+- who: teta
+  ar: بيّك كمان بيحِبّ المُجدّرة.
+  tr: báyyak kamēn biɧíbb ilmujáddara.
+  en: Your father loves mujaddara too.
+- who: adam
+  ar: أيْه، وبْيُطْبُخ مُجدّرة كِلّ يوْم أحد!
+  tr: ē, w byúʈbux mujáddara kill yōm áɧad!
+  en: Yes, and he cooks mujaddara every Sunday!
+- who: teta
+  stage: She puts down her spoon.
+  ar: بيّك؟! بْيُطْبُخ؟!
+  tr: báyyak?! byúʈbux?!
+  en: Your father?! Cooks?!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {بِتْحِبّ|bitɧíbb} you like (to a man). This is the b- form of the verb, for what you do usually, what you like,
+    what is generally true: {بْحِبّ|bɧibb} I like (line 2), bitɧíbb you like (m), {بِتْحِبّي|bitɧíbbi} (f),
+    {بيحِبّ|biɧíbb} he likes (line 5). Compare with báddi šūf (lesson 9), where the verb has no b-.
+- line: 2
+  at: 4
+  text: >-
+    {كْتير|ktīr} a lot, after a verb: bɧibb … ktīr, I like … a lot. After an adjective it was "very" (lesson 3).
+- line: 3
+  at: 2
+  text: >-
+    {بْتِشْرَب|btíšrab} you drink (m). With this verb the b- sits in front of a vowel: {بِشْرَب|bíšrab} I drink
+    (line 4), btíšrab you drink, and he drinks byíšrab. You'll meet many verbs of this kind.
+- line: 3
+  at: 4
+  text: >-
+    {شاي|šāy} tea.
+- line: 4
+  at: 4
+  text: >-
+    {لَوْ سمحْتي|law samáɧti} please, to a woman (lesson 8: law samáɧt to a man).
+- line: 5
+  at: 3
+  text: >-
+    {بيحِبّ|biɧíbb} he likes: bi- in front, nothing else. "She likes" is bitɧíbb, the same as "you like" (m).
+- line: 6
+  at: 2
+  text: >-
+    {بْيُطْبُخ|byúʈbux} he cooks; you saw 3am búʈbux "I'm cooking" in lesson 10.
+- line: 6
+  at: 6
+  text: >-
+    {كِلّ يوْم أحد|kill yōm áɧad} every Sunday: {كِلّ|kill} every, {يوْم|yōm} day, {أحد|áɧad} Sunday.
+culture: >-
+  Sunday lunch is the family meal in Lebanon: grandparents, uncles, aunts and cousins around a long table, often at
+  the grandparents' home, for hours. For a grandmother, a grandchild who asks for more is the best compliment.
+words:
+- {ar: "حَبّ", tr: "ɧabb", en: "to like, to love (bɧibb: I like)"}
+- {ar: "شِرِب", tr: "šírib", en: "to drink (bíšrab: I drink)"}
+- {ar: "شاي", tr: "šāy", en: "tea"}
+- {ar: "لَوْ سمحْتي", tr: "law samáɧti", en: "please (to a woman)"}
+- {ar: "كِلّ", tr: "kill", en: "every, all"}
+- {ar: "يوْم", tr: "yōm", en: "day"}
+- {ar: "أحد", tr: "áɧad", en: "Sunday"}
+exercise1:
+- {ar: "بْحِبّ القهْوِة كْتير.", tr: "bɧibb ilʔáhwi ktīr.", en: "I like coffee a lot."}
+- {ar: "شو بْتِشْرَبي؟", tr: "šū btíšrabi?", en: "What do you drink (to a woman)?"}
+- {ar: "بيّي بيحِبّ القهْوِة.", tr: "báyyi biɧíbb ilʔáhwi.", en: "My father likes coffee."}
+- {ar: "تيْتة بْتُطْبُخ كِلّ يوْم.", tr: "tēta btúʈbux kill yōm.", en: "Grandma cooks every day."}
+exercise2:
+- {en: "Do you like mujaddara (to a man)?", ar: "بِتْحِبّ المُجدّرة؟", tr: "bitɧíbb ilmujáddara?", gaps: [1]}
+- {en: "I drink tea every day.", ar: "بِشْرَب شاي كِلّ يوْم.", tr: "bíšrab šāy kill yōm.", gaps: [1, 3, 4]}
+- {en: "He cooks every Sunday.", ar: "بْيُطْبُخ كِلّ يوْم أحد.", tr: "byúʈbux kill yōm áɧad.", gaps: [1, 4]}

@@ -1,12 +1,13 @@
 n: 2
 title: {en: "Where are you from?", ar: "مِن ويْن إنْتَ؟", tr: "min wēn ínta?"}
 setting: >-
-  Rāmi and Adam take a taxi from the airport. The driver likes to talk.
+  Rāmi and Adam take a taxi into town. In Beirut, taxi drivers like to talk.
 dialogue:
 - who: driver
   ar: مرْحبا! مِن ويْن إنْتَ؟
   tr: márɧaba! min wēn ínta?
   en: Hello! Where are you from?
+  lit: hello! from where you
 - who: adam
   ar: أنا مِن فْرنْسا.
   tr: ána min fránsa.
@@ -27,6 +28,11 @@ dialogue:
   ar: إسْمي آدم.
   tr: ísmi ādam.
   en: My name is Adam.
+- who: driver
+  ar: آدم؟ إسْمك حِلو!
+  tr: ādam? ísmak ɧílu!
+  en: Adam? Nice name!
+  lit: Adam? your-name nice
 notes:
 - line: 1
   at: 4
@@ -36,8 +42,8 @@ notes:
 - line: 2
   at: 3
   text: >-
-    {فْرنْسا|fránsa} France. The answer keeps the order of the question: {أنا مِن فْرنْسا|ána min fránsa} "I from
-    France", with no verb.
+    {فْرنْسا|fránsa} France. The answer keeps the order of the question, still with no verb: {أنا مِن
+    فْرنْسا|ána min fránsa} "I from France".
 - line: 3
   at: 1
   text: >-
@@ -46,26 +52,31 @@ notes:
 - line: 4
   at: 3
   text: >-
-    {كمان|kamēn} too, also, as well. It comes after what it adds to, usually at the end of the sentence.
+    {كمان|kamēn} too, also. It comes after what it adds to, usually at the end.
 - line: 5
   at: 6
   text: >-
-    {أبو علي|ábu 3áli} "father of Ali". A man is often called after his eldest son, a woman too: {إمّ رامي|imm rāmi}
-    "mother of Rāmi". It is friendly and respectful at the same time.
+    {أبو علي|ábu 3áli} "father of Ali". A man is often called after his eldest son, and a woman too: {إمّ
+    رامي|imm rāmi} "mother of Rāmi" (lesson 3). It is friendly and respectful at the same time.
 - line: 5
   at: 7
   text: >-
-    {شو|šū} what. It starts the question: {شو إسْمك؟|šū ísmak?} "what (is) your name?"
+    {شو|šū} what. It opens the question: {شو إسْمك؟|šū ísmak?} "what your-name?"
 - line: 5
   at: 8
   text: >-
-    {إسْمك|ísmak} your name (to a man); to a woman {إسْمِك|ísmik}. {إسْمي|ísmi} my name. The endings -i "my", -ak
-    "your" (m), -ik "your" (f) go on nouns: they are the same as in íbin 3ámmak, lesson 1.
+    {إسْمك|ísmak} your name (to a man); to a woman {إسْمِك|ísmik}. {إسْمي|ísmi} my name. These endings, -i "my",
+    -ak and -ik "your", are the ones of íbin 3ámmak in lesson 1. They will be with you all the way.
 - line: 6
   at: 1
   text: >-
-    {إسْمي آدم|ísmi ādam} my name is Adam. You can also start with {أنا|ána}: {أنا إسْمي آدم|ána ísmi ādam}, as Abu
-    Ali does; it puts a little weight on "me".
+    {إسْمي آدم|ísmi ādam} my name is Adam. You can start with {أنا|ána}, as Abu Ali does: {أنا إسْمي|ána ísmi}
+    "me, my name is…".
+- line: 7
+  at: 3
+  text: >-
+    {حِلو|ɧílu} nice, beautiful, sweet: the all-purpose compliment. ɧ is a strong, breathy h from the throat,
+    written ح.
 words:
 - {ar: "مِن", tr: "min", en: "from"}
 - {ar: "ويْن", tr: "wēn", en: "where"}
@@ -76,8 +87,13 @@ words:
 - {ar: "شو", tr: "šū", en: "what"}
 - {ar: "اِسِم", tr: "ísim", en: "name"}
 - {ar: "أبو", tr: "ábu", en: "father of (in names)"}
-practice:
-- {en: "Where are you from (to a woman)?", ar: "مِن ويْن إنْتي؟", tr: "min wēn ínti?"}
-- {en: "I'm from Lebanon.", ar: "أنا مِن لِبْنان.", tr: "ána min libnēn."}
-- {en: "What's your name (to a woman)?", ar: "شو إسْمِك؟", tr: "šū ísmik?"}
-- {en: "My name is Rāmi. I'm Lebanese.", ar: "إسْمي رامي. أنا لِبْناني.", tr: "ísmi rāmi. ána libnēni."}
+- {ar: "حِلو", tr: "ɧílu", en: "nice, beautiful"}
+exercise1:
+- {ar: "مِن ويْن إنْتي؟", tr: "min wēn ínti?", en: "Where are you from (to a woman)?"}
+- {ar: "أنا لِبْناني، مِن لِبْنان.", tr: "ána libnēni, min libnēn.", en: "I'm Lebanese, from Lebanon."}
+- {ar: "شو إسْمِك؟", tr: "šū ísmik?", en: "What's your name (to a woman)?"}
+- {ar: "إسْمي رامي. وإنْتَ؟", tr: "ísmi rāmi. w ínta?", en: "My name is Rāmi. And you?"}
+exercise2:
+- {en: "I'm from France.", ar: "أنا مِن فْرنْسا.", tr: "ána min fránsa.", gaps: [2, 3]}
+- {en: "What's your name (to a man)?", ar: "شو إسْمك؟", tr: "šū ísmak?", gaps: [1, 2]}
+- {en: "Yes, and French too.", ar: "أيْه، وفْرِنْساوي كمان.", tr: "ē, w frinsēwi kamēn.", gaps: [3]}

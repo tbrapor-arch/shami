@@ -1,0 +1,120 @@
+n: 8
+title: {en: "A coffee, please", ar: "بدّي قهْوِة", tr: "báddi ʔáhwi"}
+intro: >-
+  A new week, and the first verbs. They come in quietly, inside phrases you can use straight away: "I want…",
+  "I'm doing…", "I like…". As before, read, repeat, understand; the patterns will settle by themselves.
+setting: >-
+  Saturday morning. Rāmi takes Adam to a café in Mar Mikhael, a street of old houses, cafés and bars.
+dialogue:
+- who: waiter
+  ar: أهْلا وسهْلا، شباب! شو بدّْكُن؟
+  tr: áhla w sáhla, šabēb! šū báddkun?
+  en: Welcome, guys! What would you like?
+  lit: welcome, young-men! what your-wish
+- who: rami
+  ar: بدّي قهْوِة. وإنْتَ آدم؟
+  tr: báddi ʔáhwi. w ínta ādam?
+  en: I'd like a coffee. And you, Adam?
+- who: adam
+  ar: أنا كمان، فِنْجان قهْوِة بلا سِكّر.
+  tr: ána kamēn, finjēn ʔáhwi bála síkkar.
+  en: Me too, a cup of coffee without sugar.
+- who: waiter
+  ar: تْنيْن قهْوِة، واحد بلا سِكّر. شي تاني؟
+  tr: tnēn ʔáhwi, wāɧad bála síkkar. šī tēni?
+  en: Two coffees, one without sugar. Anything else?
+  lit: two coffee, one without sugar. thing other
+- who: rami
+  ar: وقنينِةْ ميّ، لَوْ سمحْت.
+  tr: w ʔanīnit mayy, law samáɧt.
+  en: And a bottle of water, please.
+  lit: and bottle (of) water, if you-allowed
+- who: adam
+  ar: وكْرْواسان… لَوْ سمحْت.
+  tr: w ^Fcroissant… law samáɧt.
+  en: And a croissant… please.
+- who: waiter
+  ar: كْرْواسان؟! هوْن ما في كْرْواسان… في كعْكِة!
+  tr: ^Fcroissant?! hōn ma fī ^Fcroissant… fī ká3ki!
+  en: A croissant?! There are no croissants here… there's ka3ke!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {شباب|šabēb} young men, guys: the friendly way to greet a group, even a mixed one.
+- line: 1
+  at: 5
+  text: >-
+    {شو بدّْكُن؟|šū báddkun?} what would you like? (to several people). {بدّ|bádd-} is "wish", with the endings of
+    lesson 7: {بدّي|báddi} I want, {بدّك|báddak} you want (to a man), {بدِّك|báddik} (to a woman), and here -kun
+    "you, all of you".
+- line: 2
+  at: 1
+  text: >-
+    {بدّي قهْوِة|báddi ʔáhwi} I'd like a coffee: báddi + a noun is how you ask for something in a café or a shop.
+- line: 2
+  at: 2
+  text: >-
+    {قهْوِة|ʔáhwi} coffee. Spelled with ق, said with ʔ, like hállaʔ (lesson 5).
+- line: 3
+  at: 3
+  text: >-
+    {فِنْجان|finjēn} a small coffee cup, the one Lebanese coffee is served in.
+- line: 3
+  at: 6
+  text: >-
+    {بلا سِكّر|bála síkkar} without sugar: {بلا|bála} without, {سِكّر|síkkar} sugar.
+- line: 4
+  at: 1
+  text: >-
+    {تْنيْن قهْوِة|tnēn ʔáhwi} two coffees: to order, say the number and the thing, in the singular. {واحد|wāɧad}
+    one. The numbers 1 to 10 are in the box below.
+- line: 4
+  at: 7
+  text: >-
+    {شي تاني؟|šī tēni?} anything else? {شي|šī} thing, something; {تاني|tēni} other (lesson 6).
+- line: 5
+  at: 1
+  text: >-
+    {قنينِةْ ميّ|ʔanīnit mayy} a bottle of water: {قنينِة|ʔanīni} bottle and {ميّ|mayy} water, two nouns side by side
+    (lesson 7). The final ة of the first noun is said -it before the second.
+- line: 5
+  at: 4
+  text: >-
+    {لَوْ سمحْت|law samáɧt} please, to a man; to a woman {لَوْ سمحْتي|law samáɧti}. Literally "if you allowed".
+- line: 7
+  at: 7
+  text: >-
+    {كعْكِة|ká3ki} ka3ke, Beirut's sesame bread (see below).
+boxes:
+- title: "The numbers 1 to 10"
+  text: >-
+    واحد wāɧad 1 · تْنيْن tnēn 2 · تْلاتِة tlēti 3 · أرْبْعة árb3a 4 · خمْسِة xámsi 5 · سِتِّة sítti 6 ·
+    سبْعة sáb3a 7 · تْمانة tmēna 8 · تِسْعة tís3a 9 · عشْرة 3ášra 10. No need to learn them all today: they will
+    come back in the coming lessons, and you'll find them again in revision 2.
+culture: >-
+  Ka3ke is the bread of Beirut's streets: a ring of soft bread covered with sesame, shaped like a bag with a handle,
+  sold from carts and small kiosks. It is eaten on the go, often with za3tar (thyme and sesame) or cheese inside.
+words:
+- {ar: "بدّي", tr: "báddi", en: "I want, I'd like"}
+- {ar: "شباب", tr: "šabēb", en: "guys, young men"}
+- {ar: "قهْوِة", tr: "ʔáhwi", en: "coffee"}
+- {ar: "فِنْجان", tr: "finjēn", en: "coffee cup"}
+- {ar: "بلا", tr: "bála", en: "without"}
+- {ar: "سِكّر", tr: "síkkar", en: "sugar"}
+- {ar: "واحد", tr: "wāɧad", en: "one"}
+- {ar: "تْنيْن", tr: "tnēn", en: "two"}
+- {ar: "شي", tr: "šī", en: "thing, something"}
+- {ar: "قنينِة", tr: "ʔanīni", en: "bottle"}
+- {ar: "ميّ", tr: "mayy", en: "water"}
+- {ar: "لَوْ سمحْت", tr: "law samáɧt", en: "please (to a man)"}
+- {ar: "كعْكِة", tr: "ká3ki", en: "ka3ke (sesame bread)"}
+exercise1:
+- {ar: "بدّي قهْوِة بلا سِكّر.", tr: "báddi ʔáhwi bála síkkar.", en: "I'd like a coffee without sugar."}
+- {ar: "شو بدِّك؟", tr: "šū báddik?", en: "What would you like (to a woman)?"}
+- {ar: "تْنيْن قهْوِة، لَوْ سمحْت.", tr: "tnēn ʔáhwi, law samáɧt.", en: "Two coffees, please."}
+- {ar: "في كعْكِة؟", tr: "fī ká3ki?", en: "Is there any ka3ke?"}
+exercise2:
+- {en: "I'd like a bottle of water, please.", ar: "بدّي قنينِةْ ميّ، لَوْ سمحْت.", tr: "báddi ʔanīnit mayy, law samáɧt.", gaps: [1, 2, 3]}
+- {en: "Anything else?", ar: "شي تاني؟", tr: "šī tēni?", gaps: [1, 2]}
+- {en: "What would you like (to a man)?", ar: "شو بدّك؟", tr: "šū báddak?", gaps: [2]}

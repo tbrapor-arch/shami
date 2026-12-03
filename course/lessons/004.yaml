@@ -1,12 +1,13 @@
 n: 4
 title: {en: "My family", ar: "هَيْدي إمّي", tr: "háydi ímmi"}
 setting: >-
-  Evening. Rāmi's sister Náda looks at the photos on Adam's phone.
+  Evening. Rāmi's sister Náda wants to see the photos on Adam's phone.
 dialogue:
 - who: nada
   ar: هَيْدا بيّك؟
   tr: háyda báyyak?
   en: Is this your father?
+  lit: this your-father
 - who: adam
   ar: أيْه، هَيْدا بيّي، وهَيْدي إمّي.
   tr: ē, háyda báyyi, w háydi ímmi.
@@ -19,50 +20,54 @@ dialogue:
   ar: لأ، هَيْدي بِنْت خالي.
   tr: laʔ, háydi bint xāli.
   en: No, that's my cousin.
+  lit: no, this daughter (of) my-uncle
 - who: adam
-  stage: He points at a photo on the shelf.
-  ar: وهَيْدا؟
-  tr: w háyda?
-  en: And who's this?
+  stage: He points at an old photo on the shelf.
+  ar: وهَيْدا؟ خيِّك؟
+  tr: w háyda? xáyyik?
+  en: And who's this? Your brother?
 - who: nada
-  ar: هَيْدا جِدّو!
-  tr: háyda jíddu!
-  en: That's Grandpa!
+  ar: لأ! هَيْدا جِدّو!
+  tr: laʔ! háyda jíddu!
+  en: No! That's Grandpa!
 notes:
 - line: 1
   at: 1
   text: >-
     {هَيْدا|háyda} this, this one, for a man or a masculine thing; {هَيْدي|háydi} for a woman or a feminine thing
-    (line 2). Again no verb: {هَيْدا بيّك؟|háyda báyyak?} "this your father?"
+    (line 2). As always, no verb: {هَيْدا بيّك؟|háyda báyyak?} "this your-father?"
 - line: 1
   at: 2
   text: >-
-    {بيّك|báyyak} your father, from {بيّ|bayy} father. With the endings: {بيّي|báyyi} my father, {بيّك|báyyak}
-    your father (said to a man), {بيِّك|báyyik} your father (said to a woman). The stress moves to the first
-    syllable: BÁY-yak.
+    {بيّك|báyyak} your father, from {بيّ|bayy} father. With the endings of lesson 2: {بيّي|báyyi} my father, báyyak
+    your father (to a man), {بيِّك|báyyik} (to a woman). The stress moves to the first syllable: BÁY-yak.
 - line: 2
   at: 5
   text: >-
-    {إمّي|ímmi} my mother, from {إمّ|imm} mother. Said about one's mother; when you speak to her, it is
-    {ماما|māma}, and many people say "māma" about her too.
+    {إمّي|ímmi} my mother, from {إمّ|imm} mother, the same word as in imm rāmi. To her face, it's {ماما|māma}.
 - line: 3
   at: 2
   text: >-
-    {إخْتك|íxtak} your sister, from {إخِت|íxit} sister. The i between x and t drops before an ending: íxit →
-    íxti "my sister", íxtak, íxtik. Brother is {خيّ|xayy}: {خيّي|xáyyi} my brother.
-- line: 4
-  at: 1
-  text: >-
-    {لأ|laʔ} no. ʔ is the catch in the throat you hear in English "uh-oh".
+    {إخْتك|íxtak} your sister, from {إخِت|íxit} sister. The second i drops when an ending is added: íxti my
+    sister, íxtak, íxtik your sister.
 - line: 4
   at: 4
   text: >-
-    {بِنْت خالي|bint xāli} my cousin, literally "daughter of my uncle" on the mother's side. {بِنْت|bint} girl,
-    daughter; {خال|xāl} uncle on the mother's side. {عمّ|3amm} is the father's side (lesson 1).
-- line: 6
+    {بِنْت خالي|bint xāli} my cousin, literally "the daughter of my uncle" on the mother's side. {بِنْت|bint} girl,
+    daughter; {خال|xāl} mother's brother; {عمّ|3amm} was the father's brother (lesson 1). Two nouns side by side
+    mean "the … of …": bint xāli.
+- line: 5
   at: 2
   text: >-
-    {جِدّو|jíddu} Grandpa, what children call their grandfather. Grandma is {تيْتة|tēta}.
+    {خيِّك|xáyyik} your brother (to a woman), from {خيّ|xayy} brother: {خيّي|xáyyi} my brother. Here is the -ik of
+    "your" when you speak to a woman; Adam is talking to Náda.
+- line: 6
+  at: 3
+  text: >-
+    {جِدّو|jíddu} Grandpa, the name children give their grandfather. Grandma is {تيْتة|tēta}: you will meet her soon.
+culture: >-
+  In many Lebanese homes a photo of a grandparent who has passed away stands on a shelf or hangs in the living room.
+  Jíddu and tēta are used as names, by grandchildren and often by the whole family.
 words:
 - {ar: "هَيْدا", tr: "háyda", en: "this (m)"}
 - {ar: "هَيْدي", tr: "háydi", en: "this (f)"}
@@ -70,13 +75,16 @@ words:
 - {ar: "إمّ", tr: "imm", en: "mother"}
 - {ar: "إخِت", tr: "íxit", en: "sister"}
 - {ar: "خيّ", tr: "xayy", en: "brother"}
-- {ar: "لأ", tr: "laʔ", en: "no"}
 - {ar: "بِنْت", tr: "bint", en: "girl, daughter"}
-- {ar: "خال", tr: "xāl", en: "uncle (mother's side)"}
+- {ar: "خال", tr: "xāl", en: "uncle (mother's brother)"}
 - {ar: "جِدّو", tr: "jíddu", en: "Grandpa"}
 - {ar: "تيْتة", tr: "tēta", en: "Grandma"}
-practice:
-- {en: "Is this your mother (to a man)?", ar: "هَيْدي إمّك؟", tr: "háydi ímmak?"}
-- {en: "No, this is my sister.", ar: "لأ، هَيْدي إخْتي.", tr: "laʔ, háydi íxti."}
-- {en: "This is my brother.", ar: "هَيْدا خيّي.", tr: "háyda xáyyi."}
-- {en: "Is this your father (to a woman)?", ar: "هَيْدا بيِّك؟", tr: "háyda báyyik?"}
+exercise1:
+- {ar: "هَيْدي إمّك؟", tr: "háydi ímmak?", en: "Is this your mother (to a man)?"}
+- {ar: "لأ، هَيْدي إخْتي.", tr: "laʔ, háydi íxti.", en: "No, this is my sister."}
+- {ar: "هَيْدا خيّي، وهَيْدا بيّي.", tr: "háyda xáyyi, w háyda báyyi.", en: "This is my brother, and this is my father."}
+- {ar: "هَيْدي تيْتة!", tr: "háydi tēta!", en: "That's Grandma!"}
+exercise2:
+- {en: "Is this your father (to a woman)?", ar: "هَيْدا بيِّك؟", tr: "háyda báyyik?", gaps: [1, 2]}
+- {en: "No, that's my cousin (my mother's brother's daughter).", ar: "لأ، هَيْدي بِنْت خالي.", tr: "laʔ, háydi bint xāli.", gaps: [3, 4]}
+- {en: "And this is my sister.", ar: "وهَيْدي إخْتي.", tr: "w háydi íxti.", gaps: [2]}

@@ -1,0 +1,106 @@
+n: 9
+title: {en: "I want to go", ar: "بدّي روح", tr: "báddi rūɧ"}
+setting: >-
+  Back at the flat. Adam has a plan for the day.
+dialogue:
+- who: adam
+  ar: رامي، بدّي شوف بيْروت!
+  tr: rāmi, báddi šūf bērūt!
+  en: Rāmi, I want to see Beirut!
+- who: rami
+  ar: طيِّب. شو بدّك تْشوف؟
+  tr: ʈáyyib. šū báddak tšūf?
+  en: OK. What do you want to see?
+- who: adam
+  ar: بدّي شوف البحِر، وبدّي روح عالحمْرا.
+  tr: báddi šūf ilbáɧir, w báddi rūɧ 3a-lɧámra.
+  en: I want to see the sea, and I want to go to Hamra.
+- who: rami
+  ar: يَلّا، نِطْلع!
+  tr: yálla, níʈla3!
+  en: Come on, let's go out!
+- who: imm_rami
+  ar: ويْن؟ بدّْكُن تاكْلوا قبِل؟
+  tr: wēn? báddkun tēklu ʔábil?
+  en: Where are you off to? Don't you want to eat first?
+  lit: where? you-want you-eat before
+- who: rami
+  ar: لأ ماما، ما في وَقِت!
+  tr: laʔ māma, ma fī wáʔit!
+  en: No, Mum, there's no time!
+- who: adam
+  ar: أنا بدّي آكُل… قبِل البحِر!
+  tr: ána báddi ēkul… ʔábil ilbáɧir!
+  en: I'd like to eat… before the sea!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {بدّي شوف|báddi šūf} I want to see: báddi + a verb. {شوف|šūf} "(I) see" is the verb in its plain form, with
+    nothing in front. You'll meet another form, with b-, in lesson 11.
+- line: 2
+  at: 1
+  text: >-
+    {طيِّب|ʈáyyib} OK, all right. The same word also means good, tasty. ʈ is the heavy t, like the heavy ɖ of ūɖa.
+- line: 2
+  at: 4
+  text: >-
+    {بدّك تْشوف|báddak tšūf} you want to see: the verb changes with the person. šūf "I see", {تْشوف|tšūf} "you see"
+    (to a man, and also "she sees"). The t- in front means "you".
+- line: 3
+  at: 3
+  text: >-
+    {البحِر|ilbáɧir} the sea. After the f of šūf, the article is il (lesson 5).
+- line: 3
+  at: 5
+  text: >-
+    {روح|rūɧ} (I) go, plain form, like šūf.
+- line: 3
+  at: 6
+  text: >-
+    {عالحمْرا|3a-lɧámra} to Hamra: {عَ|3a} to, onto, joined to the article. Hamra is a busy street in west Beirut.
+- line: 4
+  at: 1
+  text: >-
+    {يَلّا|yálla} come on, let's go: one of the most used words of the language.
+- line: 4
+  at: 2
+  text: >-
+    {نِطْلع|níʈla3} let's go out, literally "we go out". The n- in front means "we". It comes from {طِلِع|ʈíli3}
+    to go up, go out.
+- line: 5
+  at: 3
+  text: >-
+    {بدّْكُن تاكْلوا|báddkun tēklu} you (all) want to eat. {تاكْلوا|tēklu} "you eat", said to several people: t- in
+    front, -u at the end. "I eat" is {آكُل|ēkul} (line 7).
+- line: 5
+  at: 4
+  text: >-
+    {قبِل|ʔábil} before, first.
+- line: 6
+  at: 5
+  text: >-
+    {وَقِت|wáʔit} time. {ما في وَقِت|ma fī wáʔit} there's no time (lesson 5: ma fī).
+culture: >-
+  Hamra, in Ras Beirut near the American University, is a street of shops, cafés, cinemas and bookshops, busy until
+  late. The Corniche, the seafront promenade, is a few minutes away on foot.
+words:
+- {ar: "شاف", tr: "šēf", en: "to see (báddi šūf: I want to see)"}
+- {ar: "راح", tr: "rāɧ", en: "to go (báddi rūɧ: I want to go)"}
+- {ar: "طيِّب", tr: "ʈáyyib", en: "OK, all right; good"}
+- {ar: "بحِر", tr: "báɧir", en: "sea"}
+- {ar: "عَ", tr: "3a", en: "to, onto"}
+- {ar: "يَلّا", tr: "yálla", en: "come on, let's go"}
+- {ar: "طِلِع", tr: "ʈíli3", en: "to go up, go out"}
+- {ar: "أكل", tr: "ákal", en: "to eat (báddi ēkul: I want to eat)"}
+- {ar: "قبِل", tr: "ʔábil", en: "before, first"}
+- {ar: "وَقِت", tr: "wáʔit", en: "time"}
+exercise1:
+- {ar: "بدّي روح عالبحِر.", tr: "báddi rūɧ 3a-lbáɧir.", en: "I want to go to the sea."}
+- {ar: "شو بدّك تاكُل؟", tr: "šū báddak tēkul?", en: "What do you want to eat (to a man)?"}
+- {ar: "يَلّا، نِطْلع عالحمْرا!", tr: "yálla, níʈla3 3a-lɧámra!", en: "Come on, let's go out to Hamra!"}
+- {ar: "ما في وَقِت.", tr: "ma fī wáʔit.", en: "There's no time."}
+exercise2:
+- {en: "I want to eat first.", ar: "بدّي آكُل قبِل.", tr: "báddi ēkul ʔábil.", gaps: [2, 3]}
+- {en: "What do you want to see (to a man)?", ar: "شو بدّك تْشوف؟", tr: "šū báddak tšūf?", gaps: [2, 3]}
+- {en: "Come on!", ar: "يَلّا!", tr: "yálla!", gaps: [1]}

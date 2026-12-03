@@ -1,0 +1,100 @@
+n: 12
+title: {en: "Do you speak Arabic?", ar: "بْتِحْكي عربي؟", tr: "btíɧki 3árabi?"}
+setting: >-
+  Coffee time at Tēta's. Someone knocks: it's the neighbour from upstairs.
+dialogue:
+- who: teta
+  ar: آدم، هَيْدا جارْنا، أبو علي.
+  tr: ādam, háyda jārna, ábu 3áli.
+  en: Adam, this is our neighbour, Abu Ali.
+- who: adam
+  ar: أبو علي؟!
+  tr: ábu 3áli?!
+  en: Abu Ali?!
+- who: driver
+  ar: آدم! مِن فْرنْسا!
+  tr: ādam! min fránsa!
+  en: Adam! From France!
+- who: driver
+  ar: بْتِحْكي عربي هلّق؟
+  tr: btíɧki 3árabi hállaʔ?
+  en: Do you speak Arabic now?
+- who: adam
+  ar: شْوَيّ. بِفْهَم كْتير، بسّ ما بِحْكي مْنيح.
+  tr: šwayy. bífham ktīr, bass ma bíɧki mnīɧ.
+  en: A little. I understand a lot, but I don't speak well.
+- who: teta
+  ar: بْيِحْكي فْرِنْساوي وإنْكْليزي!
+  tr: byíɧki frinsēwi w inglīzi!
+  en: He speaks French and English!
+- who: driver
+  ar: وإنْتي تيْتة؟ بْتِحْكي فْرِنْساوي؟
+  tr: w ínti tēta? btíɧki frinsēwi?
+  en: And you, Tēta? Do you speak French?
+- who: teta
+  ar: أكيد! بوْنْجور، مرْسي… وبسّ!
+  tr: akīd! ^Fbonjour, ^Fmerci… w bass!
+  en: Of course! Bonjour, merci… and that's it!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {جارْنا|jārna} our neighbour: {جار|jār} neighbour, with a new ending, -na "our, us". The whole set of endings
+    comes together in revision 2.
+- line: 3
+  at: 3
+  text: >-
+    Abu Ali is the taxi driver of lesson 2. Beirut is a big city… and a small village.
+- line: 4
+  at: 1
+  text: >-
+    {بْتِحْكي|btíɧki} you speak, to a man or to a woman: with this verb the two are the same. {بِحْكي|bíɧki} I speak
+    (line 5), {بْيِحْكي|byíɧki} he speaks (line 6).
+- line: 4
+  at: 2
+  text: >-
+    {عربي|3árabi} Arabic, the language; also "Arab", the adjective. Like libnēni and frinsēwi, it ends in -i.
+- line: 5
+  at: 2
+  text: >-
+    {بِفْهَم|bífham} I understand.
+- line: 5
+  at: 6
+  text: >-
+    {ما بِحْكي|ma bíɧki} I don't speak: {ما|ma} "not" goes before the verb, as before fī and 3índi (lessons 5 and
+    6). Before other words, it is miš: lesson 13.
+- line: 5
+  at: 7
+  text: >-
+    {مْنيح|mnīɧ} well, after a verb; you know it as "fine" (lesson 3).
+- line: 6
+  at: 3
+  text: >-
+    {إنْكْليزي|inglīzi} English.
+- line: 8
+  at: 1
+  text: >-
+    {أكيد|akīd} of course, sure.
+- line: 8
+  at: 4
+  text: >-
+    {وبسّ|w bass} and that's all: {بسّ|bass} "only" (lesson 6) at the end of a sentence means "that's it".
+culture: >-
+  Many Lebanese grow up with Arabic and French or English, and mix them freely: "hi, kīfak, ça va?" is a classic
+  Beirut greeting. Not everyone, though: many older people speak only Arabic, and a few polite French words.
+words:
+- {ar: "جار", tr: "jār", en: "neighbour"}
+- {ar: "حِكي", tr: "ɧíki", en: "to speak, talk (bíɧki: I speak)"}
+- {ar: "عربي", tr: "3árabi", en: "Arabic; Arab"}
+- {ar: "فِهِم", tr: "fíhim", en: "to understand (bífham: I understand)"}
+- {ar: "إنْكْليزي", tr: "inglīzi", en: "English"}
+- {ar: "أكيد", tr: "akīd", en: "of course, sure"}
+exercise1:
+- {ar: "بْتِحْكي إنْكْليزي؟", tr: "btíɧki inglīzi?", en: "Do you speak English?"}
+- {ar: "ما بِفْهَم.", tr: "ma bífham.", en: "I don't understand."}
+- {ar: "تيْتة بْتِحْكي عربي وبسّ.", tr: "tēta btíɧki 3árabi w bass.", en: "Grandma speaks only Arabic."}
+- {ar: "هَيْدا جارْنا.", tr: "háyda jārna.", en: "This is our neighbour."}
+exercise2:
+- {en: "I speak a little Arabic.", ar: "بِحْكي عربي شْوَيّ.", tr: "bíɧki 3árabi šwayy.", gaps: [1, 2]}
+- {en: "I don't understand.", ar: "ما بِفْهَم.", tr: "ma bífham.", gaps: [1, 2]}
+- {en: "Of course!", ar: "أكيد!", tr: "akīd!", gaps: [1]}
