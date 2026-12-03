@@ -1,0 +1,125 @@
+n: 37
+title: {en: "I want to learn", ar: "بدّي إتْعَلَّم", tr: "báddi it3állam"}
+setting: >-
+  Tuesday, in Tēta's kitchen. Adam has a plan for his father's visit.
+dialogue:
+- who: adam
+  ar: تيْتة، بدّي إتْعَلَّم أَعْمِل مُجدّرة.
+  tr: tēta, báddi it3állam á3mil mujáddara.
+  en: Grandma, I want to learn to make mujaddara.
+- who: teta
+  ar: مُجدّرة؟ إنْتَ؟ ليْش؟
+  tr: mujáddara? ínta? lēš?
+  en: Mujaddara? You? Why?
+- who: adam
+  ar: لِأنّو بابا جايي، وبدّي أَعْمِل مُجدّرة أطْيَب مِن مُجدّرْتو!
+  tr: li-ánnu bāba jēyi, w báddi á3mil mujáddara áʈyab min mujaddártu!
+  en: Because Dad is coming, and I want to make a mujaddara better than his!
+- who: teta
+  ar: "طيِّب. قْعاد هوْن، وسْماع مْنيح: هَيْدا مْهِمّ."
+  tr: "ʈáyyib. ʔ3ād hōn, w smā3 mnīɧ: háyda mhimm."
+  en: "All right. Sit here, and listen carefully: this is important."
+- who: teta
+  ar: عدس، رِزّ، بصل… بْتِتْزكّر؟
+  tr: 3ádas, rizz, báʂal… btidzákkar?
+  en: Lentils, rice, onions… do you remember?
+- who: adam
+  ar: "أيْه، بِتْزكّر: عدس ورِزّ… وحُبّ!"
+  tr: "ē, bidzákkar: 3ádas w rizz… w ɧubb!"
+  en: "Yes, I remember: lentils and rice… and love!"
+- who: teta
+  stage: Half an hour later, a smell of smoke.
+  ar: آدم! البصل حْترق!
+  tr: ādam! ilbáʂal ɧtáraʔ!
+  en: Adam! The onions have burnt!
+- who: adam
+  ar: كيف؟! كِنِت عم بِتْفرّج عليْه!
+  tr: kīf?! kínit 3am bitfárraj 3alē!
+  en: How?! I was watching them!
+  lit: how?! I-was (in the middle of) I-watch on-it
+- who: teta
+  stage: Laughing.
+  ar: معْليْش، حبيبي. بيّك كمان حرق البصل، أوّل مرّة!
+  tr: ma3lēš, ɧabībi. báyyak kamēn ɧáraʔ ilbáʂal, áwwal márra!
+  en: Never mind, darling. Your father burnt the onions too, the first time!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {إتْعَلَّم|it3állam} I learn, plain form after báddi, from {تْعلّم|t3állam} he learnt. It is 3állam "he taught"
+    (lesson 36) with a t- in front: "teach oneself", learn. Several verbs are made this way, all with the same
+    endings: bit3állam "I learn", btit3állam "you learn".
+- line: 3
+  at: 1
+  text: >-
+    {لِأنّو|li-ánnu} because: li "for" + ínnu "that" (lesson 30).
+- line: 3
+  at: 9
+  text: >-
+    {مُجدّرْتو|mujaddártu} his mujaddara: the t of lesson 34, then -u "his".
+- line: 4
+  at: 2
+  text: >-
+    {قْعاد|ʔ3ād} sit! (to a man), from {قعد|ʔá3ad} he sat; to a woman {قْعِدي|ʔ3ídi}. {مْهِمّ|mhimm} important.
+- line: 5
+  at: 1
+  text: >-
+    {عدس|3ádas} lentils, {رِزّ|rizz} rice (lesson 10), {بصل|báʂal} onions: the whole recipe.
+- line: 5
+  at: 4
+  text: >-
+    {بْتِتْزكّر|btidzákkar} do you remember?, from {تْزكّر|dzákkar} he remembered, another t- verb. Written t, said d
+    before z. {بِتْزكّر|bidzákkar} I remember (line 5).
+- line: 7
+  at: 3
+  text: >-
+    {حْترق|ɧtáraʔ} it burnt, it got burnt: what happens to the onions. Its partner without t, {حرق|ɧáraʔ} "he burnt
+    (something)", comes in line 8.
+- line: 8
+  at: 2
+  text: >-
+    {كِنِت عم بِتْفرّج|kínit 3am bitfárraj} I was watching: kínit + 3am + the present, "I was in the middle of" (as in
+    lesson 34). {تْفرّج|tfárraj} to watch, to look at, a third t- verb.
+- line: 8
+  at: 5
+  text: >-
+    {عليْه|3alē} at it, on it: 3a "on" + -ē "it". tfárraj 3a… to watch something.
+- line: 9
+  at: 1
+  text: >-
+    {معْليْش|ma3lēš} never mind, it doesn't matter; also "sorry" when you bump into someone.
+- line: 9
+  at: 7
+  text: >-
+    {أوّل مرّة|áwwal márra} the first time: {أوّل|áwwal} first goes before the noun, like tēni (lesson 25).
+    {مرّة|márra} time, occasion.
+culture: >-
+  Mujaddara is the poor man's feast of the Levant: lentils, rice or bulgur, and plenty of onions fried until dark
+  brown, almost burnt. Every family has its version, every grandmother knows hers is the best, and on Fridays in
+  Lent many Christian families eat it instead of meat.
+words:
+- {ar: "تْعلّم", tr: "t3állam", en: "he learnt (bit3állam: I learn)"}
+- {ar: "لِأنّو", tr: "li-ánnu", en: "because"}
+- {ar: "عدس", tr: "3ádas", en: "lentils"}
+- {ar: "بصل", tr: "báʂal", en: "onions"}
+- {ar: "تْزكّر", tr: "dzákkar", en: "he remembered (bidzákkar: I remember)"}
+- {ar: "حْترق", tr: "ɧtáraʔ", en: "it burnt"}
+- {ar: "حرق", tr: "ɧáraʔ", en: "he burnt (something)"}
+- {ar: "تْفرّج", tr: "tfárraj", en: "to watch, look at"}
+- {ar: "أوّل", tr: "áwwal", en: "first"}
+- {ar: "قْعاد", tr: "ʔ3ād", en: "sit! (to a man)"}
+- {ar: "مْهِمّ", tr: "mhimm", en: "important"}
+- {ar: "مرّة", tr: "márra", en: "time, occasion"}
+- {ar: "معْليْش", tr: "ma3lēš", en: "never mind; sorry"}
+exercise1:
+- {ar: "ندى عم تِتْعلّم إنْكْليزي.", tr: "náda 3am tit3állam inglīzi.", en: "Náda is learning English."}
+- {ar: "بْتِتْزكّر إسْمو؟", tr: "btidzákkar ísmu?", en: "Do you remember his name?"}
+- {ar: "ما رِحِت عالبحِر لِأنّو كانِت عم تْشتي.", tr: "ma ríɧit 3a-lbáɧir li-ánnu kēnit 3am tšáti.", en: "I didn't go to the sea because it was raining."}
+- {ar: "كانِت أوّل مرّة بْشوف الجبل.", tr: "kēnit áwwal márra bšūf iljábal.", en: "It was the first time I saw the mountains."}
+- {ar: "كِنِت عم بِتْفرّج عالبحِر.", tr: "kínit 3am bitfárraj 3a-lbáɧir.", en: "I was looking at the sea."}
+exercise2:
+- {en: "I want to learn.", ar: "بدّي إتْعَلَّم.", tr: "báddi it3állam.", gaps: [2]}
+- {en: "Yes, I remember.", ar: "أيْه، بِتْزكّر.", tr: "ē, bidzákkar.", gaps: [2]}
+- {en: "The onions have burnt!", ar: "البصل حْترق!", tr: "-lbáʂal ɧtáraʔ!", gaps: [1, 2]}
+- {en: "Because Dad is coming.", ar: "لِأنّو بابا جايي.", tr: "li-ánnu bāba jēyi.", gaps: [1, 3]}
+- {en: "The first time.", ar: "أوّل مرّة.", tr: "áwwal márra.", gaps: [1, 2]}

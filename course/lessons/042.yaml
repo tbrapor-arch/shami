@@ -1,0 +1,104 @@
+n: 42
+review: true
+title: {en: "Revision 6", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  Six weeks. The dialogues have grown, and you have kept up: that is the method working. This week brought three
+  families of verbs (3állam, t3állam, štáɣal), the way to say what used to happen, and how long something has been
+  going on. Read Adam's message, then the recap. Next week, someone arrives.
+setting: >-
+  Sunday evening. Adam records a voice message for his father, four days before his arrival.
+dialogue:
+- who: adam
+  ar: بابا، صرْلي شهِر ونُصّ هوْن، وبعْدْني عم إتْعلّم كِلّ يوْم.
+  tr: bāba, ʂárli šáhir w nuʂʂ hōn, w bá3dni 3am it3állam kill yōm.
+  en: Dad, I've been here for a month and a half, and I'm still learning every day.
+- who: adam
+  ar: تيْتة علّمِتْني أَعْمِل مُجدّرة. أوّل مرّة، البصل حْترق…
+  tr: tēta 3allámitni á3mil mujáddara. áwwal márra, ilbáʂal ɧtáraʔ…
+  en: Grandma taught me to make mujaddara. The first time, the onions burnt…
+- who: adam
+  ar: أبو علي قال إنّك كِنِت تِلْعَب فوتْبوْل بِالشّارِع، وما كِنِت تِدْرُس!
+  tr: ábu 3áli ʔāl ínnak kínit tíl3ab fūtbōl b-iššēri3, w ma kínit tídrus!
+  en: Abu Ali said that you used to play football in the street, and that you didn't study!
+- who: adam
+  ar: ورامي شْترى سِيّارة… قديمِة كْتير. رح نْجيبك مِن المطار فيها.
+  tr: w rāmi štára siyyāra… ʔadīmi ktīr. raɧ njībak min ilmaʈār fīha.
+  en: And Rāmi has bought a car… a very old one. We'll pick you up from the airport in it.
+- who: adam
+  ar: اه، وفي خِبِز كْتير بِالبيْت… قِلّي، بِتْحِبّ الكعْكِة؟
+  tr: āh, w fī xíbiz ktīr bi-lbēt… ʔílli, bitɧíbb ilká3ki?
+  en: Ah, and there's a lot of bread in the house… Tell me, do you like ka3ke?
+notes:
+- line: 3
+  at: 4
+  text: >-
+    {إنّك|ínnak} that you: ínnu (lesson 30) takes the endings too.
+- line: 3
+  at: 5
+  text: >-
+    {كِنِت تِلْعَب|kínit tíl3ab} you used to play: kēn + plain form (lesson 39), here for "you".
+- line: 4
+  at: 7
+  text: >-
+    {نْجيبك|njībak} we bring you, we pick you up: njīb (lesson 38) + -ak.
+review_sections:
+- title: "1 Verbs with a doubled middle consonant"
+  text: >-
+    Regular, and all alike. The plain form ends in -i: 3állam → (b)3állim, xálla → xálli.
+  rows:
+  - ["علّم، بْعلِّم", "3állam, b3állim", "he taught, I teach (lesson 36)"]
+  - ["خلّي، خلّيني", "xálli, xallīni", "let!, let me"]
+  - ["ظبّط", "ʐábbaʈ", "he set, fixed (lesson 26)"]
+- title: "2 Verbs with t- in front"
+  text: >-
+    t + the doubled verb: "do it to oneself". The present has -it-: bit3állam "I learn".
+  rows:
+  - ["تْعلّم، بِتْعَلَّم", "t3állam, bit3állam", "he learnt, I learn (lesson 37)"]
+  - ["تْزكّر، بِتْزكّر", "dzákkar, bidzákkar", "he remembered, I remember"]
+  - ["تْفرّج، بِتْفرّج", "tfárraj, bitfárraj", "he watched, I watch"]
+- title: "3 Verbs with t after the first consonant"
+  rows:
+  - ["شْتغل، بِشْتِغِل", "štáɣal, bištíɣil", "he worked, I work (lesson 38)"]
+  - ["شْترى، بِشْتْري", "štára, bíštri", "he bought, I buy (lesson 19)"]
+  - ["حْترق", "ɧtáraʔ", "it burnt (lesson 37)"]
+- title: "4 What used to happen"
+  text: >-
+    kēn (with its endings) + the plain form.
+  rows:
+  - ["كان يِلْعَب", "kēn yíl3ab", "he used to play (lesson 39)"]
+  - ["كانوا يْروحوا", "kēnu yrūɧu", "they used to go"]
+  - ["كِنِت تِدْرُس", "kínit tídrus", "you used to study"]
+- title: "5 How long, still, no longer"
+  rows:
+  - ["صرْلك قدّيْ هوْن؟", "ʂárlak ʔaddē hōn?", "how long have you been here? (lesson 40)"]
+  - ["صرْلي شهِر", "ʂárli šáhir", "for a month (I have been)"]
+  - ["مِن سِنْتيْن", "min sintēn", "for two years (lesson 38)"]
+  - ["بعْدْني بْحِبّ شِغْلي", "bá3dni bɧibb šíɣli", "I still love my job"]
+  - ["ما عاد ياكُل", "ma 3ād yēkul", "he doesn't eat any more (lesson 39)"]
+- title: "6 It hurts"
+  text: >-
+    The painful part is the subject; the person is the ending.
+  rows:
+  - ["بطْني عم يوجعْني", "báʈni 3am yūjá3ni", "my stomach hurts (lesson 41)"]
+  - ["شو عم يوجعك؟", "šū 3am yūjá3ak?", "what's hurting you?"]
+- title: "7 Two of something: -ēn"
+  rows:
+  - ["يَوْميْن، شهْريْن", "yawmēn, šahrēn", "two days, two months"]
+  - ["جِمِعْتيْن، سِنْتيْن", "jimi3tēn, sintēn", "two weeks, two years: -tēn after a feminine word"]
+closing: >-
+  Six weeks: you can now tell a little of your past, and of other people's. Next week, Adam's father lands in
+  Beirut, and everything Adam has learnt will be put to the test.
+words:
+- {ar: "شهْريْن", tr: "šahrēn", en: "two months"}
+exercise1:
+- {ar: "صرْلي جِمِعْتيْن عم إتْعلّم أُطْبُخ.", tr: "ʂárli jimi3tēn 3am it3állam úʈbux.", en: "I've been learning to cook for two weeks."}
+- {ar: "كِنّا نِلْعَب بِالشّارِع.", tr: "kínna níl3ab b-iššēri3.", en: "We used to play in the street."}
+- {ar: "بعْدك بْتِتْزكّر إسْمي؟", tr: "bá3dak btidzákkar ísmi?", en: "Do you still remember my name?"}
+- {ar: "تيْتة علّمِتْني كِلّ شي.", tr: "tēta 3allámitni kill šī.", en: "Grandma taught me everything."}
+- {ar: "ما عاد راسي يوجعْني.", tr: "ma 3ād rāsi yūjá3ni.", en: "My head doesn't hurt any more."}
+exercise2:
+- {en: "I've been here for two months.", ar: "صرْلي شهْريْن هوْن.", tr: "ʂárli šahrēn hōn.", gaps: [1, 2]}
+- {en: "He used to play football.", ar: "كان يِلْعَب فوتْبوْل.", tr: "kēn yíl3ab fūtbōl.", gaps: [1, 2]}
+- {en: "Who taught you?", ar: "مين علّمك؟", tr: "mīn 3allámak?", gaps: [2]}
+- {en: "I still work at the bank.", ar: "بعْدْني بِشْتِغِل بِالبنْك.", tr: "bá3dni bištíɣil bi-lbank.", gaps: [1, 2]}
+- {en: "What's hurting you?", ar: "شو عم يوجعك؟", tr: "šū 3am yūjá3ak?", gaps: [3]}

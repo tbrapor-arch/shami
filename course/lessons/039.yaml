@@ -1,0 +1,113 @@
+n: 39
+title: {en: "He used to…", ar: "كان يِلْعَب…", tr: "kēn yíl3ab…"}
+setting: >-
+  Thursday evening, on the stairs. Abu Ali is back from the café, and Adam has a question for him.
+dialogue:
+- who: adam
+  ar: أبو علي، كيف كان بيّي لمّا كان صْغير؟
+  tr: ábu 3áli, kīf kēn báyyi lámma kēn ʂɣīr?
+  en: Abu Ali, what was my father like when he was little?
+- who: driver
+  ar: بيّك؟ كان يِلْعَب فوتْبوْل بِالشّارِع كِلّ يوْم، مع عمّك.
+  tr: báyyak? kēn yíl3ab fūtbōl b-iššēri3 kill yōm, ma3 3ámmak.
+  en: Your father? He used to play football in the street every day, with your uncle.
+- who: driver
+  ar: وكانوا يْروحوا عالبحِر كِلّ سبِت، ويِرْجَعوا بِاللّيْل.
+  tr: w kēnu yrūɧu 3a-lbáɧir kill sábit, w yírja3u bi-llēl.
+  en: And they used to go to the sea every Saturday, and come back at night.
+- who: adam
+  ar: وكان يِدْرُس؟
+  tr: w kēn yídrus?
+  en: And did he study?
+- who: driver
+  stage: Laughing.
+  ar: يِدْرُس؟! لأ… بسّ كان ياكُل! كان ياكُل مُجدّرِةْ تيْتة كِلّ يوْم.
+  tr: yídrus?! laʔ… bass kēn yēkul! kēn yēkul mujáddarit tēta kill yōm.
+  en: Study?! No… but he used to eat! He ate Grandma's mujaddara every day.
+- who: driver
+  ar: وكان يْقول إنّو مُجدّرِةْ تيْتة أطْيَب مُجدّرة بِالدِّنْيِة.
+  tr: w kēn yʔūl ínnu mujáddarit tēta áʈyab mujáddara b-iddínyi.
+  en: And he used to say that Grandma's mujaddara was the best in the world.
+- who: adam
+  ar: صحّ؟ بسّ هلّق بيقول إنّو مُجدّرْتو أطْيَب!
+  tr: ʂaɧɧ? bass hállaʔ biʔūl ínnu mujaddártu áʈyab!
+  en: Really? But now he says his mujaddara is better!
+- who: driver
+  ar: هَيْدا لِأنّو صار بِباريس… وما عاد ياكُل مُجدّرِةْ تيْتة!
+  tr: háyda li-ánnu ʂār bi-bārīs… w ma 3ād yēkul mujáddarit tēta!
+  en: That's because he's in Paris now… and he doesn't eat Grandma's mujaddara any more!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {كيف كان…؟|kīf kēn…?} what was … like?, literally "how was …?".
+- line: 2
+  at: 2
+  text: >-
+    {كان يِلْعَب|kēn yíl3ab} he used to play: kēn + the plain form says what happened again and again in the past.
+    {يِلْعَب|yíl3ab} he plays (plain form), from {لِعِب|lí3ib} he played.
+- line: 2
+  at: 4
+  text: >-
+    {فوتْبوْل|fūtbōl} football, the game of every Beirut street.
+- line: 2
+  at: 5
+  text: >-
+    {بِالشّارِع|b-iššēri3} in the street: šēri3 (lesson 25).
+- line: 3
+  at: 1
+  text: >-
+    {كانوا يْروحوا|kēnu yrūɧu} they used to go: kēn changes for "they" (kēnu), and so does the verb (yrūɧu, lesson
+    23). {يِرْجَعوا|yírja3u} they come back, from ríji3 (lesson 21).
+- line: 3
+  at: 7
+  text: >-
+    {بِاللّيْل|bi-llēl} at night: {ليْل|lēl} night.
+- line: 4
+  at: 2
+  text: >-
+    {يِدْرُس|yídrus} he studies, from {درس|dáras} he studied.
+- line: 5
+  at: 8
+  text: >-
+    {مُجدّرِةْ تيْتة|mujáddarit tēta} Grandma's mujaddara: the hidden t, before a second noun (lesson 34).
+- line: 6
+  at: 8
+  text: >-
+    {بِالدِّنْيِة|b-iddínyi} in the world: {الدِّنْيِة|iddínyi} the world, life. áʈyab mujáddara b-iddínyi "the best
+    mujaddara in the world".
+- line: 7
+  at: 4
+  text: >-
+    {بيقول|biʔūl} he says, from ʔāl (lesson 24).
+- line: 8
+  at: 3
+  text: >-
+    {صار|ʂār} he has become; here, he has ended up (in Paris). More in lesson 45.
+- line: 8
+  at: 5
+  text: >-
+    {ما عاد|ma 3ād} no longer, not any more: ma 3ād yēkul "he doesn't eat any more". Lesson 40 comes back to it.
+culture: >-
+  Street football is the childhood memory of almost every Beirut man: a ball, two stones for a goal, a narrow street
+  with cars parked on both sides, and a grandmother shouting from a balcony that lunch is ready.
+words:
+- {ar: "لِعِب", tr: "lí3ib", en: "he played (yíl3ab: he plays)"}
+- {ar: "فوتْبوْل", tr: "fūtbōl", en: "football"}
+- {ar: "ليْل", tr: "lēl", en: "night (bi-llēl: at night)"}
+- {ar: "درس", tr: "dáras", en: "he studied (yídrus: he studies)"}
+- {ar: "الدِّنْيِة", tr: "iddínyi", en: "the world"}
+- {ar: "صار", tr: "ʂār", en: "he became"}
+- {ar: "ما عاد", tr: "ma 3ād", en: "no longer"}
+exercise1:
+- {ar: "لمّا كِنِت صْغير، كِنِت إلْعَب فوتْبوْل.", tr: "lámma kínit ʂɣīr, kínit íl3ab fūtbōl.", en: "When I was little, I used to play football."}
+- {ar: "تيْتة كانِت تُطْبُخ كِلّ يوْم.", tr: "tēta kēnit túʈbux kill yōm.", en: "Grandma used to cook every day."}
+- {ar: "كِنّا نْروح عالجبل كِلّ أحد.", tr: "kínna nrūɧ 3a-ljábal kill áɧad.", en: "We used to go to the mountains every Sunday."}
+- {ar: "ندى بْتِدْرُس بِاللّيْل.", tr: "náda btídrus bi-llēl.", en: "Náda studies at night."}
+- {ar: "ما عاد بِشْرَب قهْوِة بِاللّيْل.", tr: "ma 3ād bíšrab ʔáhwi bi-llēl.", en: "I don't drink coffee at night any more."}
+exercise2:
+- {en: "He used to play in the street.", ar: "كان يِلْعَب بِالشّارِع.", tr: "kēn yíl3ab b-iššēri3.", gaps: [1, 2]}
+- {en: "They used to come back at night.", ar: "كانوا يِرْجَعوا بِاللّيْل.", tr: "kēnu yírja3u bi-llēl.", gaps: [1, 3]}
+- {en: "Did he study?", ar: "كان يِدْرُس؟", tr: "kēn yídrus?", gaps: [2]}
+- {en: "The best mujaddara in the world.", ar: "أطْيَب مُجدّرة بِالدِّنْيِة.", tr: "áʈyab mujáddara b-iddínyi.", gaps: [1, 3]}
+- {en: "He doesn't eat any more.", ar: "ما عاد ياكُل.", tr: "ma 3ād yēkul.", gaps: [1, 2]}

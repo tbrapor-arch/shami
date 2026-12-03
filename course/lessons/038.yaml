@@ -1,0 +1,122 @@
+n: 38
+title: {en: "At work", ar: "بِالشِّغِل", tr: "bi-ššíɣil"}
+setting: >-
+  Wednesday. Adam visits Rāmi at the bank in Hamra where he works.
+dialogue:
+- who: adam
+  ar: رامي! هوْن بْتِشْتِغِل؟
+  tr: rāmi! hōn btíštiɣil?
+  en: Rāmi! This is where you work?
+- who: rami
+  ar: أيْه، بِشْتِغِل بِهَيْدا البنْك مِن سِنْتيْن.
+  tr: ē, bištíɣil b-háyda -lbank min sintēn.
+  en: Yes, I've been working in this bank for two years.
+- who: adam
+  ar: وشو بْتَعْمِل كِلّ النّْهار؟
+  tr: w šū btá3mil kill innhār?
+  en: And what do you do all day?
+- who: rami
+  ar: بِحْكي مع النّاس… وبِشْرَب قهْوِة!
+  tr: bíɧki ma3 innēs… w bíšrab ʔáhwi!
+  en: I talk to people… and I drink coffee!
+- who: rami
+  ar: "بسّ سْماع، عِنْدي خبر: شْتريْت سِيّارة!"
+  tr: "bass smā3, 3índi xábar: štarēt siyyāra!"
+  en: "But listen, I have news: I've bought a car!"
+- who: adam
+  ar: سِيّارة؟! جْديدِة؟
+  tr: siyyāra?! jdīdi?
+  en: A car?! A new one?
+- who: rami
+  ar: لأ، قديمِة… بسّ رح نْجيب بيّك مِن المطار فيها!
+  tr: laʔ, ʔadīmi… bass raɧ njīb báyyak min ilmaʈār fīha!
+  en: No, an old one… but we'll pick your father up from the airport in it!
+- who: adam
+  ar: ومِن ويْن شْتريْتا؟
+  tr: w min wēn štarēta?
+  en: And where did you buy it?
+- who: rami
+  ar: مِن أبو علي. كانِت تاكْسي أبو علي!
+  tr: min ábu 3áli. kēnit táksi ábu 3áli!
+  en: From Abu Ali. It was Abu Ali's taxi!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {بْتِشْتِغِل|btíštiɣil} you work, from {شْتغل|štáɣal} he worked. It belongs to another family of verbs, with a t
+    after the first consonant: štáɣal "he worked" (š-ɣ-l, the letters of šíɣil "work"), štára "he bought" (lesson
+    19), ɧtáraʔ "it burnt" (lesson 37). And bíftikir "I think" (lesson 30) is one too.
+- line: 2
+  at: 4
+  text: >-
+    {البنْك|-lbank} the bank, from French and English.
+- line: 2
+  at: 5
+  text: >-
+    {مِن سِنْتيْن|min sintēn} for two years, literally "since two years": {مِن|min} since, and síni "year" with -tēn
+    "two" (jimi3tēn, lesson 36). Lebanese use the present: bištíɣil hōn min sintēn "I've been working here for two
+    years".
+- line: 3
+  at: 3
+  text: >-
+    {كِلّ النّْهار|kill innhār} all day: {نْهار|nhār} day, daytime. kill + the article is "all the…", kill without
+    the article "every" (kill yōm, lesson 23).
+- line: 4
+  at: 3
+  text: >-
+    {النّاس|innēs} people.
+- line: 5
+  at: 4
+  text: >-
+    {خبر|xábar} a piece of news. {عِنْدي خبر|3índi xábar} I have news.
+- line: 5
+  at: 6
+  text: >-
+    {سِيّارة|siyyāra} car.
+- line: 7
+  at: 2
+  text: >-
+    {قديمِة|ʔadīmi} old (of a thing), feminine because siyyāra is: {قديم|ʔadīm}. Its opposite: jdīd, jdīdi (line 6).
+- line: 7
+  at: 5
+  text: >-
+    {نْجيب|njīb} we bring, we fetch, plain form after raɧ: jīb "bring!" (lesson 20).
+- line: 7
+  at: 8
+  text: >-
+    {المطار|ilmaʈār} the airport, where it all began (lesson 1).
+- line: 8
+  at: 3
+  text: >-
+    {شْتريْتا|štarēta} you bought it (lesson 31: "I bought it"; "you" and "I" are the same).
+- line: 9
+  at: 5
+  text: >-
+    {تاكْسي أبو علي|táksi ábu 3áli} Abu Ali's taxi: two nouns side by side again. And kēnit "it was", feminine: it
+    is still a siyyāra.
+culture: >-
+  Many Lebanese never throw anything away, least of all a car: old Mercedes from the seventies and eighties still
+  run as taxis and services, repaired again and again by mechanics who know every part by heart.
+words:
+- {ar: "شْتغل", tr: "štáɣal", en: "he worked (bištíɣil: I work)"}
+- {ar: "مِن", tr: "min", en: "since, for (… time)"}
+- {ar: "سِنْتيْن", tr: "sintēn", en: "two years"}
+- {ar: "بنْك", tr: "bank", en: "bank"}
+- {ar: "نْهار", tr: "nhār", en: "day, daytime"}
+- {ar: "النّاس", tr: "innēs", en: "people"}
+- {ar: "خبر", tr: "xábar", en: "news"}
+- {ar: "سِيّارة", tr: "siyyāra", en: "car"}
+- {ar: "قديم", tr: "ʔadīm", en: "old (things)"}
+- {ar: "المطار", tr: "ilmaʈār", en: "the airport"}
+exercise1:
+- {ar: "ويْن بْتِشْتِغْلي، ندى؟", tr: "wēn btištíɣli, náda?", en: "Where do you work, Náda?"}
+- {ar: "أبو علي بْيِشْتِغِل كِلّ النّْهار.", tr: "ábu 3áli byístiɣil kill innhār.", en: "Abu Ali works all day."}
+- {ar: "عِنْدي خبر حِلو!", tr: "3índi xábar ɧílu!", en: "I have good news!"}
+- {ar: "بيْت تيْتة قديم كْتير.", tr: "bēt tēta ʔadīm ktīr.", en: "Grandma's house is very old."}
+- {ar: "أنا هوْن مِن جِمِعْتيْن.", tr: "ána hōn min jimi3tēn.", en: "I've been here for two weeks."}
+exercise2:
+- {en: "I work at the bank.", ar: "بِشْتِغِل بِالبنْك.", tr: "bištíɣil bi-lbank.", gaps: [1]}
+- {en: "I've bought a car!", ar: "شْتريْت سِيّارة!", tr: "štarēt siyyāra!", gaps: [1, 2]}
+- {en: "A new one? No, an old one.", ar: "جْديدِة؟ لأ، قديمِة.", tr: "jdīdi? laʔ, ʔadīmi.", gaps: [1, 3]}
+- {en: "We'll pick him up from the airport.", ar: "رح نْجيبو مِن المطار.", tr: "raɧ njību min ilmaʈār.", gaps: [2, 4]}
+- {en: "For two years.", ar: "مِن سِنْتيْن.", tr: "min sintēn.", gaps: [1, 2]}

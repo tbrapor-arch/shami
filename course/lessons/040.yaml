@@ -1,0 +1,110 @@
+n: 40
+title: {en: "How long have you been…?", ar: "صرْلك قدّيْ…؟", tr: "ʂárlak ʔaddē…?"}
+setting: >-
+  Friday morning at the bakery. Behind the counter is Rīm, the baker's daughter from lesson 31. Adam has come for
+  bread. Again.
+dialogue:
+- who: rim
+  ar: صباح الخيْر! إنْتَ آدم، يَلّي ساكِن عِنْد تيْتة، ما هيْك؟
+  tr: ʂabāɧ ilxēr! ínta ādam, yálli sēkin 3ind tēta, ma hēk?
+  en: Good morning! You're Adam, who's staying at Tēta's, right?
+- who: adam
+  ar: أيْه. وإنْتي ريم.
+  tr: ē. w ínti rīm.
+  en: Yes. And you're Rīm.
+- who: rim
+  ar: صرْلك قدّيْ بْبيْروت؟
+  tr: ʂárlak ʔaddē b-bērūt?
+  en: How long have you been in Beirut?
+- who: adam
+  ar: صرْلي شهِر ونُصّ. وإنْتي، صرْلِك قدّيْ بْتِشْتِغْلي هوْن؟
+  tr: ʂárli šáhir w nuʂʂ. w ínti, ʂárlik ʔaddē btištíɣli hōn?
+  en: A month and a half. And you, how long have you been working here?
+- who: rim
+  ar: صرْلي خمْس سْنين. وبعْدْني بْحِبّ شِغْلي!
+  tr: ʂárli xams snīn. w bá3dni bɧibb šíɣli!
+  en: Five years. And I still love my job!
+- who: rim
+  ar: بسّ قِلّي، آدم… ليْش بْتِشْتْري خِبِز كِلّ يوْم؟
+  tr: bass ʔílli, ādam… lēš btíštri xíbiz kill yōm?
+  en: But tell me, Adam… why do you buy bread every day?
+- who: adam
+  ar: لِأنّو… لِأنّو تيْتة بِتْحِبّ الخِبِز!
+  tr: li-ánnu… li-ánnu tēta bitɧíbb ilxíbiz!
+  en: Because… because Grandma loves bread!
+- who: rim
+  ar: غريب… تيْتة قالِت إنّو ما عاد في محلّ بِالبيْت. عِنْدْكُن خِبِز لَشهِر!
+  tr: ɣarīb… tēta ʔālit ínnu ma 3ād fī maɧáll bi-lbēt. 3índkun xíbiz la-šáhir!
+  en: Strange… Grandma said there's no more room in the house. You've got bread for a month!
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {يَلّي ساكِن عِنْد تيْتة|yálli sēkin 3ind tēta} who lives at Tēta's: yálli (lesson 31), sēkin (lesson 29),
+    3ind (lesson 32).
+- line: 3
+  at: 1
+  text: >-
+    {صرْلك|ʂárlak} you have been (for some time), to a man: ʂárlak ʔaddē…? "how long have you been…?". It takes the
+    endings: {صرْلي|ʂárli} I have been, {صرْلِك|ʂárlik} you (f) have been. The verb after it stays in the present:
+    ʂárlik ʔaddē btištíɣli hōn? "how long have you been working here?".
+- line: 4
+  at: 2
+  text: >-
+    {شهِر|šáhir} month.
+- line: 5
+  at: 2
+  text: >-
+    {خمْس سْنين|xams snīn} five years: {سْنين|snīn} years, the plural of síni (lesson 27). After 3 to 10, the
+    plural, and the number in its short form (xams, not xámsi: lesson 17).
+- line: 5
+  at: 4
+  text: >-
+    {بعْدْني|bá3dni} I still (am, do…): bá3d "after" (lesson 36) with an ending. {بعْدك|bá3dak} you're still.
+    Its opposite is ma 3ād "no longer" (lesson 39, and line 8).
+- line: 5
+  at: 6
+  text: >-
+    {شِغْلي|šíɣli} my work, my job: šíɣil + -i, the second i drops.
+- line: 6
+  at: 2
+  text: >-
+    {قِلّي|ʔílli} tell me, from ʔūl "say!" + li "to me". Take it as it is for now: lesson 44 explains these short
+    forms.
+- line: 8
+  at: 1
+  text: >-
+    {غريب|ɣarīb} strange; also "a stranger".
+- line: 8
+  at: 5
+  text: >-
+    {ما عاد في|ma 3ād fī} there is no longer: ma 3ād before fī. {محلّ|maɧáll} room, space; also a place, a shop.
+- line: 8
+  at: 12
+  text: >-
+    {لَشهِر|la-šáhir} for a month: la "for" (lesson 27).
+culture: >-
+  The neighbourhood bakery opens before dawn, and by seven the first bags of warm bread and manoushe are leaving
+  the counter. People buy their bread fresh every day or two; it dries fast, and stale bread ends up toasted in
+  fattoush salad.
+words:
+- {ar: "صرْلي", tr: "ʂárli", en: "I have been (for…)"}
+- {ar: "صرْلك", tr: "ʂárlak", en: "you have been (for…)"}
+- {ar: "شهِر", tr: "šáhir", en: "month"}
+- {ar: "سْنين", tr: "snīn", en: "years"}
+- {ar: "بعْدْني", tr: "bá3dni", en: "I still…"}
+- {ar: "قِلّي", tr: "ʔílli", en: "tell me"}
+- {ar: "غريب", tr: "ɣarīb", en: "strange; stranger"}
+- {ar: "محلّ", tr: "maɧáll", en: "room, space; place; shop"}
+exercise1:
+- {ar: "صرْلي جِمْعة ما شِفِت رامي.", tr: "ʂárli jím3a ma šífit rāmi.", en: "I haven't seen Rāmi for a week."}
+- {ar: "بعْدك بْتِشْتِغِل بِالبنْك؟", tr: "bá3dak btíštiɣil bi-lbank?", en: "Are you still working at the bank?"}
+- {ar: "ما عاد في خِبِز.", tr: "ma 3ād fī xíbiz.", en: "There's no more bread."}
+- {ar: "صرْلو خمْس سْنين بِباريس.", tr: "ʂárlu xams snīn bi-bārīs.", en: "He has been in Paris for five years."}
+- {ar: "قِلّي، ليْش ما جيت؟", tr: "ʔílli, lēš ma jīt?", en: "Tell me, why didn't you come?"}
+exercise2:
+- {en: "How long have you been in Beirut?", ar: "صرْلك قدّيْ بْبيْروت؟", tr: "ʂárlak ʔaddē b-bērūt?", gaps: [1, 2]}
+- {en: "A month and a half.", ar: "شهِر ونُصّ.", tr: "šáhir w nuʂʂ.", gaps: [1]}
+- {en: "I still love my job.", ar: "بعْدْني بْحِبّ شِغْلي.", tr: "bá3dni bɧibb šíɣli.", gaps: [1, 3]}
+- {en: "Five years.", ar: "خمْس سْنين.", tr: "xams snīn.", gaps: [1, 2]}
+- {en: "There's no more room.", ar: "ما عاد في محلّ.", tr: "ma 3ād fī maɧáll.", gaps: [2, 4]}

@@ -1,0 +1,120 @@
+n: 47
+title: {en: "Two loaves", ar: "رْغيفيْن", tr: "rɣīfēn"}
+setting: >-
+  Sunday morning. The father wants to buy the bread himself. Adam goes with him. Behind the counter today: Imm Rīm, who grew up in this bakery.
+dialogue:
+- who: father
+  ar: صباح الخيْر. بدّي رْغيفيْن خِبِز، ومنْقوشْتيْن زعْتر، وكعْكْتيْن.
+  tr: ʂabāɧ ilxēr. báddi rɣīfēn xíbiz, w manʔūštēn zá3tar, w ka3ktēn.
+  en: Good morning. I'd like two loaves of bread, two za3tar manoushes and two ka3kes.
+- who: imm_rim
+  ar: وِحْدِة جِبْنِة كمان؟
+  tr: wíɧdi jíbni kamēn?
+  en: And one with cheese too?
+- who: father
+  stage: He looks up.
+  ar: لأ، مرْسي… ليْلي؟
+  tr: laʔ, ^Fmerci… lēli?
+  en: No, thanks… Lēli?
+- who: imm_rim
+  ar: كريم؟! صرْلك خمْسة وعِشْرين سِنِة ما شْتريْت خِبِز مِن هوْن!
+  tr: karīm?! ʂárlak xámsa w 3išrīn síni ma štarēt xíbiz min hōn!
+  en: Karīm?! You haven't bought bread here for twenty-five years!
+- who: father
+  ar: وإنْتي بعْدِك هوْن… وبعْدِك بِتْقولي "وِحْدِة جِبْنِة كمان؟"
+  tr: w ínti bá3dik hōn… w bá3dik bitʔūli "wíɧdi jíbni kamēn?"
+  en: And you're still here… and you still say "and one with cheese too?"
+- who: imm_rim
+  stage: Laughing.
+  ar: وإنْتَ بعْدك بِتْقول "لأ، مرْسي"!
+  tr: w ínta bá3dak bitʔūl "laʔ, ^Fmerci"!
+  en: And you still say "no, thanks"!
+- who: imm_rim
+  stage: Looking at Adam.
+  ar: وهَيْدا اِبْنك؟ عْيونو مِتِل عْيونك!
+  tr: w háyda íbnak? 3yūnu mítil 3yūnak!
+  en: And this is your son? He has your eyes!
+  lit: and this your-son? his-eyes like your-eyes
+- who: adam
+  stage: Whispering.
+  ar: بابا… هَيْدي إمّ ريم.
+  tr: bāba… háydi imm rīm.
+  en: Dad… this is Rīm's mother.
+- who: father
+  ar: بعْرِف، حبيبي. بعْرِف.
+  tr: bá3rif, ɧabībi. bá3rif.
+  en: I know, darling. I know.
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {رْغيفيْن|rɣīfēn} two loaves: {رْغيف|rɣīf} a loaf (of flat bread) + -ēn, the ending for two (lesson 42). With
+    two, no number is needed: the ending says it.
+- line: 1
+  at: 6
+  text: >-
+    {منْقوشْتيْن|manʔūštēn} two manoushes, {كعْكْتيْن|ka3ktēn} two ka3kes: after a word in -i or -a, the two-ending
+    is -tēn, with the hidden t (jimi3tēn, sintēn).
+- line: 1
+  at: 7
+  text: >-
+    {زعْتر|zá3tar} za3tar, the thyme mix (lesson 24): manʔūštēn zá3tar "two manoushes (with) za3tar".
+- line: 2
+  at: 1
+  text: >-
+    {وِحْدِة|wíɧdi} one (feminine): "one manoushe". {جِبْنِة|jíbni} cheese.
+- line: 3
+  at: 3
+  text: >-
+    {ليْلي|lēli} Lēli, a woman's name: Imm Rīm's own name. Only old friends still use it.
+- line: 4
+  at: 1
+  text: >-
+    {كريم|karīm} Karīm, the father's name; Adam has never said it.
+- line: 4
+  at: 2
+  text: >-
+    {صرْلك… ما شْتريْت|ʂárlak… ma štarēt} you haven't bought… for: ʂárlak (lesson 40) with a negative past.
+- line: 5
+  at: 2
+  text: >-
+    {بعْدِك|bá3dik} you're still (to a woman): bá3dni (lesson 40) with -ik.
+- line: 5
+  at: 5
+  text: >-
+    {بِتْقولي|bitʔūli} you say (to a woman); to a man {بِتْقول|bitʔūl} (line 6).
+- line: 7
+  at: 3
+  text: >-
+    {عْيونو|3yūnu} his eyes: {عْيون|3yūn} eyes, the plural of {عيْن|3ēn} eye. {مِتِل|mítil} like, the same as.
+boxes:
+- title: One, two, many
+  text: >-
+    Some nouns name a whole kind: {تِفّاح|tiffēɧ} apples, {بيض|bīɖ} eggs. Add -a for one piece: {بيْضة|bēɖa} an
+    egg, tiffēɧa an apple. Two: -tēn, {تِفّاحْتيْن|tiffēɧtēn} two apples. Others have a plural of their own:
+    kútub books (lesson 43), snīn years (lesson 40), kbār big (lesson 44). Learn plurals as they come.
+culture: >-
+  Ask for "a manoushe" and you will be asked "za3tar or cheese?". The neighbourhood baker knows everyone's order, and
+  often their whole story: in a small street, the fúrun is where news is baked with the bread.
+words:
+- {ar: "رْغيف", tr: "rɣīf", en: "loaf (of flat bread)"}
+- {ar: "زعْتر", tr: "zá3tar", en: "za3tar, thyme mix"}
+- {ar: "وِحْدِة", tr: "wíɧdi", en: "one (feminine)"}
+- {ar: "جِبْنِة", tr: "jíbni", en: "cheese"}
+- {ar: "تِفّاح", tr: "tiffēɧ", en: "apples"}
+- {ar: "بيض", tr: "bīɖ", en: "eggs (bēɖa: an egg)"}
+- {ar: "بعْدِك", tr: "bá3dik", en: "you (f) still"}
+- {ar: "عيْن", tr: "3ēn", en: "eye (pl. 3yūn)"}
+- {ar: "مِتِل", tr: "mítil", en: "like, the same as"}
+exercise1:
+- {ar: "بدّي منْقوشْتيْن جِبْنِة.", tr: "báddi manʔūštēn jíbni.", en: "I'd like two cheese manoushes."}
+- {ar: "عِنّا رْغيفيْن بسّ.", tr: "3ínna rɣīfēn bass.", en: "We only have two loaves."}
+- {ar: "شْتريْت تِفّاح وبيض.", tr: "štarēt tiffēɧ w bīɖ.", en: "I bought apples and eggs."}
+- {ar: "بعْدِك بْتِشْتِغْلي بِالفُرُن؟", tr: "bá3dik btištíɣli bi-lfúrun?", en: "Are you still working at the bakery?"}
+- {ar: "صرْلي جِمْعة ما شْتريْت خِبِز.", tr: "ʂárli jím3a ma štarēt xíbiz.", en: "I haven't bought bread for a week."}
+exercise2:
+- {en: "Two loaves of bread.", ar: "رْغيفيْن خِبِز.", tr: "rɣīfēn xíbiz.", gaps: [1]}
+- {en: "Two za3tar manoushes.", ar: "منْقوشْتيْن زعْتر.", tr: "manʔūštēn zá3tar.", gaps: [1]}
+- {en: "And one with cheese too?", ar: "وِحْدِة جِبْنِة كمان؟", tr: "wíɧdi jíbni kamēn?", gaps: [1, 2]}
+- {en: "You're still here.", ar: "بعْدِك هوْن.", tr: "bá3dik hōn.", gaps: [1]}
+- {en: "I know, darling.", ar: "بعْرِف، حبيبي.", tr: "bá3rif, ɧabībi.", gaps: [1]}

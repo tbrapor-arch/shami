@@ -1,0 +1,106 @@
+n: 45
+title: {en: "He started cooking", ar: "بلّش يُطْبُخ", tr: "bállaš yúʈbux"}
+setting: >-
+  Friday morning at Tēta's. The father has slept in his old room for the first time in twenty-five years. Adam comes
+  into the kitchen.
+dialogue:
+- who: adam
+  ar: صباح الخيْر! شو هالرّيحة؟
+  tr: ʂabāɧ ilxēr! šū har-rīɧa?
+  en: Good morning! What's that smell?
+- who: teta
+  ar: بيّك بلّش يُطْبُخ مِن السّاعة سِتّة!
+  tr: báyyak bállaš yúʈbux min issē3a sítti!
+  en: Your father started cooking at six o'clock!
+- who: father
+  ar: مُجدّرة، أكيد. بِباريس صِرِت أُطْبُخ كِلّ أحد.
+  tr: mujáddara, akīd. bi-bārīs ʂírit úʈbux kill áɧad.
+  en: Mujaddara, of course. In Paris I started cooking every Sunday.
+- who: teta
+  ar: وأنا ضلّيْت أُطْبُخ مُجدّرْتي لنُصّ اللّيْل!
+  tr: w ána ɖallēt úʈbux mujaddárti la-nuʂʂ illēl!
+  en: And I kept cooking my mujaddara until midnight!
+- who: adam
+  ar: تْنيْن مُجدّرة؟!
+  tr: tnēn mujáddara?!
+  en: Two mujaddaras?!
+- who: father
+  ar: أيْه. بُكْرا المُسابقة! رامي وندى وأبو علي بْياكْلوا، وبيقولوا مين الأطْيَب.
+  tr: ē. búkra -lmusēbaʔa! rāmi w náda w ábu 3áli byēklu, w biʔūlu mīn ilʔáʈyab.
+  en: Yes. Tomorrow, the contest! Rāmi, Náda and Abu Ali eat, and they say which is the best.
+- who: teta
+  ar: وإنْتَ آدم، رْجِعِت تُطْبُخ؟
+  tr: w ínta ādam, rjí3it túʈbux?
+  en: And you, Adam, have you started cooking again?
+- who: adam
+  ar: أيْه! أنا كمان بلّشِت مُجدّرْتي… بِالفُرُن، مع ريم.
+  tr: ē! ána kamēn ballášit mujaddárti… bi-lfúrun, ma3 rīm.
+  en: Yes! I've started my mujaddara too… at the bakery, with Rīm.
+- who: father
+  stage: He puts down his spoon.
+  ar: ريم؟… مين ريم؟
+  tr: rīm?… mīn rīm?
+  en: Rīm?… Who's Rīm?
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {هالرّيحة|har-rīɧa} this smell: hal "this" (lesson 41), whose l takes the next sound, as the article does.
+    {ريحة|rīɧa} smell.
+- line: 2
+  at: 2
+  text: >-
+    {بلّش يُطْبُخ|bállaš yúʈbux} he started cooking: {بلّش|bállaš} he started, then the plain form of the verb, which
+    says who: ballášit úʈbux "I started cooking".
+- line: 3
+  at: 4
+  text: >-
+    {صِرِت أُطْبُخ|ʂírit úʈbux} I started cooking, I took up cooking: ʂār "he became" + verb, for a new habit.
+- line: 4
+  at: 2
+  text: >-
+    {ضلّيْت أُطْبُخ|ɖallēt úʈbux} I kept cooking: ɖall "he stayed" (lesson 32) + verb, to go on doing.
+- line: 4
+  at: 5
+  text: >-
+    {لنُصّ اللّيْل|la-nuʂʂ illēl} until midnight, literally "to the half of the night".
+- line: 6
+  at: 3
+  text: >-
+    {المُسابقة|-lmusēbaʔa} the contest, the competition: {مُسابقة|musēbaʔa}.
+- line: 6
+  at: 11
+  text: >-
+    {الأطْيَب|ilʔáʈyab} the best (of the two or three): áʈyab (lesson 33) with the article.
+- line: 7
+  at: 3
+  text: >-
+    {رْجِعِت تُطْبُخ|rjí3it túʈbux} you started cooking again: ríji3 "he came back" + verb, to do again.
+- line: 8
+  at: 4
+  text: >-
+    {بلّشِت|ballášit} I started; also "you started" (lesson 21).
+culture: >-
+  A Lebanese kitchen is rarely cooking only one thing: lunch is the main meal, often for many people, and a mother
+  or grandmother may start at dawn. The family judges every dish with total honesty, and a recipe is defended like a
+  title.
+words:
+- {ar: "ريحة", tr: "rīɧa", en: "smell"}
+- {ar: "بلّش", tr: "bállaš", en: "he started (+ verb)"}
+- {ar: "صار", tr: "ʂār", en: "he became; he started (+ verb, new habit)"}
+- {ar: "ضلّ", tr: "ɖall", en: "he stayed; he kept (+ verb)"}
+- {ar: "رِجِع", tr: "ríji3", en: "he came back; he did again (+ verb)"}
+- {ar: "نُصّ اللّيْل", tr: "nuʂʂ illēl", en: "midnight"}
+- {ar: "مُسابقة", tr: "musēbaʔa", en: "contest"}
+exercise1:
+- {ar: "بلّشِت تْشتي.", tr: "bállašit tšáti.", en: "It started to rain."}
+- {ar: "صِرْنا نْروح عالبحِر كِلّ أحد.", tr: "ʂírna nrūɧ 3a-lbáɧir kill áɧad.", en: "We've started going to the sea every Sunday."}
+- {ar: "ضلّ يِحْكي ساعة!", tr: "ɖall yíɧki sē3a!", en: "He kept talking for an hour!"}
+- {ar: "رِجْعِت تيْتة تُطْبُخ.", tr: "ríj3it tēta túʈbux.", en: "Grandma started cooking again."}
+- {ar: "مين الأطْيَب؟", tr: "mīn ilʔáʈyab?", en: "Who's the best?"}
+exercise2:
+- {en: "He started cooking.", ar: "بلّش يُطْبُخ.", tr: "bállaš yúʈbux.", gaps: [1]}
+- {en: "I kept cooking until midnight.", ar: "ضلّيْت أُطْبُخ لنُصّ اللّيْل.", tr: "ɖallēt úʈbux la-nuʂʂ illēl.", gaps: [1, 3]}
+- {en: "In Paris I started cooking.", ar: "بِباريس صِرِت أُطْبُخ.", tr: "bi-bārīs ʂírit úʈbux.", gaps: [2]}
+- {en: "Tomorrow, the contest!", ar: "بُكْرا المُسابقة!", tr: "búkra -lmusēbaʔa!", gaps: [2]}
+- {en: "Who's Rīm?", ar: "مين ريم؟", tr: "mīn rīm?", gaps: [1]}

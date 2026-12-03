@@ -1,0 +1,115 @@
+n: 44
+title: {en: "Give it to me", ar: "عْطيني ياها", tr: "3ʈīni yēha"}
+setting: >-
+  Thursday night, Beirut airport, arrivals hall. Adam, Rāmi and Náda are waiting. Outside, Rāmi's old car.
+dialogue:
+- who: adam
+  ar: شوف، رامي! هونيك، مع الشّنْطة الكْبيرِة!
+  tr: šūf, rāmi! hunīk, ma3 iššánʈa -lkbīri!
+  en: Look, Rāmi! Over there, with the big suitcase!
+- who: adam
+  ar: بابا! هوْن!
+  tr: bāba! hōn!
+  en: Dad! Over here!
+- who: father
+  ar: آدم، حبيبي! وإنْتو… رامي؟ ندى؟ صِرْتوا كْبار!
+  tr: ādam, ɧabībi! w íntu… rāmi? náda? ʂírtu kbār!
+  en: Adam, my darling! And you… Rāmi? Náda? You've grown up!
+- who: rami
+  ar: أهْلا وسهْلا عمّي! عْطيني الشّنْطة.
+  tr: áhla w sáhla 3ámmi! 3ʈīni -ššánʈa.
+  en: Welcome, Uncle! Give me the suitcase.
+- who: father
+  ar: لأ، ما في مِشْكْلِة…
+  tr: laʔ, ma fī míškli…
+  en: No, it's no problem…
+- who: rami
+  ar: عْطيني ياها، عمّي!
+  tr: 3ʈīni yēha, 3ámmi!
+  en: Give it to me, Uncle!
+- who: father
+  stage: Outside, in front of the car.
+  ar: هَيْدي سِيّارْتك؟! قِلّي، مِش هَيْدي تاكْسي أبو علي؟
+  tr: háydi siyyārtak?! ʔílli, miš háydi táksi ábu 3áli?
+  en: This is your car?! Tell me, isn't this Abu Ali's taxi?
+- who: rami
+  ar: أيْه، هِيِّ! شْتريْتا مِن أبو علي.
+  tr: ē, híyyi! štarēta min ábu 3áli.
+  en: Yes, that's the one! I bought it from Abu Ali.
+- who: father
+  ar: كِنِت روح فيها عالمدْرسِة! عْطيني المِفْتاح… خلّيني سوق أنا!
+  tr: kínit rūɧ fīha 3a-lmádrasi! 3ʈīni -lmiftēɧ… xallīni sūʔ ána!
+  en: I used to go to school in it! Give me the key… let me drive!
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {الشّنْطة|iššánʈa} the suitcase, the bag: {شنْطة|šánʈa}. {الكْبيرِة|-lkbīri} the big one: kbīr, feminine
+    kbīri; an adjective after a noun with the article takes the article too.
+- line: 3
+  at: 6
+  text: >-
+    {صِرْتوا كْبار|ʂírtu kbār} you have become big, you've grown up: from ʂār (lesson 39). {كْبار|kbār} big, the
+    plural of kbīr.
+- line: 4
+  at: 3
+  text: >-
+    {عمّي|3ámmi} Uncle (father's brother, lesson 4): Rāmi's father and Adam's father are brothers.
+- line: 4
+  at: 4
+  text: >-
+    {عْطيني|3ʈīni} give me: {عْطي|3ʈī} give! + -ni. From {عطى|3áʈa} he gave.
+- line: 6
+  at: 2
+  text: >-
+    {ياها|yēha} it, her: when a verb already has one ending (-ni "me"), the second object goes on yē-: 3ʈīni yēha
+    "give me it", "give it to me". With a masculine thing, {ياه|yēh}: 3ʈīni yēh.
+- line: 7
+  at: 2
+  text: >-
+    {سِيّارْتك|siyyārtak} your car: the hidden t again.
+- line: 7
+  at: 3
+  text: >-
+    {قِلّي|ʔílli} tell me: ʔūl "say" + li "to me" (lesson 40). La "to" joins the verb with an l: ʔílli tell me,
+    {قِلّو|ʔíllu} tell him. Take these short forms as they come.
+- line: 7
+  at: 4
+  text: >-
+    {مِش هَيْدي…؟|miš háydi…?} isn't this…?: miš at the start turns a sentence into a "surely" question.
+- line: 9
+  at: 4
+  text: >-
+    {عالمدْرسِة|3a-lmádrasi} to school: {مدْرسِة|mádrasi} school.
+- line: 9
+  at: 6
+  text: >-
+    {المِفْتاح|-lmiftēɧ} the key: {مِفْتاح|miftēɧ}.
+- line: 9
+  at: 8
+  text: >-
+    {سوق|sūʔ} I drive, plain form after xallīni (lesson 36): from {ساق|sāʔ} he drove.
+culture: >-
+  The arrivals hall of Beirut airport is one of the most emotional places in the country: families with flowers and
+  balloons, grandmothers in tears, and whole villages sometimes, come to welcome someone home after years abroad.
+words:
+- {ar: "شنْطة", tr: "šánʈa", en: "suitcase, bag"}
+- {ar: "كْبار", tr: "kbār", en: "big (plural); grown-up"}
+- {ar: "عطى", tr: "3áʈa", en: "he gave (3ʈīni: give me)"}
+- {ar: "ياها", tr: "yēha", en: "it, her (second object)"}
+- {ar: "قِلّو", tr: "ʔíllu", en: "tell him"}
+- {ar: "مدْرسِة", tr: "mádrasi", en: "school"}
+- {ar: "مِفْتاح", tr: "miftēɧ", en: "key"}
+- {ar: "ساق", tr: "sāʔ", en: "he drove (sūʔ: I drive)"}
+exercise1:
+- {ar: "عْطيني القلم، لَوْ سمحْت.", tr: "3ʈīni -lʔálam, law samáɧt.", en: "Give me the pen, please."}
+- {ar: "ويْن المِفْتاح؟ عْطيني ياه!", tr: "wēn ilmiftēɧ? 3ʈīni yēh!", en: "Where's the key? Give it to me!"}
+- {ar: "قِلّي، شو بدّك تاكُل؟", tr: "ʔílli, šū báddak tēkul?", en: "Tell me, what do you want to eat?"}
+- {ar: "بيّي بْيعْرِف يْسوق.", tr: "báyyi byá3rif ysūʔ.", en: "My father knows how to drive."}
+- {ar: "مِش هَيْدي شنْطْتك؟", tr: "miš háydi šánʈtak?", en: "Isn't this your bag?"}
+exercise2:
+- {en: "Give me the suitcase.", ar: "عْطيني الشّنْطة.", tr: "3ʈīni -ššánʈa.", gaps: [1]}
+- {en: "Give it to me!", ar: "عْطيني ياها!", tr: "3ʈīni yēha!", gaps: [1, 2]}
+- {en: "Tell me.", ar: "قِلّي.", tr: "ʔílli.", gaps: [1]}
+- {en: "I used to go to school.", ar: "كِنِت روح عالمدْرسِة.", tr: "kínit rūɧ 3a-lmádrasi.", gaps: [2, 3]}
+- {en: "Let me drive!", ar: "خلّيني سوق!", tr: "xallīni sūʔ!", gaps: [1, 2]}

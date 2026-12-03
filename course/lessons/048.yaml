@@ -1,0 +1,115 @@
+n: 48
+title: {en: "The green shirt", ar: "القميص الأخْضر", tr: "ilʔamīʂ ilʔáxɖar"}
+setting: >-
+  Monday. On Wednesday Imm Rīm's family is coming to dinner at Tēta's. Karīm takes Adam to a clothes shop in
+  Achrafieh.
+dialogue:
+- who: father
+  ar: شو رأْيك بِهَيْدا القميص الأزْرق؟
+  tr: šū ráʔyak b-háyda -lʔamīʂ ilʔázraʔ?
+  en: What do you think of this blue shirt?
+- who: adam
+  ar: أزْرق؟ ما بْحِبّ الأزْرق. بدّي واحد أبْيَض.
+  tr: ázraʔ? ma bɧibb ilʔázraʔ. báddi wāɧad ábyaɖ.
+  en: Blue? I don't like blue. I want a white one.
+- who: shopkeeper
+  ar: عِنّا أبْيَض، أسْوَد، أحْمر، أخْضر… كِلّ الألْوان!
+  tr: 3ínna ábyaɖ, áswad, áɧmar, áxɖar… kill ilʔalwēn!
+  en: We have white, black, red, green… every colour!
+- who: father
+  ar: لأ، لأ. الأخْضر. ليْلي بِتْحِبّ الأخْضر.
+  tr: laʔ, laʔ. ilʔáxɖar. lēli bitɧíbb ilʔáxɖar.
+  en: No, no. The green one. Lēli likes green.
+- who: adam
+  ar: بابا… القميص إلي وَلّا إلك؟
+  tr: bāba… -lʔamīʂ íli wálla ílak?
+  en: Dad… is the shirt for me or for you?
+- who: father
+  ar: إلك، أكيد… وواحد أخْضر إلي كمان.
+  tr: ílak, akīd… w wāɧad áxɖar íli kamēn.
+  en: For you, of course… and a green one for me too.
+- who: shopkeeper
+  ar: وبنْطلوْن؟ عِنّا بنْطلوْن أسْوَد حِلو كْتير.
+  tr: w banʈalōn? 3ínna banʈalōn áswad ɧílu ktīr.
+  en: And trousers? We have a very nice pair of black trousers.
+- who: father
+  ar: في منّو أخْضر؟
+  tr: fī mánnu áxɖar?
+  en: Do you have them in green?
+- who: adam
+  ar: بابا، صرْلك كم يوْم هوْن، وصِرْت بدّك كِلّ شي أخْضر!
+  tr: bāba, ʂárlak kam yōm hōn, w ʂirt báddak kill šī áxɖar!
+  en: Dad, you've been here a few days, and now you want everything in green!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {شو رأْيك بـ…؟|šū ráʔyak b…?} what do you think of…?, literally "what (is) your opinion in…?": {رأي|ráʔi}
+    opinion.
+- line: 1
+  at: 4
+  text: >-
+    {القميص|-lʔamīʂ} the shirt: {قميص|ʔamīʂ}.
+- line: 1
+  at: 5
+  text: >-
+    {الأزْرق|ilʔázraʔ} blue, after a noun with the article. Colours have their own shape, a- at the front like the
+    comparatives (lesson 33): {أزْرق|ázraʔ} blue, {أبْيَض|ábyaɖ} white, {أسْوَد|áswad} black, {أحْمر|áɧmar} red,
+    {أخْضر|áxɖar} green.
+- line: 2
+  at: 6
+  text: >-
+    {واحد|wāɧad} one (masculine); wíɧdi for a feminine thing (lesson 47). báddi wāɧad ábyaɖ "I want a white one".
+- line: 3
+  at: 7
+  text: >-
+    {الألْوان|ilʔalwēn} the colours: {لوْن|lōn} colour, plural alwēn.
+- line: 5
+  at: 4
+  text: >-
+    {وَلّا|wálla} or, in questions: íli wálla ílak? "for me or for you?" (íli, ílak: lesson 27).
+- line: 7
+  at: 1
+  text: >-
+    {بنْطلوْن|banʈalōn} trousers, from French pantalon; one word for the pair.
+- line: 8
+  at: 2
+  text: >-
+    {منّو|mánnu} of it: fī mánnu áxɖar? "is there (some) of it in green?", the usual way to ask for another colour
+    or size.
+- line: 9
+  at: 6
+  text: >-
+    {صِرْت بدّك|ʂirt báddak} now you want, you've started wanting: ʂār + verb (lesson 45).
+boxes:
+- title: Colours for a woman
+  text: >-
+    With a feminine noun the colour changes shape: ábyaɖ → báyɖa, áswad → sáwda, áɧmar → ɧámra, áxɖar → xáɖra,
+    ázraʔ → zárʔa. You met one already: Hamra, "the red (street)". You will hear these; no need to learn them now.
+culture: >-
+  Lebanese dress up for dinners and visits: a clean shirt, polished shoes, a little perfume. Arriving at someone's
+  home looking careless is a small insult to the host, and arriving empty-handed is a bigger one.
+words:
+- {ar: "رأي", tr: "ráʔi", en: "opinion (šū ráʔyak?: what do you think?)"}
+- {ar: "قميص", tr: "ʔamīʂ", en: "shirt"}
+- {ar: "أزْرق", tr: "ázraʔ", en: "blue"}
+- {ar: "أبْيَض", tr: "ábyaɖ", en: "white"}
+- {ar: "أسْوَد", tr: "áswad", en: "black"}
+- {ar: "أحْمر", tr: "áɧmar", en: "red"}
+- {ar: "أخْضر", tr: "áxɖar", en: "green"}
+- {ar: "واحد", tr: "wāɧad", en: "one (masculine)"}
+- {ar: "لوْن", tr: "lōn", en: "colour (pl. alwēn)"}
+- {ar: "وَلّا", tr: "wálla", en: "or (in questions)"}
+- {ar: "بنْطلوْن", tr: "banʈalōn", en: "trousers"}
+exercise1:
+- {ar: "شو رأْيك بِهَيْدا البنْطلوْن؟", tr: "šū ráʔyak b-háyda -lbanʈalōn?", en: "What do you think of these trousers?"}
+- {ar: "بدّك قهْوِة وَلّا شاي؟", tr: "báddak ʔáhwi wálla šāy?", en: "Do you want coffee or tea?"}
+- {ar: "سِيّارِةْ رامي بَيْضا.", tr: "siyyārit rāmi báyɖa.", en: "Rāmi's car is white."}
+- {ar: "شو لوْنك المُفضّل؟", tr: "šū lōnak ilmufáɖɖal?", en: "What's your favourite colour?"}
+- {ar: "بدّي واحد أسْوَد، لَوْ سمحْت.", tr: "báddi wāɧad áswad, law samáɧt.", en: "I'd like a black one, please."}
+exercise2:
+- {en: "What do you think of this shirt?", ar: "شو رأْيك بِهَيْدا القميص؟", tr: "šū ráʔyak b-háyda -lʔamīʂ?", gaps: [2, 4]}
+- {en: "I don't like blue.", ar: "ما بْحِبّ الأزْرق.", tr: "ma bɧibb ilʔázraʔ.", gaps: [3]}
+- {en: "Every colour!", ar: "كِلّ الألْوان!", tr: "kill ilʔalwēn!", gaps: [2]}
+- {en: "For me or for you?", ar: "إلي وَلّا إلك؟", tr: "íli wálla ílak?", gaps: [2]}
+- {en: "A green one for me too.", ar: "واحد أخْضر إلي كمان.", tr: "wāɧad áxɖar íli kamēn.", gaps: [1, 2]}

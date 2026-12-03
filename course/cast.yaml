@@ -11,3 +11,8 @@ passenger: {en: "A passenger"}
 waiter: {en: "The waiter"}
 seller: {en: "The greengrocer"}
 service: {en: "The service driver"}
+father: {ar: كريم, tr: karīm, en: "Karīm, Adam's father, who left Beirut for Paris twenty-five years ago, before Adam was born"}
+rim: {ar: ريم, tr: rīm, en: "Rīm, the baker's daughter (lesson 31)"}
+doctor: {en: "The doctor"}
+imm_rim: {ar: إمّ ريم, tr: imm rīm, en: "Imm Rīm (Lēli), who grew up in the bakery, now runs it with her husband; Karīm's first love"}
+shopkeeper: {en: "The shopkeeper"}

@@ -1,0 +1,121 @@
+n: 43
+title: {en: "Help me", ar: "ساعِدْني", tr: "sē3idni"}
+intro: >-
+  Week 7: the father arrives. The verbs of the week have a long ā after the first consonant (sē3ad "he helped",
+  sēfar "he travelled"), another regular family. Let the story carry you.
+setting: >-
+  Tuesday. Two days before the father's arrival, Tēta wants his old room ready.
+dialogue:
+- who: teta
+  ar: آدم، ساعِدْني حبيبي. لازِم نْنضِّف أوضِةْ بيّك.
+  tr: ādam, sē3idni ɧabībi. lēzim nnáɖɖif ūɖit báyyak.
+  en: Adam, help me, darling. We have to clean your father's room.
+- who: adam
+  ar: أكيد. صرْلا قدّيْ ما حدا نام فيها؟
+  tr: akīd. ʂárla ʔaddē ma ɧáda nēm fīha?
+  en: Of course. How long has it been since anyone slept in it?
+- who: teta
+  ar: مِن يوْم يَلّي سافر. خمْسة وعِشْرين سِنِة.
+  tr: min yōm yálli sēfar. xámsa w 3išrīn síni.
+  en: Since the day he left. Twenty-five years.
+- who: adam
+  stage: He opens an old box.
+  ar: تيْتة، شو في بِهَيْدا الصّنْدوق؟
+  tr: tēta, šū fī b-háyda -ʂʂandūʔ?
+  en: Grandma, what's in this box?
+- who: teta
+  ar: كُتُب قديمِة، صُوَر… سَكِّر الصّنْدوق!
+  tr: kútub ʔadīmi, ʂúwar… sákkir iʂʂandūʔ!
+  en: Old books, photos… close the box!
+- who: adam
+  ar: حاوَلِت ما شوف… بسّ مين هَيْدي بِالصّورة، مع بابا؟
+  tr: ɧāwálit ma šūf… bass mīn háydi bi-ʂʂūra, ma3 bāba?
+  en: I tried not to look… but who's this in the photo, with Dad?
+- who: teta
+  ar: هَيْدي؟… هَيْدي كانِت حبيبْتو، لمّا كان صْغير.
+  tr: háydi?… háydi kēnit ɧabībtu, lámma kēn ʂɣīr.
+  en: Her?… She was his sweetheart, when he was young.
+- who: adam
+  ar: وويْن هِيِّ هلّق؟
+  tr: w wēn híyyi hállaʔ?
+  en: And where is she now?
+- who: teta
+  ar: بِالفُرُن. هَيْدي إمّ ريم!
+  tr: bi-lfúrun. háydi imm rīm!
+  en: At the bakery. She's Rīm's mother!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {ساعِدْني|sē3idni} help me (to a man): {ساعِد|sē3id} help! + -ni. From {ساعد|sē3ad} he helped. Verbs with a long
+    ā after the first letter are regular: sē3ad "he helped", sēfar "he travelled" (line 3), ɧāwal "he tried" (line
+    6). The ā becomes ē in Beirut, as always.
+- line: 1
+  at: 5
+  text: >-
+    {نْنضِّف|nnáɖɖif} we clean, plain form after lēzim: n- + náɖɖif, from {نضّف|náɖɖaf} he cleaned, a verb of
+    lesson 36's family.
+- line: 1
+  at: 6
+  text: >-
+    {أوضِةْ بيّك|ūɖit báyyak} your father's room: ūɖa "room" (lesson 5) with its hidden t before a second noun.
+- line: 2
+  at: 2
+  text: >-
+    {صرْلا قدّيْ…؟|ʂárla ʔaddē…?} how long has it (the room, feminine) been…? With ma: "how long has it been since
+    anyone…".
+- line: 3
+  at: 2
+  text: >-
+    {يوْم يَلّي|yōm yálli} the day (that): yálli after a time word too.
+- line: 3
+  at: 4
+  text: >-
+    {سافر|sēfar} he travelled, he went abroad; also "he left (the country)".
+- line: 4
+  at: 5
+  text: >-
+    {الصّنْدوق|-ʂʂandūʔ} the box, the chest: {صنْدوق|ʂandūʔ}.
+- line: 5
+  at: 1
+  text: >-
+    {كُتُب|kútub} books, the plural of ktēb. {صُوَر|ʂúwar} photos, the plural of ʂūra (lesson 29). Plurals often
+    change the inside of the word: lesson 47 comes back to them.
+- line: 5
+  at: 4
+  text: >-
+    {سَكِّر|sákkir} close! (to a man), from {سكّر|sákkar} he closed: lesson 36's family again.
+- line: 6
+  at: 1
+  text: >-
+    {حاوَلِت|ɧāwálit} I tried. {حاوَلِت ما شوف|ɧāwálit ma šūf} I tried not to look: ma before the plain form.
+- line: 7
+  at: 4
+  text: >-
+    {حبيبْتو|ɧabībtu} his sweetheart, his girlfriend: ɧabībi "my darling" is the same word.
+culture: >-
+  In many Lebanese families, the room of a son who left for abroad stays as it was for years: the bed made, the
+  books on the shelf, the posters on the wall. It is waiting for the summer visit, or for the return.
+words:
+- {ar: "ساعد", tr: "sē3ad", en: "he helped (sē3idni: help me)"}
+- {ar: "نضّف", tr: "náɖɖaf", en: "he cleaned"}
+- {ar: "أوضة", tr: "ūɖa", en: "room"}
+- {ar: "سافر", tr: "sēfar", en: "he travelled, went abroad"}
+- {ar: "صنْدوق", tr: "ʂandūʔ", en: "box, chest"}
+- {ar: "كُتُب", tr: "kútub", en: "books"}
+- {ar: "صُوَر", tr: "ʂúwar", en: "photos"}
+- {ar: "حاوَل", tr: "ɧāwal", en: "he tried"}
+- {ar: "حبيبْتو", tr: "ɧabībtu", en: "his sweetheart"}
+- {ar: "سكّر", tr: "sákkar", en: "he closed (sákkir: close!)"}
+exercise1:
+- {ar: "فيك تْساعِدْني؟", tr: "fīk tsē3idni?", en: "Can you help me?"}
+- {ar: "بيّي سافر عَ باريس مِن خمْسة وعِشْرين سِنِة.", tr: "báyyi sēfar 3a bārīs min xámsa w 3išrīn síni.", en: "My father went to Paris twenty-five years ago."}
+- {ar: "حاوَلِت إتْعلّم، بسّ ما فْهِمِت شي.", tr: "ɧāwálit it3állam, bass ma fhímit šī.", en: "I tried to learn, but I didn't understand anything."}
+- {ar: "في كُتُب وصُوَر بِالصّنْدوق.", tr: "fī kútub w ʂúwar bi-ʂʂandūʔ.", en: "There are books and photos in the box."}
+- {ar: "لازِم نْنضِّف البيْت قبِل ما يِجي.", tr: "lēzim nnáɖɖif ilbēt ʔábil ma yíji.", en: "We have to clean the house before he comes."}
+exercise2:
+- {en: "Help me, darling.", ar: "ساعِدْني، حبيبي.", tr: "sē3idni, ɧabībi.", gaps: [1]}
+- {en: "Since the day he left.", ar: "مِن يوْم يَلّي سافر.", tr: "min yōm yálli sēfar.", gaps: [3, 4]}
+- {en: "Old books.", ar: "كُتُب قديمِة.", tr: "kútub ʔadīmi.", gaps: [1, 2]}
+- {en: "I tried not to look.", ar: "حاوَلِت ما شوف.", tr: "ɧāwálit ma šūf.", gaps: [1]}
+- {en: "Where is she now?", ar: "ويْن هِيِّ هلّق؟", tr: "wēn híyyi hállaʔ?", gaps: [2]}

@@ -1,0 +1,96 @@
+n: 49
+review: true
+title: {en: "Revision 7", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  Seven weeks, and the end of the first, passive half of the course. From tomorrow, the second wave begins: each day
+  you will also go back to an early lesson and say it from the English. You will be surprised how easy lesson 1 has
+  become. For now, read Adam's diary and the recap.
+setting: >-
+  Tuesday night. Adam writes in his diary about the craziest week of his stay.
+dialogue:
+- who: adam
+  ar: الخميس، بابا وُصِل. ورامي عطاه المِفْتاح، وبابا ساق تاكْسي أبو علي!
+  tr: ilxamīs, bāba wúʂil. w rāmi 3aʈā -lmiftēɧ, w bāba sāʔ táksi ábu 3áli!
+  en: On Thursday, Dad arrived. Rāmi gave him the key, and Dad drove Abu Ali's taxi!
+- who: adam
+  ar: الجِمْعة، بلّش يُطْبُخ السّاعة سِتّة… وتيْتة كمان.
+  tr: iljím3a, bállaš yúʈbux ssē3a sítti… w tēta kamēn.
+  en: On Friday, he started cooking at six… and so did Grandma.
+- who: adam
+  ar: السّبِت، بعْد ما أكلوا، أبو علي قال إنّو مُجدّرْتي أطْيَب مُجدّرة… بسّ هِيِّ مُجدّرِةْ إمّ ريم!
+  tr: issábit, ba3d ma ʔákalu, ábu 3áli ʔāl ínnu mujaddárti áʈyab mujáddara… bass híyyi mujáddarit imm rīm!
+  en: On Saturday, after they ate, Abu Ali said my mujaddara was the best… but it's Imm Rīm's mujaddara!
+- who: adam
+  ar: والأحد، بابا شاف إمّ ريم بِالفُرُن… وما قال شي كِلّ النّْهار.
+  tr: w -lʔáɧad, bāba šēf imm rīm bi-lfúrun… w ma ʔāl šī kill innhār.
+  en: And on Sunday, Dad saw Imm Rīm at the bakery… and didn't say a word all day.
+- who: adam
+  ar: وبُكْرا العشا. بابا شْترى قميص أخْضر… وأنا كمان.
+  tr: w búkra -l3áša. bāba štára ʔamīʂ áxɖar… w ána kamēn.
+  en: And tomorrow, the dinner. Dad has bought a green shirt… and so have I.
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {عطاه|3aʈā} he gave him: 3áʈa "he gave" (lesson 44) + -h "him", which you don't hear but which moves the stress
+    to the long ā.
+- line: 5
+  at: 2
+  text: >-
+    {العشا|-l3áša} the dinner, the evening meal: {عشا|3áša}.
+review_sections:
+- title: "1 Verbs with a long ā after the first letter"
+  text: >-
+    Regular; in Beirut the ā is often ē.
+  rows:
+  - ["ساعد، بْساعِد، ساعِدْني!", "sē3ad, bsē3id, sē3idni!", "he helped, I help, help me! (lesson 43)"]
+  - ["سافر", "sēfar", "he travelled, he left"]
+  - ["حاوَل، حاوَلِت", "ɧāwal, ɧāwálit", "he tried, I tried"]
+- title: "2 Give it to me"
+  text: >-
+    A second object goes on yē-; "to me, to him" join the verb with an l.
+  rows:
+  - ["عْطيني ياها", "3ʈīni yēha", "give it (f) to me (lesson 44)"]
+  - ["عْطيني ياه", "3ʈīni yēh", "give it (m) to me"]
+  - ["قِلّي، قِلّو", "ʔílli, ʔíllu", "tell me, tell him"]
+- title: "3 Start, keep on, again, take up"
+  text: >-
+    Each is followed by the plain form, which says who.
+  rows:
+  - ["بلّش يُطْبُخ", "bállaš yúʈbux", "he started cooking (lesson 45)"]
+  - ["ضلّيْت أُطْبُخ", "ɖallēt úʈbux", "I kept cooking"]
+  - ["رْجِعِت تُطْبُخ", "rjí3it túʈbux", "you started cooking again"]
+  - ["صِرِت أُطْبُخ", "ʂírit úʈbux", "I took up cooking"]
+- title: "4 Before, after, when"
+  rows:
+  - ["قبِل ما تاكْلوا", "ʔábil ma tēklu", "before you eat: + plain form (lesson 46)"]
+  - ["بعْد ما أكلْتوا", "ba3d ma ʔakáltu", "after you ate: + past"]
+  - ["لمّا رِحِت", "lámma ríɧit", "when I went"]
+- title: "5 One, two"
+  rows:
+  - ["واحد، وِحْدِة", "wāɧad, wíɧdi", "one (m), one (f) (lessons 47, 48)"]
+  - ["رْغيفيْن", "rɣīfēn", "two loaves: -ēn"]
+  - ["منْقوشْتيْن", "manʔūštēn", "two manoushes: -tēn after -i/-a"]
+  - ["بيض، بيْضة", "bīɖ, bēɖa", "eggs, an egg"]
+- title: "6 Colours"
+  rows:
+  - ["أبْيَض، أسْوَد", "ábyaɖ, áswad", "white, black (lesson 48)"]
+  - ["أحْمر، أخْضر، أزْرق", "áɧmar, áxɖar, ázraʔ", "red, green, blue"]
+  - ["شو رأْيك بـ…؟", "šū ráʔyak b…?", "what do you think of…?"]
+closing: >-
+  Forty-nine lessons: you have followed a whole family story in Lebanese Arabic, and understood it. Tomorrow, the
+  dinner, and the second wave. Yalla!
+words:
+- {ar: "عشا", tr: "3áša", en: "dinner"}
+exercise1:
+- {ar: "عْطيني ياه، لَوْ سمحْت.", tr: "3ʈīni yēh, law samáɧt.", en: "Give it to me, please."}
+- {ar: "بلّشْنا ناكُل السّاعة تْمانة.", tr: "ballášna nēkul ssē3a tmēna.", en: "We started eating at eight."}
+- {ar: "قبِل ما تْروح، ساعِدْني.", tr: "ʔábil ma trūɧ, sē3idni.", en: "Before you go, help me."}
+- {ar: "بدّي واحد أحْمر وواحد أبْيَض.", tr: "báddi wāɧad áɧmar w wāɧad ábyaɖ.", en: "I want a red one and a white one."}
+- {ar: "بعْد ما وُصِل، ما قال شي.", tr: "ba3d ma wúʂil, ma ʔāl šī.", en: "After he arrived, he didn't say anything."}
+exercise2:
+- {en: "Dad arrived on Thursday.", ar: "بابا وُصِل الخميس.", tr: "bāba wúʂil ilxamīs.", gaps: [2]}
+- {en: "Give it to me!", ar: "عْطيني ياها!", tr: "3ʈīni yēha!", gaps: [1, 2]}
+- {en: "She kept cooking.", ar: "ضلِّت تُطْبُخ.", tr: "ɖállit túʈbux.", gaps: [1]}
+- {en: "After they ate.", ar: "بعْد ما أكلوا.", tr: "ba3d ma ʔákalu.", gaps: [1, 2]}
+- {en: "A green shirt.", ar: "قميص أخْضر.", tr: "ʔamīʂ áxɖar.", gaps: [2]}

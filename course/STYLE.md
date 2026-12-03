@@ -7,8 +7,10 @@ Read this, then two or three written lessons, before writing a new one.
 
 - **Passive first.** Lessons 1–49: the learner reads aloud, understands, repeats. Nothing is to be learnt by heart.
   From lesson 50, the second wave: each day, also go back to lesson *n* − 49 and say it from the English.
-- **Short, natural, a little funny.** A real scene of Adam's life in Beirut, 4 to 18 lines depending on the week
-  (see `syllabus.yaml` and the pacing table in `README.md`). Most dialogues end on a small twist or joke: the wrong
+- **Short, natural, a little funny.** A real scene of Adam's life in Beirut, growing slowly through the course
+  (dialogue only, Arabic words): lessons 1–21 about 5–8 lines and 20–35 words; 22–35 about 7–9 lines and 30–45
+  words; **36–49: 9–11 lines, 50–65 words**; 50–70: 10–14 lines, 70–100 words; 71–100: 12–17 lines, 95–130 words.
+  Sentences get longer rather than more numerous. Most dialogues end on a small twist or joke: the wrong
   man at the airport, Tēta's SIM card, the café without croissants, the father who cooks.
 - **Meet first, explain after.** A form appears in the dialogue (often a lesson or two before its turn), the note
   explains only what the learner needs now, and the full picture waits for the revision lesson. Notes say so:
@@ -41,10 +43,10 @@ Read this, then two or three written lessons, before writing a new one.
 | `dialogue` | lines: `who` (key of `cast.yaml`), optional `stage`, `ar`, `tr`, `en`, optional `lit` |
 | `notes` | `line`, `at` (word number in the line, counted from the right in the Arabic), `text` |
 | `boxes` | optional: `title`, `text`, for pronunciation or a small table (numbers…) |
-| `culture` | optional: a short paragraph on Lebanon linked to the scene |
+| `culture` | a short paragraph on Lebanon linked to the scene: optional up to lesson 35, in every ordinary lesson from 36 |
 | `words` | the new words: `ar`, `tr`, `en` (verbs as the perfect "he did", with the form used in the lesson) |
-| `exercise1` | Translate: 4 Arabic sentences (`ar`, `tr`, `en`), reusing the lesson's and earlier words |
-| `exercise2` | Fill in the missing words: 3 sentences (`en`, `ar`, `tr`, `gaps`: word numbers to hide) |
+| `exercise1` | Translate: Arabic sentences (`ar`, `tr`, `en`), reusing the lesson's and earlier words: 4 up to lesson 35, 5 from 36, 6 from 50 |
+| `exercise2` | Fill in the missing words (`en`, `ar`, `tr`, `gaps`: word numbers to hide): 3 up to lesson 35, 5 from 36, 4 from 50 |
 | `review: true` | revision lessons: the dialogue is a short text, then `review_sections` (`title`, `text`, `rows` of [Arabic, transcription, English with the lesson number]) and `closing` |
 
 In `ar` and `tr`, the number of words must match (a separate `w` "and" counts with the next word, as و is joined
@@ -69,7 +71,15 @@ it is a taxi), Tēta sets his watch to Beirut time, his birthday present is a co
 coffee is for us"). Week 5 (longer sentences): Tēta's photo album (Adam's father as a child, in this house), Abu
 Ali says the brothers were little devils, the baker's daughter who said Adam is cute, "if it rains we stay in and
 Rāmi washes the pot", the mountains with Tēta ("my coffee is the best thing in Lebanon"), the restaurant bill that
-Tēta pays in secret, and Adam's first letter in Arabic to his father. **Lesson 36 should bring the father's answer.**
+Tēta pays in secret, and Adam's first letter in Arabic to his father. Week 6 (verb families, used to, how long): the father answers by voice message (he is coming in two weeks, and
+claims his mujaddara is better than Tēta's), Adam learns mujaddara from Tēta and burns the onions, Rāmi works in a
+bank in Hamra and has bought Abu Ali's old taxi, Abu Ali tells how the father played football in the street and
+ate Tēta's mujaddara every day, Adam buys bread every day to see **Rīm**, the baker's daughter, and the doctor finds
+it is his heart, not his stomach. Week 7 (the father's visit): cleaning the father's old room, a photo of his
+first love, who is **Imm Rīm (Lēli)**, Rīm's mother; the father, **Karīm**, lands and drives Abu Ali's old taxi from
+the airport; the mujaddara contest is won by Adam's plate… made with Imm Rīm; Karīm and Lēli meet again at the
+bakery; green shirts for the dinner. **Lesson 50 is that dinner** (Imm Rīm's family at Tēta's), and the second
+wave starts.
 
 Before a week is committed, have its story read cold by a reviewer who sees only the settings and the dialogues:
 every surprise must be understandable without the notes, days and places must follow from one lesson to the next,

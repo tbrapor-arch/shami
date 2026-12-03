@@ -1,0 +1,118 @@
+n: 41
+title: {en: "At the doctor's", ar: "عِنْد الحكيم", tr: "3ind ilɧakīm"}
+setting: >-
+  Saturday morning. Adam has had a stomach-ache for two days. Tēta takes him to the doctor at the end of the
+  street, and comes in with him.
+dialogue:
+- who: doctor
+  ar: أهْلا آدم. شو عم يوجعك؟
+  tr: áhla ādam. šū 3am yūjá3ak?
+  en: Hello, Adam. What's hurting?
+  lit: hello Adam. what (is) hurting-you
+- who: adam
+  ar: بطْني عم يوجعْني، حكيم.
+  tr: báʈni 3am yūjá3ni, ɧakīm.
+  en: My stomach hurts, doctor.
+  lit: my-stomach (is) hurting-me, doctor
+- who: doctor
+  ar: مِن قدّيْ؟
+  tr: min ʔaddē?
+  en: Since when?
+- who: adam
+  ar: صرْلو يَوْميْن.
+  tr: ʂárlu yawmēn.
+  en: For two days.
+- who: doctor
+  ar: وشو عم تاكُل هالإيّام؟
+  tr: w šū 3am tēkul hal-iyyēm?
+  en: And what have you been eating these days?
+- who: adam
+  ar: خِبِز… كعْكِة… منْقوشِة… كِلّ يوْم مِن الفُرُن.
+  tr: xíbiz… ká3ki… manʔūši… kill yōm min ilfúrun.
+  en: Bread… ka3ke… manoushe… every day from the bakery.
+- who: teta
+  ar: كِلّ يوْم، حكيم! وكِلّ يوْم بْيِحْكي مع ريم نُصّ ساعة.
+  tr: kill yōm, ɧakīm! w kill yōm byíɧki ma3 rīm nuʂʂ sē3a.
+  en: Every day, doctor! And every day he talks with Rīm for half an hour.
+- who: doctor
+  stage: Smiling.
+  ar: اه… هَيْدا مِش بطْنك، آدم. هَيْدا قلْبك!
+  tr: āh… háyda miš báʈnak, ādam. háyda ʔálbak!
+  en: Ah… it isn't your stomach, Adam. It's your heart!
+- who: adam
+  ar: وشو الدَّوا؟
+  tr: w šū -ddáwa?
+  en: And what's the medicine?
+- who: doctor
+  ar: ما في دَوا… بسّ ما تاكُل خِبِز كْتير!
+  tr: ma fī dáwa… bass ma tēkul xíbiz ktīr!
+  en: There's no medicine… just don't eat too much bread!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {عم يوجعك|3am yūjá3ak} it's hurting you: from {وجع|wája3} to hurt. In Lebanese the painful part is the subject,
+    and the person gets the ending: šū 3am yūjá3ak? "what is hurting you?".
+- line: 2
+  at: 1
+  text: >-
+    {بطْني|báʈni} my stomach, my belly: {بطِن|báʈin}.
+- line: 2
+  at: 2
+  text: >-
+    {عم يوجعْني|3am yūjá3ni} it's hurting me: the same verb with -ni "me". báʈni 3am yūjá3ni "my stomach hurts". For
+    a headache: rāsi 3am yūjá3ni, {راس|rās} head.
+- line: 2
+  at: 4
+  text: >-
+    {حكيم|ɧakīm} doctor, the everyday word; also used to speak to one.
+- line: 3
+  at: 1
+  text: >-
+    {مِن قدّيْ؟|min ʔaddē?} since when? for how long?: min "since" (lesson 38) + ʔaddē "how much".
+- line: 4
+  at: 1
+  text: >-
+    {صرْلو|ʂárlu} it has been: ʂárli (lesson 40) with -u "it". {يَوْميْن|yawmēn} two days: yōm + -ēn.
+- line: 5
+  at: 4
+  text: >-
+    {هالإيّام|hal-iyyēm} these days: hal "this, these" (a short háyda) before the article; {إيّام|iyyēm} days, the
+    plural of yōm.
+- line: 7
+  at: 9
+  text: >-
+    {نُصّ ساعة|nuʂʂ sē3a} half an hour: nuʂʂ "half" (lesson 18) before the noun.
+- line: 8
+  at: 7
+  text: >-
+    {قلْبك|ʔálbak} your heart: {قلِب|ʔálib} heart; the i drops before an ending, as in šíɣli (lesson 40).
+- line: 9
+  at: 2
+  text: >-
+    {الدَّوا|-ddáwa} the medicine: {دَوا|dáwa}.
+culture: >-
+  In Lebanon a doctor is often "ɧakīm", and many still see patients in a small surgery in their own building or
+  street. Pharmacists are consulted first for anything minor, and they will happily recommend something without a
+  prescription.
+words:
+- {ar: "وجع", tr: "wája3", en: "to hurt (3am yūjá3ni: it hurts me)"}
+- {ar: "بطِن", tr: "báʈin", en: "stomach, belly"}
+- {ar: "راس", tr: "rās", en: "head"}
+- {ar: "حكيم", tr: "ɧakīm", en: "doctor"}
+- {ar: "يَوْميْن", tr: "yawmēn", en: "two days"}
+- {ar: "إيّام", tr: "iyyēm", en: "days"}
+- {ar: "قلِب", tr: "ʔálib", en: "heart"}
+- {ar: "دَوا", tr: "dáwa", en: "medicine"}
+exercise1:
+- {ar: "راسي عم يوجعْني.", tr: "rāsi 3am yūjá3ni.", en: "I have a headache."}
+- {ar: "تيْتة عِنْد الحكيم.", tr: "tēta 3ind ilɧakīm.", en: "Grandma is at the doctor's."}
+- {ar: "صرْلي يَوْميْن ما نِمِت.", tr: "ʂárli yawmēn ma nímit.", en: "I haven't slept for two days."}
+- {ar: "شو عم تَعْمِل هالإيّام؟", tr: "šū 3am tá3mil hal-iyyēm?", en: "What are you doing these days?"}
+- {ar: "ما تِشْرَب قهْوِة كْتير!", tr: "ma tíšrab ʔáhwi ktīr!", en: "Don't drink too much coffee!"}
+exercise2:
+- {en: "My stomach hurts.", ar: "بطْني عم يوجعْني.", tr: "báʈni 3am yūjá3ni.", gaps: [1, 3]}
+- {en: "Since when?", ar: "مِن قدّيْ؟", tr: "min ʔaddē?", gaps: [1, 2]}
+- {en: "For two days.", ar: "صرْلو يَوْميْن.", tr: "ʂárlu yawmēn.", gaps: [2]}
+- {en: "It's your heart!", ar: "هَيْدا قلْبك!", tr: "háyda ʔálbak!", gaps: [2]}
+- {en: "There's no medicine.", ar: "ما في دَوا.", tr: "ma fī dáwa.", gaps: [3]}

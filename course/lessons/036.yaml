@@ -1,0 +1,120 @@
+n: 36
+title: {en: "Who taught you?", ar: "مين علّمك؟", tr: "mīn 3allámak?"}
+intro: >-
+  Week 6. From now on the dialogues grow a little longer, the sentences too. Nothing changes in the method: read
+  aloud, look at the notes, come back tomorrow. This week brings a family of verbs with a double consonant in the
+  middle (3állam, xálla), and some news from Paris.
+setting: >-
+  Monday morning at Tēta's. Adam's father has answered his letter with a voice message. Adam plays it for Tēta.
+dialogue:
+- who: adam
+  ar: تيْتة، سْمَعي! بابا بعت رِسالِة.
+  tr: tēta, smá3i! bāba bá3at risēli.
+  en: Grandma, listen! Dad has sent a message.
+- who: father
+  ar: آدم، حبيبي! مين علّمك تِكْتُب عربي هيْك؟
+  tr: ādam, ɧabībi! mīn 3allámak tíktub 3árabi hēk?
+  en: Adam, my darling! Who taught you to write Arabic like that?
+  lit: Adam, my-dear! who taught-you you-write Arabic like-this
+- who: teta
+  stage: Proudly.
+  ar: أنا علّمْتو!
+  tr: ána 3allámtu!
+  en: I taught him!
+- who: father
+  ar: قول لتيْتة إنّو أنا جايي عَ بيْروت، بعْد جِمْعة ونُصّ!
+  tr: ʔūl la-tēta ínnu ána jēyi 3a bērūt, ba3d jím3a w nuʂʂ!
+  en: Tell Grandma that I'm coming to Beirut, in a week and a half!
+- who: teta
+  ar: جايي؟! بعْد خمْسة وعِشْرين سِنِة؟!
+  tr: jēyi?! ba3d xámsa w 3išrīn síni?!
+  en: He's coming?! After twenty-five years?!
+- who: father
+  ar: وقول لتيْتة إنّو مُجدّرْتي هلّق أطْيَب مِن مُجدّرْتا!
+  tr: w ʔūl la-tēta ínnu mujaddárti hállaʔ áʈyab min mujaddárta!
+  en: And tell Grandma that my mujaddara is now better than hers!
+- who: teta
+  ar: أطْيَب مِن مُجدّرْتي؟! آدم، خلّيني إحْكي أنا!
+  tr: áʈyab min mujaddárti?! ādam, xallīni íɧki ána!
+  en: Better than my mujaddara?! Adam, let me talk!
+- who: teta
+  stage: Into the phone.
+  ar: حبيبي، تَعا… بسّ خلّي المُجدّرة تبعك بِباريس!
+  tr: ɧabībi, tá3a… bass xálli -lmujáddara tába3ak bi-bārīs!
+  en: Darling, come… but leave your mujaddara in Paris!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {سْمَعي|smá3i} listen! (to a woman), from sími3 "he heard, listened" (lesson 30); to a man {سْماع|smā3}.
+- line: 1
+  at: 4
+  text: >-
+    {بعت|bá3at} he sent, and {رِسالِة|risēli} a message, a letter: the word covers both.
+- line: 2
+  at: 4
+  text: >-
+    {علّمك|3allámak} he taught you: from {علّم|3állam} he taught. Many verbs have this shape, with a doubled middle
+    consonant: 3állam, xálla "he let", ʐábbaʈ "he set" (lesson 26). They are regular and all work alike: you will
+    meet the whole family this week.
+- line: 2
+  at: 5
+  text: >-
+    {تِكْتُب|tíktub} you write: after 3állam, the plain form, as after báddi. {كتب|kátab} he wrote.
+- line: 3
+  at: 2
+  text: >-
+    {علّمْتو|3allámtu} I taught him: 3allámit "I taught" + -u "him"; the i drops, as in šíftu (lesson 26).
+- line: 4
+  at: 2
+  text: >-
+    {لتيْتة|la-tēta} to Grandma: la "to, for" (lesson 27) before a name. {قول لتيْتة|ʔūl la-tēta} tell Grandma.
+- line: 4
+  at: 5
+  text: >-
+    {جايي|jēyi} coming, on my way: like rāyiɧ "going" (lesson 16), a word that says what is about to happen.
+- line: 4
+  at: 8
+  text: >-
+    {بعْد جِمْعة ونُصّ|ba3d jím3a w nuʂʂ} in a week and a half, literally "after a week and a half": {بعْد|ba3d}
+    after, {جِمْعة|jím3a} week (also Friday). Two weeks: {جِمِعْتيْن|jimi3tēn}, with -tēn, the ending for "two"
+    (more in lesson 47).
+- line: 6
+  at: 4
+  text: >-
+    {مُجدّرْتي|mujaddárti} my mujaddara, {مُجدّرْتا|mujaddárta} her mujaddara: the hidden t of lesson 34 before an
+    ending.
+- line: 7
+  at: 5
+  text: >-
+    {خلّيني|xallīni} let me: xálli "let!" (line 8) + -ni "me" (lesson 26). {خلّيني إحْكي|xallīni íɧki} let me talk.
+- line: 8
+  at: 4
+  text: >-
+    {خلّي|xálli} leave!, let!: the same verb. xálli ilmujáddara bi-bārīs "leave the mujaddara in Paris".
+culture: >-
+  Hundreds of thousands of Lebanese families have someone abroad: in France, the Gulf, Africa, the Americas. Voice
+  messages cross the world every day, and a return home after many years is an event for the whole street.
+words:
+- {ar: "علّم", tr: "3állam", en: "he taught (3allámit: I taught)"}
+- {ar: "خلّي", tr: "xálli", en: "let!, leave!"}
+- {ar: "خلّيني", tr: "xallīni", en: "let me"}
+- {ar: "كتب", tr: "kátab", en: "he wrote (tíktub: you write)"}
+- {ar: "بعت", tr: "bá3at", en: "he sent"}
+- {ar: "رِسالِة", tr: "risēli", en: "message, letter"}
+- {ar: "جايي", tr: "jēyi", en: "coming"}
+- {ar: "بعْد", tr: "ba3d", en: "after; in (… time)"}
+- {ar: "جِمْعة", tr: "jím3a", en: "week; Friday"}
+- {ar: "سْماع", tr: "smā3", en: "listen! (to a man)"}
+exercise1:
+- {ar: "مين علّمك تَعْمِل قهْوِة؟", tr: "mīn 3allámak tá3mil ʔáhwi?", en: "Who taught you to make coffee?"}
+- {ar: "تيْتة علّمِتْني.", tr: "tēta 3allámitni.", en: "Grandma taught me."}
+- {ar: "خلّيني شوف الصّورة.", tr: "xallīni šūf iʂʂūra.", en: "Let me see the photo."}
+- {ar: "رامي جايي بعْد ساعة.", tr: "rāmi jēyi ba3d sē3a.", en: "Rāmi is coming in an hour."}
+- {ar: "قول لندى إنّو رح نْروح عالجبل.", tr: "ʔūl la-náda ínnu raɧ nrūɧ 3a-ljábal.", en: "Tell Náda that we're going to the mountains."}
+exercise2:
+- {en: "Who taught you?", ar: "مين علّمك؟", tr: "mīn 3allámak?", gaps: [2]}
+- {en: "I taught him!", ar: "أنا علّمْتو!", tr: "ána 3allámtu!", gaps: [2]}
+- {en: "I'm coming in two weeks.", ar: "أنا جايي بعْد جِمِعْتيْن.", tr: "ána jēyi ba3d jimi3tēn.", gaps: [2, 3]}
+- {en: "Let me talk!", ar: "خلّيني إحْكي!", tr: "xallīni íɧki!", gaps: [1, 2]}
+- {en: "Dad has sent a message.", ar: "بابا بعت رِسالِة.", tr: "bāba bá3at risēli.", gaps: [2, 3]}

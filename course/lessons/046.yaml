@@ -1,0 +1,111 @@
+n: 46
+title: {en: "Before and after", ar: "قبِل ما وبعْد ما", tr: "ʔábil ma w ba3d ma"}
+setting: >-
+  Saturday lunch at Tēta's: the contest. Three plates of mujaddara on the table, with no names. Rāmi, Náda and Abu
+  Ali are the judges.
+dialogue:
+- who: teta
+  ar: قبِل ما تاكْلوا، ما حدا بيقول مين عِمِل شو!
+  tr: ʔábil ma tēklu, ma ɧáda biʔūl mīn 3ímil šū!
+  en: Before you eat, nobody says who made what!
+- who: rami
+  ar: طيِّب. الأوّل طيِّب… بسّ في بصل كْتير.
+  tr: ʈáyyib. ilʔáwwal ʈáyyib… bass fī báʂal ktīr.
+  en: OK. The first one is good… but there's a lot of onion.
+- who: nada
+  ar: والتّاني؟ في مِلِح كْتير.
+  tr: w ittēni? fī míliɧ ktīr.
+  en: And the second? There's too much salt.
+- who: driver
+  stage: He tastes the third plate, and closes his eyes.
+  ar: والتّالِت… التّالِت أطْيَب مُجدّرة بِالدِّنْيِة!
+  tr: w ittēlit… ittēlit áʈyab mujáddara b-iddínyi!
+  en: And the third… the third is the best mujaddara in the world!
+- who: rami
+  ar: "بعْد ما أكلْنا، قولوا: مين عِمِل التّالِت؟"
+  tr: "ba3d ma ʔakálna, ʔūlu: mīn 3ímil ittēlit?"
+  en: "Now that we've eaten, tell us: who made the third one?"
+- who: adam
+  ar: أنا… يَعْني، لمّا رِحِت عالفُرُن، ريم ساعدِتْني.
+  tr: ána… yá3ni, lámma ríɧit 3a-lfúrun, rīm sē3adítni.
+  en: Me… I mean, when I went to the bakery, Rīm helped me.
+- who: driver
+  ar: لأ، لأ… هَيْدا طعِم مُجدّرِةْ ليْلي، إمّ ريم. بعْرْفو مِن تْلاتين سِنِة!
+  tr: laʔ, laʔ… háyda ʈá3im mujáddarit lēli, imm rīm. ba3rífu min tlētīn síni!
+  en: No, no… that's the taste of Lēli's mujaddara, Imm Rīm. I've known it for thirty years!
+- who: father
+  stage: Silence.
+  ar: ليْلي؟…
+  tr: lēli?…
+  en: Lēli?…
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {قبِل ما|ʔábil ma} before (doing): ʔábil "before" + ma, then the plain form: ʔábil ma tēklu "before you eat".
+- line: 1
+  at: 4
+  text: >-
+    {ما حدا|ma ɧáda} nobody: ma + ɧáda "someone" (lesson 26).
+- line: 2
+  at: 2
+  text: >-
+    {الأوّل|ilʔáwwal} the first (one): áwwal (lesson 37) with the article, alone. Then {التّاني|ittēni} the second,
+    {التّالِت|ittēlit} the third.
+- line: 3
+  at: 3
+  text: >-
+    {مِلِح|míliɧ} salt.
+- line: 5
+  at: 1
+  text: >-
+    {بعْد ما|ba3d ma} after (doing): ba3d "after" (lesson 36) + ma, then a past verb: ba3d ma ʔakálna "after we
+    ate".
+- line: 5
+  at: 4
+  text: >-
+    {قولوا|ʔūlu} say!, tell! (to several people).
+- line: 6
+  at: 3
+  text: >-
+    {لمّا رِحِت|lámma ríɧit} when I went: lámma (lesson 29) with a past verb.
+- line: 6
+  at: 7
+  text: >-
+    {ساعدِتْني|sē3adítni} she helped me: sē3adit "she helped" + -ni; the stress moves forward.
+- line: 7
+  at: 4
+  text: >-
+    {طعِم|ʈá3im} the taste, the flavour.
+- line: 7
+  at: 9
+  text: >-
+    {بعْرْفو|ba3rífu} I know it: bá3rif + -u, with the stress moving to the i.
+- line: 7
+  at: 11
+  text: >-
+    {تْلاتين|tlētīn} thirty.
+culture: >-
+  Lebanese food is a matter of hands: the same recipe, same pot, same lentils, comes out differently from every
+  kitchen, and people recognise a cook's dish from the first bite, the way they recognise a voice.
+words:
+- {ar: "قبِل ما", tr: "ʔábil ma", en: "before (doing)"}
+- {ar: "بعْد ما", tr: "ba3d ma", en: "after (doing)"}
+- {ar: "ما حدا", tr: "ma ɧáda", en: "nobody"}
+- {ar: "التّاني", tr: "ittēni", en: "the second"}
+- {ar: "التّالِت", tr: "ittēlit", en: "the third"}
+- {ar: "مِلِح", tr: "míliɧ", en: "salt"}
+- {ar: "طعِم", tr: "ʈá3im", en: "taste, flavour"}
+- {ar: "تْلاتين", tr: "tlētīn", en: "thirty"}
+exercise1:
+- {ar: "قبِل ما نام، بِشْرَب ميّ.", tr: "ʔábil ma nēm, bíšrab mayy.", en: "Before I go to sleep, I drink some water."}
+- {ar: "بعْد ما أكلْنا، رِحْنا عالبحِر.", tr: "ba3d ma ʔakálna, ríɧna 3a-lbáɧir.", en: "After we ate, we went to the sea."}
+- {ar: "لمّا وْصُلِت، كانوا عم ياكْلوا.", tr: "lámma wʂúlit, kēnu 3am yēklu.", en: "When I arrived, they were eating."}
+- {ar: "ما حدا بْيعْرِف.", tr: "ma ɧáda byá3rif.", en: "Nobody knows."}
+- {ar: "التّاني أطْيَب مِن الأوّل.", tr: "ittēni áʈyab min ilʔáwwal.", en: "The second one is better than the first."}
+exercise2:
+- {en: "Before you eat.", ar: "قبِل ما تاكْلوا.", tr: "ʔábil ma tēklu.", gaps: [1, 2]}
+- {en: "After you ate.", ar: "بعْد ما أكلْتوا.", tr: "ba3d ma ʔakáltu.", gaps: [1, 2]}
+- {en: "Who made the third one?", ar: "مين عِمِل التّالِت؟", tr: "mīn 3ímil ittēlit?", gaps: [3]}
+- {en: "Rīm helped me.", ar: "ريم ساعدِتْني.", tr: "rīm sē3adítni.", gaps: [2]}
+- {en: "There's too much salt.", ar: "في مِلِح كْتير.", tr: "fī míliɧ ktīr.", gaps: [2]}
