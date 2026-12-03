@@ -1,0 +1,101 @@
+n: 15
+title: {en: "Yesterday", ar: "مْبارِح", tr: "mbēriɧ"}
+intro: >-
+  Week 3: the past. Adam will tell what he did, where he went, what he saw. The past tense has its own endings, and
+  you will meet them one or two at a time. As always: read, repeat, and let the forms come to you.
+setting: >-
+  Morning in the flat. Adam and Rāmi came home late last night. Imm Rāmi is making breakfast.
+dialogue:
+- who: imm_rami
+  ar: صباح الخيْر، آدم! شو عْمِلِت مْبارِح؟
+  tr: ʂabāɧ ilxēr, ādam! šū 3mílit mbēriɧ?
+  en: Good morning, Adam! What did you do yesterday?
+  lit: morning (of) the-good, Adam! what you-did yesterday
+- who: adam
+  ar: طْلِعِت مع رامي عالحمْرا.
+  tr: ʈlí3it ma3 rāmi 3a-lɧámra.
+  en: I went out with Rāmi to Hamra.
+- who: imm_rami
+  ar: وأكلِت شي؟
+  tr: w ʔakálit šī?
+  en: And did you eat anything?
+- who: adam
+  ar: أيْه، أكلِت منْقوشِة، وشْرِبِت قهْوِة.
+  tr: ē, ʔakálit manʔūši, w šribít ʔáhwi.
+  en: Yes, I had a manoushe, and I drank a coffee.
+- who: imm_rami
+  ar: ورامي؟ شو أكل؟
+  tr: w rāmi? šū ʔákal?
+  en: And Rāmi? What did he eat?
+- who: adam
+  ar: رامي أكل كْتير، وشِرِب كْتير!
+  tr: rāmi ʔákal ktīr, w šírib ktīr!
+  en: Rāmi ate a lot, and drank a lot!
+- who: rami
+  stage: Coming into the kitchen, half asleep.
+  ar: أنا؟! ما أكلِت شي!
+  tr: ána?! ma ʔakálit šī!
+  en: Me?! I didn't eat a thing!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {صباح الخيْر|ʂabāɧ ilxēr} good morning, literally "morning of the good". The answer is {صباح النّور|ʂabāɧ
+    innūr} "morning of the light".
+- line: 1
+  at: 5
+  text: >-
+    {عْمِلِت|3mílit} you did (to a man). This is the past of {عِمِل|3ímil} to do (lesson 10). The past is made with
+    endings, not with letters in front: -it for "I" and for "you" (m).
+- line: 1
+  at: 6
+  text: >-
+    {مْبارِح|mbēriɧ} yesterday.
+- line: 2
+  at: 1
+  text: >-
+    {طْلِعِت|ʈlí3it} I went out: the past of {طِلِع|ʈíli3} (lesson 9, níʈla3 "let's go out"). Same -it as 3mílit:
+    in the past, "I" and "you" (m) look alike; the context tells them apart.
+- line: 2
+  at: 2
+  text: >-
+    {مع|ma3} with (lesson 6: má3i, "with me").
+- line: 3
+  at: 1
+  text: >-
+    {أكلِت|ʔakálit} you ate / I ate (line 4), from {أكل|ʔákal} he ate (line 5). "He" is the plain verb, with no
+    ending at all: ʔákal he ate, šírib he drank, 3ímil he did.
+- line: 4
+  at: 4
+  text: >-
+    {منْقوشِة|manʔūši} manoushe, the Lebanese flatbread for breakfast (see below).
+- line: 4
+  at: 5
+  text: >-
+    {شْرِبِت|šribít} I drank, from {شِرِب|šírib} he drank (line 6). Notice the stress: šribít, šírib. The
+    transcription shows it; follow the accent.
+- line: 7
+  at: 2
+  text: >-
+    {ما أكلِت شي|ma ʔakálit šī} I didn't eat anything: ma before the verb (lesson 12), and {شي|šī} "anything" after
+    it.
+culture: >-
+  The manoushe (manʔūši) is the Lebanese breakfast par excellence: a round flatbread baked in a bakery oven, topped
+  with za3tar (thyme, sesame and olive oil), cheese, or both. It is eaten folded, often on the way to work.
+words:
+- {ar: "صباح الخيْر", tr: "ʂabāɧ ilxēr", en: "good morning"}
+- {ar: "مْبارِح", tr: "mbēriɧ", en: "yesterday"}
+- {ar: "عْمِلِت", tr: "3mílit", en: "I did, you did (m)"}
+- {ar: "طْلِعِت", tr: "ʈlí3it", en: "I went out"}
+- {ar: "أكل", tr: "ʔákal", en: "he ate (ʔakálit: I ate)"}
+- {ar: "شِرِب", tr: "šírib", en: "he drank (šribít: I drank)"}
+- {ar: "منْقوشِة", tr: "manʔūši", en: "manoushe (flatbread)"}
+exercise1:
+- {ar: "شو أكلِت مْبارِح؟", tr: "šū ʔakálit mbēriɧ?", en: "What did you eat yesterday (to a man)?"}
+- {ar: "طْلِعِت مع ندى.", tr: "ʈlí3it ma3 náda.", en: "I went out with Náda."}
+- {ar: "ما شْرِبِت قهْوِة.", tr: "ma šribít ʔáhwi.", en: "I didn't drink any coffee."}
+- {ar: "آدم أكل منْقوشِة.", tr: "ādam ʔákal manʔūši.", en: "Adam ate a manoushe."}
+exercise2:
+- {en: "What did you do yesterday (to a man)?", ar: "شو عْمِلِت مْبارِح؟", tr: "šū 3mílit mbēriɧ?", gaps: [2, 3]}
+- {en: "I drank a coffee.", ar: "شْرِبِت قهْوِة.", tr: "šribít ʔáhwi.", gaps: [1]}
+- {en: "He didn't eat anything.", ar: "ما أكل شي.", tr: "ma ʔákal šī.", gaps: [2, 3]}

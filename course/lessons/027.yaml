@@ -1,0 +1,105 @@
+n: 27
+title: {en: "For you", ar: "إلَك", tr: "ílak"}
+setting: >-
+  It is Adam's birthday. Tēta has told everyone how good his coffee is. Rāmi and Náda arrive with a big box.
+dialogue:
+- who: rami
+  ar: كِلّ سِنِة وإنْتَ بْخيْر، آدم! هَيْدي الهْدية إلَك.
+  tr: kill síni w ínta bxēr, ādam! háydi -lhdíyyi ílak.
+  en: Happy birthday, Adam! This present is for you.
+  lit: every year and you in-good, Adam! this the-present for-you
+- who: adam
+  ar: إلي؟ مرْسي! شو فيها؟
+  tr: íli? ^Fmerci! šū fīha?
+  en: For me? Thank you! What's in it?
+- who: nada
+  ar: فْتاح وشوف!
+  tr: ftāɧ w šūf!
+  en: Open it and see!
+- who: adam
+  stage: He opens the box.
+  ar: ركْوِة؟! وقهْوِة؟!
+  tr: rákwi?! w ʔáhwi?!
+  en: A coffee pot?! And coffee?!
+- who: rami
+  ar: أيْه. الرّكْوِة إلَك… بسّ القهْوِة إلْنا!
+  tr: ē. irrákwi ílak… bass ilʔáhwi ílna!
+  en: Yes. The pot is for you… but the coffee is for us!
+- who: adam
+  ar: إلْكُن؟ كيف يَعْني؟
+  tr: ílkun? kīf yá3ni?
+  en: For you? What do you mean?
+- who: nada
+  ar: يَعْني مِن هلّق، إنْتَ بْتَعْمِل القهْوِة لكِلّْنا!
+  tr: yá3ni min hállaʔ, ínta btá3mil ilʔáhwi la-kíllna!
+  en: It means that from now on, you make the coffee for all of us!
+- who: teta
+  stage: From the kitchen.
+  ar: وأنا معْكُن!
+  tr: w ána má3kun!
+  en: And count me in!
+  lit: and I with-you(pl)
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {كِلّ سِنِة وإنْتَ بْخيْر|kill síni w ínta bxēr} literally "every year and you (are) well": happy birthday, and
+    the wish for every celebration. To a woman: w ínti bxēr. The answer: {وإنْتَ بْخيْر|w ínta bxēr} and to you.
+- line: 1
+  at: 7
+  text: >-
+    {الهْدية|-lhdíyyi} the present: {هْدية|hdíyyi} present, gift.
+- line: 1
+  at: 8
+  text: >-
+    {إلَك|ílak} for you, yours (m). The little word for "for, belonging to" takes the same endings as everything
+    else: {إلي|íli} for me, {إلَك|ílak}, {إلِك|ílik} for you (m, f), {إلو|ílu} for him, {إلا|íla} for her,
+    {إلْنا|ílna} for us (line 5), {إلْكُن|ílkun} for you (pl, line 6).
+- line: 2
+  at: 4
+  text: >-
+    {فيها|fīha} in it: fī "in" + -ha. A hdíyyi is feminine, so "in her". You know fīk "you can" (lesson 19): it is the
+    same fī.
+- line: 3
+  at: 1
+  text: >-
+    {فْتاح|ftāɧ} open! (to a man), from {فتح|fátaɧ} he opened.
+- line: 6
+  at: 2
+  text: >-
+    {كيف يَعْني؟|kīf yá3ni?} what do you mean?, literally "how, I mean?". {كيف|kīf} how (kīfak, lesson 1).
+- line: 7
+  at: 4
+  text: >-
+    {مِن هلّق|min hállaʔ} from now on.
+- line: 7
+  at: 7
+  text: >-
+    {لكِلّْنا|la-kíllna} for all of us: la "for, to" (la-hōn, lesson 20) + {كِلّْنا|kíllna} all of us.
+- line: 8
+  at: 2
+  text: >-
+    {معْكُن|má3kun} with you (pl): ma3 takes the endings too: {معي|má3i} with me, {معك|má3ak} with you, {معْنا|má3na}
+    with us (lesson 22).
+culture: >-
+  At a Lebanese birthday, expect a cake, a lot of noise and "kill síni w ínta bxēr" from everyone, again and again.
+  The same wish works for Christmas, Eid and New Year: one phrase for every celebration.
+words:
+- {ar: "كِلّ سِنِة وإنْتَ بْخيْر", tr: "kill síni w ínta bxēr", en: "happy birthday; best wishes"}
+- {ar: "هْدية", tr: "hdíyyi", en: "present, gift"}
+- {ar: "إلَك", tr: "ílak", en: "for you, yours (m)"}
+- {ar: "إلي", tr: "íli", en: "for me, mine"}
+- {ar: "فيها", tr: "fīha", en: "in it (f)"}
+- {ar: "فتح", tr: "fátaɧ", en: "he opened (ftāɧ: open!)"}
+- {ar: "كيف", tr: "kīf", en: "how"}
+- {ar: "كِلّْنا", tr: "kíllna", en: "all of us"}
+- {ar: "معي", tr: "má3i", en: "with me"}
+exercise1:
+- {ar: "هَيْدي القهْوِة إلِك، تيْتة.", tr: "háydi -lʔáhwi ílik, tēta.", en: "This coffee is for you, Grandma."}
+- {ar: "بدّك تِجي معي؟", tr: "báddak tíji má3i?", en: "Do you want to come with me?"}
+- {ar: "شو في بِالبيْت؟", tr: "šū fī bi-lbēt?", en: "What is there in the house?"}
+- {ar: "الهْدية إلو، مِش إلي.", tr: "-lhdíyyi ílu, miš íli.", en: "The present is for him, not for me."}
+exercise2:
+- {en: "This present is for you (m).", ar: "هَيْدي الهْدية إلَك.", tr: "háydi -lhdíyyi ílak.", gaps: [3]}
+- {en: "What's in it?", ar: "شو فيها؟", tr: "šū fīha?", gaps: [2]}
+- {en: "Happy birthday! (to a woman)", ar: "كِلّ سِنِة وإنْتي بْخيْر!", tr: "kill síni w ínti bxēr!", gaps: [1, 2]}

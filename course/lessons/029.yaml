@@ -1,0 +1,96 @@
+n: 29
+title: {en: "When he was little", ar: "لمّا كان صْغير", tr: "lámma kēn ʂɣīr"}
+setting: >-
+  A rainy afternoon. Tēta takes an old photo album out of the cupboard and sits next to Adam.
+dialogue:
+- who: teta
+  ar: شوف هَيْدي الصّورة، آدم. مين هَيْدا؟
+  tr: šūf háydi -ʂʂūra, ādam. mīn háyda?
+  en: Look at this photo, Adam. Who's this?
+- who: adam
+  ar: ما بعْرِف… رامي؟
+  tr: ma bá3rif… rāmi?
+  en: I don't know… Rāmi?
+- who: teta
+  ar: لأ! هَيْدا بيّك، لمّا كان صْغير.
+  tr: laʔ! háyda báyyak, lámma kēn ʂɣīr.
+  en: No! That's your father, when he was little.
+- who: adam
+  ar: بابا؟! وويْن كان ساكِن؟
+  tr: bāba?! w wēn kēn sēkin?
+  en: Dad?! And where did he live?
+  lit: Dad?! and where he-was living
+- who: teta
+  ar: هوْن، بْهَيْدا البيْت. كِنّا ساكْنين كِلّْنا هوْن.
+  tr: hōn, b-háyda -lbēt. kínna sēknīn kíllna hōn.
+  en: Here, in this house. We all lived here.
+- who: adam
+  ar: وهَيْدي؟ هَيْدي إنْتي؟
+  tr: w háydi? háydi ínti?
+  en: And her? Is that you?
+- who: teta
+  ar: أيْه، أنا. كِنِت حِلْوِة، ما هيْك؟
+  tr: ē, ána. kínit ɧílwi, ma hēk?
+  en: Yes, that's me. I was pretty, wasn't I?
+- who: adam
+  ar: إنْتي حِلْوِة هلّق كمان، تيْتة!
+  tr: ínti ɧílwi hállaʔ kamēn, tēta!
+  en: You're pretty now too, Grandma!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {الصّورة|-ʂʂūra} the photo, the picture: {صورة|ʂūra}. It is feminine, so "this" is háydi, not háyda.
+- line: 3
+  at: 4
+  text: >-
+    {لمّا|lámma} when, to link two parts of a sentence. To ask "when?" there is another word, which comes later.
+- line: 3
+  at: 5
+  text: >-
+    {كان|kēn} he was (lesson 16). There is no "is" in the present, but there is a "was": {كان صْغير|kēn ʂɣīr} he was
+    little. {صْغير|ʂɣīr} small, little, young.
+- line: 4
+  at: 4
+  text: >-
+    {كان ساكِن|kēn sēkin} he lived, he was living: {ساكِن|sēkin} living (somewhere); a woman says sēkni. On its
+    own it is the present: ána sēkin hōn "I live here". With kēn before it, it says what used to be.
+- line: 5
+  at: 2
+  text: >-
+    {بْهَيْدا البيْت|b-háyda -lbēt} in this house: b- "in" straight before háyda.
+- line: 5
+  at: 4
+  text: >-
+    {كِنّا ساكْنين|kínna sēknīn} we lived: {كِنّا|kínna} we were, and {ساكْنين|sēknīn}, the plural of sēkin.
+- line: 7
+  at: 3
+  text: >-
+    {كِنِت|kínit} I was (lesson 16).
+- line: 7
+  at: 6
+  text: >-
+    {ما هيْك؟|ma hēk?} isn't it? wasn't I? don't you think? Literally "not like this?": {هيْك|hēk} like this, so.
+    It works after any sentence.
+boxes:
+- title: '"Was" for everyone'
+  text: >-
+    {كِنِت|kínit} I was, you were (m), {كِنْتي|kínti} you were (f), {كان|kēn} he was, {كانِت|kēnit} she was,
+    {كِنّا|kínna} we were, {كانوا|kēnu} they were. It follows rāɧ exactly (lesson 21).
+words:
+- {ar: "صورة", tr: "ʂūra", en: "photo, picture"}
+- {ar: "لمّا", tr: "lámma", en: "when (not in questions)"}
+- {ar: "صْغير", tr: "ʂɣīr", en: "small, little, young"}
+- {ar: "كِنّا", tr: "kínna", en: "we were"}
+- {ar: "ساكِن", tr: "sēkin", en: "living, who lives (pl. sēknīn)"}
+- {ar: "هيْك", tr: "hēk", en: "like this, so"}
+- {ar: "ما هيْك؟", tr: "ma hēk?", en: "isn't it? right?"}
+exercise1:
+- {ar: "لمّا كِنِت صْغير، كِنِت ساكِن بِباريس.", tr: "lámma kínit ʂɣīr, kínit sēkin bi-bārīs.", en: "When I was little, I lived in Paris."}
+- {ar: "ويْن كِنْتي مْبارِح؟", tr: "wēn kínti mbēriɧ?", en: "Where were you yesterday (to a woman)?"}
+- {ar: "القهْوِة كانِت حِلْوِة، ما هيْك؟", tr: "-lʔáhwi kēnit ɧílwi, ma hēk?", en: "The coffee was good, wasn't it?"}
+- {ar: "مين هَيْدا بِالصّورة؟", tr: "mīn háyda bi-ʂʂūra?", en: "Who is this in the photo?"}
+exercise2:
+- {en: "That's your father, when he was little.", ar: "هَيْدا بيّك، لمّا كان صْغير.", tr: "háyda báyyak, lámma kēn ʂɣīr.", gaps: [3, 4]}
+- {en: "We all lived here.", ar: "كِنّا ساكْنين كِلّْنا هوْن.", tr: "kínna sēknīn kíllna hōn.", gaps: [1, 2]}
+- {en: "I was pretty, wasn't I?", ar: "كِنِت حِلْوِة، ما هيْك؟", tr: "kínit ɧílwi, ma hēk?", gaps: [1, 3, 4]}

@@ -1,0 +1,98 @@
+n: 24
+title: {en: "What did she say?", ar: "شو قالِت؟", tr: "šū ʔālit?"}
+setting: >-
+  Sunday evening, back at Tēta's. She wants to hear all about Saturday in the mountains.
+dialogue:
+- who: teta
+  ar: أهْلا حبيبي! ويْن رِحْتوا مْبارِح؟
+  tr: áhla ɧabībi! wēn ríɧtu mbēriɧ?
+  en: Hello, dear! Where did you go yesterday?
+- who: adam
+  ar: رِحْنا عالجبل، أنا ورامي وندى.
+  tr: ríɧna 3a-ljábal, ána w rāmi w náda.
+  en: We went to the mountains, Rāmi, Náda and I.
+- who: teta
+  ar: وشو عْمِلْتوا؟
+  tr: w šū 3míltu?
+  en: And what did you do?
+- who: adam
+  ar: أكلْنا منْقوشِة، وشْرِبْنا قهْوِة، وشِفْنا كِلّ بيْروت مِن فوْق!
+  tr: ʔakálna manʔūši, w šríbna ʔáhwi, w šífna kill bērūt min fōʔ!
+  en: We ate a manoushe, had a coffee, and saw all of Beirut from up there!
+- who: teta
+  ar: حِلو! وندى؟ شو قالِت؟
+  tr: ɧílu! w náda? šū ʔālit?
+  en: Lovely! And Náda? What did she say?
+- who: adam
+  ar: "قالِت: تَعا معْنا كِلّ سبِت!"
+  tr: "ʔālit: tá3a má3na kill sábit!"
+  en: "She said: come with us every Saturday!"
+- who: teta
+  ar: وإنْتَ شو قِلِت؟
+  tr: w ínta šū ʔílit?
+  en: And what did you say?
+- who: adam
+  ar: "قِلِت: أكيد! ورامي وندى قالوا: وتيْتة كمان!"
+  tr: "ʔílit: akīd! w rāmi w náda ʔālu: w tēta kamēn!"
+  en: "I said: of course! And Rāmi and Náda said: and Grandma too!"
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {رِحْتوا|ríɧtu} you (plural) went: like ríɧit "I went" (lesson 16), with -tu. Tēta asks all three of them.
+- line: 2
+  at: 1
+  text: >-
+    {رِحْنا|ríɧna} we went: -na for "we", in the past as in má3na "with us".
+- line: 3
+  at: 2
+  text: >-
+    {عْمِلْتوا|3míltu} you (plural) did, from 3ímil "he did".
+- line: 4
+  at: 1
+  text: >-
+    {أكلْنا|ʔakálna} we ate, {شْرِبْنا|šríbna} we drank, {شِفْنا|šífna} we saw. The "we" of the past always ends
+    in -na.
+- line: 4
+  at: 2
+  text: >-
+    {منْقوشِة|manʔūši} manoushe, the flat bread baked with zaatar and oil, Lebanon's favourite breakfast.
+- line: 4
+  at: 8
+  text: >-
+    {مِن فوْق|min fōʔ} from above: {فوْق|fōʔ} up, above.
+- line: 5
+  at: 4
+  text: >-
+    {قالِت|ʔālit} she said, from {قال|ʔāl} he said. Like rāɧ, it keeps its long ā for "she" (lesson 21).
+- line: 6
+  at: 4
+  text: >-
+    {كِلّ سبِت|kill sábit} every Saturday, like kill áɧad (lesson 23).
+- line: 7
+  at: 3
+  text: >-
+    {قِلِت|ʔílit} I said, with the short i of ríɧit.
+- line: 8
+  at: 5
+  text: >-
+    {قالوا|ʔālu} they said: "they" adds -u to "he", as in the present.
+boxes:
+- title: The past in the plural
+  text: >-
+    {رِحْنا|ríɧna} we went, {رِحْتوا|ríɧtu} you (pl) went, {راحوا|rāɧu} they went. {شْرِبْنا|šríbna} we drank,
+    {شْرِبْتوا|šríbtu} you drank, {شِرْبوا|šírbu} they drank.
+words:
+- {ar: "قال", tr: "ʔāl", en: "he said (ʔílit: I said)"}
+- {ar: "منْقوشِة", tr: "manʔūši", en: "manoushe"}
+- {ar: "فوْق", tr: "fōʔ", en: "up, above"}
+- {ar: "كمان", tr: "kamēn", en: "too, also"}
+exercise1:
+- {ar: "مْبارِح رِحْنا عالبحِر.", tr: "mbēriɧ ríɧna 3a-lbáɧir.", en: "Yesterday we went to the sea."}
+- {ar: "شو أكلْتوا؟", tr: "šū ʔakáltu?", en: "What did you (pl) eat?"}
+- {ar: "شِرْبوا قهْوِة مع تيْتة.", tr: "šírbu ʔáhwi ma3 tēta.", en: "They had coffee with Grandma."}
+- {ar: "شو قال رامي؟", tr: "šū ʔāl rāmi?", en: "What did Rāmi say?"}
+exercise2:
+- {en: "Where did you (pl) go?", ar: "ويْن رِحْتوا؟", tr: "wēn ríɧtu?", gaps: [2]}
+- {en: "We saw all of Beirut.", ar: "شِفْنا كِلّ بيْروت.", tr: "šífna kill bērūt.", gaps: [1, 2]}
+- {en: "What did she say?", ar: "شو قالِت؟", tr: "šū ʔālit?", gaps: [2]}

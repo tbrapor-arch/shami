@@ -1,0 +1,118 @@
+n: 21
+review: true
+title: {en: "Revision 3", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  Three weeks! This week you crossed an important line: you can talk about the past. You can also ask a price, give
+  the time, say what you can and must do, and give orders (politely). The past endings will feel strange for a while;
+  that is normal. Read Adam's diary, then the recap, and smile at how much you understand.
+setting: >-
+  Night. Adam writes a few lines in his diary, in Arabic, to practise.
+dialogue:
+- who: adam
+  ar: اليوْم فِقِت السّاعة تِسْعة.
+  tr: ilyōm fíʔit ssē3a tís3a.
+  en: Today I woke up at nine.
+- who: adam
+  ar: شْرِبِت قهْوِة مع تيْتة، وأكلِت كعْكِة.
+  tr: šribít ʔáhwi ma3 tēta, w ʔakálit ká3ki.
+  en: I had a coffee with Grandma, and I ate a ka3ke.
+- who: adam
+  ar: بعْديْن رِحِت عالبحِر مع رامي.
+  tr: ba3dēn ríɧit 3a-lbáɧir ma3 rāmi.
+  en: Then I went to the sea with Rāmi.
+- who: adam
+  ar: كان في عجْقة كْتير، بسّ كان حِلو.
+  tr: kēn fī 3ájʔa ktīr, bass kēn ɧílu.
+  en: There was a lot of traffic, but it was nice.
+- who: adam
+  ar: رْجِعِت عالبيْت السّاعة عشْرة… ونِمِت!
+  tr: rjí3it 3a-lbēt ssē3a 3ášra… w nímit!
+  en: I came home at ten… and I went to sleep!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {فِقِت|fíʔit} I woke up, from {فاق|fēʔ} he woke up: the pattern of rāɧ → ríɧit (lesson 16). The order "wake up!"
+    was fīʔ (lesson 18).
+- line: 1
+  at: 3
+  text: >-
+    {السّاعة تِسْعة|ssē3a tís3a} at nine: no word for "at" is needed before a time.
+- line: 3
+  at: 1
+  text: >-
+    {بعْديْن|ba3dēn} then, afterwards; later.
+- line: 4
+  at: 2
+  text: >-
+    {كان في|kēn fī} there was: kēn (lesson 16) before fī (lesson 5).
+- line: 5
+  at: 1
+  text: >-
+    {رْجِعِت|rjí3it} I came back, from {رِجِع|ríji3} he came back.
+- line: 5
+  at: 2
+  text: >-
+    {عالبيْت|3a-lbēt} home, literally "to the house" (bēt, lesson 7).
+review_sections:
+- title: "1 The past: the endings"
+  text: >-
+    The plain verb is "he did"; the others add an ending. Here is šírib "he drank", with the stress moving as the
+    word grows.
+  rows:
+  - ["شْرِبِت", "šribít", "I drank (lesson 15)"]
+  - ["شْرِبِت", "šribít", "you drank (m): like “I”"]
+  - ["شْرِبْتي", "šríbti", "you drank (f)"]
+  - ["شِرِب", "šírib", "he drank"]
+  - ["شِرْبِت", "šírbit", "she drank"]
+  - ["شْرِبْنا", "šríbna", "we drank (lesson 24)"]
+- title: "2 Verbs like rāɧ"
+  text: >-
+    When "he" has a long ā (rāɧ, šēf, kēn, nēm, fēʔ, ʔāl), the vowel becomes short i before the endings of "I",
+    "you" and "we"; "she" keeps the long vowel.
+  rows:
+  - ["راح ← رِحِت", "rāɧ → ríɧit", "he went → I went (lesson 16)"]
+  - ["شاف ← شِفِت", "šēf → šífit", "he saw → I saw (lesson 16)"]
+  - ["كان ← كِنِت", "kēn → kínit", "he was → I was (lesson 16)"]
+  - ["نام ← نِمِت", "nēm → nímit", "he slept → I slept (lesson 16)"]
+  - ["راحِت", "rāɧit", "she went"]
+- title: "3 How much, how many, numbers"
+  rows:
+  - ["قدّيْ الكيلو؟", "ʔaddē -lkīlu?", "how much is a kilo? (lesson 17)"]
+  - ["كم كيلو؟", "kam kīlu?", "how many kilos? (singular after kam)"]
+  - ["تْلات دوْلار", "tlēt dólar", "three dollars (short form before a noun)"]
+  - ["عِشْرين، خمْسين، مية", "3išrīn, xamsīn, míyyi", "20, 50, 100"]
+- title: "4 The time"
+  rows:
+  - ["قدّيْ السّاعة؟", "ʔaddē ssē3a?", "what time is it? (lesson 18)"]
+  - ["السّاعة عشْرة ونُصّ", "-ssē3a 3ášra w nuʂʂ", "half past ten"]
+  - ["أرْبْعة إلّا رِبِع", "árb3a ílla ríbi3", "a quarter to four"]
+- title: "5 Can, must"
+  text: >-
+    Like báddi, both are followed by the plain form of the verb.
+  rows:
+  - ["فِيي أعْمِل شي؟", "fíyi á3mil šī?", "can I do something? (lesson 19)"]
+  - ["فيك تْروح؟", "fīk trūɧ?", "can you go? (m)"]
+  - ["لازِم تِشْتْري خِبِز", "lēzim tíštri xíbiz", "you have to buy bread"]
+- title: "6 Orders"
+  text: >-
+    The plain form without its t-; -i for a woman, -u for several people. "Don't" keeps the t-, after ma.
+  rows:
+  - ["جيب، جيبي، جيبوا", "jīb, jībi, jību", "bring! (lesson 20)"]
+  - ["حُطّ / ما تْحُطّ", "ɧuʈʈ / ma tɧuʈʈ", "put! / don't put!"]
+  - ["تَعا، تَعي، تَعوا", "tá3a, tá3i, tá3u", "come!"]
+closing: >-
+  Three weeks, and Adam's Arabic is growing with yours. Next week: tomorrow, "we" and "they", and the taxis of Beirut.
+words:
+- {ar: "فاق", tr: "fēʔ", en: "he woke up (fíʔit: I woke up)"}
+- {ar: "بعْديْن", tr: "ba3dēn", en: "then, later"}
+- {ar: "رِجِع", tr: "ríji3", en: "he came back (rjí3it: I came back)"}
+exercise1:
+- {ar: "مْبارِح رِحْتي عالبحِر؟", tr: "mbēriɧ ríɧti 3a-lbáɧir?", en: "Did you go to the sea yesterday (to a woman)?"}
+- {ar: "أيْه، وكان في عجْقة كْتير.", tr: "ē, w kēn fī 3ájʔa ktīr.", en: "Yes, and there was a lot of traffic."}
+- {ar: "تيْتة شِرْبِت قهْوِة بلا سِكّر.", tr: "tēta šírbit ʔáhwi bála síkkar.", en: "Grandma drank a coffee without sugar."}
+- {ar: "فيك تِجي السّاعة تْلاتِة؟", tr: "fīk tíji ssē3a tlēti?", en: "Can you come at three?"}
+exercise2:
+- {en: "I woke up at nine.", ar: "فِقِت السّاعة تِسْعة.", tr: "fíʔit ssē3a tís3a.", gaps: [1, 3]}
+- {en: "Then I came home.", ar: "بعْديْن رْجِعِت عالبيْت.", tr: "ba3dēn rjí3it 3a-lbēt.", gaps: [1, 2]}
+- {en: "Don't put any sugar in! (to a woman)", ar: "ما تْحُطّي سِكّر!", tr: "ma tɧúʈʈi síkkar!", gaps: [2]}

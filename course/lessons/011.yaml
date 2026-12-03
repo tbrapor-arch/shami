@@ -26,9 +26,9 @@ dialogue:
   tr: báyyak kamēn biɧíbb ilmujáddara.
   en: Your father loves mujaddara too.
 - who: adam
-  ar: أيْه، وبْيُطْبُخ مُجدّرة كِلّ يوْم أحد!
-  tr: ē, w byúʈbux mujáddara kill yōm áɧad!
-  en: Yes, and he cooks mujaddara every Sunday!
+  ar: أيْه، وبْيُطْبُخ كِلّ يوْم أحد!
+  tr: ē, w byúʈbux kill yōm áɧad!
+  en: Yes, and he cooks every Sunday!
 - who: teta
   stage: She puts down her spoon.
   ar: بيّك؟! بْيُطْبُخ؟!
@@ -67,7 +67,7 @@ notes:
   text: >-
     {بْيُطْبُخ|byúʈbux} he cooks; you saw 3am búʈbux "I'm cooking" in lesson 10.
 - line: 6
-  at: 6
+  at: 5
   text: >-
     {كِلّ يوْم أحد|kill yōm áɧad} every Sunday: {كِلّ|kill} every, {يوْم|yōm} day, {أحد|áɧad} Sunday.
 culture: >-

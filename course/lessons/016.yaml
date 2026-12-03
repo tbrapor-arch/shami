@@ -1,0 +1,98 @@
+n: 16
+title: {en: "Where did you go?", ar: "ويْن رِحِت؟", tr: "wēn ríɧit?"}
+setting: >-
+  Evening. Adam comes back from a day trip north of Beirut. Náda wants to hear everything.
+dialogue:
+- who: nada
+  ar: ويْن رِحِت اليوْم، آدم؟
+  tr: wēn ríɧit ilyōm, ādam?
+  en: Where did you go today, Adam?
+- who: adam
+  ar: رِحِت عَ جْبيْل، مع أبو علي.
+  tr: ríɧit 3a jbēl, ma3 ábu 3áli.
+  en: I went to Byblos, with Abu Ali.
+- who: nada
+  ar: وشو شِفِت؟
+  tr: w šū šífit?
+  en: And what did you see?
+- who: adam
+  ar: شِفِت القلْعة والبحِر.
+  tr: šífit ilʔál3a w ilbáɧir.
+  en: I saw the castle and the sea.
+- who: nada
+  ar: وكان حِلو؟
+  tr: w kēn ɧílu?
+  en: And was it nice?
+- who: adam
+  ar: كْتير! بسّ أبو علي حِكي كِلّ الوَقِت…
+  tr: ktīr! bass ábu 3áli ɧíki kill ilwáʔit…
+  en: Very! But Abu Ali talked the whole time…
+- who: adam
+  ar: وأنا نِمِت بِالتّاكْسي!
+  tr: w ána nímit bi-ttáksi!
+  en: And I slept in the taxi!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {رِحِت|ríɧit} you went (m), I went (line 2): the past of {راح|rāɧ} he went. With verbs like rāɧ, the long ā
+    of "he" becomes a short i before the endings: rāɧ → ríɧit.
+- line: 1
+  at: 3
+  text: >-
+    {اليوْم|ilyōm} today, literally "the day" (yōm, lesson 11).
+- line: 2
+  at: 3
+  text: >-
+    {عَ جْبيْل|3a jbēl} to Byblos. {جْبيْل|jbēl} is the Arabic name of Byblos, a port town 40 km north of Beirut.
+- line: 3
+  at: 2
+  text: >-
+    {شِفِت|šífit} you saw (m), I saw (line 4): the past of {شاف|šēf} he saw, the same pattern as rāɧ → ríɧit.
+- line: 4
+  at: 2
+  text: >-
+    {القلْعة|ilʔál3a} the castle, the citadel.
+- line: 5
+  at: 1
+  text: >-
+    {كان|kēn} it was, he was: the past of "to be", which has no present (lesson 1). "I was, you were (m)" is
+    {كِنِت|kínit}, on the same pattern again.
+- line: 6
+  at: 5
+  text: >-
+    {حِكي|ɧíki} he talked, the past of bíɧki (lesson 12). "I talked" is {حْكيت|ɧkīt}.
+- line: 6
+  at: 7
+  text: >-
+    {كِلّ الوَقِت|kill ilwáʔit} all the time: kill "every" (lesson 11) before a noun with "the" means "all the,
+    the whole".
+- line: 7
+  at: 2
+  text: >-
+    {نِمِت|nímit} I slept, from {نام|nēm} he slept: one more verb of the rāɧ type.
+- line: 7
+  at: 3
+  text: >-
+    {بِالتّاكْسي|bi-ttáksi} in the taxi: bi- "in" + the article. Before t the l of the article becomes t: ittáksi.
+    This happens before about half the letters (t, d, s, š, n, r…); you will soon do it without thinking.
+culture: >-
+  Byblos (Jbēl) is one of the oldest continuously inhabited towns in the world. Its small harbour, crusader castle,
+  old souk and Phoenician ruins make it the classic day trip from Beirut.
+words:
+- {ar: "راح", tr: "rāɧ", en: "he went (ríɧit: I went)"}
+- {ar: "اليوْم", tr: "ilyōm", en: "today"}
+- {ar: "شاف", tr: "šēf", en: "he saw (šífit: I saw)"}
+- {ar: "قلْعة", tr: "ʔál3a", en: "castle, citadel"}
+- {ar: "كان", tr: "kēn", en: "he was, it was (kínit: I was)"}
+- {ar: "نام", tr: "nēm", en: "he slept (nímit: I slept)"}
+- {ar: "تاكْسي", tr: "táksi", en: "taxi"}
+exercise1:
+- {ar: "ويْن رِحْتي مْبارِح؟", tr: "wēn ríɧti mbēriɧ?", en: "Where did you go yesterday (to a woman)?"}
+- {ar: "رِحِت عالبحِر.", tr: "ríɧit 3a-lbáɧir.", en: "I went to the sea."}
+- {ar: "شِفِت تيْتة اليوْم.", tr: "šífit tēta ilyōm.", en: "I saw Grandma today."}
+- {ar: "كان حِلو كْتير!", tr: "kēn ɧílu ktīr!", en: "It was very nice!"}
+exercise2:
+- {en: "Where did you go (to a man)?", ar: "ويْن رِحِت؟", tr: "wēn ríɧit?", gaps: [2]}
+- {en: "I saw the castle.", ar: "شِفِت القلْعة.", tr: "šífit ilʔál3a.", gaps: [1, 2]}
+- {en: "I slept in the taxi.", ar: "نِمِت بِالتّاكْسي.", tr: "nímit bi-ttáksi.", gaps: [1, 2]}

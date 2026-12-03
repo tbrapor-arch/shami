@@ -1,0 +1,98 @@
+n: 17
+title: {en: "How much?", ar: "قدّيْ؟", tr: "ʔaddē?"}
+setting: >-
+  A greengrocer's stall in Achrafieh. Adam wants to bring Tēta some lemons.
+dialogue:
+- who: adam
+  stage: Pointing at the lemons.
+  ar: مرْحبا! قدّيْ الكيلو، لَوْ سمحْت؟
+  tr: márɧaba! ʔaddē -lkīlu, law samáɧt?
+  en: Hello! How much is a kilo, please?
+  lit: hello! how-much the-kilo, if you-allowed
+- who: seller
+  ar: عشْرة دوْلار.
+  tr: 3ášra dólar.
+  en: Ten dollars.
+- who: adam
+  ar: عشْرة؟! كْتير!
+  tr: 3ášra?! ktīr!
+  en: Ten?! That's a lot!
+- who: seller
+  ar: إنْتَ مِن ويْن؟ فْرِنْساوي؟
+  tr: ínta min wēn? frinsēwi?
+  en: Where are you from? French?
+- who: adam
+  ar: لأ، أنا لِبْناني، مِن بيْروت!
+  tr: laʔ, ána libnēni, min bērūt!
+  en: No, I'm Lebanese, from Beirut!
+- who: seller
+  ar: لِبْناني؟! طيِّب… تْلات دوْلار. كم كيلو بدّك؟
+  tr: libnēni?! ʈáyyib… tlēt dólar. kam kīlu báddak?
+  en: Lebanese?! All right… three dollars. How many kilos do you want?
+- who: adam
+  ar: تْنيْن، لَوْ سمحْت.
+  tr: tnēn, law samáɧt.
+  en: Two, please.
+- who: seller
+  ar: تْنيْن كيلو… سِتّ دوْلار.
+  tr: tnēn kīlu… sitt dólar.
+  en: Two kilos… six dollars.
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {قدّيْ؟|ʔaddē?} how much? Spelled with ق, said with ʔ. {قدّيْ الكيلو؟|ʔaddē -lkīlu?} how much is the kilo?
+    Prices are given "per kilo", with the article.
+- line: 2
+  at: 2
+  text: >-
+    {دوْلار|dólar} dollar. Since the crisis, many prices in Lebanon are given in dollars; the Lebanese pound is the
+    {ليرة|līra}.
+- line: 3
+  at: 2
+  text: >-
+    {كْتير|ktīr} too much, a lot, on its own: you know it after an adjective (very) and after a verb (a lot).
+- line: 6
+  at: 4
+  text: >-
+    {تْلات دوْلار|tlēt dólar} three dollars. Before a noun, numbers from 3 to 10 lose their ending: tlēti → tlēt,
+    sítti → sitt (line 8), 3ášra → 3ášir. Said alone, they keep it: 3ášra (line 2).
+- line: 6
+  at: 6
+  text: >-
+    {كم كيلو؟|kam kīlu?} how many kilos? {كم|kam} how many, with the noun in the singular: kam kīlu, kam sē3a. ʔaddē
+    is "how much" for a price or an amount.
+- line: 8
+  at: 2
+  text: >-
+    {تْنيْن كيلو|tnēn kīlu} two kilos: tnēn before the noun, which stays singular here. You will meet the other
+    way of saying "two" (an ending) in lesson 47.
+boxes:
+- title: "The numbers 11 to 100"
+  text: >-
+    حْداعِش ɧdā3iš 11 · تْناعِش tnā3iš 12 · تْلتاعِش tlatā3iš 13 · أرْبتاعِش arbatā3iš 14 · خمْسْتاعِش xamstā3iš 15 ·
+    سِتّاعِش sittā3iš 16 · سبتاعِش sabatā3iš 17 · تْمانْتاعِش tmantā3iš 18 · تِستاعِش tisatā3iš 19 · عِشْرين 3išrīn 20 ·
+    واحد وعِشْرين wāɧad u 3išrīn 21 · تْلاتين tlētīn 30 · أرْبْعين arb3īn 40 · خمْسين xamsīn 50 · سِتّين sittīn 60 ·
+    سبْعين sab3īn 70 · تْمانين tmēnīn 80 · تِسْعين tis3īn 90 · مية míyyi 100. Read them once; they come back in every
+    shop and taxi.
+culture: >-
+  In Lebanese shops a little bargaining is normal, and a vendor's first price often depends on who is asking. A few
+  words of Arabic, and a Beirut accent even more, can change it quickly.
+words:
+- {ar: "قدّيْ", tr: "ʔaddē", en: "how much"}
+- {ar: "كيلو", tr: "kīlu", en: "kilo"}
+- {ar: "دوْلار", tr: "dólar", en: "dollar"}
+- {ar: "ليرة", tr: "līra", en: "Lebanese pound"}
+- {ar: "كم", tr: "kam", en: "how many"}
+- {ar: "عِشْرين", tr: "3išrīn", en: "twenty"}
+- {ar: "خمْسين", tr: "xamsīn", en: "fifty"}
+- {ar: "مية", tr: "míyyi", en: "a hundred"}
+exercise1:
+- {ar: "قدّيْ القهْوِة؟", tr: "ʔaddē -lʔáhwi?", en: "How much is the coffee?"}
+- {ar: "خمْسين ألِف ليرة.", tr: "xamsīn álif līra.", en: "Fifty thousand pounds."}
+- {ar: "كم كيلو بدِّك؟", tr: "kam kīlu báddik?", en: "How many kilos do you want (to a woman)?"}
+- {ar: "عشْرين دوْلار؟! كْتير!", tr: "3išrīn dólar?! ktīr!", en: "Twenty dollars?! That's a lot!"}
+exercise2:
+- {en: "How much is a kilo?", ar: "قدّيْ الكيلو؟", tr: "ʔaddē -lkīlu?", gaps: [1, 2]}
+- {en: "Three dollars.", ar: "تْلات دوْلار.", tr: "tlēt dólar.", gaps: [1]}
+- {en: "How many kilos do you want (to a man)?", ar: "كم كيلو بدّك؟", tr: "kam kīlu báddak?", gaps: [1, 2]}

@@ -9,3 +9,5 @@ teta: {ar: تيْتة, tr: tēta, en: "Tēta, Adam's grandmother; lives alone in
 driver: {ar: أبو علي, tr: ábu 3áli, en: "Abu Ali, a taxi driver, who turns out to be Tēta's neighbour"}
 passenger: {en: "A passenger"}
 waiter: {en: "The waiter"}
+seller: {en: "The greengrocer"}
+service: {en: "The service driver"}

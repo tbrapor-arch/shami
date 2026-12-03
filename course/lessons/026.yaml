@@ -1,0 +1,98 @@
+n: 26
+title: {en: "I saw it", ar: "شِفْتا", tr: "šífta"}
+setting: >-
+  At Tēta's, in the morning. Rāmi and Náda have come for breakfast. Adam is looking everywhere for his watch.
+dialogue:
+- who: adam
+  ar: ضيّعِت ساعْتي! حدا شاف ساعْتي؟
+  tr: ɖayyá3it sē3ti! ɧáda šēf sē3ti?
+  en: I've lost my watch! Has anyone seen my watch?
+  lit: I-lost watch-my! someone saw watch-my
+- who: nada
+  ar: لأ، ما شِفْتا.
+  tr: laʔ, ma šífta.
+  en: No, I haven't seen it.
+  lit: No, not I-saw-her
+- who: rami
+  ar: أنا شِفْتا مْبارِح، عالطّاوْلِة.
+  tr: ána šífta mbēriɧ, 3a-ʈʈāwli.
+  en: I saw it yesterday, on the table.
+- who: adam
+  ar: ما في شي عالطّاوْلِة!
+  tr: ma fī šī 3a-ʈʈāwli!
+  en: There's nothing on the table!
+- who: teta
+  stage: Tēta comes in, the watch in her hand.
+  ar: أنا أخدْتا، حبيبي.
+  tr: ána ʔaxádta, ɧabībi.
+  en: I took it, dear.
+- who: adam
+  ar: ليْش، تيْتة؟
+  tr: lēš, tēta?
+  en: Why, Grandma?
+- who: teta
+  ar: ظبّطْتا. هلّق ساعْتك عَ وَقْت بيْروت، مِش عَ وَقْت باريس!
+  tr: ʐabbáʈta. hállaʔ sē3tak 3a waʔt bērūt, miš 3a waʔt bārīs!
+  en: I set it. Now your watch is on Beirut time, not on Paris time!
+- who: adam
+  ar: تيْتة… بْحِبِّك!
+  tr: tēta… bɧibbik!
+  en: Grandma… I love you!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {ضيّعِت|ɖayyá3it} I lost, from {ضيّع|ɖáyya3} he lost.
+- line: 1
+  at: 3
+  text: >-
+    {حدا|ɧáda} someone, anyone. {حدا شاف…؟|ɧáda šēf…?} has anyone seen…? The verb is "he saw": ɧáda counts as
+    "he".
+- line: 2
+  at: 3
+  text: >-
+    {شِفْتا|šífta} I saw it, I saw her: šífit "I saw" + -a "her, it". A watch, sē3a, is feminine, so it is "her".
+    The added ending pulls the stress and swallows the second i: šífit → šífta.
+- line: 5
+  at: 2
+  text: >-
+    {أخدْتا|ʔaxádta} I took it: ʔaxádit "I took" + -a. "He took" is {أخد|ʔáxad}.
+- line: 6
+  at: 1
+  text: >-
+    {ليْش|lēš} why?
+- line: 7
+  at: 1
+  text: >-
+    {ظبّطْتا|ʐabbáʈta} I set it, I adjusted it: ʐabbáʈit + -a. {ظبّط|ʐábbaʈ} he set, he fixed, a word Lebanese use
+    for anything that needs sorting out.
+- line: 7
+  at: 8
+  text: >-
+    {مِش|miš} not (lesson 13): miš 3a waʔt bārīs "not on Paris time". With the verb, ma: ma šífta.
+- line: 8
+  at: 2
+  text: >-
+    {بْحِبِّك|bɧibbik} I love you (to a woman): bɧibb "I love" + -ik "you" (f). To a man {بْحِبّك|bɧibbak}.
+boxes:
+- title: '"Me, you, him…" after a verb'
+  text: >-
+    The same endings as after a noun (sē3ti, sē3tak), except "me", which is -ni: {بْشوفك|bšūfak} I see you (m),
+    {بْشوفِك|bšūfik} I see you (f), {بْشوفو|bšūfu} I see him, {بْشوفْكُن|bšūfkun} I see you (pl). After a past
+    "I", the i drops: šífit + -u → šíftu, šífit + -a → šífta.
+words:
+- {ar: "ضيّع", tr: "ɖáyya3", en: "to lose (ɖayyá3it: I lost)"}
+- {ar: "حدا", tr: "ɧáda", en: "someone, anyone"}
+- {ar: "أخد", tr: "ʔáxad", en: "he took (ʔaxádit: I took)"}
+- {ar: "ليْش", tr: "lēš", en: "why"}
+- {ar: "ظبّط", tr: "ʐábbaʈ", en: "to set, to fix"}
+- {ar: "بْحِبّك", tr: "bɧibbak", en: "I love you (to a man)"}
+exercise1:
+- {ar: "رامي؟ ما شِفْتو اليوْم.", tr: "rāmi? ma šíftu ilyōm.", en: "Rāmi? I haven't seen him today."}
+- {ar: "بْشوفك بُكْرا!", tr: "bšūfak búkra!", en: "See you tomorrow!"}
+- {ar: "حدا أخد قلمي؟", tr: "ɧáda ʔáxad ʔálami?", en: "Has anyone taken my pen?"}
+- {ar: "ليْش ما شِفْتا؟", tr: "lēš ma šífta?", en: "Why didn't you see her?"}
+exercise2:
+- {en: "I lost my watch.", ar: "ضيّعِت ساعْتي.", tr: "ɖayyá3it sē3ti.", gaps: [1]}
+- {en: "No, I didn't see it.", ar: "لأ، ما شِفْتا.", tr: "laʔ, ma šífta.", gaps: [3]}
+- {en: "See you on Saturday!", ar: "بْشوفك السّبِت!", tr: "bšūfak issábit!", gaps: [1]}

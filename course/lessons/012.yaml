@@ -1,24 +1,24 @@
 n: 12
 title: {en: "Do you speak Arabic?", ar: "بْتِحْكي عربي؟", tr: "btíɧki 3árabi?"}
 setting: >-
-  Coffee time at Tēta's. Someone knocks: it's the neighbour from upstairs.
+  Coffee time at Tēta's. Someone knocks: it's the neighbour from upstairs. Adam knows that face: the taxi driver of his first day!
 dialogue:
 - who: teta
   ar: آدم، هَيْدا جارْنا، أبو علي.
   tr: ādam, háyda jārna, ábu 3áli.
   en: Adam, this is our neighbour, Abu Ali.
 - who: adam
-  ar: أبو علي؟!
-  tr: ábu 3áli?!
-  en: Abu Ali?!
+  ar: أبو علي؟! التّاكْسي؟!
+  tr: ábu 3áli?! ittáksi?!
+  en: Abu Ali?! The taxi?!
 - who: driver
-  ar: آدم! مِن فْرنْسا!
-  tr: ādam! min fránsa!
-  en: Adam! From France!
+  ar: آدم! مِن فْرنْسا… ولِبْناني كمان!
+  tr: ādam! min fránsa… w libnēni kamēn!
+  en: Adam! From France… and Lebanese too!
 - who: driver
-  ar: بْتِحْكي عربي هلّق؟
-  tr: btíɧki 3árabi hállaʔ?
-  en: Do you speak Arabic now?
+  ar: بْتِحْكي عربي مْنيح هلّق؟
+  tr: btíɧki 3árabi mnīɧ hállaʔ?
+  en: Do you speak Arabic well now?
 - who: adam
   ar: شْوَيّ. بِفْهَم كْتير، بسّ ما بِحْكي مْنيح.
   tr: šwayy. bífham ktīr, bass ma bíɧki mnīɧ.
@@ -28,9 +28,9 @@ dialogue:
   tr: byíɧki frinsēwi w inglīzi!
   en: He speaks French and English!
 - who: driver
-  ar: وإنْتي تيْتة؟ بْتِحْكي فْرِنْساوي؟
-  tr: w ínti tēta? btíɧki frinsēwi?
-  en: And you, Tēta? Do you speak French?
+  ar: وإنْتي؟ بْتِحْكي فْرِنْساوي؟
+  tr: w ínti? btíɧki frinsēwi?
+  en: And you? Do you speak French?
 - who: teta
   ar: أكيد! بوْنْجور، مرْسي… وبسّ!
   tr: akīd! ^Fbonjour, ^Fmerci… w bass!
@@ -41,10 +41,12 @@ notes:
   text: >-
     {جارْنا|jārna} our neighbour: {جار|jār} neighbour, with a new ending, -na "our, us". The whole set of endings
     comes together in revision 2.
-- line: 3
+- line: 2
   at: 3
   text: >-
-    Abu Ali is the taxi driver of lesson 2. Beirut is a big city… and a small village.
+    {التّاكْسي|ittáksi} the taxi: {تاكْسي|táksi}. Before t, the l of the article becomes t. Abu Ali is the driver
+    of lesson 2, and he remembers what Adam told him: French, and Lebanese too. Beirut is a big city… and a small
+    village.
 - line: 4
   at: 1
   text: >-
@@ -84,6 +86,7 @@ culture: >-
   Beirut greeting. Not everyone, though: many older people speak only Arabic, and a few polite French words.
 words:
 - {ar: "جار", tr: "jār", en: "neighbour"}
+- {ar: "تاكْسي", tr: "táksi", en: "taxi"}
 - {ar: "حِكي", tr: "ɧíki", en: "to speak, talk (bíɧki: I speak)"}
 - {ar: "عربي", tr: "3árabi", en: "Arabic; Arab"}
 - {ar: "فِهِم", tr: "fíhim", en: "to understand (bífham: I understand)"}

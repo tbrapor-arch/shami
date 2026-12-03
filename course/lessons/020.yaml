@@ -1,0 +1,94 @@
+n: 20
+title: {en: "Come here!", ar: "تَعا لهوْن!", tr: "tá3a la-hōn!"}
+setting: >-
+  Tēta's kitchen. Today Adam learns to make Lebanese coffee, the way Tēta makes it.
+dialogue:
+- who: teta
+  ar: تَعا لهوْن، آدم! اليوْم إنْتَ بْتَعْمِل القهْوِة.
+  tr: tá3a la-hōn, ādam! ilyōm ínta btá3mil ilʔáhwi.
+  en: Come here, Adam! Today you're making the coffee.
+- who: adam
+  ar: أنا؟! طيِّب… شو لازِم أعْمِل؟
+  tr: ána?! ʈáyyib… šū lēzim á3mil?
+  en: Me?! All right… what do I have to do?
+- who: teta
+  ar: جيب الرّكْوِة، وحُطّ ميّ.
+  tr: jīb irrákwi, w ɧuʈʈ mayy.
+  en: Bring the coffee pot, and put some water in.
+- who: teta
+  ar: هلّق حُطّ القهْوِة… بسّ ما تْحُطّ كْتير!
+  tr: hállaʔ ɧuʈʈ ilʔáhwi… bass ma tɧuʈʈ ktīr!
+  en: Now put the coffee in… but don't put too much!
+- who: adam
+  ar: وسِكّر؟
+  tr: w síkkar?
+  en: And sugar?
+- who: teta
+  ar: "ما تْحُطّ سِكّر: أنا بلا سِكّر."
+  tr: "ma tɧuʈʈ síkkar: ána bála síkkar."
+  en: "Don't put any sugar in: I take it without."
+- who: adam
+  stage: A few minutes later.
+  ar: تْفضّلي، تيْتة!
+  tr: tfáɖɖali, tēta!
+  en: Here you are, Grandma!
+- who: teta
+  ar: مْمْم… حِلْوِة! وهلّق… غسِّل الرّكْوِة!
+  tr: mmm… ɧílwi! w hállaʔ… ɣássil irrákwi!
+  en: Mmm… lovely! And now… wash the pot!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {تَعا|tá3a} come! (to a man); to a woman {تَعي|tá3i}, to several people {تَعوا|tá3u}. It is the order of "to
+    come", whose other forms are quite different (íja he came).
+- line: 1
+  at: 6
+  text: >-
+    {بْتَعْمِل|btá3mil} you make, you're making: the b- form (lesson 11), here for something already decided.
+- line: 3
+  at: 1
+  text: >-
+    {جيب|jīb} bring! (to a man). Orders are the plain form without its t-: tjīb "you bring" → jīb "bring!". To a
+    woman add -i ({جيبي|jībi}), to several people -u ({جيبوا|jību}).
+- line: 3
+  at: 2
+  text: >-
+    {الرّكْوِة|irrákwi} the coffee pot, the small long-handled pot (rákwi) in which Lebanese coffee is boiled.
+- line: 3
+  at: 3
+  text: >-
+    {حُطّ|ɧuʈʈ} put! (to a man), from tɧuʈʈ "you put"; to a woman {حُطّي|ɧúʈʈi}.
+- line: 4
+  at: 5
+  text: >-
+    {ما تْحُطّ|ma tɧuʈʈ} don't put! A "don't" keeps the t-: ma + the plain form, ma tɧuʈʈ (to a man), ma tɧúʈʈi
+    (to a woman).
+- line: 8
+  at: 1
+  text: >-
+    {مْمْم|mmm} the sound of a good coffee, in any language.
+- line: 8
+  at: 5
+  text: >-
+    {غسِّل|ɣássil} wash! (to a man), from ɣással he washed.
+culture: >-
+  Lebanese coffee is boiled, not filtered: water in the rákwi, finely ground coffee (often with cardamom), brought to
+  the boil two or three times, then poured into small cups. You order it bála síkkar (no sugar), wasaʈ (medium) or
+  ɧílwi (sweet).
+words:
+- {ar: "تَعا", tr: "tá3a", en: "come! (to a man)"}
+- {ar: "جيب", tr: "jīb", en: "bring! (to a man)"}
+- {ar: "ركْوِة", tr: "rákwi", en: "coffee pot"}
+- {ar: "حُطّ", tr: "ɧuʈʈ", en: "put! (to a man)"}
+- {ar: "ما تْحُطّ", tr: "ma tɧuʈʈ", en: "don't put! (to a man)"}
+- {ar: "غسِّل", tr: "ɣássil", en: "wash! (to a man)"}
+exercise1:
+- {ar: "تَعي لهوْن، ندى!", tr: "tá3i la-hōn, náda!", en: "Come here, Náda!"}
+- {ar: "جيبي الرّكْوِة، لَوْ سمحْتي.", tr: "jībi irrákwi, law samáɧti.", en: "Bring the coffee pot, please (to a woman)."}
+- {ar: "ما تْحُطّ سِكّر!", tr: "ma tɧuʈʈ síkkar!", en: "Don't put any sugar in!"}
+- {ar: "شو لازِم أعْمِل؟", tr: "šū lēzim á3mil?", en: "What do I have to do?"}
+exercise2:
+- {en: "Come here! (to a man)", ar: "تَعا لهوْن!", tr: "tá3a la-hōn!", gaps: [1, 2]}
+- {en: "Put the coffee in (to a woman).", ar: "حُطّي القهْوِة.", tr: "ɧúʈʈi ilʔáhwi.", gaps: [1]}
+- {en: "Wash the pot! (to a man)", ar: "غسِّل الرّكْوِة!", tr: "ɣássil irrákwi!", gaps: [1, 2]}

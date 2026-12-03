@@ -1,0 +1,96 @@
+n: 18
+title: {en: "What time is it?", ar: "قدّيْ السّاعة؟", tr: "ʔaddē ssē3a?"}
+setting: >-
+  Saturday morning. Adam is supposed to be at Tēta's at ten. He is still asleep.
+dialogue:
+- who: imm_rami
+  ar: آدم! فيق!
+  tr: ādam! fīʔ!
+  en: Adam! Wake up!
+- who: adam
+  ar: ليْش؟ قدّيْ السّاعة؟
+  tr: lēš? ʔaddē ssē3a?
+  en: Why? What time is it?
+  lit: why? how-much the-hour
+- who: imm_rami
+  ar: السّاعة عشْرة ونُصّ!
+  tr: -ssē3a 3ášra w nuʂʂ!
+  en: It's half past ten!
+- who: adam
+  ar: لأ، السّاعة تِسْعة ونُصّ. شوفي ساعْتي!
+  tr: laʔ, -ssē3a tís3a w nuʂʂ. šūfi sē3ti!
+  en: No, it's half past nine. Look at my watch!
+- who: imm_rami
+  ar: ساعْتك عَ وَقْت باريس، حبيبي!
+  tr: sē3tak 3a waʔt bārīs, ɧabībi!
+  en: Your watch is on Paris time, dear!
+- who: adam
+  ar: عشْرة ونُصّ؟! بسّ تيْتة… السّاعة عشْرة!
+  tr: 3ášra w nuʂʂ?! bass tēta… -ssē3a 3ášra!
+  en: Half past ten?! But Grandma… at ten!
+- who: imm_rami
+  ar: ما في مِشْكْلِة. تيْتة عم تِحْكي مع أبو علي!
+  tr: ma fī míškli. tēta 3am tíɧki ma3 ábu 3áli!
+  en: No problem. Grandma is chatting with Abu Ali!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {فيق!|fīʔ!} wake up! (to a man). Another order, like fūt in lesson 10; the whole system comes in lesson 20.
+- line: 2
+  at: 1
+  text: >-
+    {ليْش؟|lēš?} why?
+- line: 2
+  at: 3
+  text: >-
+    {قدّيْ السّاعة؟|ʔaddē ssē3a?} what time is it? Literally "how much (is) the hour?", with ʔaddē of lesson 17.
+    {ساعة|sē3a} hour; also clock, watch (line 4). Before s, the l of the article becomes s: issē3a, ssē3a.
+- line: 3
+  at: 3
+  text: >-
+    {عشْرة ونُصّ|3ášra w nuʂʂ} half past ten: the hour, then w "and" {نُصّ|nuʂʂ} half. The time starts with
+    -ssē3a "the hour": -ssē3a 3ášra, ten o'clock. More in the box below.
+- line: 4
+  at: 5
+  text: >-
+    {شوفي|šūfi} look! (to a woman): šūf with -i. Adam is talking to his aunt.
+- line: 4
+  at: 6
+  text: >-
+    {ساعْتي|sē3ti} my watch: sē3a + -i, with the t of ūɖa → ūɖti (lesson 5).
+- line: 5
+  at: 4
+  text: >-
+    {عَ وَقْت باريس|3a waʔt bārīs} on Paris time: 3a "on" (lesson 9) and waʔt, the same word as wáʔit "time" (lesson
+    9), here before another noun. Beirut is one hour ahead of Paris.
+- line: 7
+  at: 6
+  text: >-
+    {عم تِحْكي|3am tíɧki} she is talking: 3am + the plain form (lesson 10), t- for "she".
+boxes:
+- title: "Telling the time"
+  text: >-
+    السّاعة تْلاتِة -ssē3a tlēti 3:00 · تْلاتِة ورِبِع tlēti w ríbi3 3:15 (and a quarter) · تْلاتِة ونُصّ tlēti w
+    nuʂʂ 3:30 · أرْبْعة إلّا رِبِع árb3a ílla ríbi3 3:45 (four less a quarter) · الصُّبُح ʂʂúbuɧ in the morning ·
+    الضُّهُر ɖɖúhur at noon · بِاللّيْل b-illēl at night.
+culture: >-
+  Lebanese time can be flexible: "ten o'clock" often means some time after ten, especially among family. A
+  grandmother with a neighbour and a pot of coffee is never really waiting.
+words:
+- {ar: "فيق", tr: "fīʔ", en: "wake up! (to a man)"}
+- {ar: "ليْش", tr: "lēš", en: "why"}
+- {ar: "ساعة", tr: "sē3a", en: "hour; clock, watch"}
+- {ar: "نُصّ", tr: "nuʂʂ", en: "half"}
+- {ar: "رِبِع", tr: "ríbi3", en: "quarter"}
+- {ar: "إلّا", tr: "ílla", en: "less, to (in times)"}
+- {ar: "باريس", tr: "bārīs", en: "Paris"}
+exercise1:
+- {ar: "قدّيْ السّاعة؟", tr: "ʔaddē ssē3a?", en: "What time is it?"}
+- {ar: "السّاعة تْلاتِة ورِبِع.", tr: "-ssē3a tlēti w ríbi3.", en: "It's a quarter past three."}
+- {ar: "ليْش إنْتَ تعْبان؟", tr: "lēš ínta ta3bēn?", en: "Why are you tired?"}
+- {ar: "تيْتة عم تِشْرَب قهْوِة.", tr: "tēta 3am tíšrab ʔáhwi.", en: "Grandma is having a coffee."}
+exercise2:
+- {en: "It's half past nine.", ar: "السّاعة تِسْعة ونُصّ.", tr: "-ssē3a tís3a w nuʂʂ.", gaps: [2, 3]}
+- {en: "It's a quarter to ten.", ar: "السّاعة عشْرة إلّا رِبِع.", tr: "-ssē3a 3ášra ílla ríbi3.", gaps: [3, 4]}
+- {en: "Look at my watch!", ar: "شوفي ساعْتي!", tr: "šūfi sē3ti!", gaps: [2]}

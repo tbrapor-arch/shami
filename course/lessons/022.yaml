@@ -1,0 +1,107 @@
+n: 22
+title: {en: "Tomorrow", ar: "بُكْرا", tr: "búkra"}
+setting: >-
+  Adam now sleeps at Tēta's, in Gemmayzeh, so that she is not alone. Friday evening: Rāmi drops by with a plan for
+  the weekend.
+dialogue:
+- who: rami
+  ar: آدم، بُكْرا السّبِت. شو رح تَعْمِل؟
+  tr: ādam, búkra issábit. šū raɧ tá3mil?
+  en: Adam, tomorrow's Saturday. What are you going to do?
+  lit: Adam, tomorrow the-Saturday. What will you-do
+- who: adam
+  ar: ما بعْرِف… رح نام!
+  tr: ma bá3rif… raɧ nēm!
+  en: I don't know… I'm going to sleep!
+- who: rami
+  ar: لأ! رح نْروح عالجبل، أنا وندى. بدّك تِجي معْنا؟
+  tr: laʔ! raɧ nrūɧ 3a-ljábal, ána w náda. báddak tíji má3na?
+  en: No! We're going to the mountains, Náda and I. Do you want to come with us?
+  lit: No! will we-go to-the-mountain, I and Náda. You-want you-come with-us
+- who: adam
+  ar: أكيد! والأحد؟
+  tr: akīd! w -lʔáɧad?
+  en: Of course! And Sunday?
+- who: rami
+  ar: الأحد رح نْروح عالبحِر.
+  tr: -lʔáɧad raɧ nrūɧ 3a-lbáɧir.
+  en: On Sunday we're going to the sea.
+- who: adam
+  ar: والتّْنيْن؟
+  tr: w ittnēn?
+  en: And Monday?
+- who: rami
+  ar: التّْنيْن؟ أنا رح روح عالشِّغِل… وإنْتَ رح تْنام!
+  tr: ittnēn? ána raɧ rūɧ 3a-ššíɣil… w ínta raɧ tnēm!
+  en: Monday? I'm going to work… and you're going to sleep!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {بُكْرا|búkra} tomorrow, the opposite of mbēriɧ (lesson 15).
+- line: 1
+  at: 3
+  text: >-
+    {السّبِت|issábit} Saturday. Days take the article: issábit "on Saturday" needs no other word, like ssē3a tís3a
+    "at nine" (lesson 21).
+- line: 1
+  at: 5
+  text: >-
+    {رح|raɧ} will, going to. It goes before the plain form, which says who: {رح تَعْمِل|raɧ tá3mil} you will do,
+    {رح نام|raɧ nēm} I will sleep (line 2), {رح نْروح|raɧ nrūɧ} we will go (line 3). Nothing else changes: the
+    future is that easy.
+- line: 2
+  at: 2
+  text: >-
+    {بعْرِف|bá3rif} I know; {ما بعْرِف|ma bá3rif} I don't know, a phrase you will need often.
+- line: 2
+  at: 4
+  text: >-
+    {نام|nēm} I sleep, plain form. Careful: it looks like nēm "he slept" (lesson 16); only the context tells them
+    apart.
+- line: 3
+  at: 3
+  text: >-
+    {نْروح|nrūɧ} we go: the plain form of "we" starts with n-. You already know trūɧ "you go".
+- line: 3
+  at: 4
+  text: >-
+    {عالجبل|3a-ljábal} to the mountains: {جبل|jábal} mountain. In Beirut, "the mountain" is the whole range above
+    the city, where people go to cool down.
+- line: 3
+  at: 9
+  text: >-
+    {معْنا|má3na} with us: ma3 + -na "us". More of these in lesson 27.
+- line: 6
+  at: 1
+  text: >-
+    {التّْنيْن|ittnēn} Monday, the same word as tnēn "two": Monday is the second day of the week, after Sunday.
+- line: 7
+  at: 5
+  text: >-
+    {عالشِّغِل|3a-ššíɣil} to work: {شِغِل|šíɣil} work, job.
+boxes:
+- title: The days of the week
+  text: >-
+    {الأحد|-lʔáɧad} Sunday, {التّْنيْن|ittnēn} Monday, {التّلاتا|ittalēta} Tuesday, {الأْرْبْعا|lʔúrb3a}
+    Wednesday, {الخميس|ilxamīs} Thursday, {الجِمْعة|iljím3a} Friday, {السّبِت|issábit} Saturday. The week starts
+    on Sunday, and several of the names are numbers: tnēn 2, tlēti 3, árb3a 4, xámsi 5.
+words:
+- {ar: "بُكْرا", tr: "búkra", en: "tomorrow"}
+- {ar: "رح", tr: "raɧ", en: "will, going to"}
+- {ar: "بعْرِف", tr: "bá3rif", en: "I know"}
+- {ar: "جبل", tr: "jábal", en: "mountain"}
+- {ar: "معْنا", tr: "má3na", en: "with us"}
+- {ar: "شِغِل", tr: "šíɣil", en: "work, job"}
+- {ar: "السّبِت", tr: "issábit", en: "Saturday"}
+- {ar: "الأحد", tr: "-lʔáɧad", en: "Sunday"}
+- {ar: "التّْنيْن", tr: "ittnēn", en: "Monday"}
+exercise1:
+- {ar: "بُكْرا رح نْروح عالبحِر.", tr: "búkra raɧ nrūɧ 3a-lbáɧir.", en: "Tomorrow we're going to the sea."}
+- {ar: "شو رح تَعْمْلي الأحد؟", tr: "šū raɧ tá3mli -lʔáɧad?", en: "What are you going to do on Sunday (to a woman)?"}
+- {ar: "ما بعْرِف ويْن الفُرُن.", tr: "ma bá3rif wēn ilfúrun.", en: "I don't know where the bakery is."}
+- {ar: "بدّك تِجي معْنا عالجبل؟", tr: "báddak tíji má3na 3a-ljábal?", en: "Do you want to come with us to the mountains?"}
+exercise2:
+- {en: "What are you going to do tomorrow, Rāmi?", ar: "شو رح تَعْمِل بُكْرا، رامي؟", tr: "šū raɧ tá3mil búkra, rāmi?", gaps: [2, 4]}
+- {en: "I'm going to sleep.", ar: "رح نام.", tr: "raɧ nēm.", gaps: [1, 2]}
+- {en: "On Monday we're going to work.", ar: "التّْنيْن رح نْروح عالشِّغِل.", tr: "ittnēn raɧ nrūɧ 3a-ššíɣil.", gaps: [1, 3]}

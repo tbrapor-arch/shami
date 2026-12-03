@@ -1,0 +1,106 @@
+n: 28
+review: true
+title: {en: "Revision 4", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  Four weeks. This week you met the future (raɧ), "we", "you" and "they", the left and right of Beirut's streets,
+  and the little endings that say "it", "him", "for you" and "with us". It is a lot; nobody expects it all to stick
+  at once. Read, listen to the logic, and move on: it will come back.
+setting: >-
+  Sunday evening. With his new coffee pot, Adam writes his plans for the week.
+dialogue:
+- who: adam
+  ar: بُكْرا التّْنيْن. رح فيق السّاعة تْمانة.
+  tr: búkra ittnēn. raɧ fīʔ ssē3a tmēna.
+  en: Tomorrow is Monday. I'm going to wake up at eight.
+- who: adam
+  ar: رح أَعْمِل القهْوِة لكِلّْنا… طبْعاً.
+  tr: raɧ á3mil ilʔáhwi la-kíllna… ʈáb3an.
+  en: I'm going to make the coffee for all of us… of course.
+- who: adam
+  ar: الخميس، رامي وندى رح يِجوا معي عالحمْرا.
+  tr: ilxamīs, rāmi w náda raɧ yíju má3i 3a-lɧámra.
+  en: On Thursday, Rāmi and Náda are coming with me to Hamra.
+- who: adam
+  ar: مِش بِالسّرْڤيس… مشي!
+  tr: miš bi-^Fservice… máši!
+  en: Not by service… on foot!
+- who: adam
+  ar: والسّبِت؟ عالجبل، طبْعاً… مع تيْتة!
+  tr: w issábit? 3a-ljábal, ʈáb3an… ma3 tēta!
+  en: And Saturday? The mountains, of course… with Grandma!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {رح فيق|raɧ fīʔ} I'm going to wake up: fīʔ is the plain "I" form of fēʔ (lesson 21), like nēm in raɧ nēm.
+- line: 2
+  at: 5
+  text: >-
+    {طبْعاً|ʈáb3an} of course, naturally.
+- line: 3
+  at: 5
+  text: >-
+    {رح يِجوا|raɧ yíju} they're going to come: yíju is the plain "they" form of "to come" (byíju "they come").
+- line: 4
+  at: 2
+  text: >-
+    {بِالسّرْڤيس|bi-^Fservice} by service: bi- "in, by" (lesson 16). Lingualism writes the article but you do not
+    hear it before a French word.
+- line: 4
+  at: 3
+  text: >-
+    {مشي|máši} on foot, walking.
+review_sections:
+- title: "1 The future"
+  text: >-
+    raɧ + the plain form. Nothing else changes.
+  rows:
+  - ["رح نام", "raɧ nēm", "I'm going to sleep (lesson 22)"]
+  - ["رح تَعْمِل", "raɧ tá3mil", "you're going to do"]
+  - ["رح نْروح", "raɧ nrūɧ", "we're going to go"]
+  - ["رح يِجوا", "raɧ yíju", "they're going to come"]
+- title: "2 We, you, they: the present"
+  rows:
+  - ["مْنِشْرَب", "mníšrab", "we drink (lesson 23)"]
+  - ["بْتِشْرَبوا", "btíšrabu", "you (pl) drink"]
+  - ["بْيِشْرَبوا", "byíšrabu", "they drink"]
+  - ["مِنْروح، بِتْروحوا، بيروحوا", "minrūɧ, bitrūɧu, birūɧu", "we go, you go, they go"]
+- title: "3 We, you, they: the past"
+  rows:
+  - ["رِحْنا", "ríɧna", "we went (lesson 24)"]
+  - ["رِحْتوا", "ríɧtu", "you (pl) went"]
+  - ["راحوا", "rāɧu", "they went"]
+  - ["قال، قالِت، قِلِت", "ʔāl, ʔālit, ʔílit", "he said, she said, I said"]
+- title: "4 Directions"
+  rows:
+  - ["دِغْري", "díɣri", "straight on (lesson 25)"]
+  - ["عاليَمين / عالشّْمال", "3a-lyamīn / 3a-ššmēl", "to the right / to the left"]
+  - ["تاني شارِع", "tēni šēri3", "the second street"]
+  - ["وَقِّف هوْن!", "wáʔʔif hōn!", "stop here!"]
+- title: "5 The endings: me, you, him, her…"
+  text: >-
+    The same set after a noun (sē3ti), a verb (šífta), ma3 (má3na) and the word for "for" (ílak). Only "me" changes
+    after a verb: -ni.
+  rows:
+  - ["إلي، معي", "íli, má3i", "for me, with me"]
+  - ["إلَك، بْشوفك", "ílak, bšūfak", "for you, I see you (m)"]
+  - ["إلِك، بْحِبِّك", "ílik, bɧibbik", "for you, I love you (f)"]
+  - ["إلو، شِفْتو", "ílu, šíftu", "for him, I saw him (lesson 26)"]
+  - ["إلا، شِفْتا", "íla, šífta", "for her, I saw her"]
+  - ["إلْنا، معْنا", "ílna, má3na", "for us, with us"]
+  - ["إلْكُن، معْكُن", "ílkun, má3kun", "for you (pl), with you (pl)"]
+closing: >-
+  Four weeks in. Adam can now get lost in Beirut and find his way home, in Arabic. Next week: "was", "that", "if",
+  "bigger than", and a dinner in town.
+words:
+- {ar: "طبْعاً", tr: "ʈáb3an", en: "of course"}
+- {ar: "مشي", tr: "máši", en: "on foot, walking"}
+exercise1:
+- {ar: "رح نْروح عالحمْرا مشي.", tr: "raɧ nrūɧ 3a-lɧámra máši.", en: "We're going to walk to Hamra."}
+- {ar: "شو رح تَعْمْلوا السّبِت؟", tr: "šū raɧ tá3mlu issábit?", en: "What are you (pl) going to do on Saturday?"}
+- {ar: "قالوا رح يِجوا الخميس.", tr: "ʔālu raɧ yíju -lxamīs.", en: "They said they're coming on Thursday."}
+- {ar: "طبْعاً، القهْوِة إلِك!", tr: "ʈáb3an, ilʔáhwi ílik!", en: "Of course, the coffee is for you (f)!"}
+exercise2:
+- {en: "Tomorrow is Monday.", ar: "بُكْرا التّْنيْن.", tr: "búkra ittnēn.", gaps: [1, 2]}
+- {en: "They're going to come with me.", ar: "رح يِجوا معي.", tr: "raɧ yíju má3i.", gaps: [1, 3]}
+- {en: "Saturday? The mountains, of course!", ar: "السّبِت؟ عالجبل، طبْعاً!", tr: "issábit? 3a-ljábal, ʈáb3an!", gaps: [2, 3]}

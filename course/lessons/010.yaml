@@ -1,8 +1,8 @@
 n: 10
 title: {en: "What are you doing?", ar: "شو عم تعْمْلي؟", tr: "šū 3am tá3mli?"}
 setting: >-
-  Gemmayzeh, an old neighbourhood of stone stairs and old houses. Tēta lives alone in the family house. For the
-  first time, Adam knocks at her door.
+  Gemmayzeh, an old neighbourhood of stone stairs and old houses. Tēta lives alone in the family house. Adam
+  has already seen her at his uncle's; today, without telling her, he knocks at her door on his own.
 dialogue:
 - who: teta
   ar: مين؟

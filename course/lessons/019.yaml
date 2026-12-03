@@ -1,0 +1,98 @@
+n: 19
+title: {en: "I can, I have to", ar: "فِيي، لازِم", tr: "fíyi, lēzim"}
+setting: >-
+  At Tēta's, after coffee. Adam would like to make himself useful.
+dialogue:
+- who: adam
+  ar: تيْتة، فِيي أعْمِل شي؟
+  tr: tēta, fíyi á3mil šī?
+  en: Grandma, can I do something?
+  lit: Grandma, in-me I-do something
+- who: teta
+  ar: أيْه حبيبي. فيك تْروح عالفُرُن؟ ما في خِبِز.
+  tr: ē ɧabībi. fīk trūɧ 3a-lfúrun? ma fī xíbiz.
+  en: Yes, dear. Can you go to the bakery? There's no bread.
+- who: adam
+  ar: أكيد! بسّ ويْن الفُرُن؟
+  tr: akīd! bass wēn ilfúrun?
+  en: Of course! But where's the bakery?
+- who: teta
+  ar: قريب، حدّ الكْنيسِة.
+  tr: ʔarīb, ɧadd ilknīsi.
+  en: Close by, next to the church.
+- who: adam
+  ar: ولازِم إشْتْري شي تاني؟
+  tr: w lēzim íštri šī tēni?
+  en: And do I have to buy anything else?
+- who: teta
+  ar: لازِم تِشْتْري خِبِز، وكعْكِة، وشاي، وسِكّر، وقهْوِة، و…
+  tr: lēzim tíštri xíbiz, w ká3ki, w šāy, w síkkar, w ʔáhwi, w…
+  en: You have to buy bread, and ka3ke, and tea, and sugar, and coffee, and…
+- who: adam
+  ar: تيْتة… بدّي ورْقة وقلم!
+  tr: tēta… báddi wárʔa w ʔálam!
+  en: Grandma… I need a pen and paper!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {فِيي|fíyi} I can, literally "in me". It works like 3índi "at me" (lesson 6): {فِيي|fíyi} I can, {فيك|fīk} you
+    can (to a man, line 2), {فيكي|fīki} (to a woman). After it, the verb in its plain form, as after báddi.
+- line: 1
+  at: 3
+  text: >-
+    {أعْمِل|á3mil} I do, plain form: the "I" of tá3mil (lesson 10).
+- line: 2
+  at: 5
+  text: >-
+    {عالفُرُن|3a-lfúrun} to the bakery: 3a "to" + the article (lesson 9). {فُرُن|fúrun} oven, and the bakery where
+    bread and manoushe are baked.
+- line: 2
+  at: 8
+  text: >-
+    {خِبِز|xíbiz} bread, the flat round Lebanese bread.
+- line: 4
+  at: 1
+  text: >-
+    {قريب|ʔarīb} near, close by.
+- line: 4
+  at: 3
+  text: >-
+    {الكْنيسِة|ilknīsi} the church. Gemmayzeh and Achrafieh are mostly Christian neighbourhoods, full of churches.
+- line: 5
+  at: 1
+  text: >-
+    {لازِم|lēzim} must, have to. It never changes: lēzim + the plain form of the verb, which says who: {لازِم
+    إشْتْري|lēzim íštri} I have to buy, {لازِم تِشْتْري|lēzim tíštri} you have to buy (line 6).
+- line: 5
+  at: 2
+  text: >-
+    {إشْتْري|íštri} I buy, plain form, from {شْترى|štára} he bought.
+- line: 7
+  at: 4
+  text: >-
+    {ورْقة وقلم|wárʔa w ʔálam} paper and a pen: {ورْقة|wárʔa} a sheet of paper, {قلم|ʔálam} pen. Here báddi is "I
+    need" rather than "I want".
+culture: >-
+  Every neighbourhood has its bakery (fúrun), where people buy bags of flat bread, ka3ke and manoushe. Sending the
+  youngest of the family down to the fúrun is a Lebanese tradition, whatever the youngest's age.
+words:
+- {ar: "فِيي", tr: "fíyi", en: "I can"}
+- {ar: "فيك", tr: "fīk", en: "you can (m)"}
+- {ar: "لازِم", tr: "lēzim", en: "must, have to"}
+- {ar: "فُرُن", tr: "fúrun", en: "oven; bakery"}
+- {ar: "خِبِز", tr: "xíbiz", en: "bread"}
+- {ar: "قريب", tr: "ʔarīb", en: "near, close"}
+- {ar: "كْنيسِة", tr: "knīsi", en: "church"}
+- {ar: "شْترى", tr: "štára", en: "to buy (íštri: I buy)"}
+- {ar: "ورْقة", tr: "wárʔa", en: "sheet of paper"}
+- {ar: "قلم", tr: "ʔálam", en: "pen"}
+exercise1:
+- {ar: "فيكي تْروحي عالفُرُن؟", tr: "fīki trūɧi 3a-lfúrun?", en: "Can you go to the bakery (to a woman)?"}
+- {ar: "لازِم إشْتْري خِبِز.", tr: "lēzim íštri xíbiz.", en: "I have to buy bread."}
+- {ar: "الفُرُن قريب، حدّ الكْنيسِة.", tr: "-lfúrun ʔarīb, ɧadd ilknīsi.", en: "The bakery is close, next to the church."}
+- {ar: "فِيي إشْرَب قهْوِة؟", tr: "fíyi íšrab ʔáhwi?", en: "Can I have a coffee?"}
+exercise2:
+- {en: "Can I do something?", ar: "فِيي أعْمِل شي؟", tr: "fíyi á3mil šī?", gaps: [1, 2]}
+- {en: "You have to buy lemons (to a man).", ar: "لازِم تِشْتْري ليْمون.", tr: "lēzim tíštri lēmūn.", gaps: [1, 2]}
+- {en: "I need a pen.", ar: "بدّي قلم.", tr: "báddi ʔálam.", gaps: [2]}

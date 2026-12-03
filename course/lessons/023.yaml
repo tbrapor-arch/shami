@@ -1,0 +1,120 @@
+n: 23
+title: {en: "We, you, they", ar: "نِحْنا، إنْتو، هِنِّ", tr: "níɧna, íntu, hínni"}
+setting: >-
+  Sunday lunch at Rāmi's parents', after a morning at the sea. In the living room, Abu Rāmi and his old friend
+  Abu 3áli, Tēta's neighbour, are talking loudly.
+dialogue:
+- who: imm_rami
+  ar: يا وْلاد، شو بْتِشْرَبوا؟
+  tr: ya wlēd, šū btíšrabu?
+  en: Kids, what will you have to drink?
+  lit: O children, what you(pl)-drink
+- who: rami
+  ar: نِحْنا مْنِشْرَب عصير، ماما.
+  tr: níɧna mníšrab 3aʂīr, māma.
+  en: We'll have juice, Mum.
+- who: imm_rami
+  ar: وبْتاكْلوا شي؟
+  tr: w btēklu šī?
+  en: And will you eat something?
+- who: nada
+  ar: لأ مرْسي، مْناكُل بعْديْن.
+  tr: laʔ ^Fmerci, mnēkul ba3dēn.
+  en: No thanks, we'll eat later.
+- who: adam
+  stage: Looking at the living room.
+  ar: عن شو بْيِحْكوا؟
+  tr: 3an šū byíɧku?
+  en: What are they talking about?
+- who: rami
+  ar: هِنِّ؟ عن الطّقِس، عن لِبْنان، عن كِلّ شي…
+  tr: hínni? 3an iʈʈáʔis, 3an libnēn, 3an kill šī…
+  en: Them? About the weather, about Lebanon, about everything…
+- who: adam
+  ar: وإنْتو؟
+  tr: w íntu?
+  en: And you two?
+- who: nada
+  ar: هِنِّ بْيِحْكوا، ونِحْنا مْنِسْمَع… كِلّ أحد!
+  tr: hínni byíɧku, w níɧna mnísma3… kill áɧad!
+  en: They talk, and we listen… every Sunday!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {وْلاد|wlēd} children, kids: the plural of {وَلد|wálad} child. Parents say it to their children of any age.
+- line: 1
+  at: 4
+  text: >-
+    {بْتِشْرَبوا|btíšrabu} you (plural) drink: btíšrab + -u. "You" to several people always ends in -u.
+- line: 2
+  at: 1
+  text: >-
+    {نِحْنا|níɧna} we.
+- line: 2
+  at: 2
+  text: >-
+    {مْنِشْرَب|mníšrab} we drink: the b- of the present becomes m- before the n- of "we". So bnišrab becomes
+    mníšrab, bnrūɧ becomes minrūɧ.
+- line: 2
+  at: 4
+  text: >-
+    {ماما|māma} Mum; Dad is {بابا|bāba}.
+- line: 3
+  at: 1
+  text: >-
+    {بْتاكْلوا|btēklu} you (plural) eat; {مْناكُل|mnēkul} we eat (line 4).
+- line: 5
+  at: 3
+  text: >-
+    {بْيِحْكوا|byíɧku} they talk: "they" is byíɧki "he talks" + -u. The plural "you" and "they" only differ by
+    their first letter: btíɧku you talk, byíɧku they talk.
+- line: 6
+  at: 1
+  text: >-
+    {هِنِّ|hínni} they (also spelled هِنّي).
+- line: 6
+  at: 4
+  text: >-
+    {الطّقِس|iʈʈáʔis} the weather, a safe subject everywhere.
+- line: 7
+  at: 1
+  text: >-
+    {إنْتو|íntu} you, to several people.
+- line: 8
+  at: 4
+  text: >-
+    {مْنِسْمَع|mnísma3} we listen.
+- line: 8
+  at: 5
+  text: >-
+    {كِلّ أحد|kill áɧad} every Sunday: kill + a day, without the article.
+boxes:
+- title: The present in the plural
+  text: >-
+    {مْنِشْرَب|mníšrab} we drink, {بْتِشْرَبوا|btíšrabu} you (pl) drink, {بْيِشْرَبوا|byíšrabu} they drink.
+    {مِنْروح|minrūɧ} we go, {بِتْروحوا|bitrūɧu} you go, {بيروحوا|birūɧu} they go. Without b-: níšrab, tíšrabu,
+    yíšrabu (after báddi, lēzim, raɧ).
+culture: >-
+  Sunday lunch with the family is sacred in Lebanon: long tables, many dishes, and conversations that last all
+  afternoon, often about the weather, politics and the price of everything.
+words:
+- {ar: "نِحْنا", tr: "níɧna", en: "we"}
+- {ar: "إنْتو", tr: "íntu", en: "you (plural)"}
+- {ar: "هِنِّ", tr: "hínni", en: "they"}
+- {ar: "وْلاد", tr: "wlēd", en: "children, kids"}
+- {ar: "عصير", tr: "3aʂīr", en: "juice"}
+- {ar: "ماما", tr: "māma", en: "Mum"}
+- {ar: "بابا", tr: "bāba", en: "Dad"}
+- {ar: "عن", tr: "3an", en: "about"}
+- {ar: "الطّقِس", tr: "iʈʈáʔis", en: "the weather"}
+- {ar: "مْنِسْمَع", tr: "mnísma3", en: "we listen"}
+exercise1:
+- {ar: "شو بْتاكْلوا؟", tr: "šū btēklu?", en: "What are you (pl) eating?"}
+- {ar: "نِحْنا مْنِشْرَب قهْوِة كِلّ يوْم.", tr: "níɧna mníšrab ʔáhwi kill yōm.", en: "We drink coffee every day."}
+- {ar: "هِنِّ بْيِحْكوا كْتير.", tr: "hínni byíɧku ktīr.", en: "They talk a lot."}
+- {ar: "بِتْروحوا عالجبل بُكْرا؟", tr: "bitrūɧu 3a-ljábal búkra?", en: "Are you (pl) going to the mountains tomorrow?"}
+exercise2:
+- {en: "We'll eat later.", ar: "مْناكُل بعْديْن.", tr: "mnēkul ba3dēn.", gaps: [1]}
+- {en: "What are they talking about?", ar: "عن شو بْيِحْكوا؟", tr: "3an šū byíɧku?", gaps: [1, 3]}
+- {en: "And you (pl)?", ar: "وإنْتو؟", tr: "w íntu?", gaps: [1]}

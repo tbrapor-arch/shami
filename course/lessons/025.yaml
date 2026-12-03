@@ -1,0 +1,108 @@
+n: 25
+title: {en: "Straight on, then right", ar: "دِغْري، بعْديْن عاليَمين", tr: "díɣri, ba3dēn 3a-lyamīn"}
+setting: >-
+  Adam is meeting Náda at her university, in Hamra. For the first time he goes on his own, from Gemmayzeh, in a
+  service: a shared taxi.
+dialogue:
+- who: adam
+  ar: سرْڤيس عالحمْرا؟
+  tr: ^Fservice 3a-lɧámra?
+  en: Service to Hamra?
+- who: service
+  ar: أيْه. رْكاب!
+  tr: ē. rkāb!
+  en: Yes. Get in!
+- who: adam
+  stage: A few minutes later, in Hamra.
+  ar: لَوْ سمحْت، ويْن الجامْعة؟
+  tr: law samáɧt, wēn -ljēm3a?
+  en: Excuse me, where's the university?
+- who: service
+  ar: الجامْعة؟ دِغْري، بعْديْن عاليَمين…
+  tr: -ljēm3a? díɣri, ba3dēn 3a-lyamīn…
+  en: The university? Straight on, then right…
+- who: service
+  ar: وبعْديْن تاني شارِع عالشّْمال.
+  tr: w ba3dēn tēni šēri3 3a-ššmēl.
+  en: …and then the second street on the left.
+- who: adam
+  ar: فيك تْروح لهونيك؟
+  tr: fīk trūɧ la-hunīk?
+  en: Can you go there?
+- who: service
+  ar: أكيد! بسّ هَيْدا مِش سرْڤيس… هَيْدا تاكْسي!
+  tr: akīd! bass háyda miš ^Fservice… háyda táksi!
+  en: Of course! But that's not a service… that's a taxi!
+- who: adam
+  ar: آه… وَقِّف هوْن، لَوْ سمحْت!
+  tr: āh… wáʔʔif hōn, law samáɧt!
+  en: Ah… stop here, please!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {سرْڤيس|^Fservice} the service, from French: a shared taxi that follows its own route and picks up anyone on the
+    way. You say where you are going before you get in.
+- line: 1
+  at: 2
+  text: >-
+    {عالحمْرا|3a-lɧámra} to Hamra, a busy street and district of West Beirut, full of cafés, shops and students.
+- line: 2
+  at: 2
+  text: >-
+    {رْكاب|rkāb} get in! (to a man), from {رِكِب|ríkib} he got in, he rode. The order is irregular: learn it as it is.
+- line: 3
+  at: 4
+  text: >-
+    {الجامْعة|-ljēm3a} the university: {جامْعة|jēm3a}.
+- line: 4
+  at: 2
+  text: >-
+    {دِغْري|díɣri} straight on.
+- line: 4
+  at: 4
+  text: >-
+    {عاليَمين|3a-lyamīn} to the right, on the right: {يَمين|yamīn} right.
+- line: 5
+  at: 2
+  text: >-
+    {تاني شارِع|tēni šēri3} the second street: tēni "other" (lesson 19) also means "second", and goes before the
+    noun. {شارِع|šēri3} street.
+- line: 5
+  at: 4
+  text: >-
+    {عالشّْمال|3a-ššmēl} to the left, on the left: {شْمال|šmēl} left.
+- line: 6
+  at: 3
+  text: >-
+    {لهونيك|la-hunīk} (to) there: hunīk "over there" (lesson 5) with la "to", as in la-hōn (lesson 20).
+- line: 7
+  at: 4
+  text: >-
+    {مِش|miš} not (lesson 13): háyda miš ^Fservice "this is not a service".
+- line: 8
+  at: 2
+  text: >-
+    {وَقِّف|wáʔʔif} stop! (to a man); to a woman {وَقّْفي|wáʔʔfi}.
+culture: >-
+  The service costs a little more than the bus and much less than a taxi, because it stays on its route and you
+  share it. Wave at any car with a red licence plate and say where you are going: the driver nods (get in) or
+  drives on (not his way). Ask him to leave his route, or say "taksi", and you pay for the whole car.
+words:
+- {ar: "سرْڤيس", tr: "^Fservice", en: "shared taxi"}
+- {ar: "رِكِب", tr: "ríkib", en: "he got in, rode (rkāb: get in!)"}
+- {ar: "جامْعة", tr: "jēm3a", en: "university"}
+- {ar: "دِغْري", tr: "díɣri", en: "straight on"}
+- {ar: "يَمين", tr: "yamīn", en: "right"}
+- {ar: "شْمال", tr: "šmēl", en: "left"}
+- {ar: "شارِع", tr: "šēri3", en: "street"}
+- {ar: "وَقِّف", tr: "wáʔʔif", en: "stop! (to a man)"}
+exercise1:
+- {ar: "وَقّْفي هوْن، لَوْ سمحْتي.", tr: "wáʔʔfi hōn, law samáɧti.", en: "Stop here, please (to a woman)."}
+- {ar: "الفُرُن تاني شارِع عاليَمين.", tr: "-lfúrun tēni šēri3 3a-lyamīn.", en: "The bakery is the second street on the right."}
+- {ar: "دِغْري، بعْديْن عالشّْمال.", tr: "díɣri, ba3dēn 3a-ššmēl.", en: "Straight on, then left."}
+- {ar: "هَيْدا مِش تاكْسي.", tr: "háyda miš táksi.", en: "This isn't a taxi."}
+exercise2:
+- {en: "Stop here! (to a man)", ar: "وَقِّف هوْن!", tr: "wáʔʔif hōn!", gaps: [1, 2]}
+- {en: "Then right.", ar: "بعْديْن عاليَمين.", tr: "ba3dēn 3a-lyamīn.", gaps: [2]}
+- {en: "Where's the university?", ar: "ويْن الجامْعة؟", tr: "wēn -ljēm3a?", gaps: [1, 2]}
