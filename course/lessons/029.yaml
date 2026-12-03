@@ -12,9 +12,9 @@ dialogue:
   tr: ma bá3rif… rāmi?
   en: I don't know… Rāmi?
 - who: teta
-  ar: لأ! هَيْدا بيّك، لمّا كان صْغير.
-  tr: laʔ! háyda báyyak, lámma kēn ʂɣīr.
-  en: No! That's your father, when he was little.
+  ar: لأ! هَيْدا بيّك، لمّا كان صْغير. كان وَلد مْنيح!
+  tr: laʔ! háyda báyyak, lámma kēn ʂɣīr. kēn wálad mnīɧ!
+  en: No! That's your father, when he was little. He was a good boy!
 - who: adam
   ar: بابا؟! وويْن كان ساكِن؟
   tr: bāba?! w wēn kēn sēkin?
@@ -25,6 +25,7 @@ dialogue:
   tr: hōn, b-háyda -lbēt. kínna sēknīn kíllna hōn.
   en: Here, in this house. We all lived here.
 - who: adam
+  stage: He points at a young woman next to the boy.
   ar: وهَيْدي؟ هَيْدي إنْتي؟
   tr: w háydi? háydi ínti?
   en: And her? Is that you?

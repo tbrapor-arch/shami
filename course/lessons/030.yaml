@@ -10,23 +10,23 @@ dialogue:
 - who: rami
   ar: أكيد بعْرِف! وبيّي كمان.
   tr: akīd bá3rif! w báyyi kamēn.
-  en: Of course I know! And my father too.
+  en: Of course I know! My father lived here too.
 - who: adam
-  ar: تيْتة قالِت إنّو كانوا وْلاد مْناح.
-  tr: tēta ʔālit ínnu kēnu wlēd mnēɧ.
-  en: Grandma said that they were good kids.
+  ar: تيْتة قالِت إنّو بابا كان وَلد مْنيح.
+  tr: tēta ʔālit ínnu bāba kēn wálad mnīɧ.
+  en: Grandma said that Dad was a good boy.
 - who: rami
-  ar: مْناح؟! بِفْتِكِر إنّو تيْتة نِسْيِت…
-  tr: mnēɧ?! bíftikir ínnu tēta nísyit…
+  ar: مْنيح؟! بِفْتِكِر إنّو تيْتة نِسْيِت…
+  tr: mnīɧ?! bíftikir ínnu tēta nísyit…
   en: Good?! I think Grandma has forgotten…
 - who: adam
   ar: ليْش؟
   tr: lēš?
   en: Why?
 - who: rami
-  ar: أبو علي قال إنّو كانوا شَياطين!
-  tr: ábu 3áli ʔāl ínnu kēnu šayaʈīn!
-  en: Abu Ali said that they were little devils!
+  ar: أبو علي قال إنّو بيّك وبيّي كانوا شَياطين!
+  tr: ábu 3áli ʔāl ínnu báyyak w báyyi kēnu šayaʈīn!
+  en: Abu Ali said that your father and mine were little devils!
 - who: teta
   stage: From the kitchen.
   ar: سْمِعِت كِلّ شي، رامي!
@@ -42,14 +42,10 @@ notes:
   text: >-
     {إنّو|ínnu} that, the word that links two sentences: btá3rif ínnu… "do you know that…", ʔālit ínnu… "she said
     that…" (line 3), bíftikir ínnu… "I think that…" (line 4). English often drops "that"; Lebanese keeps ínnu.
-- line: 3
-  at: 4
+- line: 6
+  at: 7
   text: >-
     {كانوا|kēnu} they were (lesson 29).
-- line: 3
-  at: 6
-  text: >-
-    {مْناح|mnēɧ} good, the plural of mnīɧ: wlēd mnēɧ "good children".
 - line: 4
   at: 2
   text: >-
@@ -59,7 +55,7 @@ notes:
   text: >-
     {نِسْيِت|nísyit} she forgot, she has forgotten, from {نِسي|nísi} he forgot.
 - line: 6
-  at: 6
+  at: 8
   text: >-
     {شَياطين|šayaʈīn} devils, the plural of {شَيْطان|šayʈān}: what every grandmother calls naughty children, with
     a smile.
@@ -72,7 +68,6 @@ words:
 - {ar: "إنّو", tr: "ínnu", en: "that (linking word)"}
 - {ar: "بْتعْرِف", tr: "btá3rif", en: "you know"}
 - {ar: "بِفْتِكِر", tr: "bíftikir", en: "I think"}
-- {ar: "مْناح", tr: "mnēɧ", en: "good (plural)"}
 - {ar: "نِسي", tr: "nísi", en: "he forgot"}
 - {ar: "شَيْطان", tr: "šayʈān", en: "devil (pl. šayaʈīn)"}
 - {ar: "سِمِع", tr: "sími3", en: "he heard, listened"}
@@ -83,5 +78,5 @@ exercise1:
 - {ar: "ما سْمِعِت شي.", tr: "ma smí3it šī.", en: "I didn't hear anything."}
 exercise2:
 - {en: "I think that he has forgotten.", ar: "بِفْتِكِر إنّو نِسي.", tr: "bíftikir ínnu nísi.", gaps: [1, 2]}
-- {en: "She said that they were good kids.", ar: "قالِت إنّو كانوا وْلاد مْناح.", tr: "ʔālit ínnu kēnu wlēd mnēɧ.", gaps: [2, 3]}
+- {en: "She said that he was a good boy.", ar: "قالِت إنّو كان وَلد مْنيح.", tr: "ʔālit ínnu kēn wálad mnīɧ.", gaps: [2, 3]}
 - {en: "I heard everything!", ar: "سْمِعِت كِلّ شي!", tr: "smí3it kill šī!", gaps: [1]}

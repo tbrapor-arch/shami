@@ -1,0 +1,84 @@
+n: 32
+title: {en: "If…", ar: "إذا…", tr: "íza…"}
+setting: >-
+  Friday evening at Tēta's. Rāmi has come to plan Saturday. Outside, the sky is grey.
+dialogue:
+- who: rami
+  ar: بُكْرا السّبِت! إذا في شمِس، مِنْروح عالجبل مع تيْتة.
+  tr: búkra issábit! íza fī šámis, minrūɧ 3a-ljábal ma3 tēta.
+  en: Tomorrow's Saturday! If it's sunny, we'll go to the mountains with Grandma.
+  lit: tomorrow the-Saturday! if there-is sun, we-go to-the-mountain with Grandma
+- who: adam
+  ar: وإذا عم تْشتي؟
+  tr: w íza 3am tšáti?
+  en: And if it's raining?
+- who: rami
+  ar: إذا عم تْشتي، مِنْضَلّ هوْن، عِنْد تيْتة.
+  tr: íza 3am tšáti, minɖáll hōn, 3ind tēta.
+  en: If it's raining, we'll stay here, at Grandma's.
+- who: adam
+  ar: وشو مْنَعْمِل هوْن؟
+  tr: w šū mná3mil hōn?
+  en: And what will we do here?
+- who: teta
+  ar: إذا مِنْضَلّ هوْن، آدم بْيَعْمِل القهْوِة…
+  tr: íza minɖáll hōn, ādam byá3mil ilʔáhwi…
+  en: If we stay here, Adam makes the coffee…
+- who: teta
+  ar: ورامي بيغَسِّل الرّكْوِة!
+  tr: w rāmi biɣássil irrákwi!
+  en: …and Rāmi washes the pot!
+- who: rami
+  ar: همم… بِفْتِكِر إنّو بُكْرا في شمِس!
+  tr: hmm… bíftikir ínnu búkra fī šámis!
+  en: Hmm… I think it'll be sunny tomorrow!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {إذا|íza} if. After it, the ordinary present: íza fī šámis "if there is sun". And the other half of the sentence
+    is in the present too: minrūɧ "we go", where English says "we'll go".
+- line: 1
+  at: 5
+  text: >-
+    {شمِس|šámis} sun: fī šámis "there is sun", it's sunny.
+- line: 2
+  at: 3
+  text: >-
+    {عم تْشتي|3am tšáti} it's raining, literally "she is raining": 3am (lesson 10) + tšáti.
+- line: 3
+  at: 4
+  text: >-
+    {مِنْضَلّ|minɖáll} we stay, from {ضلّ|ɖall} he stayed. The "we" of the present: min- before two consonants
+    (minrūɧ), m- elsewhere (mníšrab, lesson 23).
+- line: 3
+  at: 6
+  text: >-
+    {عِنْد تيْتة|3ind tēta} at Grandma's: 3ind "at (someone's place)", the word inside 3índi "I have" (lesson 6).
+- line: 4
+  at: 2
+  text: >-
+    {مْنَعْمِل|mná3mil} we do, we make.
+- line: 5
+  at: 5
+  text: >-
+    {بْيَعْمِل|byá3mil} he makes.
+- line: 6
+  at: 2
+  text: >-
+    {بيغَسِّل|biɣássil} he washes, from ɣássil "wash!" (lesson 20).
+words:
+- {ar: "إذا", tr: "íza", en: "if"}
+- {ar: "شمِس", tr: "šámis", en: "sun"}
+- {ar: "عم تْشتي", tr: "3am tšáti", en: "it's raining"}
+- {ar: "ضلّ", tr: "ɖall", en: "he stayed (minɖáll: we stay)"}
+- {ar: "عِنْد", tr: "3ind", en: "at (someone's place)"}
+exercise1:
+- {ar: "إذا في شمِس، مِنْروح عالبحِر.", tr: "íza fī šámis, minrūɧ 3a-lbáɧir.", en: "If it's sunny, we'll go to the sea."}
+- {ar: "إذا بدّك، بَعْمِل قهْوِة.", tr: "íza báddak, bá3mil ʔáhwi.", en: "If you want, I'll make coffee."}
+- {ar: "اليوْم عم تْشتي كْتير.", tr: "ilyōm 3am tšáti ktīr.", en: "It's raining a lot today."}
+- {ar: "إذا ما بْتعْرِف، أنا بعْرِف.", tr: "íza ma btá3rif, ána bá3rif.", en: "If you don't know, I do."}
+exercise2:
+- {en: "And if it's raining?", ar: "وإذا عم تْشتي؟", tr: "w íza 3am tšáti?", gaps: [1]}
+- {en: "We'll stay here, at Grandma's.", ar: "مِنْضَلّ هوْن، عِنْد تيْتة.", tr: "minɖáll hōn, 3ind tēta.", gaps: [1, 3]}
+- {en: "I think it'll be sunny tomorrow.", ar: "بِفْتِكِر إنّو بُكْرا في شمِس.", tr: "bíftikir ínnu búkra fī šámis.", gaps: [2, 5]}

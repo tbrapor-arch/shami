@@ -59,3 +59,18 @@ his mother. Week 2: a café in Mar Mikhael (no croissant, ka3ke), plans to see t
 the first visit to Tēta in Gemmayzeh (mujaddara "lentils, rice… and love"), lunch (Adam's father cooks every
 Sunday, to Tēta's amazement), the neighbour turns out to be Abu Ali, a sunset walk on the Corniche, a voice message
 to his father ("do you want to come here?"), which prepares the father's return later in the course.
+
+Week 3 (the past): breakfast and "what did you do yesterday?", Byblos with Abu Ali (Adam slept in the taxi), lemons
+at the greengrocer's, Adam's watch still on Paris time, Tēta sends him to the bakery with an endless list, Tēta
+teaches him Lebanese coffee ("now wash the pot!"). Week 4 (future, plurals, endings): from lesson 22 **Adam sleeps
+at Tēta's in Gemmayzeh**; Saturday in the mountains, Sunday at the sea and lunch at Abu Rāmi's (Abu Ali is his old
+friend), "come with us every Saturday, and Tēta too", a service to Náda's university in Hamra (leave the route and
+it is a taxi), Tēta sets his watch to Beirut time, his birthday present is a coffee pot ("the pot is for you, the
+coffee is for us"). Week 5 (longer sentences): Tēta's photo album (Adam's father as a child, in this house), Abu
+Ali says the brothers were little devils, the baker's daughter who said Adam is cute, "if it rains we stay in and
+Rāmi washes the pot", the mountains with Tēta ("my coffee is the best thing in Lebanon"), the restaurant bill that
+Tēta pays in secret, and Adam's first letter in Arabic to his father. **Lesson 36 should bring the father's answer.**
+
+Before a week is committed, have its story read cold by a reviewer who sees only the settings and the dialogues:
+every surprise must be understandable without the notes, days and places must follow from one lesson to the next,
+and nothing may contradict an earlier lesson.

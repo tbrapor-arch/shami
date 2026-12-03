@@ -9,7 +9,7 @@ lessons, each a dialogue with notes, new words and practice, and a revision ever
   dialogues, notes and exercises are written from scratch for this course.
 - The story: Adam grew up in Paris and comes to Beirut for the first time, to his uncle's family and his grandmother.
 
-**Status (3 December 2026):** weeks 1–2 written (lessons 1–14). No audio for now.
+**Status (3 December 2026):** weeks 1–5 written (lessons 1–35). No audio for now.
 
 ## The app
 `make app` writes `app/dist/index.html`, one self-contained page that works offline (progress kept in the browser).

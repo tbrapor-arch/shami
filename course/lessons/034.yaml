@@ -1,0 +1,94 @@
+n: 34
+title: {en: "The bill is mine!", ar: "الِحْساب تبعي!", tr: "liɧsēb tába3i!"}
+setting: >-
+  Back in Beirut, Saturday night. Adam takes everyone to a restaurant in Gemmayzeh to say thank you.
+dialogue:
+- who: waiter
+  ar: أهْلا وسهْلا! شو بِتْحِبّوا تاكْلوا؟
+  tr: áhla w sáhla! šū bitɧíbbu tēklu?
+  en: Welcome! What would you like to eat?
+  lit: welcome! what you(pl)-like you(pl)-eat
+- who: rami
+  ar: صحِن حُمُّص، صحِن تبّولِة، وقنينِةْ ميّ، لَوْ سمحْت.
+  tr: ʂáɧin ɧúmmuʂ, ʂáɧin tabbūli, w ʔanīnit mayy, law samáɧt.
+  en: A plate of hummus, a plate of tabbouleh, and a bottle of water, please.
+- who: adam
+  stage: After the meal.
+  ar: الِحْساب، لَوْ سمحْت!
+  tr: liɧsēb, law samáɧt!
+  en: The bill, please!
+- who: rami
+  ar: لأ، لأ! الِحْساب تبعي!
+  tr: laʔ, laʔ! liɧsēb tába3i!
+  en: No, no! The bill is mine!
+- who: adam
+  ar: لأ، اليوْم الِحْساب تبعي أنا!
+  tr: laʔ, ilyōm liɧsēb tába3i ána!
+  en: No, today the bill is mine!
+- who: waiter
+  ar: يا شباب… الِحْساب مِش تبعْكُن.
+  tr: ya šabēb… liɧsēb miš tabá3kun.
+  en: Guys… the bill isn't yours.
+- who: teta
+  ar: أنا دفعِت، لمّا كِنْتوا عم تِحْكوا!
+  tr: ána dafá3it, lámma kíntu 3am tíɧku!
+  en: I paid, while you two were talking!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {بِتْحِبّوا تاكْلوا|bitɧíbbu tēklu} would you (pl) like to eat: two verbs in a row, the second in the plain
+    form, both for "you" (pl).
+- line: 2
+  at: 1
+  text: >-
+    {صحِن حُمُّص|ʂáɧin ɧúmmuʂ} a plate of hummus: two nouns side by side, no "of" (lesson 4). {صحِن|ʂáɧin} plate.
+- line: 2
+  at: 5
+  text: >-
+    {قنينِةْ ميّ|ʔanīnit mayy} a bottle of water (lesson 8). The rule behind it: when a feminine word in -i or -a
+    comes first of two nouns, its hidden t wakes up: ʔanīni → ʔanīnit mayy. The same t appears before an ending:
+    sē3a → sē3ti "my watch", ʔáhwi → ʔáhūti "my coffee".
+- line: 3
+  at: 1
+  text: >-
+    {الِحْساب|liɧsēb} the bill: {حْساب|ɧsēb} bill, account. Before two consonants the article is li-: li-ɧsēb.
+- line: 4
+  at: 4
+  text: >-
+    {تبعي|tába3i} mine. {تبع|tába3} means "belonging to" and takes the endings: tába3i mine, {تبعِك|tába3ik} yours
+    (f), {تبعْكُن|tabá3kun} yours (pl, line 6). After a noun it is another way to say "my": liɧsēb tába3i "my bill",
+    very common with long or foreign words.
+- line: 6
+  at: 2
+  text: >-
+    {شباب|šabēb} guys, young men: how you call a group of friends, of any age.
+- line: 7
+  at: 2
+  text: >-
+    {دفعِت|dafá3it} I paid, from {دفع|dáfa3} he paid.
+- line: 7
+  at: 4
+  text: >-
+    {كِنْتوا عم تِحْكوا|kíntu 3am tíɧku} you were talking: kēn + 3am + the verb is "was …ing". kíntu "you (pl)
+    were" (lesson 29).
+culture: >-
+  Fighting for the bill is a national sport: nobody splits it, everybody wants to pay, and the winner is the one who
+  slips away to pay before the others notice. Grandmothers have had a lot of practice.
+words:
+- {ar: "حْساب", tr: "ɧsēb", en: "bill, account"}
+- {ar: "تبع", tr: "tába3", en: "belonging to (tába3i: mine)"}
+- {ar: "صحِن", tr: "ʂáɧin", en: "plate"}
+- {ar: "حُمُّص", tr: "ɧúmmuʂ", en: "hummus"}
+- {ar: "تبّولِة", tr: "tabbūli", en: "tabbouleh"}
+- {ar: "شباب", tr: "šabēb", en: "guys"}
+- {ar: "دفع", tr: "dáfa3", en: "he paid (dafá3it: I paid)"}
+exercise1:
+- {ar: "بدّي صحِن تبّولِة، لَوْ سمحْتي.", tr: "báddi ʂáɧin tabbūli, law samáɧti.", en: "I'd like a plate of tabbouleh, please (to a woman)."}
+- {ar: "هَيْدي القهْوِة تبعِك؟", tr: "háydi -lʔáhwi tába3ik?", en: "Is this coffee yours (to a woman)?"}
+- {ar: "مين دفع الِحْساب؟", tr: "mīn dáfa3 liɧsēb?", en: "Who paid the bill?"}
+- {ar: "لمّا كِنْتوا عم تاكْلوا، أنا كِنِت عم بِحْكي.", tr: "lámma kíntu 3am tēklu, ána kínit 3am bíɧki.", en: "While you were eating, I was talking."}
+exercise2:
+- {en: "The bill, please!", ar: "الِحْساب، لَوْ سمحْت!", tr: "liɧsēb, law samáɧt!", gaps: [1]}
+- {en: "A bottle of water.", ar: "قنينِةْ ميّ.", tr: "ʔanīnit mayy.", gaps: [1, 2]}
+- {en: "No, the bill is mine!", ar: "لأ، الِحْساب تبعي!", tr: "laʔ, liɧsēb tába3i!", gaps: [3]}

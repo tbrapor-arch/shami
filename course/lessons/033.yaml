@@ -1,0 +1,105 @@
+n: 33
+title: {en: "Nicer than Beirut", ar: "أحْلى مِن بيْروت", tr: "áɧla min bērūt"}
+setting: >-
+  Saturday. It is sunny after all, and everyone is in the mountains, Tēta too. Lunch on a terrace, far above the
+  city.
+dialogue:
+- who: adam
+  ar: شو حِلو هوْن! الجبل أحْلى مِن بيْروت.
+  tr: šū ɧílu hōn! iljábal áɧla min bērūt.
+  en: How nice it is here! The mountains are nicer than Beirut.
+  lit: what nice here! the-mountain nicer from Beirut
+- who: nada
+  ar: والأكِل أطْيَب!
+  tr: w ilʔákil áʈyab!
+  en: And the food is better!
+- who: rami
+  ar: وكِلّ شي أرْخص مِن بيْروت.
+  tr: w kill šī árxaʂ min bērūt.
+  en: And everything is cheaper than in Beirut.
+- who: teta
+  ar: بسّ بيْروت أكْبر… وفِيا تيْتة!
+  tr: bass bērūt ákbar… w fíya tēta!
+  en: But Beirut is bigger… and it has Grandma!
+- who: adam
+  ar: تيْتة، شو أحْلى شي بْلِبْنان؟
+  tr: tēta, šū áɧla šī b-libnēn?
+  en: Grandma, what's the best thing in Lebanon?
+- who: teta
+  ar: أحْلى شي بْلِبْنان؟ قهوتي، طبْعاً!
+  tr: áɧla šī b-libnēn? ʔáhūti, ʈáb3an!
+  en: The best thing in Lebanon? My coffee, of course!
+- who: adam
+  ar: همم… بِفْتِكِر إنّو قهوتي أطْيَب هلّق!
+  tr: hmm… bíftikir ínnu ʔáhūti áʈyab hállaʔ!
+  en: Hmm… I think my coffee is better now!
+- who: teta
+  ar: شو؟!… رح نْشوف!
+  tr: šū?!… raɧ nšūf!
+  en: What?!… We'll see about that!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {شو حِلو!|šū ɧílu!} how nice! šū "what" before an adjective makes an exclamation.
+- line: 1
+  at: 5
+  text: >-
+    {أحْلى|áɧla} nicer, from ɧílu. To compare, the adjective takes a new shape, a- at the front: ɧílu → áɧla, kbīr →
+    {أكْبر|ákbar} bigger (line 4), rxīʂ → {أرْخص|árxaʂ} cheaper (line 3). It never changes for men, women or
+    plurals.
+- line: 1
+  at: 6
+  text: >-
+    {مِن|min} than: the "from" of lesson 2. áɧla min bērūt "nicer than Beirut".
+- line: 2
+  at: 2
+  text: >-
+    {أطْيَب|áʈyab} tastier, better (of food), from ʈáyyib "tasty" (lesson 14).
+- line: 3
+  at: 3
+  text: >-
+    {أرْخص|árxaʂ} cheaper, from {رْخيص|rxīʂ} cheap. Its opposite: {غالي|ɣāli} expensive, {أغْلى|áɣla} more
+    expensive.
+- line: 4
+  at: 4
+  text: >-
+    {فِيا|fíya} in it, in her: Beirut, like most cities, is feminine. "It has Grandma" is "in it Grandma". You met
+    fīha in lesson 27: the same word, both forms are used.
+- line: 5
+  at: 3
+  text: >-
+    {أحْلى شي|áɧla šī} the nicest thing, the best thing: put the same form before the noun and it means "the
+    most". áɧla bint "the prettiest girl", ákbar bēt "the biggest house".
+- line: 6
+  at: 5
+  text: >-
+    {قهوتي|ʔáhūti} my coffee. With an ending, ʔáhwi becomes ʔáhūt-: {قهوتك|ʔáhūtak} your coffee.
+- line: 8
+  at: 3
+  text: >-
+    {رح نْشوف|raɧ nšūf} we'll see: nšūf, the plain "we" form of šēf.
+boxes:
+- title: Comparing
+  text: >-
+    {كْبير ← أكْبر|kbīr → ákbar} big, bigger · {صْغير ← أصْغر|ʂɣīr → áʂɣar} small, smaller · {حِلو ← أحْلى|ɧílu →
+    áɧla} nice, nicer · {طيِّب ← أطْيَب|ʈáyyib → áʈyab} tasty, tastier · {رْخيص ← أرْخص|rxīʂ → árxaʂ} cheap, cheaper ·
+    {غالي ← أغْلى|ɣāli → áɣla} expensive, more expensive · {كْتير ← أكْتر|ktīr → áktar} much, more · {مْنيح ←
+    أحْسن|mnīɧ → áɧsan} good, better.
+words:
+- {ar: "أحْلى", tr: "áɧla", en: "nicer; the nicest"}
+- {ar: "أطْيَب", tr: "áʈyab", en: "tastier"}
+- {ar: "أكْبر", tr: "ákbar", en: "bigger"}
+- {ar: "رْخيص", tr: "rxīʂ", en: "cheap (árxaʂ: cheaper)"}
+- {ar: "غالي", tr: "ɣāli", en: "expensive (áɣla: more expensive)"}
+- {ar: "أكْتر", tr: "áktar", en: "more"}
+- {ar: "أحْسن", tr: "áɧsan", en: "better"}
+exercise1:
+- {ar: "بيْروت أكْبر مِن الجبل.", tr: "bērūt ákbar min iljábal.", en: "Beirut is bigger than the mountains."}
+- {ar: "التّاكْسي أغْلى مِن السّرْڤيس.", tr: "-ttáksi áɣla min ^Fservice.", en: "A taxi is more expensive than a service."}
+- {ar: "هَيْدي أطْيَب كعْكِة بْبيْروت!", tr: "háydi áʈyab ká3ki b-bērūt!", en: "This is the best ka3ke in Beirut!"}
+- {ar: "بدّي قهْوِة أكْتر.", tr: "báddi ʔáhwi áktar.", en: "I want more coffee."}
+exercise2:
+- {en: "The mountains are nicer than Beirut.", ar: "الجبل أحْلى مِن بيْروت.", tr: "-ljábal áɧla min bērūt.", gaps: [2, 3]}
+- {en: "Everything is cheaper.", ar: "كِلّ شي أرْخص.", tr: "kill šī árxaʂ.", gaps: [3]}
+- {en: "What's the best thing in Lebanon?", ar: "شو أحْلى شي بْلِبْنان؟", tr: "šū áɧla šī b-libnēn?", gaps: [2, 3]}

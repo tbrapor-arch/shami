@@ -1,0 +1,92 @@
+n: 35
+review: true
+title: {en: "Revision 5", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  Five weeks, a third of the way. This week your sentences grew longer: "when he was little", "I think that", "the
+  girl who", "if it rains", "nicer than". These five little words (lámma, ínnu, yálli, íza, min) are the hinges of
+  the language. You do not need to produce them all yet: recognise them, and enjoy how much more Adam can say.
+setting: >-
+  Sunday night. Adam writes to his father in Paris, in Arabic for the first time.
+dialogue:
+- who: adam
+  ar: بابا، بْتعْرِف إنّو تيْتة عِنْدا صورة إلَك، لمّا كِنِت صْغير؟
+  tr: bāba, btá3rif ínnu tēta 3índa ʂūra ílak, lámma kínit ʂɣīr?
+  en: Dad, do you know that Grandma has a photo of you, from when you were little?
+- who: adam
+  ar: قالِت إنّو كِنِت وَلد مْنيح. أبو علي قال شي تاني…
+  tr: ʔālit ínnu kínit wálad mnīɧ. ábu 3áli ʔāl šī tēni…
+  en: She said that you were a good boy. Abu Ali said something else…
+- who: adam
+  ar: مْبارِح رِحْنا عالجبل. الجبل أحْلى مِن باريس!
+  tr: mbēriɧ ríɧna 3a-ljábal. iljábal áɧla min bārīs!
+  en: Yesterday we went to the mountains. The mountains are nicer than Paris!
+- who: adam
+  ar: والقهْوِة يَلّي بَعْمِلا هلّق أطْيَب قهْوِة بْبيْروت.
+  tr: w ilʔáhwi yálli bá3mila hállaʔ áʈyab ʔáhwi b-bērūt.
+  en: And the coffee I make now is the best coffee in Beirut.
+- who: adam
+  ar: إذا بْتِجي عَ لِبْنان، بَعْمِل قهْوِة إلَك!
+  tr: íza btíji 3a libnēn, bá3mil ʔáhwi ílak!
+  en: If you come to Lebanon, I'll make coffee for you!
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {عِنْدا|3índa} she has (lesson 14).
+- line: 1
+  at: 7
+  text: >-
+    {صورة إلَك|ʂūra ílak} a photo of you: ílak (lesson 27) after a noun.
+- line: 2
+  at: 9
+  text: >-
+    {شي تاني|šī tēni} something else (lesson 19).
+- line: 4
+  at: 3
+  text: >-
+    {بَعْمِلا|bá3mila} I make it: bá3mil + -a, because ʔáhwi is feminine. The ending after yálli, as in štarēta
+    (lesson 31).
+- line: 5
+  at: 2
+  text: >-
+    {بْتِجي|btíji} you come.
+review_sections:
+- title: "1 Was"
+  rows:
+  - ["كِنِت، كِنْتي", "kínit, kínti", "I was / you were (m), you were (f) (lesson 29)"]
+  - ["كان، كانِت", "kēn, kēnit", "he was, she was"]
+  - ["كِنّا، كِنْتوا، كانوا", "kínna, kíntu, kēnu", "we were, you (pl) were, they were"]
+  - ["كان ساكِن هوْن", "kēn sēkin hōn", "he used to live here"]
+  - ["كِنْتوا عم تِحْكوا", "kíntu 3am tíɧku", "you were talking (lesson 34)"]
+- title: "2 The hinges"
+  rows:
+  - ["لمّا كان صْغير", "lámma kēn ʂɣīr", "when he was little (lesson 29)"]
+  - ["بِفْتِكِر إنّو…", "bíftikir ínnu…", "I think that… (lesson 30)"]
+  - ["البِنْت يَلّي معو", "ilbint yálli má3u", "the girl who is with him (lesson 31)"]
+  - ["إذا في شمِس", "íza fī šámis", "if it's sunny (lesson 32)"]
+- title: "3 Comparing"
+  text: >-
+    One form, a- at the front; "than" is min; before a noun it means "the most".
+  rows:
+  - ["أحْلى مِن بيْروت", "áɧla min bērūt", "nicer than Beirut (lesson 33)"]
+  - ["أكْبر، أرْخص، أغْلى", "ákbar, árxaʂ, áɣla", "bigger, cheaper, more expensive"]
+  - ["أحْلى شي", "áɧla šī", "the best thing"]
+- title: "4 Mine, yours"
+  rows:
+  - ["الِحْساب تبعي", "liɧsēb tába3i", "my bill, the bill is mine (lesson 34)"]
+  - ["تبعِك، تبعْكُن", "tába3ik, tabá3kun", "yours (f), yours (pl)"]
+  - ["قنينِةْ ميّ", "ʔanīnit mayy", "a bottle of water: -it before a second noun"]
+  - ["ساعْتي، قهوتي", "sē3ti, ʔáhūti", "my watch, my coffee: the same t"]
+closing: >-
+  Five weeks ago Adam could say hello. Tonight he wrote to his father. Next week, he gets an answer.
+words:
+- {ar: "وَلد", tr: "wálad", en: "boy, child"}
+exercise1:
+- {ar: "لمّا كِنّا بِالجبل، كان في شمِس.", tr: "lámma kínna bi-ljábal, kēn fī šámis.", en: "When we were in the mountains, it was sunny."}
+- {ar: "بِفْتِكِر إنّو الِحْساب تبعي.", tr: "bíftikir ínnu liɧsēb tába3i.", en: "I think the bill is mine."}
+- {ar: "هَيْدا الرِّجّال يَلّي دفع.", tr: "háyda -rrijjēl yálli dáfa3.", en: "This is the man who paid."}
+- {ar: "إذا بدّك، مِنْروح بُكْرا.", tr: "íza báddak, minrūɧ búkra.", en: "If you want, we'll go tomorrow."}
+exercise2:
+- {en: "The mountains are nicer than Paris.", ar: "الجبل أحْلى مِن باريس.", tr: "-ljábal áɧla min bārīs.", gaps: [2, 3]}
+- {en: "She said that you were a good boy.", ar: "قالِت إنّو كِنِت وَلد مْنيح.", tr: "ʔālit ínnu kínit wálad mnīɧ.", gaps: [2, 3]}
+- {en: "If you come, I'll make coffee.", ar: "إذا بْتِجي، بَعْمِل قهْوِة.", tr: "íza btíji, bá3mil ʔáhwi.", gaps: [1, 2]}

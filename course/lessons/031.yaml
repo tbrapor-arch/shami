@@ -1,0 +1,92 @@
+n: 31
+title: {en: "The man who…", ar: "الرِّجّال يَلّي…", tr: "irrijjēl yálli…"}
+setting: >-
+  Thursday morning on Tēta's balcony, before Adam's walk to Hamra. Down in the street, Abu Ali is talking with a man and a young woman.
+dialogue:
+- who: adam
+  ar: تيْتة، مين الرِّجّال يَلّي عم يِحْكي مع أبو علي؟
+  tr: tēta, mīn irrijjēl yálli 3am yíɧki ma3 ábu 3áli?
+  en: Grandma, who's the man who's talking with Abu Ali?
+  lit: Grandma, who the-man that is he-talks with Abu Ali
+- who: teta
+  ar: هَيْدا صاحِب الفُرُن.
+  tr: háyda ʂāɧib ilfúrun.
+  en: That's the owner of the bakery.
+- who: adam
+  ar: والبِنْت يَلّي معو؟
+  tr: w ilbint yálli má3u?
+  en: And the girl who's with him?
+- who: teta
+  ar: هَيْدي بِنْتو. هِيِّ يَلّي بْتَعْمِل الكعْكِة.
+  tr: háydi bíntu. híyyi yálli btá3mil ilká3ki.
+  en: That's his daughter. She's the one who makes the ka3ke.
+- who: adam
+  ar: الكعْكِة يَلّي شْتريْتا مْبارِح؟ كانِت حِلْوِة كْتير!
+  tr: ilká3ki yálli štarēta mbēriɧ? kēnit ɧílwi ktīr!
+  en: The ka3ke I bought yesterday? It was really good!
+  lit: the-ka3ke that I-bought-her yesterday? she-was nice a-lot
+- who: teta
+  ar: أيْه. وهِيِّ البِنْت يَلّي قالِت إنّو إنْتَ حِلو!
+  tr: ē. w híyyi -lbint yálli ʔālit ínnu ínta ɧílu!
+  en: Yes. And she's the girl who said that you're cute!
+- who: adam
+  ar: أنا؟!… تيْتة، لازِم إشْتْري خِبِز. هلّق!
+  tr: ána?!… tēta, lēzim íštri xíbiz. hállaʔ!
+  en: Me?!… Grandma, I have to buy bread. Now!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {الرِّجّال|irrijjēl} the man: {رِجّال|rijjēl} man.
+- line: 1
+  at: 4
+  text: >-
+    {يَلّي|yálli} who, that, which: one word for people and things, men and women, one or many. irrijjēl yálli… "the
+    man who…", ilbint yálli… "the girl who…" (line 3), ilká3ki yálli… "the ka3ke that…" (line 5). You will also
+    hear its short form, ílli.
+- line: 1
+  at: 6
+  text: >-
+    {عم يِحْكي|3am yíɧki} he is talking: 3am (lesson 10) before yíɧki "he talks".
+- line: 2
+  at: 2
+  text: >-
+    {صاحِب الفُرُن|ʂāɧib ilfúrun} the owner of the bakery: two nouns side by side (lesson 4). {صاحِب|ʂāɧib} owner; it
+    is also the word for "friend".
+- line: 3
+  at: 1
+  text: >-
+    {البِنْت|ilbint} the girl; also "daughter" (bint xāli, lesson 4): {بِنْتو|bíntu} his daughter (line 4).
+- line: 4
+  at: 3
+  text: >-
+    {هِيِّ|híyyi} she; "he" is {هُوِّ|húwwi}. {هِيِّ يَلّي…|híyyi yálli…} she's the one who…
+- line: 5
+  at: 3
+  text: >-
+    {شْتريْتا|štarēta} I bought it: {شْتريْت|štarēt} I bought + -a "it" (lesson 26). After yálli, Lebanese repeats the
+    thing as an ending: "the ka3ke that I bought it".
+- line: 6
+  at: 7
+  text: >-
+    {حِلو|ɧílu} nice, sweet, and of a person: good-looking, cute.
+culture: >-
+  In an old neighbourhood like Gemmayzeh, everybody knows everybody: who owns what, whose daughter is whose, and who
+  said what about whom. A balcony is the best place to keep up to date.
+words:
+- {ar: "يَلّي", tr: "yálli", en: "who, that, which"}
+- {ar: "رِجّال", tr: "rijjēl", en: "man"}
+- {ar: "صاحِب", tr: "ʂāɧib", en: "owner; friend"}
+- {ar: "بِنْت", tr: "bint", en: "girl; daughter"}
+- {ar: "هِيِّ", tr: "híyyi", en: "she"}
+- {ar: "هُوِّ", tr: "húwwi", en: "he"}
+- {ar: "شْتريْت", tr: "štarēt", en: "I bought"}
+exercise1:
+- {ar: "مين البِنْت يَلّي مع رامي؟", tr: "mīn ilbint yálli ma3 rāmi?", en: "Who's the girl who's with Rāmi?"}
+- {ar: "هَيْدا الرِّجّال يَلّي شِفْتو مْبارِح.", tr: "háyda -rrijjēl yálli šíftu mbēriɧ.", en: "This is the man I saw yesterday."}
+- {ar: "ويْن الخِبِز يَلّي شْتريْت؟", tr: "wēn ilxíbiz yálli štarēt?", en: "Where's the bread that you bought?"}
+- {ar: "هُوِّ صاحِب البيْت.", tr: "húwwi ʂāɧib ilbēt.", en: "He's the owner of the house."}
+exercise2:
+- {en: "The girl who's with him.", ar: "البِنْت يَلّي معو.", tr: "-lbint yálli má3u.", gaps: [2, 3]}
+- {en: "She's the one who makes the ka3ke.", ar: "هِيِّ يَلّي بْتَعْمِل الكعْكِة.", tr: "híyyi yálli btá3mil ilká3ki.", gaps: [1, 2]}
+- {en: "That's the owner of the bakery.", ar: "هَيْدا صاحِب الفُرُن.", tr: "háyda ʂāɧib ilfúrun.", gaps: [2]}
