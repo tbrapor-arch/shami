@@ -50,12 +50,12 @@ lessons:
 - {n: 47, en: "At the bakery", grammar: "unit nouns; dual; plurals"}
 - {n: 48, en: "Clothes", grammar: "colours"}
 - {n: 49, en: "Revision 7", review: true}
-- {n: 50, en: "An invitation", grammar: "hospitality phrases"}
-- {n: 51, en: "The weather"}
+- {n: 50, en: "Come in, come in!", grammar: "hospitality phrases"}
+- {n: 51, en: "Grandma's knee", grammar: "the weather"}
 - {n: 52, en: "She told me", grammar: "reported speech"}
 - {n: 53, en: "On the phone", grammar: "four-letter verbs"}
-- {n: 54, en: "Renting a flat"}
-- {n: 55, en: "While he was…", grammar: "kēn 3am"}
+- {n: 54, en: "A flat in Gemmayzeh", grammar: "renting; ʔábil + time"}
+- {n: 55, en: "While he was packing", grammar: "kēn 3am"}
 - {n: 56, en: "Revision 8", review: true}
 - {n: 57, en: "At the bank", grammar: "Measure X"}
 - {n: 58, en: "An appointment", grammar: "dates; ordinals"}

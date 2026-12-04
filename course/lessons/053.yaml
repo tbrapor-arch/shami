@@ -1,0 +1,138 @@
+n: 53
+title: {en: "On the phone", ar: "عالتِّلِفوْن", tr: "3a-ttelefōn"}
+setting: >-
+  Saturday morning in Tēta's courtyard. Rāmi has come for coffee. Adam has had Rīm's number since yesterday, and has
+  not called yet.
+dialogue:
+- who: rami
+  ar: يَلّا، تلْفِنْلا! صرْلك ساعة عم تِتْفرّج عالتِّلِفوْن.
+  tr: yálla, talfínla! ʂárlak sē3a 3am titfárraj 3a-ttelefōn.
+  en: Come on, call her! You've been staring at your phone for an hour.
+- who: adam
+  ar: وشو بْقِلّا؟ بِالعربي وَلّا بِالفْرِنْساوي؟
+  tr: w šū bʔílla? bi-l3árabi wálla bi-lfrinsēwi?
+  en: And what do I tell her? In Arabic or in French?
+- who: rami
+  ar: بِالعربي، أكيد! وإذا تْلخْبطِت، أنا بْترْجِمْلك.
+  tr: bi-l3árabi, akīd! w íza tlaxbáʈit, ána btarjímlak.
+  en: In Arabic, of course! And if you get muddled, I'll translate for you.
+- who: abu_rim
+  stage: Adam calls. Rīm has left her phone on the bakery counter, and a man's voice answers.
+  ar: أيْه، مين معي؟
+  tr: ē, mīn má3i?
+  en: Yes, who's this?
+  lit: yes, who with-me
+- who: adam
+  ar: مرْحبا… فيي إحْكي مع ريم، لَوْ سمحْت؟
+  tr: márɧaba… fíyi íɧki ma3 rīm, law samáɧt?
+  en: Hello… may I speak to Rīm, please?
+- who: adam
+  stage: his hand over the phone, to Rāmi
+  ar: هَيْدا بَيّا! تْلخْبطِت! شو بْقِلّو؟
+  tr: háyda báyya! tlaxbáʈit! šū bʔíllu?
+  en: It's her father! I'm all muddled! What do I tell him?
+- who: rami
+  ar: قِلّو إسْمك، يا حبيبي!
+  tr: ʔíllu ísmak, ya ɧabībi!
+  en: Tell him your name, mate!
+- who: adam
+  ar: أنا… آدم، اِبِن كريم.
+  tr: ána… ādam, íbin karīm.
+  en: It's… Adam, Karīm's son.
+- who: abu_rim
+  stage: a long silence
+  ar: اِبِن كريم… تبع القميص الأخْضر؟
+  tr: íbin karīm… tába3 ilʔamīʂ ilʔáxɖar?
+  en: Karīm's son… the one with the green shirt?
+- who: rami
+  stage: whispering
+  ar: سكّر، سكّر!
+  tr: sákkir, sákkir!
+  en: Hang up, hang up!
+- who: adam
+  ar: أيْه… بسّ أنا ما بْحِبّ الأخْضر!
+  tr: ē… bass ána ma bɧibb ilʔáxɖar!
+  en: Yes… but I don't like green!
+- who: abu_rim
+  stage: laughing
+  ar: ولا أنا. ريم! تعي، في واحد بدّو يِحْكي معِك.
+  tr: wála ána. rīm! tá3i, fī wāɧad báddu yíɧki má3ik.
+  en: Me neither. Rīm! Come here, there's someone who wants to talk to you.
+- who: adam
+  stage: his hand over the phone again
+  ar: جايِة! شو بْقِلّا؟
+  tr: jēyi! šū bʔílla?
+  en: She's coming! What do I tell her?
+- who: rami
+  ar: قِلّا مرْحبا… وحْكي بِالعربي!
+  tr: ʔílla márɧaba… w ɧkī bi-l3árabi!
+  en: Tell her hello… and speak Arabic!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {تلْفِنْلا|talfínla} call her!: {تلْفِن|tálfin} phone! + -la "to her". {تلْفن|tálfan} he phoned is a verb of four
+    letters (t-l-f-n), made from {تلِفوْن|telefōn}. Its "I" form: {تلْفنِت|talfánit} I phoned.
+- line: 2
+  at: 2
+  text: >-
+    {بْقِلّا|bʔílla} I tell her: {بْقول|bʔūl} I say + -la; the ū becomes a short i, as in {قِلّي|ʔílli} (lesson 40).
+- line: 3
+  at: 4
+  text: >-
+    {تْلخْبطِت|tlaxbáʈit} you got muddled (in line 6: I got muddled): another four-letter verb, with t- in front
+    like the verbs of lesson 37: {تْلخْبط|tláxbaʈ} he got confused.
+- line: 3
+  at: 6
+  text: >-
+    {بْترْجِمْلك|btarjímlak} I translate for you: {ترْجم|tárjam} he translated, four letters again, + -lak.
+- line: 4
+  at: 3
+  text: >-
+    {مين معي؟|mīn má3i?} who's this?, the usual question on the phone, literally "who (is) with me?"
+- line: 9
+  at: 3
+  text: >-
+    {تبع القميص|tába3 ilʔamīʂ} the one with the shirt: {تبع|tába3} (lesson 34) also links a person to something
+    that marks him.
+- line: 10
+  at: 1
+  text: >-
+    {سكّر|sákkir} close! (lesson 43) is also "hang up!" on the phone.
+- line: 12
+  at: 1
+  text: >-
+    {ولا أنا|wála ána} me neither: {ولا|wála} not even, nor.
+boxes:
+- title: Verbs of four letters
+  text: >-
+    They follow the pattern of {علّم|3állam} (lesson 36), with two different letters in the middle:
+    {تلْفن|tálfan} he phoned, {بْتلْفِن|btálfin} I phone · {ترْجم|tárjam} he translated, {بْترْجِم|btárjim} I
+    translate. With t- in front, like the verbs of lesson 37: {تْلخْبط|tláxbaʈ} he got muddled.
+culture: >-
+  The Lebanese live on their phones, and mostly on voice messages: a long message in the morning, an answer at
+  noon, a whole conversation without anyone picking up. A real call is a bigger step, and the person who answers
+  is not always the one you dialled: phones get passed around the family table, and a parent may well ask
+  "mīn má3i?" first.
+words:
+- {ar: "تلْفن", tr: "tálfan", en: "he phoned (talfínla: call her!)"}
+- {ar: "تْلخْبط", tr: "tláxbaʈ", en: "he got muddled, confused"}
+- {ar: "ترْجم", tr: "tárjam", en: "he translated"}
+- {ar: "مين معي؟", tr: "mīn má3i?", en: "who's this? (on the phone)"}
+- {ar: "اِبِن", tr: "íbin", en: "son"}
+- {ar: "سكّر", tr: "sákkir", en: "hang up! (close!)"}
+- {ar: "ولا", tr: "wála", en: "not even, nor (wála ána: me neither)"}
+- {ar: "تعي", tr: "tá3i", en: "come! (to a woman)"}
+- {ar: "جايِة", tr: "jēyi", en: "coming (f)"}
+exercise1:
+- {ar: "تلْفِنْلي بُكْرا.", tr: "talfínli búkra.", en: "Call me tomorrow."}
+- {ar: "تلْفنِت لماما مْبارِح.", tr: "talfánit la-māma mbēriɧ.", en: "I phoned Mum yesterday."}
+- {ar: "رامي بيترْجِمْلي كِلّ شي.", tr: "rāmi bitarjímli kill šī.", en: "Rāmi translates everything for me."}
+- {ar: "تْلخْبطِت كْتير.", tr: "tlaxbáʈit ktīr.", en: "I got really muddled."}
+- {ar: "مين معي، لَوْ سمحْت؟", tr: "mīn má3i, law samáɧt?", en: "Who's this, please?"}
+- {ar: "في واحد بدّو يِحْكي معك.", tr: "fī wāɧad báddu yíɧki má3ak.", en: "There's someone who wants to talk to you."}
+exercise2:
+- {en: "Call her!", ar: "تلْفِنْلا!", tr: "talfínla!", gaps: [1]}
+- {en: "Who's this?", ar: "مين معي؟", tr: "mīn má3i?", gaps: [2]}
+- {en: "I'll translate for you.", ar: "أنا بْترْجِمْلك.", tr: "ána btarjímlak.", gaps: [2]}
+- {en: "Me neither.", ar: "ولا أنا.", tr: "wála ána.", gaps: [1]}

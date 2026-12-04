@@ -1,0 +1,132 @@
+n: 52
+title: {en: "She told me", ar: "قالِتْلي", tr: "ʔālítli"}
+setting: >-
+  Friday afternoon. Náda drops in at Tēta's after university. At the dinner she and Rīm swapped numbers, and they
+  have been texting ever since.
+dialogue:
+- who: nada
+  ar: آدم، تعا لهوْن! بْتعْرِف شو قالِتْلي ريم؟
+  tr: ādam, tá3a la-hōn! btá3rif šū ʔālítli rīm?
+  en: Adam, come here! Do you know what Rīm told me?
+- who: adam
+  ar: لأ. شو قالِتْلِك؟
+  tr: laʔ. šū ʔālítlik?
+  en: No. What did she tell you?
+- who: nada
+  ar: قالِت إنّو إمّا وبَيّك حِكْيوا ساعة بِالفُرُن اليوْم.
+  tr: ʔālit ínnu ímma w báyyak ɧíkyu sē3a bi-lfúrun ilyōm.
+  en: She said her mother and your father talked for an hour at the bakery today.
+- who: adam
+  ar: ساعة؟! وبابا قلّي إنّو راح يِشْتري خِبِز وبسّ!
+  tr: sē3a?! w bāba ʔálli ínnu rāɧ yíštri xíbiz w bass!
+  en: An hour?! And Dad told me he was just going to buy bread!
+  lit: and Dad told-me that he-went he-buys bread and that's-all
+- who: nada
+  ar: 'وقالِت كمان إنّو بَيّا سأل: "ساعة؟ مع كريم؟!"'
+  tr: 'w ʔālit kamēn ínnu báyya sáʔal: "sē3a? ma3 karīm?!"'
+  en: 'And she also said her father asked: "An hour? With Karīm?!"'
+- who: adam
+  ar: يا ألله… وإمّ ريم شو قالِتْلو؟
+  tr: ya álla… w imm rīm šū ʔālítlu?
+  en: Oh God… and what did Imm Rīm tell him?
+- who: nada
+  ar: 'قالِتْلو: "صاحِب قديم، ما تْخاف."'
+  tr: 'ʔālítlu: "ʂāɧib ʔadīm, ma txāf."'
+  en: 'She told him: "An old friend, don''t worry."'
+- who: adam
+  ar: وريم؟ ما قالِت شي عنّي؟
+  tr: w rīm? ma ʔālit šī 3ánni?
+  en: And Rīm? Didn't she say anything about me?
+- who: nada
+  stage: smiling
+  ar: سألِتْني إذا عِنْدك حبيبِة.
+  tr: saʔalítni íza 3índak ɧabībi.
+  en: She asked me if you have a girlfriend.
+- who: adam
+  ar: وشو قِلْتِلّا؟
+  tr: w šū ʔiltílla?
+  en: And what did you tell her?
+- who: nada
+  ar: قِلْتِلّا إنّو عِنْدك وِحْدِة بسّ… تيْتة!
+  tr: ʔiltílla ínnu 3índak wíɧdi bass… tēta!
+  en: I told her you've only got one woman in your life… Grandma!
+- who: nada
+  ar: وهَيْدا رقِم تلِفوْنا. تلْفِنْلا!
+  tr: w háyda ráʔim telefōna. talfínla!
+  en: And here's her phone number. Call her!
+- who: adam
+  ar: طيِّب… بسّ بُكْرا. هلّق ما فيي.
+  tr: ʈáyyib… bass búkra. hállaʔ ma fíyi.
+  en: OK… but tomorrow. I can't right now.
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {قالِتْلي|ʔālítli} she told me: {قالِت|ʔālit} she said + -li "to me", and the stress moves forward. In
+    line 2 {قالِتْلِك|ʔālítlik} she told you (to a woman), in line 6 {قالِتْلو|ʔālítlu} she told him.
+- line: 3
+  at: 2
+  text: >-
+    {قالِت إنّو|ʔālit ínnu} she said that: reported speech is simply ʔāl + ínnu (lesson 30) + what was said. The
+    tense stays as the speaker said it.
+- line: 3
+  at: 3
+  text: >-
+    {إمّا|ímma} her mother: {إمّ|imm} + -a "her". {بَيّك|báyyak} your father, {بَيّا|báyya} her father (line 5):
+    {بَيّ|bayy} father (lesson 4).
+- line: 3
+  at: 5
+  text: >-
+    {حِكْيوا|ɧíkyu} they talked: {حِكي|ɧíki} he talked (lesson 12), "they" -yu.
+- line: 4
+  at: 3
+  text: >-
+    {قلّي|ʔálli} he told me: {قال|ʔāl} + -li; the long ā gets short before the double l. Compare
+    {قِلّي|ʔílli} tell me! (lesson 40).
+- line: 7
+  at: 4
+  text: >-
+    {ما تْخاف|ma txāf} don't be afraid, don't worry: {خاف|xāf} he was afraid; ma + t- for "don't" (lesson 20).
+- line: 9
+  at: 1
+  text: >-
+    {سألِتْني إذا|saʔalítni íza} she asked me if: {سأل|sáʔal} he asked; after "ask", {إذا|íza} (lesson 32) means
+    "whether". {حبيبِة|ɧabībi} girlfriend.
+- line: 10
+  at: 2
+  text: >-
+    {قِلْتِلّا|ʔiltílla} I told her: {قِلِت|ʔílit} I said + -la "to her". {تلْفِنْلا|talfínla} (line 12) call her:
+    we'll come to this kind of verb tomorrow.
+boxes:
+- title: Who told whom
+  text: >-
+    {قلّي|ʔálli} he told me · {قالِتْلي|ʔālítli} she told me · {قِلْتِلّو|ʔiltíllu} I told him ·
+    {قِلْتِلّا|ʔiltílla} I told her. Just read them; you will hear them so often that they will come on their own.
+culture: >-
+  In a Beirut neighbourhood the bakery is a news agency. Everyone stops by every morning, and whoever is behind the
+  counter knows who is ill, who is engaged and whose son is back from abroad. A man and a woman talking for an hour
+  at the furn will be known in the whole street before dinner.
+words:
+- {ar: "قالِتْلي", tr: "ʔālítli", en: "she told me"}
+- {ar: "حِكْيوا", tr: "ɧíkyu", en: "they talked"}
+- {ar: "قلّي", tr: "ʔálli", en: "he told me"}
+- {ar: "بَيّا", tr: "báyya", en: "her father"}
+- {ar: "سأل", tr: "sáʔal", en: "he asked"}
+- {ar: "خاف", tr: "xāf", en: "he was afraid (ma txāf: don't worry)"}
+- {ar: "قديم", tr: "ʔadīm", en: "old (a friend, a thing)"}
+- {ar: "حبيبِة", tr: "ɧabībi", en: "girlfriend"}
+- {ar: "قِلْتِلّا", tr: "ʔiltílla", en: "I told her"}
+- {ar: "رقِم", tr: "ráʔim", en: "number"}
+- {ar: "تلِفوْن", tr: "telefōn", en: "telephone"}
+exercise1:
+- {ar: "قلّي إنّو رح يِجي بُكْرا.", tr: "ʔálli ínnu raɧ yíji búkra.", en: "He told me he'll come tomorrow."}
+- {ar: "قالِتْلي إنّا تعْبانِة.", tr: "ʔālítli ínna ta3bāni.", en: "She told me she was tired."}
+- {ar: "سألِتْني إذا بْحِبّ القهْوِة.", tr: "saʔalítni íza bɧibb ilʔáhwi.", en: "She asked me if I like coffee."}
+- {ar: "ما تْخاف، أنا معك.", tr: "ma txāf, ána má3ak.", en: "Don't worry, I'm with you."}
+- {ar: "شو رقِم تلِفوْنك؟", tr: "šū ráʔim telefōnak?", en: "What's your phone number?"}
+- {ar: "قِلْتِلّو كِلّ شي.", tr: "ʔiltíllu kill šī.", en: "I told him everything."}
+exercise2:
+- {en: "What did she tell you (to a man)?", ar: "شو قالِتْلك؟", tr: "šū ʔālítlak?", gaps: [2]}
+- {en: "Dad told me.", ar: "بابا قلّي.", tr: "bāba ʔálli.", gaps: [2]}
+- {en: "I told her.", ar: "قِلْتِلّا.", tr: "ʔiltílla.", gaps: [1]}
+- {en: "She asked me if you have a girlfriend.", ar: "سألِتْني إذا عِنْدك حبيبِة.", tr: "saʔalítni íza 3índak ɧabībi.", gaps: [1, 2]}

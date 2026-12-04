@@ -1,0 +1,126 @@
+n: 55
+title: {en: "While he was packing", ar: "وهُوِّ عم يْطلِّع", tr: "w húwwi 3am yʈálli3"}
+setting: >-
+  Tuesday evening, the café in Mar Mikhael. Karīm flew back to Paris this morning; Tēta said goodbye at home, and
+  Adam took him to the airport. Rāmi and Náda want to know everything.
+dialogue:
+- who: nada
+  ar: كيف كان المطار؟ عمّي بِكي؟
+  tr: kīf kēn ilmaʈār? 3ámmi bíki?
+  en: How was the airport? Did my uncle cry?
+- who: adam
+  ar: لأ… بسّ اسْمعوا شو صار.
+  tr: laʔ… bass smá3u šū ʂār.
+  en: No… but listen to what happened.
+- who: adam
+  ar: مْبارِح بِاللّيْل، كان بابا عم يْنام، وتيْتة كانِت عم تْعبّي شنْطْتو.
+  tr: mbēriɧ bi-llēl, kēn bāba 3am ynēm, w tēta kēnit 3am t3ábbi šánʈtu.
+  en: Last night, Dad was sleeping, and Grandma was filling his suitcase.
+- who: rami
+  ar: شو حطِّتْلو؟
+  tr: šū ɧaʈʈítlu?
+  en: What did she put in for him?
+- who: adam
+  ar: زعْتر، زيْت، جِبْنِة، كِبِّة… وتْلات كيلو مُجدّرة!
+  tr: zá3tar, zēt, jíbni, kíbbi… w tlēt kīlu mujáddara!
+  en: Za3tar, oil, cheese, kibbeh… and three kilos of mujaddara!
+- who: nada
+  ar: وبِالمطار؟
+  tr: w bi-lmaʈār?
+  en: And at the airport?
+- who: adam
+  ar: الشّنْطة كانِت تْقيلِة كْتير. كان لازِم يْطلِّع نُصّ الغْراض.
+  tr: iššánʈa kēnit tʔīli ktīr. kēn lēzim yʈálli3 nuʂʂ ilɣrāɖ.
+  en: The suitcase was far too heavy. He had to take out half the things.
+- who: rami
+  ar: وشو طلّع؟ الكِبِّة؟
+  tr: w šū ʈálla3? ilkíbbi?
+  en: And what did he take out? The kibbeh?
+- who: adam
+  ar: لأ! وهُوِّ عم يْطلِّع الغْراض، كان عم يِحْكي مع تيْتة عالتِّلِفوْن…
+  tr: laʔ! w húwwi 3am yʈálli3 ilɣrāɖ, kēn 3am yíɧki ma3 tēta 3a-ttelefōn…
+  en: No! While he was taking things out, he was talking to Grandma on the phone…
+- who: adam
+  ar: وطلّع تْيابو!
+  tr: w ʈálla3 tyēbu!
+  en: And he took out his clothes!
+- who: nada
+  ar: تْيابو؟! يعْني راح عباريس بلا تْياب؟
+  tr: tyēbu?! yá3ni rāɧ 3a-bārīs bála tyēb?
+  en: His clothes?! So he went to Paris without any clothes?
+- who: adam
+  ar: أيْه… بسّ مع تْلات كيلو مُجدّرة!
+  tr: ē… bass ma3 tlēt kīlu mujáddara!
+  en: Yes… but with three kilos of mujaddara!
+- who: rami
+  ar: يعْني رح يِرْجع ياخُد تْيابو.
+  tr: yá3ni raɧ yírja3 yēxud tyēbu.
+  en: So he'll be back to fetch his clothes.
+- who: adam
+  ar: 'هيْك قال لتيْتة: "آدم رح يْجيب التّْياب. أنا راجِع بِالصّيْف."'
+  tr: 'hēk ʔāl la-tēta: "ādam raɧ yjīb -ttyēb. ána rēji3 bi-ʂʂēf."'
+  en: 'That''s what he told Grandma: "Adam will bring the clothes home. I''m coming back in the summer."'
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {بِكي|bíki} he cried: like {حِكي|ɧíki} he talked (lesson 12).
+- line: 3
+  at: 3
+  text: >-
+    {كان… عم يْنام|kēn… 3am ynēm} he was sleeping: {كان|kēn} + {عم|3am} + the plain form. kēn alone with the plain
+    form meant "used to" (lesson 39); with 3am, it is "was in the middle of". For her: {كانِت عم|kēnit 3am}.
+- line: 3
+  at: 10
+  text: >-
+    {تْعبّي|t3ábbi} she fills: {عبّى|3ábba} he filled.
+- line: 3
+  at: 11
+  text: >-
+    {شنْطْتو|šánʈtu} his suitcase: {شنْطة|šánʈa} (lesson 44) + -u, with the -t- of lesson 51 (ríkbti).
+- line: 4
+  at: 2
+  text: >-
+    {حطِّتْلو|ɧaʈʈítlu} she put (in) for him: {حطِّت|ɧáʈʈit} she put + -lu. You met {حُطّ|ɧuʈʈ} put! in lesson 20.
+- line: 7
+  at: 3
+  text: >-
+    {تْقيلِة|tʔīli} heavy (f): {تْقيل|tʔīl}.
+- line: 9
+  at: 2
+  text: >-
+    {وهُوِّ عم|w húwwi 3am} while he was, literally "and he (was) -ing": w + húwwi, híyyi, ána… + 3am + the verb.
+    {يْطلِّع|yʈálli3} he takes out: {طلّع|ʈálla3} he took out (line 8), the Measure II partner of
+    {طِلِع|ʈíli3} he went out.
+- line: 14
+  at: 9
+  text: >-
+    {راجِع|rēji3} coming back: the participle of {رِجِع|ríji3}, used for a plan, like {جايي|jēyi} I'm coming
+    (lesson 36).
+culture: >-
+  No Lebanese leaves for abroad with an empty suitcase. Mothers and grandmothers pack the home stores: za3tar from the village, olive oil, labneh balls in oil, makdous, kishk, jars of jam. Airport check-in
+  desks in Beirut know the scene well: the scales, the sighs, and the family unpacking half a kitchen on the floor.
+words:
+- {ar: "بِكي", tr: "bíki", en: "he cried"}
+- {ar: "عبّى", tr: "3ábba", en: "he filled"}
+- {ar: "حطّ", tr: "ɧaʈʈ", en: "he put"}
+- {ar: "زيْت", tr: "zēt", en: "oil (olive oil)"}
+- {ar: "كِبِّة", tr: "kíbbi", en: "kibbeh"}
+- {ar: "تْقيل", tr: "tʔīl", en: "heavy (f tʔīli)"}
+- {ar: "طلّع", tr: "ʈálla3", en: "he took out"}
+- {ar: "غْراض", tr: "ɣrāɖ", en: "things, stuff"}
+- {ar: "تْياب", tr: "tyēb", en: "clothes"}
+- {ar: "صيْف", tr: "ʂēf", en: "summer"}
+- {ar: "راجِع", tr: "rēji3", en: "coming back"}
+exercise1:
+- {ar: "كِنِت عم آكُل لمّا تلْفنِت.", tr: "kínit 3am ēkul lámma talfánit.", en: "I was eating when you phoned."}
+- {ar: "وهِيِّ عم تُطْبُخ، كانِت عم تِحْكي عالتِّلِفوْن.", tr: "w híyyi 3am túʈbux, kēnit 3am tíɧki 3a-ttelefōn.", en: "While she was cooking, she was talking on the phone."}
+- {ar: "الشّنْطة تْقيلِة كْتير.", tr: "iššánʈa tʔīli ktīr.", en: "The suitcase is very heavy."}
+- {ar: "عبّيْت القنينِة مَيّ.", tr: "3abbēt ilʔanīni mayy.", en: "I filled the bottle with water."}
+- {ar: "طلِّع الغْراض مِن الشّنْطة!", tr: "ʈálli3 ilɣrāɖ min iššánʈa!", en: "Take the things out of the suitcase!"}
+- {ar: "أنا راجِع بِالصّيْف.", tr: "ána rēji3 bi-ʂʂēf.", en: "I'm coming back in the summer."}
+exercise2:
+- {en: "Dad was sleeping.", ar: "بابا كان عم يْنام.", tr: "bāba kēn 3am ynēm.", gaps: [2, 3]}
+- {en: "The suitcase was heavy.", ar: "الشّنْطة كانِت تْقيلِة.", tr: "iššánʈa kēnit tʔīli.", gaps: [3]}
+- {en: "He took out his clothes.", ar: "طلّع تْيابو.", tr: "ʈálla3 tyēbu.", gaps: [2]}
+- {en: "I'm coming back in the summer.", ar: "أنا راجِع بِالصّيْف.", tr: "ána rēji3 bi-ʂʂēf.", gaps: [2, 3]}

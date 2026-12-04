@@ -6,7 +6,8 @@ Read this, then two or three written lessons, before writing a new one.
 ## The spirit: the "one lesson a day" method
 
 - **Passive first.** Lessons 1–49: the learner reads aloud, understands, repeats. Nothing is to be learnt by heart.
-  From lesson 50, the second wave: each day, also go back to lesson *n* − 49 and say it from the English.
+  From lesson 50, the second wave: each day, also go back to lesson *n* − 49 and say it from the English (the app
+  shows the pointer on every lesson from 50 by itself; nothing to add in the YAML).
 - **Short, natural, a little funny.** A real scene of Adam's life in Beirut, growing slowly through the course
   (dialogue only, Arabic words): lessons 1–21 about 5–8 lines and 20–35 words; 22–35 about 7–9 lines and 30–45
   words; **36–49: 9–11 lines, 50–65 words**; 50–70: 10–14 lines, 70–100 words; 71–100: 12–17 lines, 95–130 words.
@@ -78,8 +79,13 @@ ate Tēta's mujaddara every day, Adam buys bread every day to see **Rīm**, the 
 it is his heart, not his stomach. Week 7 (the father's visit): cleaning the father's old room, a photo of his
 first love, who is **Imm Rīm (Lēli)**, Rīm's mother; the father, **Karīm**, lands and drives Abu Ali's old taxi from
 the airport; the mujaddara contest is won by Adam's plate… made with Imm Rīm; Karīm and Lēli meet again at the
-bakery; green shirts for the dinner. **Lesson 50 is that dinner** (Imm Rīm's family at Tēta's), and the second
-wave starts.
+bakery; green shirts for the dinner. Week 8 (second wave starts): the dinner at Tēta's, where **Abu Rīm** (the
+baker, Lēli's husband) turns up in a green shirt too; a rainy Thursday that Tēta's knee forecast better than the TV;
+Náda reports what Rīm told her (Karīm and Lēli talked an hour at the bakery; Rīm asked if Adam has a girlfriend);
+Adam calls Rīm and gets her father first ("the one with the green shirt?"); Adam decides to stay until the summer
+and takes a flat in Gemmayzeh, two streets from Tēta, whose window looks onto the bakery (Karīm pays the first
+month); Karīm flies back to Paris with Tēta's mujaddara but without his clothes, and says he is coming back in the
+summer. Lesson 57 starts Adam's new life on his own (the bank).
 
 Before a week is committed, have its story read cold by a reviewer who sees only the settings and the dialogues:
 every surprise must be understandable without the notes, days and places must follow from one lesson to the next,

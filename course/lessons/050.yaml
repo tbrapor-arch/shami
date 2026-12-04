@@ -1,0 +1,140 @@
+n: 50
+title: {en: "Come in, come in!", ar: "تْفضّْلوا!", tr: "tfáɖɖlu!"}
+intro: >-
+  Lesson 50: the second wave begins. From today, after the new lesson, go back to lesson 1, cover the Arabic and
+  say each line from the English. Tomorrow lesson 51 and lesson 2, and so on: one new lesson, one old one. The old
+  lessons will feel short and easy. That is the point: what you read seven weeks ago is now yours.
+setting: >-
+  Wednesday evening, the dinner at Tēta's. The doorbell rings: Imm Rīm, Rīm, and a man Adam has never met. Karīm and
+  Adam are in their new green shirts; Rāmi and Náda are already at the table.
+dialogue:
+- who: teta
+  ar: أهْلا وسهْلا! تْفضّْلوا، تْفضّْلوا… نوّرْتونا!
+  tr: áhla w sáhla! tfáɖɖlu, tfáɖɖlu… nawwartūna!
+  en: Welcome! Come in, come in… how lovely to have you!
+  lit: you-lit-us
+- who: imm_rim
+  ar: الله يْخلّيكي. هَيْدا إلِك، حِلو مِن الفُرُن.
+  tr: álla yxallīki. háyda ílik, ɧílu min ilfúrun.
+  en: Thank you. This is for you, sweets from the bakery.
+  lit: God keep-you. this for-you, sweet from the-bakery
+- who: abu_rim
+  ar: مسا الخيْر. أنا أبو ريم، جوْز ليْلي.
+  tr: mása -lxēr. ána ábu rīm, jōz lēli.
+  en: Good evening. I'm Abu Rīm, Lēli's husband.
+- who: father
+  ar: أهْلا فيك! تْشرّفْنا. تْفضّل، تْفضّل.
+  tr: áhla fīk! tšarráfna. tfáɖɖal, tfáɖɖal.
+  en: Welcome! Pleased to meet you. Come in, come in.
+  lit: we-were-honoured
+- who: adam
+  stage: quietly, to Tēta
+  ar: تيْتة… شوفي قميصو! أخْضر!
+  tr: tēta… šūfi ʔamīʂu! áxɖar!
+  en: Grandma… look at his shirt! Green!
+- who: abu_rim
+  stage: proudly
+  ar: ليْلي اشْترِتْلي ياه. بِتْحِبّ الأخْضر.
+  tr: lēli štarítli yēh. bitɧíbb ilʔáxɖar.
+  en: Lēli bought it for me. She likes green.
+- who: teta
+  ar: يَلّا، السُّفْرة جاهْزِة! كِلوا، كِلوا!
+  tr: yálla, issúfra jēhzi! kílu, kílu!
+  en: Come on, the table is ready! Eat, eat!
+- who: nada
+  ar: كْتير طيِّب يا تيْتة! مين طبخ كِلّ هَيْدا؟
+  tr: ktīr ʈáyyib ya tēta! mīn ʈábax kill háyda?
+  en: It's delicious, Tēta! Who cooked all this?
+- who: teta
+  ar: كِلّْنا… حتّى كريم! صحّْتيْن! كِلي كمان.
+  tr: kíllna… ɧátta karīm! ʂaɧɧtēn! kíli kamēn.
+  en: All of us… even Karīm! Enjoy! Have some more.
+- who: rim
+  ar: مِرْسي، شْبِعِت. يِسْلمو إيدَيْكي.
+  tr: ^Fmerci, šbí3it. yíslamu idáyki.
+  en: Thank you, I'm full. It was wonderful.
+  lit: thank-you, I-got-full. may-they-be-safe your-hands
+- who: teta
+  ar: شْبِعْتي؟ بعْدِك ما أكلْتي شي!
+  tr: šbí3ti? bá3dik ma ʔakálti šī!
+  en: Full? You haven't eaten a thing yet!
+- who: abu_rim
+  stage: to Karīm
+  ar: إنْتَ كريم؟ ليْلي حِكْيِتْلي عنّك كْتير…
+  tr: ínta karīm? lēli ɧikyítli 3ánnak ktīr…
+  en: So you're Karīm? Lēli has told me a lot about you…
+- who: father
+  stage: going a little red
+  ar: وقميصك… حِلو كْتير.
+  tr: w ʔamīʂak… ɧílu ktīr.
+  en: And your shirt… is very nice.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {تْفضّْلوا|tfáɖɖlu} come in, sit down, help yourselves: the plural of {تْفضّل|tfáɖɖal} (lesson 6). Karīm uses
+    tfáɖɖal for one man in line 4; to a woman, tfáɖɖali.
+- line: 1
+  at: 5
+  text: >-
+    {نوّرْتونا|nawwartūna} you have lit up our home: what a host says to guests who arrive. Literally "you lit us
+    (up)".
+- line: 2
+  at: 2
+  text: >-
+    {الله يْخلّيكي|álla yxallīki} God keep you (to a woman), a warm "thank you"; to a man, álla yxallīk.
+- line: 2
+  at: 5
+  text: >-
+    {حِلو|ɧílu} nice (lesson 2) also means "sweets, dessert": guests often arrive with a box of them.
+- line: 6
+  at: 2
+  text: >-
+    {اشْترِتْلي|štarítli} she bought for me: {اشْترِت|štárit} she bought + -li "for me"; the stress moves to the
+    new syllable. {ياه|yēh} is "it", the second object (lesson 44).
+- line: 9
+  at: 4
+  text: >-
+    {صحّْتيْن|ʂaɧɧtēn} enjoy (your meal), said to someone eating; literally "two healths". The answer is
+    {عَ قلْبك|3a ʔálbak} "on your heart", or simply merci.
+- line: 10
+  at: 3
+  text: >-
+    {يِسْلمو إيدَيْكي|yíslamu idáyki} thank you for the food (to the woman who cooked), literally "may your hands be
+    safe"; to a man, yíslamu idēk.
+- line: 11
+  at: 2
+  text: >-
+    {بعْدِك ما أكلْتي|bá3dik ma ʔakálti} you still haven't eaten: bá3d- + not (lesson 40).
+culture: >-
+  At a Lebanese table, a guest who says "I'm full" is not believed the first time, nor the second. The host keeps
+  filling the plate, and the guest keeps refusing politely: it is a game both sides know. To really stop, leave a
+  little food on the plate, praise the cook (yíslamu idáyki!) and say {دايْمِة|dāymi}, "may it (your table) always be
+  so".
+words:
+- {ar: "تْفضّْلوا", tr: "tfáɖɖlu", en: "come in, please (plural)"}
+- {ar: "نوّرْتونا", tr: "nawwartūna", en: "how lovely to have you (to guests)"}
+- {ar: "الله يْخلّيك", tr: "álla yxallīk", en: "thank you (God keep you)"}
+- {ar: "حِلو", tr: "ɧílu", en: "sweets, dessert"}
+- {ar: "مسا الخيْر", tr: "mása -lxēr", en: "good evening"}
+- {ar: "جوْز", tr: "jōz", en: "husband"}
+- {ar: "تْشرّفْنا", tr: "tšarráfna", en: "pleased to meet you"}
+- {ar: "سُفْرة", tr: "súfra", en: "dining table"}
+- {ar: "جاهْزِة", tr: "jēhzi", en: "ready (f)"}
+- {ar: "كِلوا", tr: "kílu", en: "eat! (plural; kíli to a woman)"}
+- {ar: "حتّى", tr: "ɧátta", en: "even"}
+- {ar: "صحّْتيْن", tr: "ʂaɧɧtēn", en: "enjoy your meal"}
+- {ar: "شْبِعِت", tr: "šbí3it", en: "I'm full (šíbi3: he got full)"}
+- {ar: "يِسْلمو إيديْك", tr: "yíslamu idēk", en: "thank you for the food (bless your hands)"}
+exercise1:
+- {ar: "تْفضّْلوا، السُّفْرة جاهْزِة!", tr: "tfáɖɖlu, issúfra jēhzi!", en: "Please, the table is ready!"}
+- {ar: "حتّى بابا طبخ!", tr: "ɧátta bāba ʈábax!", en: "Even Dad cooked!"}
+- {ar: "إمّ رامي اشْترِتْلي قميص.", tr: "imm rāmi štarítli ʔamīʂ.", en: "Imm Rāmi bought me a shirt."}
+- {ar: "مسا الخيْر يا تيْتة!", tr: "mása -lxēr ya tēta!", en: "Good evening, Grandma!"}
+- {ar: "كِلي كمان يا ندى.", tr: "kíli kamēn ya náda.", en: "Have some more, Náda."}
+- {ar: "مِرْسي، شْبِعِت.", tr: "^Fmerci, šbí3it.", en: "Thank you, I'm full."}
+exercise2:
+- {en: "Welcome! Come in!", ar: "أهْلا وسهْلا! تْفضّْلوا!", tr: "áhla w sáhla! tfáɖɖlu!", gaps: [3]}
+- {en: "Eat, eat!", ar: "كِلوا، كِلوا!", tr: "kílu, kílu!", gaps: [1, 2]}
+- {en: "Thank you for the food (to a woman).", ar: "يِسْلمو إيدَيْكي.", tr: "yíslamu idáyki.", gaps: [1, 2]}
+- {en: "Lēli bought it for me.", ar: "ليْلي اشْترِتْلي ياه.", tr: "lēli štarítli yēh.", gaps: [2, 3]}

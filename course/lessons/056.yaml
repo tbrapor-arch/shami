@@ -1,0 +1,106 @@
+n: 56
+review: true
+title: {en: "Revision 8", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  The first week of the second wave is done: seven new lessons, and lessons 1 to 7 said again from the English.
+  This week brought the words of a Lebanese table, the weather, what people told each other, the verbs of four
+  letters and "was doing". Read Adam's diary, then the recap.
+setting: >-
+  Tuesday night, at Tēta's. The father's room is quiet again. Adam writes in his diary.
+dialogue:
+- who: adam
+  ar: الأرْبْعا بِالعشا، أبو ريم كان كمان لابِس قميص أخْضر… مِتِل بابا!
+  tr: lʔúrb3a bi-l3áša, ábu rīm kēn kamēn lēbis ʔamīʂ áxɖar… mítil bāba!
+  en: On Wednesday, at the dinner, Abu Rīm was wearing a green shirt too… like Dad!
+- who: adam
+  ar: الخميس، تيْتة قالِت إنّو رح تْشتي… وكان معا حقّ.
+  tr: ilxamīs, tēta ʔālit ínnu raɧ tšáti… w kēn má3a ɧaʔʔ.
+  en: On Thursday, Grandma said it was going to rain… and she was right.
+- who: adam
+  ar: السّبِت تلْفنِت لريم… وحْكيت مع بَيّا!
+  tr: issábit talfánit la-rīm… w ɧkīt ma3 báyya!
+  en: On Saturday I phoned Rīm… and talked to her father!
+- who: adam
+  ar: التّْنيْن، أخدْنا شِقّة… وشِبّاكا عالفُرُن.
+  tr: ittnēn, ʔaxádna šíʔʔa… w šibbēka 3a-lfúrun.
+  en: On Monday, we took a flat… and its window looks onto the bakery.
+  lit: and its-window onto-the-bakery
+- who: adam
+  ar: واليوْم بابا رِجِع عباريس، بلا تْياب… بسّ مع مُجدّرة.
+  tr: w ilyōm bāba ríji3 3a-bārīs, bála tyēb… bass ma3 mujáddara.
+  en: And today Dad went back to Paris, without his clothes… but with mujaddara.
+notes:
+- line: 1
+  at: 7
+  text: >-
+    {لابِس|lēbis} wearing: the participle of {لِبِس|líbis} he put on (clothes), used for a state, like
+    {راجِع|rēji3} (lesson 55).
+- line: 4
+  at: 2
+  text: >-
+    {أخدْنا|ʔaxádna} we took (lesson 26: ʔáxad). {شِبّاكا|šibbēka} its window (the flat's): šibbēk + -a.
+review_sections:
+- title: "1 At the table"
+  text: >-
+    What hosts and guests say, in the order you will hear it.
+  rows:
+  - ["أهْلا وسهْلا! تْفضّْلوا!", "áhla w sáhla! tfáɖɖlu!", "welcome! come in! (lesson 50)"]
+  - ["نوّرْتونا – الله يْخلّيك", "nawwartūna – álla yxallīk", "how lovely to have you – thank you"]
+  - ["كِلوا! كِلي كمان!", "kílu! kíli kamēn!", "eat! (pl.) have some more! (f)"]
+  - ["صحّْتيْن", "ʂaɧɧtēn", "enjoy your meal"]
+  - ["شْبِعِت، يِسْلمو إيديْك", "šbí3it, yíslamu idēk", "I'm full, thank you for the food"]
+- title: "2 The weather"
+  rows:
+  - ["عم تْشتي", "3am tšáti", "it's raining (lessons 32, 51)"]
+  - ["كْتير برِد", "ktīr bárid", "it's very cold"]
+  - ["في تلِج، في هَوا قَوي", "fī tálij, fī háwa ʔáwi", "there's snow, there's a strong wind"]
+  - ["معك حقّ، معِك حقّ", "má3ak ɧaʔʔ, má3ik ɧaʔʔ", "you're right (m, f)"]
+- title: "3 Who told whom"
+  text: >-
+    Reported speech is ʔāl + ínnu + what was said. "To me, to her…" join the verb with an l, and the stress moves to
+    the new syllable.
+  rows:
+  - ["قلّي إنّو…", "ʔálli ínnu…", "he told me that… (lesson 52)"]
+  - ["قالِتْلي، قالِتْلو", "ʔālítli, ʔālítlu", "she told me, she told him"]
+  - ["قِلْتِلّا، قِلْتِلّو", "ʔiltílla, ʔiltíllu", "I told her, I told him"]
+  - ["سألِتْني إذا…", "saʔalítni íza…", "she asked me if…"]
+- title: "4 Verbs of four letters"
+  text: >-
+    Two different letters in the middle, on the pattern of 3állam.
+  rows:
+  - ["تلْفن، تلْفنِت، تلْفِنْلا!", "tálfan, talfánit, talfínla!", "he phoned, I phoned, call her! (lesson 53)"]
+  - ["ترْجم، بْترْجِمْلك", "tárjam, btarjímlak", "he translated, I'll translate for you"]
+  - ["تْلخْبط، تْلخْبطِت", "tláxbaʈ, tlaxbáʈit", "he got muddled, I got muddled"]
+  - ["فرْجى، خلّيني فرْجيك", "fárja, xallīni farjīk", "he showed, let me show you (lesson 54)"]
+- title: "5 Was doing, while"
+  text: >-
+    kēn + 3am + the plain form: in the middle of doing. w + húwwi (híyyi, ána…) + 3am: while.
+  rows:
+  - ["كان عم يْنام", "kēn 3am ynēm", "he was sleeping (lesson 55)"]
+  - ["كانِت عم تْعبّي", "kēnit 3am t3ábbi", "she was filling"]
+  - ["وهُوِّ عم يْطلِّع…", "w húwwi 3am yʈálli3…", "while he was taking out…"]
+- title: "6 Her, his, my"
+  text: >-
+    After -a or -i, a -t- comes back before the ending.
+  rows:
+  - ["إمّا، بَيّا", "ímma, báyya", "her mother, her father (lesson 52)"]
+  - ["رِكْبْتي", "ríkbti", "my knee (ríkbi, lesson 51)"]
+  - ["شنْطْتو", "šánʈtu", "his suitcase (šánʈa, lesson 55)"]
+  - ["مْناخُدا", "mnēxúda", "we'll take it (f) (lesson 54)"]
+closing: >-
+  Fifty-six lessons, and the second wave has started: you now speak, not only understand. Tomorrow, Adam has to
+  sort out his new life in Beirut, starting at the bank.
+words:
+- {ar: "لابِس", tr: "lēbis", en: "wearing"}
+exercise1:
+- {ar: "تْفضّْلوا، كِلوا!", tr: "tfáɖɖlu, kílu!", en: "Please, eat!"}
+- {ar: "بُكْرا رح تْشتي، ومْبارِح كان في تلِج.", tr: "búkra raɧ tšáti, w mbēriɧ kēn fī tálij.", en: "Tomorrow it's going to rain, and yesterday there was snow."}
+- {ar: "قالِتْلي إنّا جايِة.", tr: "ʔālítli ínna jēyi.", en: "She told me she's coming."}
+- {ar: "تلْفِنْلي لمّا توْصل.", tr: "talfínli lámma tūʂal.", en: "Call me when you arrive."}
+- {ar: "كِنِت عم إحْكي مع ماما.", tr: "kínit 3am íɧki ma3 māma.", en: "I was talking to Mum."}
+- {ar: "لْقيت الشّنْطة بِأوضْتي.", tr: "lʔīt iššánʈa bi-ūɖti.", en: "I found the suitcase in my room."}
+exercise2:
+- {en: "Thank you for the food (to a man).", ar: "يِسْلمو إيديْك.", tr: "yíslamu idēk.", gaps: [2]}
+- {en: "He told me that it's very cold.", ar: "قلّي إنّو كْتير برِد.", tr: "ʔálli ínnu ktīr bárid.", gaps: [1, 2]}
+- {en: "I phoned Rīm.", ar: "تلْفنِت لريم.", tr: "talfánit la-rīm.", gaps: [1]}
+- {en: "While she was cooking…", ar: "وهِيِّ عم تُطْبُخ…", tr: "w híyyi 3am túʈbux…", gaps: [1, 2]}

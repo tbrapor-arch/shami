@@ -289,6 +289,7 @@ function lesson(n){
     <div class="wrap ${P.tr?"":"hide-tr"} ${P.en?"":"hide-en"}" id="lw">
     <div class="lhead"><div class="num">${l.review?"Revision · ":""}Lesson ${n}</div><div class="a">${esc(arTxt(l.title.ar))}</div><div class="t">${trHtml(l.title.tr)}</div><div class="e">${esc(l.title.en)}</div></div>
     ${l.intro?`<div class="intro">${rich(l.intro)}</div>`:""}
+    ${n>=50&&n-49<=DATA.lessons.length?`<div class="intro wave">Second wave: after this lesson, go back to <a href="#lesson-${n-49}">lesson ${n-49}</a>, cover the Arabic and say it from the English.</div>`:""}
     ${l.setting?`<div class="setting">${esc(l.setting)}</div>`:""}
     <div class="tools"><button class="tg ${P.tr?"on":""}" data-p="tr">Transcription</button><button class="tg ${P.vowels?"on":""}" data-p="vowels">Vowel marks</button><button class="tg ${P.en?"on":""}" data-p="en">English</button></div>
     <div id="s-dlg">${dlg}</div>

@@ -1,0 +1,125 @@
+n: 54
+title: {en: "A flat in Gemmayzeh", ar: "شِقّة", tr: "šíʔʔa"}
+setting: >-
+  Monday. Karīm flies back to Paris tomorrow. Adam has decided to stay in Beirut until the summer, in a place of his
+  own near Tēta. Rāmi has found a small flat two streets away. Karīm comes to see it with him.
+dialogue:
+- who: landlord
+  ar: 'تْفضّْلوا. هَيْدي الشِّقّة: أوضْتيْن، صالوْن، مطْبخ وحمّام.'
+  tr: 'tfáɖɖlu. háydi -ššíʔʔa: ūɖtēn, ʂālōn, máʈbax w ɧammēm.'
+  en: 'Come in. Here''s the flat: two rooms, a living room, a kitchen and a bathroom.'
+- who: adam
+  ar: حِلْوِة! وقدّيْ الأجار؟
+  tr: ɧílwi! w ʔaddē -lʔajār?
+  en: Nice! And how much is the rent?
+- who: landlord
+  ar: سِتّْمِيةْ دوْلار بِالشّهِر، مع المَيّ والكهْربا.
+  tr: sittmīt dólar bi-ššáhir, ma3 ilmayy w ilkáhraba.
+  en: Six hundred dollars a month, with water and electricity.
+- who: father
+  ar: سِتّْمِيةْ؟! لمّا كِنِت صْغير، كان الأجار هوْن مِيةْ دوْلار!
+  tr: sittmīt?! lámma kínit ʂɣīr, kēn ilʔajār hōn mīt dólar!
+  en: Six hundred?! When I was young, the rent here was a hundred dollars!
+- who: landlord
+  ar: يا عمّي، هَيْدا كان قبِل تْلاتين سِنِة!
+  tr: ya 3ámmi, háyda kēn ʔábil tlētīn síni!
+  en: Sir, that was thirty years ago!
+  lit: O my-uncle, this was before thirty year
+- who: adam
+  ar: والشّمِس؟ بْتْفوت عالصّالوْن؟
+  tr: w iššámis? btfūt 3a-ʂʂālōn?
+  en: And the sun? Does it come into the living room?
+- who: landlord
+  ar: كِلّ النّْهار! تعوا، خلّيني فرْجيكُن الشِّبّاك… أحْلى شِبّاك بِبيْروت!
+  tr: kill innhār! tá3u, xallīni farjīkun iššibbēk… áɧla šibbēk bi-bērūt!
+  en: All day! Come, let me show you the window… the nicest window in Beirut!
+- who: father
+  stage: at the window. Across the street, the bakery; behind the counter, Rīm.
+  ar: آه… الفُرُن.
+  tr: āh… ilfúrun.
+  en: Ah… the bakery.
+- who: adam
+  ar: والله ما كِنِت بَعْرِف، بابا! رامي لقى الشِّقّة!
+  tr: wálla ma kínit bá3rif, bāba! rāmi láʔa -ššíʔʔa!
+  en: I swear I didn't know, Dad! Rāmi found the flat!
+- who: father
+  stage: to the landlord
+  ar: مْناخُدا. وأنا بِدْفع أوّل شهِر.
+  tr: mnēxúda. w ána bídfa3 áwwal šáhir.
+  en: We'll take it. And I'll pay the first month.
+- who: adam
+  ar: إنْتَ؟ ليْش؟
+  tr: ínta? lēš?
+  en: You? Why?
+- who: father
+  ar: لِأنّو أنا كمان، بِعُمْرك، كِنِت كِلّ يوْم إشْتري خِبِز.
+  tr: li-ánnu ána kamēn, b-3úmrak, kínit kill yōm íštri xíbiz.
+  en: Because at your age, I too used to buy bread every day.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {الشِّقّة|-ššíʔʔa} the flat: {شِقّة|šíʔʔa}. After háydi the article joins with a dash, as after a vowel
+    (lesson 48: háyda -lʔamīʂ).
+- line: 1
+  at: 4
+  text: >-
+    {أوضْتيْن|ūɖtēn} two rooms: {أوضة|ūɖa} room + -tēn, the dual of lesson 47. {صالوْن|ʂālōn} living room, from
+    French salon.
+- line: 3
+  at: 1
+  text: >-
+    {سِتّْمِيةْ|sittmīt} six hundred, before a noun: on its own {سِتّْمِيِّة|sittmíyyi}. Like
+    {مِيِّة|míyyi} a hundred (lesson 17), which becomes {مِيةْ|mīt} before a noun: mīt dólar.
+- line: 5
+  at: 5
+  text: >-
+    {قبِل تْلاتين سِنِة|ʔábil tlētīn síni} thirty years ago: {قبِل|ʔábil} before (lesson 9) + a length of time.
+    {يا عمّي|ya 3ámmi} "my uncle" is a friendly way to address an older man.
+- line: 7
+  at: 5
+  text: >-
+    {فرْجيكُن|farjīkun} I show you (plural): {فرْجى|fárja} he showed, a four-letter verb like those of lesson 53;
+    after {خلّيني|xallīni} let me (lesson 36) comes the plain form.
+- line: 9
+  at: 1
+  text: >-
+    {والله|wálla} I swear, honestly, literally "by God", said all day long. Not the {وَلّا|wálla} "or" of lesson
+    48: you can tell them apart by the place in the sentence.
+- line: 10
+  at: 1
+  text: >-
+    {مْناخُدا|mnēxúda} we take it (the flat, feminine): {مْناخُد|mnēxud} we take + -a "her, it". The stress moves
+    to the new syllable.
+- line: 12
+  at: 4
+  text: >-
+    {بِعُمْرك|b-3úmrak} at your age: {عُمُر|3úmur} age, life. {كم عُمْرك؟|kam 3úmrak?} how old are you?
+culture: >-
+  Renting in Beirut has its own rules. Since the crisis of 2019 most new rents are asked in US dollars, often in
+  cash, and landlords may want several months in advance. Electricity from the state comes only some hours a day,
+  so the building's generator subscription (the {اِشْتِراك|ištirāk}) can matter as much as the rent. Meanwhile some
+  families still live under "old rent" contracts signed decades ago in Lebanese pounds, now worth almost nothing.
+words:
+- {ar: "شِقّة", tr: "šíʔʔa", en: "flat, apartment"}
+- {ar: "صالوْن", tr: "ʂālōn", en: "living room"}
+- {ar: "أجار", tr: "ajār", en: "rent"}
+- {ar: "سِتّْمِيِّة", tr: "sittmíyyi", en: "six hundred (sittmīt before a noun)"}
+- {ar: "قبِل", tr: "ʔábil", en: "ago (+ time)"}
+- {ar: "فرْجى", tr: "fárja", en: "he showed"}
+- {ar: "شِبّاك", tr: "šibbēk", en: "window"}
+- {ar: "لقى", tr: "láʔa", en: "he found"}
+- {ar: "والله", tr: "wálla", en: "I swear, honestly"}
+- {ar: "عُمُر", tr: "3úmur", en: "age, life"}
+exercise1:
+- {ar: "قدّيْ الأجار تبع هَيْدي الشِّقّة؟", tr: "ʔaddē -lʔajār tába3 háydi -ššíʔʔa?", en: "How much is the rent for this flat?"}
+- {ar: "فرْجيني أوضْتك!", tr: "farjīni ūɖtak!", en: "Show me your room!"}
+- {ar: "صاحِب البيْت ما قلّي شي.", tr: "ʂāɧib ilbēt ma ʔálli šī.", en: "The landlord didn't tell me anything."}
+- {ar: "قبِل سِنْتيْن كِنِت بِباريس.", tr: "ʔábil sintēn kínit bi-bārīs.", en: "Two years ago I was in Paris."}
+- {ar: "كم عُمْرك يا آدم؟", tr: "kam 3úmrak ya ādam?", en: "How old are you, Adam?"}
+- {ar: "والله ما بَعْرِف!", tr: "wálla ma bá3rif!", en: "Honestly, I don't know!"}
+exercise2:
+- {en: "Two rooms and a kitchen.", ar: "أوضْتيْن ومطْبخ.", tr: "ūɖtēn w máʈbax.", gaps: [1]}
+- {en: "Six hundred dollars.", ar: "سِتّْمِيةْ دوْلار.", tr: "sittmīt dólar.", gaps: [1]}
+- {en: "Let me show you (plural) the window.", ar: "خلّيني فرْجيكُن الشِّبّاك.", tr: "xallīni farjīkun iššibbēk.", gaps: [2]}
+- {en: "We'll take it.", ar: "مْناخُدا.", tr: "mnēxúda.", gaps: [1]}
