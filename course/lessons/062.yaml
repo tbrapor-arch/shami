@@ -1,0 +1,128 @@
+n: 62
+title: {en: "A day in the snow", ar: "نْهار بِالتّلِج", tr: "nhār bi-ttálij"}
+setting: >-
+  Saturday the twentieth, seven in the morning. The trip to the mountains that Tēta's knee cancelled two weeks ago
+  is finally on: Rāmi drives Abu Ali's old taxi, with Náda, Adam… and Rīm.
+dialogue:
+- who: rami
+  ar: يَلّا، اِطْلعوا! لازِم نْروح هلّق حتّى نوْصل قبِل الزّحْمِة.
+  tr: yálla, ʈlá3u! lēzim nrūɧ hállaʔ ɧátta nūʂal ʔábil izzáɧmi.
+  en: Come on, get in! We have to go now so we get there before the traffic.
+- who: nada
+  ar: ريم، إنْتي مِش بْتِشْتِغْلي السّبِت؟
+  tr: rīm, ínti miš btištíɣli -ssábit?
+  en: Rīm, don't you work on Saturdays?
+- who: rim
+  ar: أيْه، بسّ طلبْت مِن بَيّي عُطْلِة، كِرْمال التّلِج.
+  tr: ē, bass ʈalábit min báyyi 3úʈli, kirmēl ittálij.
+  en: Yes, but I asked my father for a day off, for the snow.
+- who: nada
+  stage: looking at Adam
+  ar: كِرْمال التّلِج… أوْ كِرْمال حدا؟
+  tr: kirmēl ittálij… aw kirmēl ɧáda?
+  en: For the snow… or for someone?
+- who: rami
+  stage: an hour later, on the mountain road. The car stops.
+  ar: أُفّ… السِّيّارة وِقْفِت.
+  tr: uff… issiyyāra wíʔfit.
+  en: Ugh… the car has stopped.
+- who: adam
+  ar: شو فيها؟ ما في بِنْزين؟
+  tr: šū fīha? ma fī binzīn?
+  en: What's wrong with it? Is there no petrol?
+- who: rami
+  ar: في… بسّ هَيْدي سِيّارة أبو علي. عُمْرا تْلاتين سِنِة!
+  tr: fī… bass háydi siyyārit ábu 3ali. 3úmra tlētīn síni!
+  en: There is… but this is Abu Ali's car. It's thirty years old!
+- who: rim
+  ar: ما في مِشِكْلِة. مْنِمْشي! التّلِج قريب.
+  tr: ma fī mišíkli. mnímši! ittálij ʔarīb.
+  en: No problem. We'll walk! The snow is close.
+- who: adam
+  ar: والسِّيّارة؟
+  tr: w issiyyāra?
+  en: And the car?
+- who: rami
+  ar: مْنِرْجعْلا بعْدين. ما حدا بْيِسْرُق سِيّارة أبو علي!
+  tr: mnírja3la ba3dēn. ma ɧáda byísruʔ siyyārit ábu 3ali!
+  en: We'll come back for it later. Nobody steals Abu Ali's car!
+- who: adam
+  stage: 'half an hour later, round a bend: snow everywhere.'
+  ar: وْصُلْنا! حدا برْدان؟
+  tr: wʂúlna! ɧáda bardēn?
+  en: We're here! Anyone cold?
+- who: rim
+  ar: أنا برْدانِة… بسّ مبْسوطة.
+  tr: ána bardēni… bass mabsūʈa.
+  en: I'm cold… but happy.
+- who: nada
+  stage: throwing a snowball at Rāmi
+  ar: وهَيْدي كِرْمال سِيّارة أبو علي!
+  tr: w háydi kirmēl siyyārit ábu 3ali!
+  en: And that one's for Abu Ali's car!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {اِطْلعوا|ʈlá3u} get in! (plural): {طِلِع|ʈíli3} he went up, also "get into" a car or a bus.
+- line: 1
+  at: 6
+  text: >-
+    {حتّى نوْصل|ɧátta nūʂal} so that we arrive: {حتّى|ɧátta} even (lesson 50) + a verb in the plain form means "so
+    that, in order to". {زحْمِة|záɧmi} traffic jam, crowd.
+- line: 2
+  at: 3
+  text: >-
+    {مِش|miš} not: the Lebanese "not" in front of a whole statement or question (ma goes with a verb alone).
+- line: 3
+  at: 3
+  text: >-
+    {طلبْت|ʈalábit} I asked for: {طلب|ʈálab} he asked for, ordered; ʈálab min someone. {عُطْلِة|3úʈli} a day off,
+    holiday.
+- line: 3
+  at: 7
+  text: >-
+    {كِرْمال|kirmēl} for the sake of, because of: + a noun (kirmēl ittálij, for the snow) or + a verb, like ɧátta:
+    {كِرْمال نْشوف|kirmēl nšūf} so we can see.
+- line: 5
+  at: 3
+  text: >-
+    {وِقْفِت|wíʔfit} it (f) stopped: {وِقِف|wíʔif} he stopped, stood.
+- line: 7
+  at: 7
+  text: >-
+    {عُمْرا|3úmra} its age: {عُمُر|3úmur} (lesson 54) + -a. Used for cars and buildings as well as people.
+- line: 11
+  at: 3
+  text: >-
+    {برْدان|bardēn} cold (of a person), f {برْدانِة|bardēni}. The weather is {برِد|bárid} (lesson 51); a person is
+    bardēn.
+culture: >-
+  From Beirut, the ski slopes of Faraya, Mzaar or the Cedars are one to two hours up winding roads. On a sunny
+  winter weekend the whole city seems to drive up at once, and the jam on the mountain road is part of the outing.
+  Those who don't ski come anyway: to throw snowballs, take photos, and eat a hot manʔūshe in the cold.
+words:
+- {ar: "طِلِع", tr: "ʈíli3", en: "he went up; got in (a car)"}
+- {ar: "حتّى", tr: "ɧátta", en: "so that, in order to (+ verb); even"}
+- {ar: "زحْمِة", tr: "záɧmi", en: "traffic jam, crowd"}
+- {ar: "مِش", tr: "miš", en: "not"}
+- {ar: "طلب", tr: "ʈálab", en: "he asked for; ordered"}
+- {ar: "عُطْلِة", tr: "3úʈli", en: "day off, holiday"}
+- {ar: "كِرْمال", tr: "kirmēl", en: "for the sake of; so that"}
+- {ar: "وِقِف", tr: "wíʔif", en: "he stopped, stood"}
+- {ar: "بِنْزين", tr: "binzīn", en: "petrol"}
+- {ar: "مِشِكْلِة", tr: "mišíkli", en: "problem"}
+- {ar: "قريب", tr: "ʔarīb", en: "near, close"}
+- {ar: "برْدان", tr: "bardēn", en: "cold (a person)"}
+exercise1:
+- {ar: "جيت حتّى شوفك.", tr: "jīt ɧátta šūfak.", en: "I came to see you."}
+- {ar: "عْمِلْتو كِرْمالك.", tr: "3míltu kirmēlak.", en: "I did it for you."}
+- {ar: "طلبْت قهْوِة ومَيّ.", tr: "ʈalábit ʔáhwi w mayy.", en: "I ordered a coffee and water."}
+- {ar: "البحِر قريب مِن هوْن.", tr: "ilbáɧir ʔarīb min hōn.", en: "The sea is close to here."}
+- {ar: "ما في مِشِكْلِة، مْنِسْتنّى.", tr: "ma fī mišíkli, mnistánna.", en: "No problem, we'll wait."}
+- {ar: "إنْتَ مِش برْدان؟", tr: "ínta miš bardēn?", en: "Aren't you cold?"}
+exercise2:
+- {en: "So we get there before the traffic.", ar: "حتّى نوْصل قبِل الزّحْمِة.", tr: "ɧátta nūʂal ʔábil izzáɧmi.", gaps: [1, 3]}
+- {en: "For the snow.", ar: "كِرْمال التّلِج.", tr: "kirmēl ittálij.", gaps: [1]}
+- {en: "The car stopped.", ar: "السِّيّارة وِقْفِت.", tr: "issiyyāra wíʔfit.", gaps: [2]}
+- {en: "I'm cold (f).", ar: "أنا برْدانِة.", tr: "ána bardēni.", gaps: [2]}

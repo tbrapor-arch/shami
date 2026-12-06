@@ -1,0 +1,121 @@
+n: 64
+title: {en: "If I were you", ar: "لَوْ كِنِت مطْرحِك", tr: "law kínit maʈráɧik"}
+setting: >-
+  Tuesday evening, just before the holidays. Náda drops by Adam's flat with a letter in her hand. She looks
+  more worried than happy.
+dialogue:
+- who: nada
+  ar: آدم، عِنْدي خبر… ما قِلْتو لحدا.
+  tr: ādam, 3índi xábar… ma ʔíltu la-ɧáda.
+  en: Adam, I have some news… I haven't told anyone.
+- who: adam
+  ar: شو؟ صار شي؟
+  tr: šū? ʂār šī?
+  en: What? Has something happened?
+- who: nada
+  ar: أخدِت مِنْحة عكندا. لِسِنْتيْن.
+  tr: ʔaxádit mínɧa 3a-kánada. la-sintēn.
+  en: I've got a scholarship to Canada. For two years.
+- who: adam
+  ar: مبْروك! بسّ ليْش مِش مبْسوطة؟
+  tr: mabrūk! bass lēš miš mabsūʈa?
+  en: Congratulations! But why aren't you happy?
+- who: nada
+  ar: لِأنّو ما بَعْرِف إذا بدّي روح. هوْن كِلّ عَيْلْتي، وتيْتة…
+  tr: li-ánnu ma bá3rif íza báddi rūɧ. hōn kill 3áylti, w tēta…
+  en: Because I don't know if I want to go. All my family is here, and Grandma…
+- who: adam
+  ar: لَوْ كِنِت مطْرحِك، كِنِت رِحِت.
+  tr: law kínit maʈráɧik, kínit ríɧit.
+  en: If I were you, I'd go.
+  lit: if I-was your-place, I-was I-went
+- who: nada
+  ar: وتيْتة؟ إذا عِرْفِت، بْتِزْعل كْتير.
+  tr: w tēta? íza 3írfit, btíz3al ktīr.
+  en: And Grandma? If she finds out, she'll be really upset.
+- who: adam
+  ar: 'تيْتة؟ تيْتة عاشِت كِلّ عُمْرا عم تْقول: الوْلاد لازِم يْسافْروا ويِرْجعوا.'
+  tr: 'tēta? tēta 3āšit kill 3úmra 3am tʔūl: ilwlēd lēzim ysēfru w yírja3u.'
+  en: 'Grandma? Grandma has spent her whole life saying: children must travel, and come back.'
+- who: nada
+  ar: وإذا ما رْجِعِت؟
+  tr: w íza ma rjí3it?
+  en: And if I don't come back?
+- who: adam
+  ar: بابا رِجِع بعْد خمْسة وعِشْرين سِنِة. إنْتي عِنْدِك وَقِت!
+  tr: bāba ríji3 ba3d xámsa w 3išrīn síni. ínti 3índik wáʔit!
+  en: Dad came back after twenty-five years. You've got time!
+- who: nada
+  stage: laughing
+  ar: لَوْ كان بَيّك هوْن، كان قال نفْس الشّي.
+  tr: law kēn báyyak hōn, kēn ʔāl nafs iššī.
+  en: If your dad were here, he'd say the same thing.
+- who: adam
+  ar: 'أكيد. ولَوْ كانِت تيْتة هوْن، كانِت قالِتْلِك: قبِل ما تْسافْري، كِلي!'
+  tr: 'akīd. w law kēnit tēta hōn, kēnit ʔālítlik: ʔábil ma tsēfri, kíli!'
+  en: 'Sure. And if Grandma were here, she''d tell you: before you leave, eat!'
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {ما قِلْتو|ma ʔíltu} I haven't told it: {قِلِت|ʔílit} I said + -u "it". {خبر|xábar} a piece of news.
+- line: 3
+  at: 1
+  text: >-
+    {أخدِت|ʔaxádit} I got, I took: {أخد|ʔáxad} he took. {مِنْحة|mínɧa} scholarship.
+- line: 4
+  at: 1
+  text: >-
+    {مبْروك|mabrūk} congratulations!: for news, a new flat, a new job. The answer: {الله يْبارِك فيك|álla ybērik
+    fīk}.
+- line: 5
+  at: 9
+  text: >-
+    {عَيْلْتي|3áylti} my family: {عَيْلِة|3áyli} family, with the -t- before an ending (lesson 51).
+- line: 6
+  at: 1
+  text: >-
+    {لَوْ كِنِت مطْرحِك|law kínit maʈráɧik} if I were in your place: {لَوْ|law} "if" for things that are not true,
+    + {كان|kēn}. {مطْرح|máʈraɧ} place. Then the result also takes kēn, with the past: {كِنِت رِحِت|kínit ríɧit} I
+    would go, literally "I was, I went". Compare {إذا|íza} for a real "if" (line 7).
+- line: 8
+  at: 3
+  text: >-
+    {عاشِت|3āšit} she lived: {عاش|3āš} he lived. {يْسافْروا|ysēfru} they travel: {سافر|sēfar} he travelled.
+- line: 10
+  at: 9
+  text: >-
+    {وَقِت|wáʔit} time (to do something), as in "I have time". The time on the clock is {السّاعة|issē3a}.
+- line: 11
+  at: 5
+  text: >-
+    {كان قال|kēn ʔāl} he would have said, he'd say: kēn + the past, as in line 6. {نفْس الشّي|nafs iššī} the same
+    thing.
+culture: >-
+  There are more Lebanese and people of Lebanese descent abroad than in Lebanon itself: in Brazil, the United States,
+  Canada, Australia, France, West Africa, the Gulf. After the crisis of 2019 a new wave of young graduates left,
+  many to Montreal, Paris or Dubai. Almost every family has someone abroad, and every goodbye at the airport comes
+  with the same hope: that they will come back.
+words:
+- {ar: "خبر", tr: "xábar", en: "piece of news"}
+- {ar: "مِنْحة", tr: "mínɧa", en: "scholarship"}
+- {ar: "كندا", tr: "kánada", en: "Canada"}
+- {ar: "مبْروك", tr: "mabrūk", en: "congratulations!"}
+- {ar: "عَيْلِة", tr: "3áyli", en: "family"}
+- {ar: "لَوْ", tr: "law", en: "if (unreal)"}
+- {ar: "مطْرح", tr: "máʈraɧ", en: "place"}
+- {ar: "عاش", tr: "3āš", en: "he lived"}
+- {ar: "وَقِت", tr: "wáʔit", en: "time"}
+- {ar: "نفْس", tr: "nafs", en: "the same (nafs iššī: the same thing)"}
+exercise1:
+- {ar: "لَوْ كِنِت غني، كِنِت اِشْتريْت بيْت عالبحِر.", tr: "law kínit ɣáni, kínit štarēt bēt 3a-lbáɧir.", en: "If I were rich, I'd buy a house by the sea."}
+- {ar: "لَوْ كِنِت مطْرحك، كِنِت تلْفنِتْلا.", tr: "law kínit maʈráɧak, kínit talfantílla.", en: "If I were you, I'd call her."}
+- {ar: "ما عِنْدي وَقِت اليوْم.", tr: "ma 3índi wáʔit ilyōm.", en: "I don't have time today."}
+- {ar: "عَيْلْتي كِلّا بِبيْروت.", tr: "3áylti kílla bi-bērūt.", en: "My whole family is in Beirut."}
+- {ar: "جدّي عاش بِأميْرْكا عشْر سْنين.", tr: "jáddi 3āš b-amērka 3ašr snīn.", en: "My grandfather lived in America for ten years."}
+- {ar: "مبْروك عالشِّقّة الجْديدِة!", tr: "mabrūk 3a-ššíʔʔa -ljdīdi!", en: "Congratulations on the new flat!"}
+exercise2:
+- {en: "If I were you…", ar: "لَوْ كِنِت مطْرحِك…", tr: "law kínit maʈráɧik…", gaps: [1, 3]}
+- {en: "I'd go.", ar: "كِنِت رِحِت.", tr: "kínit ríɧit.", gaps: [1]}
+- {en: "The same thing.", ar: "نفْس الشّي.", tr: "nafs iššī.", gaps: [1]}
+- {en: "I've got some news.", ar: "عِنْدي خبر.", tr: "3índi xábar.", gaps: [2]}

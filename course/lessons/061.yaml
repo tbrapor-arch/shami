@@ -1,0 +1,133 @@
+n: 61
+title: {en: "The best in Beirut", ar: "أحْلى شي بِبيْروت", tr: "áɧla šī bi-bērūt"}
+setting: >-
+  Wednesday evening. Adam's first guests in his new flat: Rāmi and Náda. Each of them has brought something to eat.
+dialogue:
+- who: rami
+  ar: جِبْتِلّك أطْيَب منْقوشِة بِبيْروت!
+  tr: jibtíllak áʈyab manʔūši bi-bērūt!
+  en: I've brought you the tastiest manʔūshe in Beirut!
+- who: nada
+  ar: وأنا جِبْتِلّك أحْسن حُمُّص بِكِلّ لِبْنان!
+  tr: w ána jibtíllak áɧsan ɧúmmuʂ b-kill libnēn!
+  en: And I've brought you the best hummus in all Lebanon!
+- who: adam
+  ar: صحّْتيْن… بسّ مِن وين المنْقوشِة؟
+  tr: ʂaɧɧtēn… bass min wēn ilmanʔūši?
+  en: Lovely… but where's the manʔūshe from?
+- who: rami
+  ar: مِن الفُرُن يَلّي قْبالك. أطْيَب فُرُن بِبيْروت… وفي أحْلى بِنْت!
+  tr: min ilfúrun yálli ʔbēlak. áʈyab fúrun bi-bērūt… w fī áɧla bint!
+  en: From the bakery opposite you. The best bakery in Beirut… and the prettiest girl works there!
+  lit: and there-is the-prettiest girl
+- who: nada
+  ar: رامي! بسّ!
+  tr: rāmi! bass!
+  en: Rāmi! Enough!
+- who: adam
+  ar: وإنْتي يا ندى؟ شو أحْلى شي بِبيْروت؟
+  tr: w ínti ya náda? šū áɧla šī bi-bērūt?
+  en: And you, Náda? What's the nicest thing in Beirut?
+- who: nada
+  ar: أحْلى شي؟ القهْوِة عالبحِر، بِالشِّتي.
+  tr: áɧla šī? ilʔáhwi 3a-lbáɧir, bi-ššíti.
+  en: The nicest thing? Coffee by the sea, in winter.
+- who: rami
+  ar: 'وأنا؟ أكْتر شي بِكْره بِبيْروت: الأجار بِالدّوْلار!'
+  tr: 'w ána? áktar šī bíkrah bi-bērūt: ilʔajār bi-ddólar!'
+  en: 'And me? What I hate most in Beirut: rent in dollars!'
+  lit: and most thing I-hate
+- who: adam
+  ar: وأنا؟ أنا عِنْدي أحْلى شِبّاك بِبيْروت!
+  tr: w ána? ána 3índi áɧla šibbēk bi-bērūt!
+  en: And me? I've got the nicest window in Beirut!
+- who: rami
+  ar: الشِّبّاك؟ أوْ الفُرُن يَلّي قْبالو؟
+  tr: iššibbēk? aw ilfúrun yálli ʔbēlu?
+  en: The window? Or the bakery opposite it?
+- who: nada
+  ar: يا ألله… قدّيْ صِرِت لِبْناني!
+  tr: ya álla… ʔaddē ʂírit libnēni!
+  en: Oh my… how Lebanese you've become!
+- who: adam
+  ar: ليْش؟
+  tr: lēš?
+  en: Why?
+- who: nada
+  ar: لِأنّو كِلّ شي عِنْدك صار أحْلى شي بِبيْروت!
+  tr: li-ánnu kill šī 3índak ʂār áɧla šī bi-bērūt!
+  en: Because everything you've got has become the best thing in Beirut!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {جِبْتِلّك|jibtíllak} I brought you: {جِبِت|jíbit} I brought + -lak, like {قِلْتِلّك|ʔiltíllak} I told you
+    (lesson 59).
+- line: 1
+  at: 2
+  text: >-
+    {أطْيَب منْقوشِة|áʈyab manʔūši} the tastiest manʔūshe: the "more" form of {طيِّب|ʈáyyib} tasty,
+    put before a noun without the article, means "the most…". Same in line 2: {أحْسن حُمُّص|áɧsan ɧúmmuʂ} the best
+    hummus.
+- line: 4
+  at: 9
+  text: >-
+    {أحْلى بِنْت|áɧla bint} the prettiest girl: {حِلو|ɧílu} nice, pretty → {أحْلى|áɧla}.
+- line: 6
+  at: 5
+  text: >-
+    {أحْلى شي|áɧla šī} the nicest thing, the best (of everything): very common, as a question and as an answer
+    (line 7).
+- line: 8
+  at: 2
+  text: >-
+    {أكْتر شي بِكْره|áktar šī bíkrah} what I hate most: {أكْتر|áktar} more, most (from {كْتير|ktīr}) + šī + a verb.
+    {كِرِه|kírih} he hated; I hate: bíkrah.
+- line: 10
+  at: 2
+  text: >-
+    {أوْ|aw} or, in a statement or a choice. {وَلّا|wálla} (lesson 48) is the usual "or" in questions; aw is
+    heard there too.
+- line: 10
+  at: 5
+  text: >-
+    {قْبالو|ʔbēlu} opposite it: {قْبال|ʔbēl} (lesson 57) + -u.
+- line: 11
+  at: 4
+  text: >-
+    {صِرِت|ʂírit} you have become: {صار|ʂār} he became. {لِبْناني|libnēni}
+    Lebanese.
+boxes:
+- title: The best, the most
+  text: >-
+    One form says "more" and "most": {طيِّب|ʈáyyib} → {أطْيَب|áʈyab} · {مْنيح|mnīɧ} → {أحْسن|áɧsan} ·
+    {حِلو|ɧílu} → {أحْلى|áɧla} · {كْتير|ktīr} → {أكْتر|áktar}. With {مِن|min} it compares (áʈyab min, tastier
+    than); before a noun it is "the most": áʈyab fúrun, the best bakery.
+culture: >-
+  Ask ten Lebanese where to find the best manʔūshe, hummus or knafeh and you will get ten addresses, defended with
+  passion. Every neighbourhood has its oven, every family its hummus place, and saying another one is better is
+  close to an insult. The safe answer, as a guest, is always the one your host has just brought.
+words:
+- {ar: "جِبْتِلّك", tr: "jibtíllak", en: "I brought you"}
+- {ar: "أطْيَب", tr: "áʈyab", en: "tastier; the tastiest"}
+- {ar: "منْقوشِة", tr: "manʔūši", en: "manʔūshe (za3tar flatbread)"}
+- {ar: "حُمُّص", tr: "ɧúmmuʂ", en: "hummus; chickpeas"}
+- {ar: "لِبْنان", tr: "libnēn", en: "Lebanon"}
+- {ar: "أحْلى", tr: "áɧla", en: "nicer; the nicest, prettiest"}
+- {ar: "أكْتر", tr: "áktar", en: "more; the most"}
+- {ar: "كِرِه", tr: "kírih", en: "he hated (bíkrah: I hate)"}
+- {ar: "أوْ", tr: "aw", en: "or"}
+- {ar: "صار", tr: "ʂār", en: "he became (ʂírit: you became)"}
+- {ar: "لِبْناني", tr: "libnēni", en: "Lebanese"}
+exercise1:
+- {ar: "هَيْدا أطْيَب أكِل بِالبيْت!", tr: "háyda áʈyab ákil bi-lbēt!", en: "This is the best food in the house!"}
+- {ar: "رامي أحْسن صاحِب عِنْدي.", tr: "rāmi áɧsan ʂāɧib 3índi.", en: "Rāmi is my best friend."}
+- {ar: "شو أكْتر مطْرح بِتْحِبّو بِلِبْنان؟", tr: "šū áktar máʈraɧ bitɧíbbu bi-libnēn?", en: "Which place do you love most in Lebanon?"}
+- {ar: "بدّك شاي أوْ قهْوِة؟", tr: "báddak šāy aw ʔáhwi?", en: "Do you want tea or coffee?"}
+- {ar: "صِرِت تِحْكي عربي مْنيح.", tr: "ʂírit tíɧki 3árabi mnīɧ.", en: "You've started speaking good Arabic."}
+- {ar: "جِبْتِلّك وَرِد.", tr: "jibtíllak wárid.", en: "I've brought you flowers."}
+exercise2:
+- {en: "The tastiest manʔūshe in Beirut.", ar: "أطْيَب منْقوشِة بِبيْروت.", tr: "áʈyab manʔūši bi-bērūt.", gaps: [1]}
+- {en: "The prettiest girl.", ar: "أحْلى بِنْت.", tr: "áɧla bint.", gaps: [1]}
+- {en: "What I hate most.", ar: "أكْتر شي بِكْره.", tr: "áktar šī bíkrah.", gaps: [1, 3]}
+- {en: "The window or the bakery?", ar: "الشِّبّاك أوْ الفُرُن؟", tr: "iššibbēk aw ilfúrun?", gaps: [2]}

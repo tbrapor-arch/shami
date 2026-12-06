@@ -1,0 +1,120 @@
+n: 65
+title: {en: "Even if", ar: "حتّى لَوْ", tr: "ɧátta law"}
+setting: >-
+  Friday night, a winter storm. In the flat in Gemmayzeh the lights go out, then the generator stops too. Adam
+  calls Rāmi.
+dialogue:
+- who: adam
+  ar: رامي، نْقطعِت الكهْربا، والموْتوْر وِقِف.
+  tr: rāmi, nʔáʈa3it ilkáhraba, w ilmōtōr wíʔif.
+  en: Rāmi, the power's gone, and the generator has stopped.
+- who: rami
+  ar: مع إنّو دفعِت الاِشْتِراك؟
+  tr: ma3 ínnu dafá3it ilʔištirāk?
+  en: Even though you've paid the subscription?
+- who: adam
+  ar: مع إنّي دفعْتو! والبيْت كْتير برِد.
+  tr: ma3 ínni dafá3tu! w ilbēt ktīr bárid.
+  en: Even though I've paid it! And the flat is freezing.
+- who: rami
+  ar: روح نام عِنْد تيْتة.
+  tr: rūɧ nēm 3and tēta.
+  en: Go and sleep at Grandma's.
+- who: adam
+  ar: لأ. حتّى لَوْ ما في كهْربا لَبُكْرا، أنا بِبْقى هوْن. هَيْدا بيْتي.
+  tr: laʔ. ɧátta law ma fī káhraba la-búkra, ána bíbʔa hōn. háyda bēti.
+  en: No. Even if there's no power till tomorrow, I'm staying here. This is my home.
+- who: abu_rim
+  stage: Adam hangs up. Twenty minutes later, a knock at the door. It's Abu Rīm, with a big bag.
+  ar: كِلّ الشّارِع عتْمِة… فكّرِت فيك. جِبْتِلّك حْرام وشمْعة… ومنْقوشِة سُخْنِة.
+  tr: kill iššēri3 3átmi… fakkárit fīk. jibtíllak ɧrēm w šám3a… w manʔūši súxni.
+  en: The whole street is dark… I thought of you. I've brought you a blanket and a candle… and a hot manʔūshe.
+- who: adam
+  ar: أبو ريم! ما كان في داعي… مع إنّو، والله، كْتير برِد.
+  tr: ábu rīm! ma kēn fī dē3i… ma3 ínnu, wálla, ktīr bárid.
+  en: Abu Rīm! There was no need… although, honestly, it's freezing.
+- who: abu_rim
+  ar: 'ريم قالِتْلي: حتّى لَوْ ما في كهْربا، آدم ما بْيِرْجع عَبيْت تيْتة.'
+  tr: 'rīm ʔālítli: ɧátta law ma fī káhraba, ādam ma byírja3 3a-bēt tēta.'
+  en: 'Rīm told me: even if there''s no power, Adam won''t go back to Grandma''s.'
+- who: adam
+  ar: وكيف عِرْفِت؟
+  tr: w kīf 3írfit?
+  en: And how did she know?
+- who: abu_rim
+  ar: رامي قلّا.
+  tr: rāmi ʔálla.
+  en: Rāmi told her.
+- who: adam
+  stage: calling Rāmi back
+  ar: رامي!!
+  tr: rāmi!!
+  en: Rāmi!!
+- who: abu_rim
+  ar: طيِّب، أنا رايِح. بسّ مع إنّو في حْرام، نام بِالجاكيْتّ.
+  tr: ʈáyyib, ána rāyiɧ. bass ma3 ínnu fī ɧrēm, nēm bi-ljākētt.
+  en: Right, I'm off. But even with the blanket, sleep in your jacket.
+  lit: but although there-is blanket, sleep in-the-jacket
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {الموْتوْر|ilmōtōr} the generator: literally "the motor", the building's or the street's generator. Its monthly
+    fee is the {اِشْتِراك|ištirāk} subscription (line 2; culture of lesson 54).
+- line: 2
+  at: 1
+  text: >-
+    {مع إنّو|ma3 ínnu} although, even though: "with that". It takes the endings of ínnu: {مع إنّي|ma3 ínni} even though
+    I (line 3).
+- line: 3
+  at: 3
+  text: >-
+    {دفعْتو|dafá3tu} I paid it: {دفع|dáfa3} he paid (lesson 54) + -u.
+- line: 5
+  at: 2
+  text: >-
+    {حتّى لَوْ|ɧátta law} even if: {حتّى|ɧátta} even + {لَوْ|law} if (lesson 64).
+- line: 5
+  at: 9
+  text: >-
+    {بِبْقى|bíbʔa} I stay: {بِقي|bíʔi} he stayed, remained.
+- line: 6
+  at: 4
+  text: >-
+    {فكّرِت فيك|fakkárit fīk} I thought of you: {فكّر|fákkar} he thought. {عتْمِة|3átmi} darkness, dark. {حْرام|ɧrēm} blanket. {سُخْنِة|súxni} hot (of food, f).
+- line: 10
+  at: 2
+  text: >-
+    {قلّا|ʔálla} he told her: ʔāl + -la, like {قلّي|ʔálli} he told me (lesson 52).
+- line: 12
+  at: 10
+  text: >-
+    {جاكيْتّ|jākētt} jacket, from French jaquette.
+culture: >-
+  For decades Lebanon has lived with power cuts. The state company supplies a few hours a day at best, and the rest
+  comes from private generators that hum in every street, run by a local "generator man". Homes have two meters,
+  two bills and a switch to flip, and people plan showers, washing machines and phone charging around "the hours".
+words:
+- {ar: "موْتوْر", tr: "mōtōr", en: "generator; motor"}
+- {ar: "مع إنّو", tr: "ma3 ínnu", en: "although, even though"}
+- {ar: "اِشْتِراك", tr: "ištirāk", en: "subscription (to the generator)"}
+- {ar: "حتّى لَوْ", tr: "ɧátta law", en: "even if"}
+- {ar: "بِقي", tr: "bíʔi", en: "he stayed, remained"}
+- {ar: "عتْمِة", tr: "3átmi", en: "darkness"}
+- {ar: "فكّر", tr: "fákkar", en: "he thought"}
+- {ar: "حْرام", tr: "ɧrēm", en: "blanket"}
+- {ar: "شمْعة", tr: "šám3a", en: "candle"}
+- {ar: "سُخْنِة", tr: "súxni", en: "hot (food, f)"}
+- {ar: "جاكيْتّ", tr: "jākētt", en: "jacket"}
+exercise1:
+- {ar: "مع إنّو تعْبان، راح عالشِّغِل.", tr: "ma3 ínnu ta3bān, rāɧ 3a-ššíɣil.", en: "Even though he's tired, he went to work."}
+- {ar: "حتّى لَوْ عم تْشتي، رايْحين عالبحِر.", tr: "ɧátta law 3am tšáti, rāyɧīn 3a-lbáɧir.", en: "Even if it's raining, we're going to the beach."}
+- {ar: "بْقيت بِالبيْت كِلّ النّْهار.", tr: "bʔīt bi-lbēt kill innhār.", en: "I stayed at home all day."}
+- {ar: "جِبْتِلّك شمْعة.", tr: "jibtíllak šám3a.", en: "I've brought you a candle."}
+- {ar: "الأوضة عتْمِة.", tr: "ilʔūɖa 3átmi.", en: "The room is dark."}
+- {ar: "مع إنّي ما بْحِبّ البرِد، بْحِبّ التّلِج.", tr: "ma3 ínni ma bɧibb ilbárid, bɧibb ittálij.", en: "Although I don't like the cold, I love snow."}
+exercise2:
+- {en: "Even though you paid.", ar: "مع إنّو دفعِت.", tr: "ma3 ínnu dafá3it.", gaps: [1, 2]}
+- {en: "Even if there's no power.", ar: "حتّى لَوْ ما في كهْربا.", tr: "ɧátta law ma fī káhraba.", gaps: [1, 2]}
+- {en: "I'm staying here.", ar: "أنا بِبْقى هوْن.", tr: "ána bíbʔa hōn.", gaps: [2]}
+- {en: "Rāmi told her.", ar: "رامي قلّا.", tr: "rāmi ʔálla.", gaps: [2]}

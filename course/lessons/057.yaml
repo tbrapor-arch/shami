@@ -1,0 +1,122 @@
+n: 57
+title: {en: "At the bank", ar: "بِالبنْك", tr: "bi-lbank"}
+setting: >-
+  Wednesday morning, Rāmi's bank in Hamra. Adam has a flat now; he wants a Lebanese bank account too. He takes a
+  ticket at the door, and the waiting begins. Next to him in the queue sits an old lady from Gemmayzeh, a regular
+  at the bakery.
+dialogue:
+- who: adam
+  stage: looking at his ticket
+  ar: تِسْعة وتِسْعين؟! وهلّق صاروا بِالتّْلاتين!
+  tr: tís3a w tis3īn?! w hállaʔ ʂāru bi-ttlētīn!
+  en: Ninety-nine?! And they're only at thirty now!
+- who: lady
+  ar: سْتنّى يا اِبْني، سْتنّى. أنا هوْن مِن ساعة.
+  tr: stánna ya íbni, stánna. ána hōn min sē3a.
+  en: Wait, son, wait. I've been here for an hour.
+  lit: wait O my-son, wait. I here since hour
+- who: lady
+  ar: إنْتَ اِبِن كريم، مزْبوط؟ يَلّي سْتأجر الشِّقّة قْبال الفُرُن؟
+  tr: ínta íbin karīm, mazbūʈ? yálli stáʔjar iššíʔʔa ʔbēl ilfúrun?
+  en: You're Karīm's son, aren't you? The one who rented the flat opposite the bakery?
+- who: adam
+  ar: أيْه… كيف بْتعْرْفي؟!
+  tr: ē… kīf btá3rfi?!
+  en: Yes… how do you know?!
+- who: lady
+  ar: كِلّ الحيّ بْيَعْرِف.
+  tr: kill ilɧayy byá3rif.
+  en: The whole neighbourhood knows.
+- who: rami
+  stage: coming out from behind his desk
+  ar: آدم! إنْتَ هوْن؟ ليْش ما قِلْتِلي إنّك جايي؟
+  tr: ādam! ínta hōn? lēš ma ʔiltíli ínnak jēyi?
+  en: Adam! You're here? Why didn't you tell me you were coming?
+- who: adam
+  ar: بدّي إفْتح حْساب… بسّ صرْلي ساعة عم إسْتنّى.
+  tr: báddi íftaɧ ɧsēb… bass ʂárli sē3a 3am istánna.
+  en: I want to open an account… but I've been waiting for an hour.
+- who: rami
+  ar: تعا معي. ما في داعي تِسْتنّى.
+  tr: tá3a má3i. ma fī dē3i tistánna.
+  en: Come with me. There's no need to wait.
+- who: lady
+  ar: وأنا؟! صرْلي ساعْتيْن!
+  tr: w ána?! ʂárli sē3tēn!
+  en: And me?! I've been here two hours!
+- who: rami
+  ar: وإنْتي كمان. تْفضّلي.
+  tr: w ínti kamēn. tfáɖɖali.
+  en: You too. This way, please.
+- who: lady
+  stage: quietly, to Adam, as they follow Rāmi
+  ar: 'وخِدْ مِنّي هالكِلْمِة: ريم بِتْحِبّ الوَرِد الأحْمر.'
+  tr: 'w xid mínni ha-lkílmi: rīm bitɧíbb ilwárid ilʔáɧmar.'
+  en: 'And take it from me: Rīm loves red roses.'
+  lit: and take from-me this-word, Rīm she-loves the-flowers the-red
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {صاروا بِالتّْلاتين|ʂāru bi-ttlētīn} they're at (number) thirty: {صار|ʂār} it became (lesson 39): "they have got to".
+- line: 2
+  at: 1
+  text: >-
+    {سْتنّى|stánna} wait!: a verb of Measure X, with st- in front. He waited: stánna; I wait:
+    {بِسْتنّى|bistánna}; to wait: {إسْتنّى|istánna} after báddi, ʂárli 3am… (line 7). {تِسْتنّى|tistánna} you
+    wait (line 8).
+- line: 2
+  at: 7
+  text: >-
+    {مِن ساعة|min sē3a} for an hour (now): {مِن|min} + a length of time. ʂárli sē3a (line 7) says the same thing.
+- line: 3
+  at: 6
+  text: >-
+    {سْتأجر|stáʔjar} he rented, Measure X again: {أجار|ajār} rent (lesson 54) with st- in front.
+- line: 3
+  at: 8
+  text: >-
+    {قْبال|ʔbēl} opposite, facing: {قْبالك|ʔbēlak} opposite you.
+- line: 6
+  at: 6
+  text: >-
+    {قِلْتِلي|ʔiltíli} you told me: {قِلِت|ʔílit} you said + -li. The same form means "I told (him)" with -lu
+    (lesson 52).
+- line: 8
+  at: 5
+  text: >-
+    {ما في داعي|ma fī dē3i} there's no need, no need to: + the plain form of the verb.
+- line: 11
+  at: 1
+  text: >-
+    {خِدْ مِنّي|xid mínni} take it from me, believe me: {خوْد|xōd} take! loses its long vowel before mínni.
+    {وَرِد|wárid} flowers, roses.
+culture: >-
+  Since the crash of 2019, Lebanese banks have been a sore subject. Savings were frozen, and for years people could
+  withdraw only small sums of their own money, in pounds worth a fraction of their value. Many now keep cash at
+  home and pay in "fresh" dollars, and opening an account is something people do warily. Queues at the bank are
+  long, and they are one of the places where the whole neighbourhood's news gets passed on.
+words:
+- {ar: "بنْك", tr: "bank", en: "bank"}
+- {ar: "سْتنّى", tr: "stánna", en: "he waited; wait!"}
+- {ar: "سْتأجر", tr: "stáʔjar", en: "he rented"}
+- {ar: "مزْبوط", tr: "mazbūʈ", en: "right, correct (… mazbūʈ? isn't it?)"}
+- {ar: "قْبال", tr: "ʔbēl", en: "opposite, facing"}
+- {ar: "حيّ", tr: "ɧayy", en: "neighbourhood"}
+- {ar: "فتح", tr: "fátaɧ", en: "he opened"}
+- {ar: "حْساب", tr: "ɧsēb", en: "account; the bill"}
+- {ar: "داعي", tr: "dē3i", en: "need (ma fī dē3i: no need)"}
+- {ar: "كِلْمِة", tr: "kílmi", en: "word"}
+- {ar: "وَرِد", tr: "wárid", en: "flowers, roses"}
+exercise1:
+- {ar: "سْتنّى شْوَيّ، أنا جايي.", tr: "stánna šwayy, ána jēyi.", en: "Wait a bit, I'm coming."}
+- {ar: "صرْلي نُصّ ساعة عم إسْتنّاك!", tr: "ʂárli nuʂʂ sē3a 3am istannēk!", en: "I've been waiting for you for half an hour!"}
+- {ar: "بِتِسْتعْمِل الكومْبْيوتر؟", tr: "btistá3mil ilkōmbyūtir?", en: "Do you use the computer?"}
+- {ar: "البنْك قْبال الفُرُن.", tr: "ilbank ʔbēl ilfúrun.", en: "The bank is opposite the bakery."}
+- {ar: "بدّي إفْتح حْساب، لَوْ سمحْت.", tr: "báddi íftaɧ ɧsēb, law samáɧt.", en: "I'd like to open an account, please."}
+- {ar: "ما في داعي تْجيب شي.", tr: "ma fī dē3i tjīb šī.", en: "No need to bring anything."}
+exercise2:
+- {en: "Wait, son!", ar: "سْتنّى يا اِبْني!", tr: "stánna ya íbni!", gaps: [1]}
+- {en: "I've been here for an hour.", ar: "أنا هوْن مِن ساعة.", tr: "ána hōn min sē3a.", gaps: [3, 4]}
+- {en: "The flat opposite the bakery.", ar: "الشِّقّة قْبال الفُرُن.", tr: "iššíʔʔa ʔbēl ilfúrun.", gaps: [2]}
+- {en: "There's no need to wait.", ar: "ما في داعي تِسْتنّى.", tr: "ma fī dē3i tistánna.", gaps: [3, 4]}

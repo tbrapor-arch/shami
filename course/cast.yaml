@@ -18,3 +18,5 @@ imm_rim: {ar: إمّ ريم, tr: imm rīm, en: "Imm Rīm (Lēli), who grew up in
 shopkeeper: {en: "The shopkeeper"}
 abu_rim: {ar: أبو ريم, tr: ábu rīm, en: "Abu Rīm, the baker, Imm Rīm's husband and Rīm's father"}
 landlord: {en: "The landlord"}
+lady: {en: "A woman in the queue"}
+barber: {ar: أبو فادي, tr: ábu fādi, en: "Abu Fādi, the barber, Imm Rīm's brother"}

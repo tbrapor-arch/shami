@@ -85,7 +85,15 @@ Náda reports what Rīm told her (Karīm and Lēli talked an hour at the bakery;
 Adam calls Rīm and gets her father first ("the one with the green shirt?"); Adam decides to stay until the summer
 and takes a flat in Gemmayzeh, two streets from Tēta, whose window looks onto the bakery (Karīm pays the first
 month); Karīm flies back to Paris with Tēta's mujaddara but without his clothes, and says he is coming back in the
-summer. Lesson 57 starts Adam's new life on his own (the bank).
+summer. Weeks 9–10 (57–66, calendar: 57 = Wed 10 Dec, 62 = Sat 20 Dec, 66 = New Year's Eve): a two-hour bank queue
+where an old lady from Gemmayzeh knows everything and tips Adam off that Rīm loves red roses; Adam asks Rīm out
+(Monday the 15th, cinema at eight); the barber **Abu Fādi** (Imm Rīm's brother, new cast `barber`) cuts his hair too
+short; the film is cancelled by a power cut, the umbrella breaks on the Corniche, best date of Rīm's life; Rāmi and
+Náda's "best in Beirut" dinner at the flat; the snow trip at last (Rīm takes a day off; Abu Ali's taxi breaks down);
+Náda secretly gets a two-year scholarship to Canada (Adam: go; Tēta not told yet); a storm cuts the street's power
+and Abu Rīm brings a blanket, candle and manʔūshe; New Year's Eve at Tēta's with Rīm invited, the power cuts at
+midnight, Karīm calls from Paris an hour behind. Open threads: Náda's decision, Adam and Rīm, Karīm's return in the
+summer. Lesson 67 is next.
 
 Before a week is committed, have its story read cold by a reviewer who sees only the settings and the dialogues:
 every surprise must be understandable without the notes, days and places must follow from one lesson to the next,

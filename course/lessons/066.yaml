@@ -1,0 +1,138 @@
+n: 66
+title: {en: "Only ten minutes left", ar: "ما بقى إلّا عشْر دْقايِق", tr: "ma báʔa ílla 3ašr dʔāyiʔ"}
+setting: >-
+  New Year's Eve at Tēta's. Rāmi, Náda, Adam… and Rīm, invited by Tēta herself. A knafeh waits on the table, and
+  everyone keeps an eye on the clock.
+dialogue:
+- who: teta
+  ar: تعوا، تعوا! ما بقى إلّا عشْر دْقايِق لَراس السِّنِة!
+  tr: tá3u, tá3u! ma báʔa ílla 3ašr dʔāyiʔ la-rās issíni!
+  en: Come on, come on! Only ten minutes left until midnight!
+  lit: not remained except ten minutes to-head-of the-year
+- who: rami
+  ar: وما في إلّا كْنافِة وِحْدِة؟!
+  tr: w ma fī ílla knēfi wíɧdi?!
+  en: And there's only one knafeh?!
+- who: teta
+  ar: ما في إلّا وِحْدِة، بسّ كْبيرِة.
+  tr: ma fī ílla wíɧdi, bass kbīri.
+  en: Only one, but a big one.
+- who: nada
+  ar: آدم، شو بْتِتْمنّى لَلسِّنِة الجْديدِة؟
+  tr: ādam, šū btitmánna la-ssíni -ljdīdi?
+  en: Adam, what's your wish for the new year?
+- who: adam
+  ar: ما بِتْمنّى إلّا شي واحد…
+  tr: ma bitmánna ílla šī wāɧad…
+  en: I only wish for one thing…
+- who: rim
+  stage: he is looking at her
+  ar: شو؟
+  tr: šū?
+  en: What?
+- who: adam
+  ar: إنّو الكهْربا ما تِنْقطع!
+  tr: ínnu ilkáhraba ma tinʔáʈa3!
+  en: That the power doesn't go off!
+- who: adam
+  ar: وإنْتي يا ندى؟ شو بْتِتْمنّي؟
+  tr: w ínti ya náda? šū btitmánni?
+  en: And you, Náda? What do you wish for?
+- who: nada
+  stage: glancing at Tēta
+  ar: سِرّ… هلّق.
+  tr: sirr… hállaʔ.
+  en: It's a secret… for now.
+- who: teta
+  stage: 'everyone counts down: ten, nine… three, two, one'
+  ar: كِلّ سِنِة وإنْتو بْخيْر!
+  tr: kill síni w íntu b-xēr!
+  en: Happy New Year!
+  lit: every year and you (are) well
+- who: nada
+  stage: and at that moment, the power goes off
+  ar: آدم! ما كان عِنْدك إلّا أُمْنِيِة وِحْدِة!
+  tr: ādam! ma kēn 3índak ílla umníyyi wíɧdi!
+  en: Adam! You only had one wish!
+- who: teta
+  ar: ما في مِشِكْلِة. في شمْعة، وفي كْنافِة.
+  tr: ma fī mišíkli. fī šám3a, w fī knēfi.
+  en: No problem. There's a candle, and there's knafeh.
+- who: father
+  stage: the phone rings. It's Karīm, from Paris.
+  ar: كيفْكُن؟ هوْن بِباريس ما بقى إلّا ساعة لَراس السِّنِة!
+  tr: kīfkun? hōn bi-bārīs ma báʔa ílla sē3a la-rās issíni!
+  en: How are you all? Here in Paris there's still an hour to go till midnight!
+- who: teta
+  ar: طيِّب… مْنِعْمِلْها كمان مرّة، معك!
+  tr: ʈáyyib… mni3mílha kamēn márra, má3ak!
+  en: Well then… we'll do it again, with you!
+- who: adam
+  ar: ومع الكهْربا، إنْشالله!
+  tr: w ma3 ilkáhraba, nšálla!
+  en: And with the power on, God willing!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {ما… إلّا|ma… ílla} only, literally "not… except": {ما بقى إلّا|ma báʔa ílla} there's only… left, "nothing
+    remained except". {بقى|báʔa} it remained (lesson 65: bíʔi).
+- line: 1
+  at: 7
+  text: >-
+    {دْقايِق|dʔāyiʔ} minutes: {دقيقة|daʔīʔa} minute. {عشْر|3ašr} ten, the short form before a plural noun.
+- line: 1
+  at: 9
+  text: >-
+    {راس السِّنِة|rās issíni} New Year, literally "the head of the year". The night before is
+    {ليْلِةْ راس السِّنِة|lēlit rās issíni}.
+- line: 2
+  at: 3
+  text: >-
+    {ما في إلّا|ma fī ílla} there's only: ma fī + ílla. With a verb, the same frame: ma bitmánna ílla (line 5), I
+    only wish.
+- line: 4
+  at: 3
+  text: >-
+    {بْتِتْمنّى|btitmánna} you wish: {تْمنّى|tmánna} he wished, with t- in front (lesson 37). {أُمْنِيِة|umníyyi} a
+    wish (line 9).
+- line: 7
+  at: 4
+  text: >-
+    {تِنْقطع|tinʔáʈa3} it (f) gets cut off: the plain form of {نْقطع|nʔáʈa3} (lesson 60).
+- line: 10
+  at: 1
+  text: >-
+    {كِلّ سِنِة وإنْتو بْخيْر|kill síni w íntu b-xēr} happy new year, happy birthday, happy holidays: the wish for
+    every yearly occasion. To one man: w ínta b-xēr. The answer: {وإنْتَ بْخيْر|w ínta b-xēr}, and you too.
+- line: 14
+  at: 2
+  text: >-
+    {مْنِعْمِلْها|mni3mílha} we do it: {مْنِعْمِل|mní3mil} we do + -ha "it", the whole thing.
+culture: >-
+  New Year's Eve is one of the big nights of the Lebanese year, celebrated by everyone. Families gather around a
+  long dinner, young people head to Mar Mikhael, Gemmayzeh or the clubs, and at midnight the sky over Beirut
+  explodes with fireworks and, sadly, celebratory gunfire. Then come the calls: to relatives in Paris, Montreal and
+  Sydney, each at their own midnight.
+words:
+- {ar: "ما… إلّا", tr: "ma… ílla", en: "only (not… except)"}
+- {ar: "بقى", tr: "báʔa", en: "it remained, was left"}
+- {ar: "عشْر", tr: "3ašr", en: "ten (before a plural noun)"}
+- {ar: "دقيقة", tr: "daʔīʔa", en: "minute (plural dʔāyiʔ)"}
+- {ar: "راس السِّنِة", tr: "rās issíni", en: "New Year"}
+- {ar: "كْنافِة", tr: "knēfi", en: "knafeh (cheese pastry)"}
+- {ar: "تْمنّى", tr: "tmánna", en: "he wished"}
+- {ar: "أُمْنِيِة", tr: "umníyyi", en: "wish"}
+- {ar: "كِلّ سِنِة وإنْتَ بْخيْر", tr: "kill síni w ínta b-xēr", en: "happy new year, happy birthday"}
+exercise1:
+- {ar: "ما عِنْدي إلّا عشْر دوْلار.", tr: "ma 3índi ílla 3ašr dólar.", en: "I've only got ten dollars."}
+- {ar: "ما بقى إلّا خمْس دْقايِق.", tr: "ma báʔa ílla xams dʔāyiʔ.", en: "There are only five minutes left."}
+- {ar: "ما بِشْرب إلّا قهْوِة.", tr: "ma bíšrab ílla ʔáhwi.", en: "I only drink coffee."}
+- {ar: "ما صرْلي إلّا شهْريْن بِبيْروت.", tr: "ma ʂárli ílla šahrēn bi-bērūt.", en: "I've only been in Beirut for two months."}
+- {ar: "كِلّ سِنِة وإنْتي بْخيْر يا تيْتة!", tr: "kill síni w ínti b-xēr ya tēta!", en: "Happy New Year, Grandma!"}
+- {ar: "الكهْربا بْتِنْقطع كِلّ ليْلِة.", tr: "ilkáhraba btinʔáʈa3 kill láyli.", en: "The power goes off every night."}
+exercise2:
+- {en: "Only ten minutes left.", ar: "ما بقى إلّا عشْر دْقايِق.", tr: "ma báʔa ílla 3ašr dʔāyiʔ.", gaps: [3]}
+- {en: "There's only one knafeh.", ar: "ما في إلّا كْنافِة وِحْدِة.", tr: "ma fī ílla knēfi wíɧdi.", gaps: [1, 3]}
+- {en: "Happy New Year! (to everyone)", ar: "كِلّ سِنِة وإنْتو بْخيْر!", tr: "kill síni w íntu b-xēr!", gaps: [3, 4]}
+- {en: "I only wish for one thing.", ar: "ما بِتْمنّى إلّا شي واحد.", tr: "ma bitmánna ílla šī wāɧad.", gaps: [1, 3]}

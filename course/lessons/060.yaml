@@ -1,0 +1,129 @@
+n: 60
+title: {en: "The film is cancelled", ar: "الفيلْم نْلغى", tr: "ilfilm nláɣa"}
+setting: >-
+  Monday, eight o'clock sharp, in front of a cinema in Hamra. Rīm arrives. Adam is already there, with his new
+  haircut and an umbrella.
+dialogue:
+- who: rim
+  ar: آدم! شو صار بِشعْرك؟!
+  tr: ādam! šū ʂār b-šá3rak?!
+  en: Adam! What happened to your hair?!
+- who: adam
+  ar: خالِك.
+  tr: xālik.
+  en: Your uncle.
+- who: rim
+  stage: laughing
+  ar: حِلو… قصير، بسّ حِلو.
+  tr: ɧílu… ʔaʂīr, bass ɧílu.
+  en: It's nice… short, but nice.
+- who: adam
+  ar: وإنْتي… حِلْوِة كْتير اليوْم.
+  tr: w ínti… ɧílwi ktīr ilyōm.
+  en: And you… you look lovely tonight.
+- who: adam
+  stage: reading a sign on the cinema door
+  ar: شو؟ "الفيلْم نْلغى، نْقطعِت الكهْربا." ما في فيلْم اليوْم!
+  tr: 'šū? "ilfilm nláɣa, nʔáʈa3it ilkáhraba." ma fī film ilyōm!'
+  en: 'What? "Film cancelled, power cut." There''s no film tonight!'
+- who: adam
+  ar: وأنا كِنِت مبْسوط كْتير…
+  tr: w ána kínit mabsūʈ ktīr…
+  en: And I was so happy…
+- who: rim
+  ar: ما تِزْعل. تعا نِمْشي عالكوْرْنيش.
+  tr: ma tíz3al. tá3a nímši 3a-lkōrnīš.
+  en: Don't be upset. Come, let's walk along the Corniche.
+- who: adam
+  stage: on the Corniche. The wind gets up, then the rain. Adam opens his umbrella.
+  ar: لأ! الشّمْسية نْكسرِت!
+  tr: laʔ! iššamsíyyi nkásarit!
+  en: Oh no! The umbrella broke!
+- who: rim
+  stage: laughing in the rain
+  ar: هَيْدا أحْلى مَوْعد بِحَياتي!
+  tr: háyda áɧla máw3ad b-ɧayēti!
+  en: This is the best date of my life!
+- who: adam
+  ar: صحّ؟ نْبسطْتي؟
+  tr: ʂaɧɧ? nbasáʈti?
+  en: Really? You had a good time?
+- who: rim
+  ar: كْتير كْتير! وإنْتَ؟
+  tr: ktīr ktīr! w ínta?
+  en: Loads! And you?
+- who: adam
+  ar: أنا؟ أنا أكْتر واحد مبْسوط بِبيْروت… وأكْتر واحد مْبلّل.
+  tr: ána? ána áktar wāɧad mabsūʈ bi-bērūt… w áktar wāɧad mbállal.
+  en: Me? I'm the happiest man in Beirut… and the wettest.
+  lit: I more one happy in-Beirut… and more one wet
+- who: rim
+  ar: 'وبُكْرا رح يِنْقال بِكِلّ الحيّ: آدم وريم عالكوْرْنيش، بلا شمْسية!'
+  tr: 'w búkra raɧ yinʔāl b-kill ilɧayy: ādam w rīm 3a-lkōrnīš, bála šamsíyyi!'
+  en: 'And tomorrow it''ll be all over the neighbourhood: Adam and Rīm on the Corniche, without an umbrella!'
+  lit: and tomorrow will it-be-said in-all the-neighbourhood
+notes:
+- line: 5
+  at: 3
+  text: >-
+    {نْلغى|nláɣa} it was cancelled: a verb of Measure VII, with n- in front. It turns "do something" into "have
+    something done to you": {لغى|láɣa} he cancelled, nláɣa it was cancelled. {نْقطعِت|nʔáʈa3it} it (f) was cut:
+    {قطع|ʔáʈa3} he cut.
+- line: 6
+  at: 3
+  text: >-
+    {مبْسوط|mabsūʈ} happy, glad (f {مبْسوطة|mabsūʈa}): the everyday word for "happy" and "I'm fine".
+- line: 7
+  at: 2
+  text: >-
+    {ما تِزْعل|ma tíz3al} don't be upset: {زِعِل|zí3il} he got upset; {زعْلان|za3lēn} upset.
+- line: 8
+  at: 3
+  text: >-
+    {نْكسرِت|nkásarit} it (f) broke: Measure VII of {كسر|kásar} he broke (something). {شمْسية|šamsíyyi} umbrella,
+    from {شمِس|šámis} sun: it is a sunshade as much as a rain umbrella.
+- line: 9
+  at: 2
+  text: >-
+    {أحْلى مَوْعد|áɧla máw3ad} the best date: the "more" form (áɧla, nicer) before a noun means "the most…". More in
+    the next lesson. {حَياة|ɧayēt} life: {بِحَياتي|b-ɧayēti} in my life.
+- line: 10
+  at: 2
+  text: >-
+    {نْبسطْتي|nbasáʈti} you (f) had a good time: {نْبسط|nbásaʈ} he enjoyed himself, Measure VII; mabsūʈ (line 5)
+    comes from the same root.
+- line: 12
+  at: 3
+  text: >-
+    {أكْتر واحد|áktar wāɧad} the most (person): "the most happy one". {مْبلّل|mbállal} wet, soaked.
+- line: 13
+  at: 3
+  text: >-
+    {يِنْقال|yinʔāl} it will be said: Measure VII of {قال|ʔāl}.
+culture: >-
+  The Corniche of Beirut runs for kilometres along the sea, from the port to the Pigeon Rocks of Raouche. At any
+  hour people walk, jog, fish, smoke a narguileh on plastic chairs, or sell coffee and ka3ik from a cart. It is the
+  city's free living room, and a classic first-date walk.
+words:
+- {ar: "نْلغى", tr: "nláɣa", en: "it was cancelled"}
+- {ar: "نْقطع", tr: "nʔáʈa3", en: "it was cut off"}
+- {ar: "مبْسوط", tr: "mabsūʈ", en: "happy, glad"}
+- {ar: "زِعِل", tr: "zí3il", en: "he got upset (za3lēn: upset)"}
+- {ar: "كوْرْنيش", tr: "kōrnīš", en: "seafront promenade"}
+- {ar: "شمْسية", tr: "šamsíyyi", en: "umbrella"}
+- {ar: "نْكسر", tr: "nkásar", en: "it broke"}
+- {ar: "حَياة", tr: "ɧayēt", en: "life"}
+- {ar: "نْبسط", tr: "nbásaʈ", en: "he had a good time"}
+- {ar: "مْبلّل", tr: "mbállal", en: "wet"}
+exercise1:
+- {ar: "الدّرِس نْلغى اليوْم.", tr: "iddáris nláɣa ilyōm.", en: "The lesson was cancelled today."}
+- {ar: "نْقطعِت الكهْربا مْبارِح بِاللّيْل.", tr: "nʔáʈa3it ilkáhraba mbēriɧ bi-llēl.", en: "The power went off last night."}
+- {ar: "ليْش زعْلان؟", tr: "lēš za3lēn?", en: "Why are you upset?"}
+- {ar: "الكبّايِة نْكسرِت.", tr: "ilkibbēyi nkásarit.", en: "The glass broke."}
+- {ar: "نْبسطْنا كْتير بِالعِرِس.", tr: "nbasáʈna ktīr bi-l3íris.", en: "We had a great time at the wedding."}
+- {ar: "أنا مبْسوطة هوْن.", tr: "ána mabsūʈa hōn.", en: "I'm happy here."}
+exercise2:
+- {en: "The film was cancelled.", ar: "الفيلْم نْلغى.", tr: "ilfilm nláɣa.", gaps: [2]}
+- {en: "Don't be upset.", ar: "ما تِزْعل.", tr: "ma tíz3al.", gaps: [2]}
+- {en: "The best date of my life.", ar: "أحْلى مَوْعد بِحَياتي.", tr: "áɧla máw3ad b-ɧayēti.", gaps: [1, 3]}
+- {en: "Did you (f) have a good time?", ar: "نْبسطْتي؟", tr: "nbasáʈti?", gaps: [1]}

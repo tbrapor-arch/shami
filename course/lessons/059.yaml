@@ -1,0 +1,116 @@
+n: 59
+title: {en: "At the barber's", ar: "عِنْد الحلّاق", tr: "3and ilɧallāʔ"}
+setting: >-
+  Monday morning, the day of the date. Adam goes to the old barber's shop at the end of his street.
+dialogue:
+- who: barber
+  ar: تْفضّل، اِقْعاد. كيف بدّك ياه؟
+  tr: tfáɖɖal, ʔ3ād. kīf báddak yēh?
+  en: Come in, sit down. How do you want it?
+- who: adam
+  ar: مِتِل ما هُوِّ، بسّ قُصّ شْوَيّ.
+  tr: mítil ma húwwi, bass ʔuʂʂ šwayy.
+  en: As it is, just cut a little.
+- who: barber
+  ar: طيِّب. وشو المُناسبِة؟ عِنْدك عِرِس؟
+  tr: ʈáyyib. w šū -lmunēsabi? 3índak 3íris?
+  en: OK. And what's the occasion? Have you got a wedding?
+- who: adam
+  ar: لأ… عِنْدي مَوْعد.
+  tr: laʔ… 3índi máw3ad.
+  en: No… I've got a date.
+- who: barber
+  ar: مَوْعد! مع مين؟
+  tr: máw3ad! ma3 mīn?
+  en: A date! With whom?
+- who: adam
+  ar: مع بِنْت مِن الحيّ. ما بْتعْرِفا.
+  tr: ma3 bint min ilɧayy. ma btá3rifa.
+  en: With a girl from the neighbourhood. You don't know her.
+- who: barber
+  ar: أنا بَعْرِف كِلّ الحيّ يا اِبْني. صرْلي تْلاتين سِنِة عم قُصّ شعِر هوْن.
+  tr: ána bá3rif kill ilɧayy ya íbni. ʂárli tlētīn síni 3am ʔuʂʂ šá3ir hōn.
+  en: I know the whole neighbourhood, son. I've been cutting hair here for thirty years.
+- who: adam
+  stage: half an hour later, in front of the mirror
+  ar: قصير كْتير! قِلْتِلّك شْوَيّ!
+  tr: ʔaʂīr ktīr! ʔiltíllak šwayy!
+  en: Way too short! I told you a little!
+- who: barber
+  ar: ما تْخاف. القصير أحْسن.
+  tr: ma txāf. ilʔaʂīr áɧsan.
+  en: Don't worry. Short is better.
+- who: adam
+  ar: وكيف بْتعْرِف؟
+  tr: w kīf btá3rif?
+  en: And how would you know?
+- who: barber
+  ar: لِأنّو ريم بِتْحِبّ الشّعِر القصير… أنا خالا.
+  tr: li-ánnu rīm bitɧíbb iššá3ir ilʔaʂīr… ána xāla.
+  en: Because Rīm likes short hair… I'm her uncle.
+- who: barber
+  ar: 'إخْتي قالِتْلي: اليوْم، السّاعة تْمانة. ما تِتْأخّر!'
+  tr: 'ixti ʔālítli: ilyōm, issē3a tmēna. ma titʔáxxar!'
+  en: 'My sister told me: tonight, at eight. Don''t be late!'
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {بدّك ياه|báddak yēh} you want it: {ياه|yēh} "it" (lesson 44) stands for the hair.
+- line: 2
+  at: 1
+  text: >-
+    {مِتِل ما هُوِّ|mítil ma húwwi} as it is: {مِتِل|mítil} like (lesson 47) + ma + a sentence: "like what it is".
+- line: 2
+  at: 5
+  text: >-
+    {قُصّ|ʔuʂʂ} cut!: {قصّ|ʔaʂʂ} he cut, a verb with a double letter like {حبّ|ɧabb}.
+- line: 3
+  at: 3
+  text: >-
+    {المُناسبِة|-lmunēsabi} the occasion: {مُناسبِة|munēsabi}. {عِرِس|3íris} wedding.
+- line: 6
+  at: 6
+  text: >-
+    {ما بْتعْرِفا|ma btá3rifa} you don't know her: btá3rif + -a "her".
+- line: 7
+  at: 7
+  text: >-
+    {صرْلي… عم قُصّ|ʂárli… 3am ʔuʂʂ} I've been cutting… for: ʂárli + time + 3am + the verb (lesson 40).
+    {شعِر|šá3ir} hair.
+- line: 9
+  at: 4
+  text: >-
+    {أحْسن|áɧsan} better: the comparative of {مْنيح|mnīɧ} good (lesson 33). {القصير|ilʔaʂīr} the short (hair):
+    an adjective with the article works as a noun.
+- line: 11
+  at: 7
+  text: >-
+    {خالا|xāla} her uncle (her mother's brother): {خال|xāl} + -a. Her father's brother would be her
+    {عمّ|3amm}.
+culture: >-
+  The neighbourhood barber is an institution. Men go every week or two, for the hair, the beard, and above all the
+  talk: football, politics, prices, and who is seeing whom. A shave with a straight razor and hot towels still
+  costs little, and before a wedding, an engagement or a first date, the barber is a compulsory stop.
+words:
+- {ar: "حلّاق", tr: "ɧallāʔ", en: "barber"}
+- {ar: "قصّ", tr: "ʔaʂʂ", en: "he cut (ʔuʂʂ: cut!)"}
+- {ar: "مُناسبِة", tr: "munēsabi", en: "occasion"}
+- {ar: "عِرِس", tr: "3íris", en: "wedding"}
+- {ar: "شعِر", tr: "šá3ir", en: "hair"}
+- {ar: "قصير", tr: "ʔaʂīr", en: "short"}
+- {ar: "طَويل", tr: "ʈawīl", en: "long, tall"}
+- {ar: "خال", tr: "xāl", en: "uncle (mother's brother)"}
+- {ar: "عمّ", tr: "3amm", en: "uncle (father's brother)"}
+exercise1:
+- {ar: "قُصّ شْوَيّ بسّ، لَوْ سمحْت.", tr: "ʔuʂʂ šwayy bass, law samáɧt.", en: "Just cut a little, please."}
+- {ar: "شعْرا طَويل.", tr: "šá3ra ʈawīl.", en: "Her hair is long."}
+- {ar: "صرْلا سِنْتيْن عم تِشْتِغِل بِالفُرُن.", tr: "ʂárla sintēn 3am tištíɣil bi-lfúrun.", en: "She has been working at the bakery for two years."}
+- {ar: "القهْوِة هوْن أحْسن.", tr: "ilʔáhwi hōn áɧsan.", en: "The coffee here is better."}
+- {ar: "خالي بْيِشْتِغِل بِبنْك.", tr: "xāli byištíɣil b-bank.", en: "My uncle works in a bank."}
+- {ar: "شو المُناسبِة؟", tr: "šū -lmunēsabi?", en: "What's the occasion?"}
+exercise2:
+- {en: "I've got a date.", ar: "عِنْدي مَوْعد.", tr: "3índi máw3ad.", gaps: [2]}
+- {en: "Way too short!", ar: "قصير كْتير!", tr: "ʔaʂīr ktīr!", gaps: [1]}
+- {en: "Short is better.", ar: "القصير أحْسن.", tr: "ilʔaʂīr áɧsan.", gaps: [2]}
+- {en: "I'm her uncle (her mother's brother).", ar: "أنا خالا.", tr: "ána xāla.", gaps: [2]}

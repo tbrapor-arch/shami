@@ -1,0 +1,122 @@
+n: 58
+title: {en: "A date", ar: "مَوْعد", tr: "máw3ad"}
+setting: >-
+  Thursday morning at the bakery. Adam has taken the lady's advice: he is holding red roses behind his back.
+dialogue:
+- who: adam
+  ar: صباح الخيْر يا ريم. هَيْدا الوَرِد… إلِك.
+  tr: ʂabāɧ ilxēr ya rīm. háyda -lwárid… ílik.
+  en: Good morning, Rīm. These flowers… are for you.
+- who: rim
+  ar: وَرِد أحْمر؟! مين قلّك إنّي بْحِبّ الوَرِد الأحْمر؟
+  tr: wárid áɧmar?! mīn ʔállak ínni bɧibb ilwárid ilʔáɧmar?
+  en: Red roses?! Who told you I love red roses?
+- who: adam
+  ar: قلْبي قلّي.
+  tr: ʔálbi ʔálli.
+  en: My heart told me.
+- who: adam
+  ar: ريم… فيكي تِطْلعي معي شي مرّة؟ عالسّينِما، مثلاً؟
+  tr: rīm… fīki tíʈla3i má3i šī márra? 3a-ssínima, masálan?
+  en: Rīm… would you go out with me some time? To the cinema, for example?
+- who: rim
+  ar: السّبِت والأحد ما فيي، بِشْتِغِل. بسّ التّْنيْن أنا فاضْيِة.
+  tr: issábit w ilʔáɧad ma fíyi, bištíɣil. bass ittnēn ána fāɖyi.
+  en: I can't on Saturday or Sunday, I'm working. But on Monday I'm free.
+- who: adam
+  ar: التّْنيْن… شو التّاريخ؟
+  tr: ittnēn… šū ttārīx?
+  en: Monday… what's the date?
+- who: rim
+  ar: خمْسْطعِش كانون الأوّل. أوّل يوْم فاضي عِنْدي مِن شهِر!
+  tr: xamisʈá3iš kēnūn ilʔáwwal. áwwal yōm fāɖi 3índi min šáhir!
+  en: The fifteenth of December. My first day off in a month!
+- who: adam
+  ar: التّْنيْن، السّاعة تْمانة؟
+  tr: ittnēn, issē3a tmēna?
+  en: Monday, at eight?
+- who: rim
+  ar: مْنيح. بسّ ما تِتْأخّر، أنا ما بْحِبّ إسْتنّى.
+  tr: mnīɧ. bass ma titʔáxxar, ána ma bɧibb istánna.
+  en: Good. But don't be late, I don't like waiting.
+- who: imm_rim
+  stage: from the back of the bakery
+  ar: وأنا فاضْيِة التّلاتا… بسّ ما حدا سألْني مِن عِشْرين سِنِة!
+  tr: w ána fāɖyi ittalēta… bass ma ɧáda saʔálni min 3išrīn síni!
+  en: And I'm free on Tuesday… but nobody has asked me out in twenty years!
+- who: rim
+  ar: ماما! وبابا؟
+  tr: māma! w bāba?
+  en: Mum! What about Dad?
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {وَرِد|wárid} flowers, roses: a collective noun like {بيض|bīɖ} eggs (lesson 47), so {هَيْدا الوَرِد|háyda -lwárid} "this flowers".
+- line: 2
+  at: 4
+  text: >-
+    {قلّك|ʔállak} he told you: {قال|ʔāl} + -lak, like {قلّي|ʔálli} he told me (line 3, and lesson 52).
+- line: 4
+  at: 3
+  text: >-
+    {تِطْلعي معي|tíʈla3i má3i} go out with me: {طِلِع|ʈíli3} he went out, also "went up" (lesson 51). {شي مرّة|šī
+    márra} some time, once.
+- line: 6
+  at: 3
+  text: >-
+    {شو التّاريخ؟|šū ttārīx?} what's the date?: {تاريخ|tārīx} date; also "history".
+- line: 7
+  at: 1
+  text: >-
+    {خمْسْطعِش|xamisʈá3iš} fifteen. For a date, the number comes first, then the month: xamisʈá3iš kēnūn ilʔáwwal.
+    The months are in the box below.
+- line: 7
+  at: 4
+  text: >-
+    {أوّل|áwwal} first, before the noun and with no article: áwwal yōm the first day, áwwal márra the first time.
+    Then {تاني|tēni} second, {تالِت|tēlit} third.
+- line: 9
+  at: 4
+  text: >-
+    {ما تِتْأخّر|ma titʔáxxar} don't be late: {تْأخّر|tʔáxxar} he was late, with a t- in front like t3állam (lesson 37); ma + t- for "don't".
+- line: 10
+  at: 7
+  text: >-
+    {سألْني|saʔálni} (he/she) asked me: {سأل|sáʔal} + -ni (lesson 52).
+boxes:
+- title: The months
+  text: >-
+    Lebanon uses the old Syriac names. {كانون التّاني|kēnūn ittēni} January · {شْباط|šbāʈ} February ·
+    {آزار|āzār} March · … · {أَيْلول|aylūl} September · … · {كانون الأوّل|kēnūn ilʔáwwal} December. You will meet the
+    others one by one; for now, the months of Adam's winter.
+culture: >-
+  Lebanon has two sets of month names. On the radio, in calendars and in speech people use the old Syriac ones:
+  kēnūn ilʔáwwal and kēnūn ittēni (the two "Kanuns", December and January), šbāʈ, āzār… In Egypt and the Gulf
+  the same months are yanāyir, fibrāyir, from the European names. Many Lebanese simply say the number: "šáhir
+  tna3š", month twelve.
+words:
+- {ar: "مَوْعد", tr: "máw3ad", en: "appointment; a date"}
+- {ar: "قلّك", tr: "ʔállak", en: "he told you"}
+- {ar: "شي مرّة", tr: "šī márra", en: "some time, once"}
+- {ar: "مثلاً", tr: "masálan", en: "for example"}
+- {ar: "فاضي", tr: "fāɖi", en: "free, not busy (f fāɖyi); empty"}
+- {ar: "تاريخ", tr: "tārīx", en: "date; history"}
+- {ar: "خمْسْطعِش", tr: "xamisʈá3iš", en: "fifteen"}
+- {ar: "كانون الأوّل", tr: "kēnūn ilʔáwwal", en: "December"}
+- {ar: "أوّل", tr: "áwwal", en: "first"}
+- {ar: "تاني", tr: "tēni", en: "second; other"}
+- {ar: "تالِت", tr: "tēlit", en: "third"}
+- {ar: "تْأخّر", tr: "tʔáxxar", en: "he was late"}
+exercise1:
+- {ar: "شو التّاريخ اليوْم؟", tr: "šū ttārīx ilyōm?", en: "What's the date today?"}
+- {ar: "هَيْدي أوّل مرّة بْروح عالسّينِما بِبيْروت.", tr: "háydi áwwal márra brūɧ 3a-ssínima bi-bērūt.", en: "It's the first time I'm going to the cinema in Beirut."}
+- {ar: "إنْتي فاضْيِة بُكْرا؟", tr: "ínti fāɖyi búkra?", en: "Are you free tomorrow?"}
+- {ar: "عيد ميلادي بِشْباط.", tr: "3īd mīlēdi b-šbāʈ.", en: "My birthday is in February."}
+- {ar: "مين قلّك هيْك؟", tr: "mīn ʔállak hēk?", en: "Who told you that?"}
+- {ar: "ما تِتْأخّر، الفيلْم السّاعة تْمانة.", tr: "ma titʔáxxar, ilfilm issē3a tmēna.", en: "Don't be late, the film is at eight."}
+exercise2:
+- {en: "The fifteenth of December.", ar: "خمْسْطعِش كانون الأوّل.", tr: "xamisʈá3iš kēnūn ilʔáwwal.", gaps: [2, 3]}
+- {en: "My first day off.", ar: "أوّل يوْم فاضي عِنْدي.", tr: "áwwal yōm fāɖi 3índi.", gaps: [1, 3]}
+- {en: "The second time.", ar: "تاني مرّة.", tr: "tēni márra.", gaps: [1]}
+- {en: "Nobody asked me.", ar: "ما حدا سألْني.", tr: "ma ɧáda saʔálni.", gaps: [3]}

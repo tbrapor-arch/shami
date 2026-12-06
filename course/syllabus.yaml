@@ -58,15 +58,15 @@ lessons:
 - {n: 55, en: "While he was packing", grammar: "kēn 3am"}
 - {n: 56, en: "Revision 8", review: true}
 - {n: 57, en: "At the bank", grammar: "Measure X"}
-- {n: 58, en: "An appointment", grammar: "dates; ordinals"}
-- {n: 59, en: "At the hairdresser"}
-- {n: 60, en: "Happy, upset", grammar: "Measure VII"}
-- {n: 61, en: "The best", grammar: "superlatives"}
-- {n: 62, en: "A day out", grammar: "karmēl, ɧátta + verb"}
+- {n: 58, en: "A date", grammar: "dates; ordinals"}
+- {n: 59, en: "At the barber's"}
+- {n: 60, en: "The film is cancelled", grammar: "Measure VII"}
+- {n: 61, en: "The best in Beirut", grammar: "superlatives"}
+- {n: 62, en: "A day in the snow", grammar: "karmēl, ɧátta + verb"}
 - {n: 63, en: "Revision 9", review: true}
 - {n: 64, en: "If I were you", grammar: "law + kēn"}
 - {n: 65, en: "Even if", grammar: "ma3 ínnu, ɧátta law"}
-- {n: 66, en: "Only", grammar: "ma … ílla"}
+- {n: 66, en: "Only ten minutes left", grammar: "ma … ílla"}
 - {n: 67, en: "In my opinion", grammar: "bi-ráʔyi + ínnu"}
 - {n: 68, en: "No, thank you", grammar: "polite refusals"}
 - {n: 69, en: "Merci, okay", grammar: "French and English words"}

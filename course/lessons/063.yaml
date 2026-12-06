@@ -1,0 +1,102 @@
+n: 63
+review: true
+title: {en: "Revision 9", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of firsts for Adam: his first bank queue, his first date, his first guests and his first snow in Lebanon.
+  For you: Measures X and VII, dates and months, "first, second", "the best" and "so that". Read his diary, then
+  the recap.
+setting: >-
+  Sunday night, in the flat in Gemmayzeh. Adam's shoes are still drying by the door.
+dialogue:
+- who: adam
+  ar: أوّل شي، سْتنّيْت ساعة بِالبنْك… وكِلّ الحيّ كان بْيَعْرِف مين أنا.
+  tr: áwwal šī, stannēt sē3a bi-lbank… w kill ilɧayy kēn byá3rif mīn ána.
+  en: First, I waited an hour at the bank… and the whole neighbourhood knew who I was.
+- who: adam
+  ar: الخميس، عطيْت ريم وَرِد أحْمر، وقالِتْلي أيْه!
+  tr: ilxamīs, 3aʈēt rīm wárid áɧmar, w ʔālítli ē!
+  en: On Thursday I gave Rīm red roses, and she said yes!
+- who: adam
+  ar: التّْنيْن، خالا قصّ شعْري قصير كْتير، والفيلْم نْلغى… بسّ نْبسطْنا.
+  tr: ittnēn, xāla ʔaʂʂ šá3ri ʔaʂīr ktīr, w ilfilm nláɣa… bass nbasáʈna.
+  en: On Monday her uncle cut my hair far too short, and the film was cancelled… but we had a great time.
+- who: adam
+  ar: الأرْبْعا، رامي وندى أكلوا عِنْدي، أوّل مرّة بِبيْتي الجْديد.
+  tr: lʔúrb3a, rāmi w náda ʔákalu 3índi, áwwal márra bi-bēti ljdīd.
+  en: On Wednesday Rāmi and Náda ate at my place, the first time in my new home.
+- who: adam
+  ar: ومْبارِح طْلِعْنا عالتّلِج، كِرْمال… كِرْمال ريم.
+  tr: w mbēriɧ ʈlí3na 3a-ttálij, kirmēl… kirmēl rīm.
+  en: And yesterday we went up to the snow, for… for Rīm.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {سْتنّيْت|stannēt} I waited: {سْتنّى|stánna} (lesson 57), with the -ēt of verbs ending in a vowel, like
+    {عطيْت|3aʈēt} I gave (line 2).
+- line: 4
+  at: 5
+  text: >-
+    {أكلوا عِنْدي|ʔákalu 3índi} they ate at my place: {عِنْد|3and} also means "at someone's (home)", like French
+    chez.
+review_sections:
+- title: "1 Measure X: st-"
+  text: >-
+    A verb with st- in front. The plain form and the b- form keep it: istánna, bistánna.
+  rows:
+  - ["سْتنّى، بِسْتنّى", "stánna, bistánna", "he waited, I wait (lesson 57)"]
+  - ["ما في داعي تِسْتنّى", "ma fī dē3i tistánna", "no need to wait"]
+  - ["سْتأجر", "stáʔjar", "he rented"]
+  - ["سْتعْمل، بْيِسْتعْمِل", "stá3mal, byistá3mil", "he used, he uses"]
+- title: "2 Dates and months"
+  text: >-
+    The number, then the month: xamisʈá3iš kēnūn ilʔáwwal.
+  rows:
+  - ["شو التّاريخ؟", "šū ttārīx?", "what's the date? (lesson 58)"]
+  - ["كانون التّاني، شْباط، آزار", "kēnūn ittēni, šbāʈ, āzār", "January, February, March"]
+  - ["أَيْلول، كانون الأوّل", "aylūl, kēnūn ilʔáwwal", "September, December"]
+- title: "3 First, second, third"
+  text: >-
+    Before the noun, with no article.
+  rows:
+  - ["أوّل مرّة", "áwwal márra", "the first time"]
+  - ["تاني يوْم", "tēni yōm", "the second day, the next day"]
+  - ["تالِت شي", "tēlit šī", "the third thing"]
+- title: "4 Measure VII: n-"
+  text: >-
+    n- in front turns "do" into "get done": láɣa he cancelled, nláɣa it was cancelled.
+  rows:
+  - ["الفيلْم نْلغى", "ilfilm nláɣa", "the film was cancelled (lesson 60)"]
+  - ["نْقطعِت الكهْربا", "nʔáʈa3it ilkáhraba", "the power went off"]
+  - ["الشّمْسية نْكسرِت", "iššamsíyyi nkásarit", "the umbrella broke"]
+  - ["نْبسطْنا، مبْسوط", "nbasáʈna, mabsūʈ", "we had a good time, happy"]
+- title: "5 The best"
+  text: >-
+    The "more" form before a noun with no article: the most…
+  rows:
+  - ["أطْيَب منْقوشِة", "áʈyab manʔūši", "the tastiest manʔūshe (lesson 61)"]
+  - ["أحْسن حُمُّص", "áɧsan ɧúmmuʂ", "the best hummus"]
+  - ["أحْلى شي", "áɧla šī", "the nicest thing"]
+  - ["أكْتر شي بِكْره", "áktar šī bíkrah", "what I hate most"]
+- title: "6 So that, for"
+  rows:
+  - ["حتّى نوْصل", "ɧátta nūʂal", "so that we arrive (lesson 62)"]
+  - ["كِرْمال التّلِج", "kirmēl ittálij", "for the snow"]
+  - ["كِرْمال نْشوف", "kirmēl nšūf", "so we can see"]
+closing: >-
+  Sixty-three lessons: you can now book a date, complain about the bank and argue about the best manʔūshe in Beirut.
+  Next week, Náda has a decision to make, and the year comes to an end.
+words:
+- {ar: "عِنْد", tr: "3and", en: "at (someone's place)"}
+exercise1:
+- {ar: "سْتنّيْتك ساعة!", tr: "stannētak sē3a!", en: "I waited for you for an hour!"}
+- {ar: "عيد ميلادي تْنعْش آزار.", tr: "3īd mīlēdi tna3š āzār.", en: "My birthday is the twelfth of March."}
+- {ar: "أوّل مرّة بْشوف تلِج.", tr: "áwwal márra bšūf tálij.", en: "It's the first time I've seen snow."}
+- {ar: "الدّرِس نْلغى، فِيّي روح.", tr: "iddáris nláɣa, fíyi rūɧ.", en: "The lesson was cancelled, I can go."}
+- {ar: "هَيْدا أحْلى يوْم بِحَياتي.", tr: "háyda áɧla yōm b-ɧayēti.", en: "This is the best day of my life."}
+- {ar: "جيت حتّى ساعْدك.", tr: "jīt ɧátta sē3dak.", en: "I came to help you."}
+exercise2:
+- {en: "I waited an hour.", ar: "سْتنّيْت ساعة.", tr: "stannēt sē3a.", gaps: [1]}
+- {en: "The first time.", ar: "أوّل مرّة.", tr: "áwwal márra.", gaps: [1]}
+- {en: "The power went off.", ar: "نْقطعِت الكهْربا.", tr: "nʔáʈa3it ilkáhraba.", gaps: [1]}
+- {en: "For the snow.", ar: "كِرْمال التّلِج.", tr: "kirmēl ittálij.", gaps: [1]}
