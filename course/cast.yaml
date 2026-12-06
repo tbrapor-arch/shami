@@ -20,3 +20,7 @@ abu_rim: {ar: أبو ريم, tr: ábu rīm, en: "Abu Rīm, the baker, Imm Rīm's
 landlord: {en: "The landlord"}
 lady: {en: "A woman in the queue"}
 barber: {ar: أبو فادي, tr: ábu fādi, en: "Abu Fādi, the barber, Imm Rīm's brother"}
+director: {en: "The director of the language school"}
+villager: {ar: أبو نبيل, tr: ábu nabīl, en: "Abu Nabīl, an old neighbour in Tēta's village"}
+samir: {ar: سمير, tr: samīr, en: "Samīr, a young Damascene who has just started working at the bakery"}
+coach: {en: "The coach at the gym"}

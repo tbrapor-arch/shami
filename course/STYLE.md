@@ -92,8 +92,18 @@ short; the film is cancelled by a power cut, the umbrella breaks on the Corniche
 Náda's "best in Beirut" dinner at the flat; the snow trip at last (Rīm takes a day off; Abu Ali's taxi breaks down);
 Náda secretly gets a two-year scholarship to Canada (Adam: go; Tēta not told yet); a storm cuts the street's power
 and Abu Rīm brings a blanket, candle and manʔūshe; New Year's Eve at Tēta's with Rīm invited, the power cuts at
-midnight, Karīm calls from Paris an hour behind. Open threads: Náda's decision, Adam and Rīm, Karīm's return in the
-summer. Lesson 67 is next.
+midnight, Karīm calls from Paris an hour behind. Weeks 10–12 (67–86; 67 = Sat 3 Jan … 86 = Thu 19 Feb): Náda tells Rāmi (opinions); lunch at Rīm's parents
+(polite refusals, the "third no means coffee"); Adam teaches French at a language school in Ashrafieh on Monday,
+Thursday and Friday evenings, Abu Ali is his student (French/English loans, ^F and ^E); Tēta finds out about
+Canada and says go (70); Rīm describes her family before the wedding of her cousin Fādi (Abu Fādi's son) and Maya
+(71–72, Measure VI); Tēta's story: she worked at the same bakery (Lēli's grandfather's) and met Adam's grandfather
+there (73, kēn + past = had done); TV news at Abu Rāmi's (74); the family village, Abu Nabīl (new cast
+`villager`), Adam is given the olive tree planted the day Karīm was born (75); tabbouleh with Tēta and Rīm (76,
+verbal nouns); old photos, Tēta used to follow Karīm and Lēli to the Hamra cinema (78); the novel Rīm lent Adam
+(79, topic first); Tēta cheats at cards (80); Samīr from Damascus works at the bakery (81, Syrian vs Lebanese, new
+cast `samir`); the school offers Adam a one-year contract (82); family debate, Adam stays a year, Karīm to come in
+the summer and bring Adam's clothes (83); Tēta's TV series (85, set expressions); Rāmi at the gym (86, new cast
+`coach`). Open threads: Náda leaves for Canada in summer, Karīm's summer visit, Adam and Rīm. Lesson 87 is next.
 
 Before a week is committed, have its story read cold by a reviewer who sees only the settings and the dialogues:
 every surprise must be understandable without the notes, days and places must follow from one lesson to the next,

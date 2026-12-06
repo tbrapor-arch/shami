@@ -1,0 +1,127 @@
+n: 80
+title: {en: "A game of cards", ar: "لعْبِةْ شدِّة", tr: "lí3bit šáddi"}
+setting: >-
+  Sunday evening at Tēta's. Abu Ali has come over from next door, as every Sunday, for the weekly card game: Tēta
+  and Abu Ali against Adam and Rāmi.
+dialogue:
+- who: teta
+  ar: يَلّا، القهْوِة جاهْزِة والشّدِّة جاهْزِة. أنا وأبو علي، وإنْتَ ورامي.
+  tr: yálla, ilʔáhwi jēhzi w iššáddi jēhzi. ána w ábu 3áli, w ínta w rāmi.
+  en: Come on, the coffee's ready and the cards are ready. Me and Abu Ali, against you and Rāmi.
+- who: rami
+  ar: قدّيْ بْتِحِبّي تِلْعبي شدِّة يا تيْتة!
+  tr: ʔaddē bitɧíbbi tíl3abi šáddi ya tēta!
+  en: How you love playing cards, Grandma!
+- who: driver
+  stage: half an hour later
+  ar: رْبِحْنا كمان مرّة! شو شاطْرة تيْتة!
+  tr: rbíɧna kamēn márra! šū šāʈra tēta!
+  en: We've won again! What a player Grandma is!
+- who: adam
+  ar: تْلات مرّات؟! قدّيْ غريب!
+  tr: tlēt marrāt?! ʔaddē ɣarīb!
+  en: Three times?! How strange!
+- who: rami
+  stage: whispering
+  ar: آدم، شوف… في وَرْقة تحْت فِنْجان تيْتة!
+  tr: ādam, šūf… fī wárʔa taɧt finjēn tēta!
+  en: Adam, look… there's a card under Grandma's coffee cup!
+- who: adam
+  ar: تيْتة؟! إنْتي عم تْغِشّي؟!
+  tr: tēta?! ínti 3am tɣíšši?!
+  en: Grandma?! Are you cheating?!
+- who: teta
+  ar: أنا؟ معْقول؟! شو هالحكي!
+  tr: ána? ma3ʔūl?! šū ha-lɧáki!
+  en: Me? Really?! What kind of talk is that!
+- who: driver
+  stage: laughing
+  ar: يا ألله… صرْلا تْلاتين سِنِة عم تِلْعب معي، وأنا ما كِنِت بَعْرِف!
+  tr: ya álla… ʂárla tlētīn síni 3am tíl3ab má3i, w ána ma kínit bá3rif!
+  en: Good God… she's been playing with me for thirty years, and I never knew!
+- who: teta
+  ar: قدّيْ إنْتَ طيِّب، يا أبو علي!
+  tr: ʔaddē ínta ʈáyyib, ya ábu 3áli!
+  en: How sweet you are, Abu Ali!
+- who: rami
+  ar: طيِّب، مِن اليوْم، الفِنْجان بِالمطْبخ!
+  tr: ʈáyyib, min ilyōm, ilfinjēn bi-lmáʈbax!
+  en: Right, from today, the coffee cup stays in the kitchen!
+- who: teta
+  ar: معْليْش… والوَرْقة يَلّي بِكِمّي؟
+  tr: ma3lēš… w ilwárʔa yálli b-kímmi?
+  en: Fine… and the card up my sleeve?
+- who: adam
+  ar: تيْتة!! شو هالعيْلِة!
+  tr: tēta!! šū ha-l3áyli!
+  en: Grandma!! What a family!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {الشّدِّة|iššáddi} the pack of cards, and the card game. One card: {وَرْقة|wárʔa} (line 5), also "a sheet of
+    paper".
+- line: 2
+  at: 1
+  text: >-
+    {قدّيْ…!|ʔaddē…!} how…!: the "how much?" of lesson 13 used to exclaim. ʔaddē bitɧíbbi… how you love…; line 4
+    {قدّيْ غريب!|ʔaddē ɣarīb!} how strange!
+- line: 2
+  at: 3
+  text: >-
+    {تِلْعبي|tíl3abi} (to) play: {لِعِب|lí3ib} he played.
+- line: 3
+  at: 1
+  text: >-
+    {رْبِحْنا|rbíɧna} we won: {رِبِح|ríbiɧ} he won. The opposite: {خِسِر|xísir} he lost.
+- line: 3
+  at: 4
+  text: >-
+    {شو شاطْرة!|šū šāʈra!} what a good player she is!: {شو…!|šū…!} what (a)…! + an adjective, a second way to
+    exclaim.
+- line: 6
+  at: 4
+  text: >-
+    {تْغِشّي|tɣíšši} you (f) cheat: {غشّ|ɣašš} he cheated.
+- line: 7
+  at: 2
+  text: >-
+    {معْقول؟!|ma3ʔūl?!} is it possible?!, really?!: said in disbelief. {شو هالحكي!|šū ha-lɧáki!} what talk is this!:
+    {حكي|ɧáki} talk.
+- line: 11
+  at: 4
+  text: >-
+    {كِمّي|kímmi} my sleeve: {كِمّ|kimm} sleeve.
+boxes:
+- title: Exclaiming
+  text: >-
+    {قدّيْ…!|ʔaddē…!} how…!: ʔaddē ɣarīb! how strange! · {شو…!|šū…!} what (a)…!: šū šāʈra! what a good player! ·
+    {شو هالـ…!|šū ha-l…!} what a…!: šū ha-l3áyli! what a family! · {معْقول؟!|ma3ʔūl?!} really?!
+culture: >-
+  Cards and backgammon are the classic Lebanese pastimes, at home, in cafés and at the beach. The most popular card
+  game is tarnīb, played in pairs like bridge, loudly, with a lot of arguing about who should have played what.
+  Grandmothers are said to be the most dangerous players of all.
+words:
+- {ar: "شدِّة", tr: "šáddi", en: "pack of cards; card game"}
+- {ar: "وَرْقة", tr: "wárʔa", en: "a card; a sheet of paper"}
+- {ar: "لِعِب", tr: "lí3ib", en: "he played"}
+- {ar: "رِبِح", tr: "ríbiɧ", en: "he won"}
+- {ar: "خِسِر", tr: "xísir", en: "he lost"}
+- {ar: "غريب", tr: "ɣarīb", en: "strange"}
+- {ar: "فِنْجان", tr: "finjēn", en: "coffee cup"}
+- {ar: "غشّ", tr: "ɣašš", en: "he cheated"}
+- {ar: "معْقول", tr: "ma3ʔūl", en: "possible (ma3ʔūl?! really?!)"}
+- {ar: "حكي", tr: "ɧáki", en: "talk"}
+- {ar: "كِمّ", tr: "kimm", en: "sleeve"}
+exercise1:
+- {ar: "قدّيْ حِلْوِة هالضّيْعة!", tr: "ʔaddē ɧílwi ha-ɖɖē3a!", en: "How lovely this village is!"}
+- {ar: "شو مهْضوم!", tr: "šū mahɖūm!", en: "How funny he is!"}
+- {ar: "مين رِبِح؟", tr: "mīn ríbiɧ?", en: "Who won?"}
+- {ar: "خِسْرْنا كمان مرّة.", tr: "xsírna kamēn márra.", en: "We lost again."}
+- {ar: "معْقول؟! تيْتة بْتِغِشّ؟", tr: "ma3ʔūl?! tēta btiɣíšš?", en: "Really?! Grandma cheats?"}
+- {ar: "بْتِحِبّ تِلْعب شدِّة؟", tr: "bitɧíbb tíl3ab šáddi?", en: "Do you like playing cards?"}
+exercise2:
+- {en: "How strange!", ar: "قدّيْ غريب!", tr: "ʔaddē ɣarīb!", gaps: [2]}
+- {en: "We've won again!", ar: "رْبِحْنا كمان مرّة!", tr: "rbíɧna kamēn márra!", gaps: [1]}
+- {en: "Are you cheating?", ar: "عم تْغِشّ؟", tr: "3am tɣišš?", gaps: [2]}
+- {en: "What a family!", ar: "شو هالعيْلِة!", tr: "šū ha-l3áyli!", gaps: [2]}

@@ -69,23 +69,23 @@ lessons:
 - {n: 66, en: "Only ten minutes left", grammar: "ma … ílla"}
 - {n: 67, en: "In my opinion", grammar: "bi-ráʔyi + ínnu"}
 - {n: 68, en: "No, thank you", grammar: "polite refusals"}
-- {n: 69, en: "Merci, okay", grammar: "French and English words"}
+- {n: 69, en: "Hi, kīfak, ça va?", grammar: "French and English words"}
 - {n: 70, en: "Revision 10", review: true}
-- {n: 71, en: "What's he like?", grammar: "describing people"}
-- {n: 72, en: "A wedding", grammar: "Measure VI"}
-- {n: 73, en: "A story", grammar: "kēn + perfect"}
+- {n: 71, en: "What are they like?", grammar: "describing people"}
+- {n: 72, en: "The wedding", grammar: "Measure VI"}
+- {n: 73, en: "Tēta's story", grammar: "kēn + perfect"}
 - {n: 74, en: "The news at dinner"}
 - {n: 75, en: "The village"}
-- {n: 76, en: "A recipe", grammar: "verbal nouns"}
+- {n: 76, en: "Tabbouleh", grammar: "verbal nouns"}
 - {n: 77, en: "Revision 11", review: true}
 - {n: 78, en: "The old days"}
-- {n: 79, en: "At the café", grammar: "putting the object first"}
+- {n: 79, en: "The book", grammar: "putting the object first"}
 - {n: 80, en: "A game of cards", grammar: "exclamations"}
 - {n: 81, en: "Another accent"}
-- {n: 82, en: "Leaving or staying"}
-- {n: 83, en: "An argument", grammar: "giving opinions"}
+- {n: 82, en: "Stay or go"}
+- {n: 83, en: "A family debate", grammar: "giving opinions"}
 - {n: 84, en: "Revision 12", review: true}
-- {n: 85, en: "A TV series", grammar: "idioms"}
+- {n: 85, en: "The series", grammar: "idioms"}
 - {n: 86, en: "At the gym"}
 - {n: 87, en: "A trip abroad"}
 - {n: 88, en: "If only", grammar: "yā rēt"}

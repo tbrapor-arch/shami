@@ -1,0 +1,129 @@
+n: 85
+title: {en: "The series", ar: "المُسلْسل", tr: "ilmusálsal"}
+setting: >-
+  Tuesday evening at Tēta's. Nine o'clock: the time of Tēta's series. Adam and Rīm are on the sofa, and nobody is
+  allowed to speak.
+dialogue:
+- who: teta
+  ar: صْصْ! بلّشِت الحلْقة! هَيْدا أحْلى مُسلْسل بِلِبْنان.
+  tr: ʂʂ! bállašit ilɧálʔa! háyda áɧla musálsal bi-libnēn.
+  en: Shh! The episode's starting! This is the best series in Lebanon.
+- who: adam
+  ar: شو قِصّْتو؟
+  tr: šū ʔíʂʂtu?
+  en: What's it about?
+- who: teta
+  ar: في شبّ رِجِع مِن أميْرْكا، والبِنِت يَلّي بْيِحِبّا صار في حدا بِحَياتا.
+  tr: fī šabb ríji3 min amērka, w ilbínt yálli biɧíbba ʂār fī ɧáda b-ɧayēta.
+  en: There's a young man back from America, and the girl he loves has someone else in her life now.
+- who: rim
+  stage: pointing at the screen
+  ar: 'شوفوا! قلّا: شْتقْتِلِك كْتير!'
+  tr: 'šūfu! ʔálla: štáʔtilik ktīr!'
+  en: 'Look! He told her: I missed you so much!'
+- who: adam
+  ar: وهِيِّ؟ شو قالِتْلو؟
+  tr: w híyyi? šū ʔālítlu?
+  en: And her? What did she say to him?
+- who: teta
+  ar: 'قالِتْلو: الله يْكون معك… وراحِت!'
+  tr: 'ʔālítlu: álla ykūn má3ak… w rāɧit!'
+  en: 'She told him: God be with you… and left!'
+- who: adam
+  ar: قدّيْ صعْب!
+  tr: ʔaddē ʂa3b!
+  en: How hard!
+- who: rim
+  ar: وهلّق مِرِض، وكِلّ الضّيْعة عم تْقِلّو "الله يِشْفيك"…
+  tr: w hállaʔ míriɖ, w kill iɖɖē3a 3am tʔíllu "álla yišfīk"…
+  en: And now he's ill, and the whole village is telling him "get well soon"…
+- who: adam
+  stage: turning to Tēta
+  ar: تيْتة؟ عم تِبْكي؟ هَيْدي تالِت مرّة بْتْشوفي هالحلْقة!
+  tr: tēta? 3am tíbki? háydi tēlit márra btšūfi ha-lɧálʔa!
+  en: Grandma? Are you crying? That's the third time you've watched this episode!
+- who: teta
+  ar: صحّ، بسّ كِلّ مرّة بْتْبكّيني. وما تْقولوا لأبو علي… بيْخبِّر كِلّ الحيّ!
+  tr: ʂaɧɧ, bass kill márra btbakkīni. w ma tʔūlu la-ábu 3áli… bixábbir kill ilɧayy!
+  en: True, but it makes me cry every time. And don't tell Abu Ali… he'll tell the whole neighbourhood!
+- who: rim
+  stage: quietly, to Adam
+  ar: آدم… بِالصّيْف، لمّا تْروح عَباريس تْشوف بَيّك، أنا ما بْقِلّك "الله يْكون معك".
+  tr: ādam… bi-ʂʂēf, lámma trūɧ 3a-bārīs tšūf báyyak, ána ma bʔíllak "álla ykūn má3ak".
+  en: Adam… this summer, when you go to Paris to see your dad, I won't say "God be with you".
+- who: adam
+  ar: وشو بْتْقولي؟
+  tr: w šū btʔūli?
+  en: So what will you say?
+- who: rim
+  ar: بْقِلّك "شْتقْتِلك"… قبِل ما تْروح.
+  tr: bʔíllak "štáʔtilak"… ʔábil ma trūɧ.
+  en: I'll say "I miss you"… before you've even gone.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {الحلْقة|ilɧálʔa} the episode: {حلْقة|ɧálʔa}. {مُسلْسل|musálsal} a TV series.
+- line: 2
+  at: 2
+  text: >-
+    {قِصّْتو|ʔíʂʂtu} its story: {قِصّة|ʔíʂʂa} (lesson 73) + -u. šū ʔíʂʂtu? what's it about?, also "what's his
+    story?"
+- line: 3
+  at: 2
+  text: >-
+    {شبّ|šabb} a young man (f {صبِيِّة|ʂabíyyi}).
+- line: 4
+  at: 3
+  text: >-
+    {شْتقْتِلِك|štáʔtilik} I missed you (f), I miss you: {شْتاق|štāʔ} he missed + -t + -lik. To a man:
+    {شْتقْتِلك|štáʔtilak}.
+- line: 6
+  at: 2
+  text: >-
+    {الله يْكون معك|álla ykūn má3ak} God be with you: a goodbye for a long journey or a parting, often a sad one.
+- line: 8
+  at: 2
+  text: >-
+    {مِرِض|míriɖ} he fell ill. {الله يِشْفيك|álla yišfīk} get well soon, "may God heal you". The answer:
+    {الله يْسلْمك|álla ysálmak}.
+- line: 10
+  at: 5
+  text: >-
+    {بْتْبكّيني|btbakkīni} it makes me cry: {بكّى|bákka} he made (someone) cry, the Measure II of {بِكي|bíki} he
+    cried. Measure II often means "make someone do".
+boxes:
+- title: Words for life's moments
+  text: >-
+    {شْتقْتِلك|štáʔtilak} I miss you · {الله يْكون معك|álla ykūn má3ak} God be with you (goodbye) ·
+    {الله يِشْفيك|álla yišfīk} get well soon · {يَعْطيك العافْيِة|ya3ʈīk il3āfyi} well done, thanks for your
+    trouble · {مبْروك|mabrūk} congratulations · {نعيْماً|na3ēman} said to someone just out of the shower or the
+    barber's.
+culture: >-
+  Ramadan and winter evenings are the high season for Arabic TV series. Syrian, Lebanese and pan-Arab productions,
+  with stars from both countries, follow families, love stories and the scars of war over thirty episodes, and
+  whole households watch together. They are also a great school for the dialect: set phrases like these are heard
+  in every episode.
+words:
+- {ar: "مُسلْسل", tr: "musálsal", en: "TV series"}
+- {ar: "حلْقة", tr: "ɧálʔa", en: "episode"}
+- {ar: "شبّ", tr: "šabb", en: "young man"}
+- {ar: "شْتاق", tr: "štāʔ", en: "he missed (štáʔtilak: I miss you)"}
+- {ar: "الله يْكون معك", tr: "álla ykūn má3ak", en: "God be with you (goodbye)"}
+- {ar: "صعْب", tr: "ʂa3b", en: "hard, difficult"}
+- {ar: "مِرِض", tr: "míriɖ", en: "he fell ill"}
+- {ar: "الله يِشْفيك", tr: "álla yišfīk", en: "get well soon"}
+- {ar: "بكّى", tr: "bákka", en: "he made (someone) cry"}
+- {ar: "يَعْطيك العافْيِة", tr: "ya3ʈīk il3āfyi", en: "well done, thanks for your trouble"}
+exercise1:
+- {ar: "شْتقْتِلك يا بابا!", tr: "štáʔtilak ya bāba!", en: "I miss you, Dad!"}
+- {ar: "يَعْطيك العافْيِة يا أبو علي!", tr: "ya3ʈīk il3āfyi ya ábu 3áli!", en: "Thanks for your trouble, Abu Ali!"}
+- {ar: "إنْتَ مريض؟ الله يِشْفيك.", tr: "ínta marīɖ? álla yišfīk.", en: "You're ill? Get well soon."}
+- {ar: "بِتْحِبّ المُسلْسلات؟", tr: "bitɧíbb ilmusalsalēt?", en: "Do you like TV series?"}
+- {ar: "هَيْدي آخِر حلْقة.", tr: "háydi ēxir ɧálʔa.", en: "This is the last episode."}
+- {ar: "الامْتِحان كان صعْب كْتير.", tr: "ilʔimtiɧān kēn ʂa3b ktīr.", en: "The exam was very hard."}
+exercise2:
+- {en: "I miss you (to a man).", ar: "شْتقْتِلك.", tr: "štáʔtilak.", gaps: [1]}
+- {en: "God be with you, Adam.", ar: "الله يْكون معك يا آدم.", tr: "álla ykūn má3ak ya ādam.", gaps: [2]}
+- {en: "Get well soon.", ar: "الله يِشْفيك.", tr: "álla yišfīk.", gaps: [2]}
+- {en: "The last episode.", ar: "آخِر حلْقة.", tr: "ēxir ɧálʔa.", gaps: [2]}

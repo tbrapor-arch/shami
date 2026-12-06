@@ -1,0 +1,130 @@
+n: 69
+title: {en: "Hi, kīfak, ça va?", ar: "هاي، كيفك، سا ڤا؟", tr: "^Ehi, kīfak, ^Fça va?"}
+setting: >-
+  Monday the fifth of January. To pay the rent, Adam has found a job: teaching French on Monday, Thursday and Friday evenings, at a
+  language school in Ashrafieh. His first class.
+dialogue:
+- who: director
+  ar: هاي آدم، كيفك، سا ڤا؟ الصّفّ جاهِز.
+  tr: ^Ehi ādam, kīfak, ^Fça va? iʂʂaff jēhiz.
+  en: Hi Adam, how are you, all right? The class is ready.
+- who: adam
+  ar: سا ڤا، مِرْسي… بسّ ليْش كِلّ شي بِتْلات لُغات؟
+  tr: ^Fça va, ^Fmerci… bass lēš kill šī b-tlēt luɣāt?
+  en: Fine, thanks… but why is everything in three languages?
+- who: director
+  ar: هيْك نِحْنا بِبيْروت. بون كوراج!
+  tr: hēk níɧna bi-bērūt. ^Fbon ^Fcourage!
+  en: That's how we are in Beirut. Good luck!
+- who: adam
+  stage: in the classroom, ten students. In the front row sits Abu Ali.
+  ar: أبو علي؟! إنْتَ هوْن؟!
+  tr: ábu 3áli?! ínta hōn?!
+  en: Abu Ali?! You're here?!
+- who: driver
+  ar: أيْه يا اِبْني. كِلّ يوْم في سْيّاح فرنْساويّة بِالتّاكْسي، وأنا ما بِفْهم شي!
+  tr: ē ya íbni. kill yōm fī siyyēɧ frinsēwiyyi bi-ttáksi, w ána ma bífham šī!
+  en: Yes, son. Every day I've got French tourists in my taxi, and I don't understand a thing!
+- who: adam
+  ar: طيِّب. مين بْيَعْرِف يْقول شي بِالفْرِنْساوي؟
+  tr: ʈáyyib. mīn byá3rif yʔūl šī bi-lfrinsēwi?
+  en: OK. Who can say something in French?
+- who: driver
+  ar: أنا! مِرْسي، وبوْنْجور، و… سا ڤا!
+  tr: ána! ^Fmerci, w ^Fbonjour, w… ^Fça va!
+  en: Me! Merci, and bonjour, and… ça va!
+- who: adam
+  ar: بسّ هوْدي كِلُّن، بِبيْروت، صاروا عربي!
+  tr: bass háwdi kíllun, bi-bērūt, ʂāru 3árabi!
+  en: But in Beirut, all of those have become Arabic!
+- who: driver
+  ar: أوْكيْ… يعْني ما في مِشِكْلِة. وكم صفّ لازِم قبِل ما إحْكي مع السّْيّاح؟
+  tr: okē… yá3ni ma fī mišíkli. w kam ʂaff lēzim ʔábil ma íɧki ma3 issiyyēɧ?
+  en: Okay… so no problem. And how many classes do I need before I can talk to the tourists?
+- who: adam
+  ar: شي ميتيْن.
+  tr: šī mītēn.
+  en: About two hundred.
+- who: driver
+  ar: ميتيْن؟!… أوْكيْ. أنا صرْلي تْلاتين سِنِة بِسوق تاكْسي ببيْروت. بِصْبُر.
+  tr: mītēn?!… okē. ána ʂárli tlētīn síni bsūʔ táksi bi-bērūt. bíʂbur.
+  en: Two hundred?!… Okay. I've been driving a taxi in Beirut for thirty years. I can be patient.
+- who: adam
+  ar: إذاً… بوْنْجور، أبو علي!
+  tr: íza… ^Fbonjour, ábu 3áli!
+  en: Then… bonjour, Abu Ali!
+- who: driver
+  ar: بوْنْجور، يا… مْعلّْمي!
+  tr: ^Fbonjour, ya… m3allími!
+  en: Bonjour… teacher!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {هاي|^Ehi} hi, from English. The small E marks an English word, as F marks a French one. "hi, kīfak, ^Fça
+    va?" in one breath is the most famous Beiruti greeting.
+- line: 2
+  at: 9
+  text: >-
+    {لُغات|luɣāt} languages: {لُغة|lúɣa} language. {بِتْلات لُغات|b-tlēt luɣāt} in three languages.
+- line: 3
+  at: 2
+  text: >-
+    {نِحْنا|níɧna} we, a variant of {نحْنا|náɧna} you know: both are heard in Beirut.
+- line: 5
+  at: 7
+  text: >-
+    {سْيّاح|siyyēɧ} tourists: {سايِح|sēyiɧ} a tourist. {فرنْساويّة|frinsēwiyyi} French (plural): the -iyyi
+    plural of nationalities.
+- line: 8
+  at: 2
+  text: >-
+    {هوْدي|háwdi} these, those (plural): {هَيْدا|háyda} this (m), {هَيْدي|háydi} this (f), háwdi these.
+    {كِلُّن|kíllun} all of them.
+- line: 9
+  at: 1
+  text: >-
+    {أوْكيْ|okē} okay: so common that Lingualism writes it as an Arabic word, with no E.
+- line: 11
+  at: 10
+  text: >-
+    {بِصْبُر|bíʂbur} I'm patient, I can wait: {صبر|ʂábar} he was patient.
+- line: 13
+  at: 3
+  text: >-
+    {مْعلّْمي|m3allími} my teacher, sir: {مْعلّم|m3állim} teacher (lesson 36) + -i, a friendly form of address.
+boxes:
+- title: Borrowed words
+  text: >-
+    French: {مِرْسي|^Fmerci} thanks · {بوْنْجور|^Fbonjour} hello · {سا ڤا|^Fça va} fine · {پاردوْن|^Fpardon} sorry ·
+    {بون كوراج|^Fbon ^Fcourage} good luck. English: {هاي|^Ehi} hi · {باي|^Ebye} bye · {سوْري|^Esorry} sorry ·
+    {پْليز|^Eplease} please. And {أوْكيْ|okē}, used by everyone.
+culture: >-
+  Beirut is famously trilingual. Many Lebanese grow up in French- or English-language schools, and a single sentence
+  can switch languages two or three times: "hi, kīfak, ça va?". French came with the mandate years and the Catholic
+  and Jesuit schools; English with the American University and, more recently, with television and the internet.
+  Teaching French in Beirut is still a common job for newcomers from France.
+words:
+- {ar: "مُدير", tr: "mudīr", en: "director, manager"}
+- {ar: "لُغة", tr: "lúɣa", en: "language (plural luɣāt)"}
+- {ar: "نِحْنا", tr: "níɧna", en: "we (= náɧna)"}
+- {ar: "سايِح", tr: "sēyiɧ", en: "tourist (plural siyyēɧ)"}
+- {ar: "تاكْسي", tr: "táksi", en: "taxi"}
+- {ar: "فِهِم", tr: "fíhim", en: "he understood (bífham: I understand)"}
+- {ar: "هوْدي", tr: "háwdi", en: "these, those"}
+- {ar: "كِلُّن", tr: "kíllun", en: "all of them"}
+- {ar: "صفّ", tr: "ʂaff", en: "class; classroom"}
+- {ar: "ساق", tr: "sēʔ", en: "he drove (bsūʔ: I drive)"}
+- {ar: "صبر", tr: "ʂábar", en: "he was patient"}
+exercise1:
+- {ar: "مِرْسي كْتير يا ريم.", tr: "^Fmerci ktīr ya rīm.", en: "Thanks a lot, Rīm."}
+- {ar: "كم لُغة بْتِحْكي؟", tr: "kam lúɣa btíɧki?", en: "How many languages do you speak?"}
+- {ar: "هوْدي كِلُّن سْيّاح.", tr: "háwdi kíllun siyyēɧ.", en: "These are all tourists."}
+- {ar: "ما بِفْهم شي بِالإنْكْليزي.", tr: "ma bífham šī bi-linglīzi.", en: "I don't understand anything in English."}
+- {ar: "سوْري، ما شِفْتك!", tr: "^Esorry, ma šíftak!", en: "Sorry, I didn't see you!"}
+- {ar: "باي، بْشوفك بُكْرا.", tr: "^Ebye, bšūfak búkra.", en: "Bye, see you tomorrow."}
+exercise2:
+- {en: "Hi, how are you, all right?", ar: "هاي، كيفك، سا ڤا؟", tr: "^Ehi, kīfak, ^Fça va?", gaps: [1, 3]}
+- {en: "In three languages.", ar: "بِتْلات لُغات.", tr: "b-tlēt luɣāt.", gaps: [2]}
+- {en: "All of them.", ar: "كِلُّن.", tr: "kíllun.", gaps: [1]}
+- {en: "I don't understand anything.", ar: "ما بِفْهم شي.", tr: "ma bífham šī.", gaps: [2]}

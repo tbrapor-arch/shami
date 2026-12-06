@@ -1,0 +1,122 @@
+n: 73
+title: {en: "Tēta's story", ar: "قِصّةْ تيْتة", tr: "ʔíʂʂit tēta"}
+setting: >-
+  Sunday afternoon at Tēta's, the day after the wedding. Adam's feet still hurt. Over coffee, he asks the question
+  he has wanted to ask for weeks.
+dialogue:
+- who: adam
+  ar: تيْتة، كيف تْعرّفْتي عَجدّي؟
+  tr: tēta, kīf t3arráfti 3a-jáddi?
+  en: Grandma, how did you meet Grandpa?
+- who: teta
+  ar: اِقْعاد يا حبيبي. هَيْدي قِصّة طَويلِة.
+  tr: ʔ3ād ya ɧabībi. háydi ʔíʂʂa ʈawīli.
+  en: Sit down, darling. It's a long story.
+- who: teta
+  ar: كان عُمْري تْمِنْطعِش سِنِة، وكِنِت إشْتِغِل بِالفُرُن.
+  tr: kēn 3úmri tminʈá3iš síni, w kínit íštiɣil bi-lfúrun.
+  en: I was eighteen, and I worked at the bakery.
+- who: adam
+  ar: بِالفُرُن؟! نفْس الفُرُن؟
+  tr: bi-lfúrun?! nafs ilfúrun?
+  en: At the bakery?! The same bakery?
+- who: teta
+  ar: نفْس الفُرُن. كان لَجدّ ليْلي.
+  tr: nafs ilfúrun. kēn la-jadd lēli.
+  en: The same bakery. It belonged to Lēli's grandfather.
+- who: teta
+  ar: جدّك كان يِجي كِلّ يوْم يِشْتري خِبِز. بعْد شهِر، كان اِشْترى خِبِز لَكِلّ الحيّ!
+  tr: jáddak kēn yíji kill yōm yíštri xíbiz. ba3d šáhir, kēn štára xíbiz la-kill ilɧayy!
+  en: Your grandfather came every day to buy bread. After a month, he had bought bread for the whole neighbourhood!
+- who: adam
+  ar: وبابا كمان… وأنا كمان!
+  tr: w bāba kamēn… w ána kamēn!
+  en: And Dad too… and me too!
+- who: teta
+  ar: 'بْيوْم، سألْتو: ليْش بْتِشْتري كِلّ هالخِبِز؟ قلّي: كِرْمال شوفِك.'
+  tr: 'b-yōm, saʔáltu: lēš btíštri kill ha-lxíbiz? ʔálli: kirmēl šūfik.'
+  en: 'One day, I asked him: why do you buy all this bread? He said: so I can see you.'
+- who: adam
+  ar: وإنْتي؟ شو قِلْتيلّو؟
+  tr: w ínti? šū ʔiltīllu?
+  en: And you? What did you tell him?
+- who: teta
+  ar: ما قِلْتِلّو شي… بسّ تاني يوْم، قبِل ما يِجي، كِنِت حضّرْت القهْوِة.
+  tr: ma ʔiltíllu šī… bass tēni yōm, ʔábil ma yíji, kínit ɧaɖɖárit ilʔáhwi.
+  en: I didn't say anything… but the next day, before he came, I had made the coffee.
+- who: adam
+  ar: يا ألله… يعْني كِلّ القِصّة بْتِبْدا بِالفُرُن.
+  tr: ya álla… yá3ni kill ilʔíʂʂa btíbda bi-lfúrun.
+  en: Oh my… so the whole story starts at the bakery.
+- who: teta
+  stage: smiling
+  ar: وما بْتِخْلص بِالفُرُن، يا حبيبي.
+  tr: w ma btíxlaʂ bi-lfúrun, ya ɧabībi.
+  en: And it doesn't end at the bakery, darling.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {تْعرّفْتي عَ|t3arráfti 3a} you (f) got to know (lesson 72). {جدّي|jáddi} my grandfather: {جدّ|jadd}, also
+    {جِدّو|jíddu} grandpa, the word children use.
+- line: 2
+  at: 5
+  text: >-
+    {قِصّة|ʔíʂʂa} story. {طَويلِة|ʈawīli} long (f).
+- line: 3
+  at: 1
+  text: >-
+    {كان عُمْري…|kēn 3úmri…} I was… (years old): "my age was". {تْمِنْطعِش|tminʈá3iš} eighteen.
+- line: 6
+  at: 2
+  text: >-
+    {كان يِجي|kēn yíji} he used to come (lesson 39): kēn + the plain form, a habit.
+- line: 6
+  at: 2
+  text: >-
+    {كان اِشْترى|kēn štára} he had bought: kēn + the past = an action finished before another moment in the past.
+    The "had" form. Same in line 10: {كِنِت حضّرْت|kínit ɧaɖɖárit} I had made.
+- line: 8
+  at: 2
+  text: >-
+    {سألْتو|saʔáltu} I asked him: {سأل|sáʔal} + -t "I" + -u "him".
+- line: 10
+  at: 11
+  text: >-
+    {حضّرْت|ɧaɖɖárit} I prepared, made ready: {حضّر|ɧáɖɖar} he prepared.
+- line: 11
+  at: 6
+  text: >-
+    {بْتِبْدا|btíbda} it starts: {بدا|báda} it started, a close cousin of {بلّش|bállaš} (lesson 45).
+    {بْتِخْلص|btíxlaʂ} it ends (line 12): {خِلِص|xíliʂ} it ended.
+boxes:
+- title: Was doing, used to do, had done
+  text: >-
+    {كان عم يِشْتري|kēn 3am yíštri} he was buying (lesson 55) · {كان يِشْتري|kēn yíštri} he used to buy
+    (lesson 39) · {كان اِشْترى|kēn štára} he had bought (this lesson). Three pasts, all with kēn.
+culture: >-
+  In the Lebanon of the 1960s and 70s, young people met at work, in the neighbourhood, at church or mosque, through
+  family. A boy could not just invite a girl out: buying bread every day, walking past her balcony, sending a
+  message through a cousin were the classic ways to be noticed. Coffee prepared in advance, before he even asked,
+  said more than any word.
+words:
+- {ar: "جِدّ", tr: "jadd", en: "grandfather (jíddu: grandpa)"}
+- {ar: "قِصّة", tr: "ʔíʂʂa", en: "story"}
+- {ar: "عُمْري", tr: "3úmri", en: "my age (kēn 3úmri…: I was… years old)"}
+- {ar: "تْمِنْطعِش", tr: "tminʈá3iš", en: "eighteen"}
+- {ar: "نفْس", tr: "nafs", en: "the same"}
+- {ar: "حضّر", tr: "ɧáɖɖar", en: "he prepared, made ready"}
+- {ar: "بدا", tr: "báda", en: "it started"}
+- {ar: "خِلِص", tr: "xíliʂ", en: "it ended, finished"}
+exercise1:
+- {ar: "لمّا وْصِلِت، كانوا راحوا.", tr: "lámma wʂílit, kēnu rāɧu.", en: "When I arrived, they had gone."}
+- {ar: "كان عُمْري عشْر سْنين.", tr: "kēn 3úmri 3ašr snīn.", en: "I was ten years old."}
+- {ar: "بْتِعْرِف القِصّة؟", tr: "btá3rif ilʔíʂʂa?", en: "Do you know the story?"}
+- {ar: "كِنِت حضّرْت كِلّ شي قبِل ما يِجوا.", tr: "kínit ɧaɖɖárit kill šī ʔábil ma yíju.", en: "I had got everything ready before they came."}
+- {ar: "الفيلْم بْيِبْدا السّاعة تِسْعة.", tr: "ilfilm byíbda issē3a tís3a.", en: "The film starts at nine."}
+- {ar: "خِلْصِت السِّنِة.", tr: "xílʂit issíni.", en: "The year is over."}
+exercise2:
+- {en: "How did you meet Grandpa?", ar: "كيف تْعرّفْتي عَجدّي؟", tr: "kīf t3arráfti 3a-jáddi?", gaps: [2]}
+- {en: "I was eighteen.", ar: "كان عُمْري تْمِنْطعِش سِنِة.", tr: "kēn 3úmri tminʈá3iš síni.", gaps: [1, 3]}
+- {en: "He had bought bread.", ar: "كان اِشْترى خِبِز.", tr: "kēn štára xíbiz.", gaps: [1, 2]}
+- {en: "The same bakery.", ar: "نفْس الفُرُن.", tr: "nafs ilfúrun.", gaps: [1]}

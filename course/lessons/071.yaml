@@ -1,0 +1,128 @@
+n: 71
+title: {en: "What are they like?", ar: "كيف هِنِّي؟", tr: "kīf hínni?"}
+setting: >-
+  Thursday evening, the bakery after closing time. On Saturday Rīm's cousin Fādi, the barber's son, is getting
+  married, and Rīm has a surprise for Adam.
+dialogue:
+- who: rim
+  ar: السّبِت عِرِس اِبِن خالي فادي… وإنْتَ معْزوم!
+  tr: issábit 3íris íbin xāli fādi… w ínta ma3zūm!
+  en: On Saturday it's my cousin Fādi's wedding… and you're invited!
+  lit: the-Saturday wedding son-of my-uncle Fādi… and you invited
+- who: adam
+  ar: أنا؟! ما بَعْرِف الكِلّ. كيف هِنِّي عَيْلْتِك؟
+  tr: ána?! ma bá3rif ilkill. kīf hínni 3áyltik?
+  en: Me?! I don't know everyone. What's your family like?
+- who: rim
+  ar: 'خالي بْتَعْرْفو: بْيِحْكي كْتير، بسّ قلْبو طيِّب.'
+  tr: 'xāli btá3rfu: byíɧki ktīr, bass ʔálbu ʈáyyib.'
+  en: 'My uncle you know: he talks a lot, but he has a good heart.'
+- who: adam
+  ar: وشاطِر كْتير بِقصّ الشّعِر… القصير.
+  tr: w šāʈir ktīr bi-ʔaʂʂ iššá3ir… ilʔaʂīr.
+  en: And very good at cutting hair… short.
+- who: rim
+  stage: laughing
+  ar: 'وعمِّتي سلْوى، إخِت بَيّي: عصبية شْوَيّ، بسّ كريمِة كْتير.'
+  tr: 'w 3ámmti sálwa, íxit báyyi: 3aʂabíyyi šwayy, bass karīmi ktīr.'
+  en: 'And my aunt Salwa, my dad''s sister: a bit hot-tempered, but very generous.'
+- who: adam
+  ar: والعريس؟ فادي؟
+  tr: w il3arīs? fādi?
+  en: And the groom? Fādi?
+- who: rim
+  ar: فادي هادي وذكي، وما بْيِحْكي كْتير… بِالعكْس مِن بَيّو!
+  tr: fādi hēdi w záki, w ma byíɧki ktīr… b-il3áks min báyyu!
+  en: Fādi is calm and clever, and he doesn't talk much… the opposite of his father!
+- who: adam
+  ar: والعروس؟
+  tr: w il3arūs?
+  en: And the bride?
+- who: rim
+  ar: مايا؟ لطيفِة كْتير، وبْتِضْحك عَكِلّ شي.
+  tr: māya? laʈīfi ktīr, w btíɖɧak 3a-kill šī.
+  en: Maya? Really nice, and she laughs at everything.
+- who: adam
+  ar: وأنا؟ شو رح تْقولي عنّي لَعَيْلْتِك؟
+  tr: w ána? šū raɧ tʔūli 3ánni la-3áyltik?
+  en: And me? What are you going to tell your family about me?
+- who: rim
+  ar: 'إنْتَ؟ بْقِلُّن: آدم مهْضوم، وقلْبو طيِّب…'
+  tr: 'ínta? bʔíllun: ādam mahɖūm, w ʔálbu ʈáyyib…'
+  en: 'You? I''ll tell them: Adam is fun, and he has a good heart…'
+- who: adam
+  ar: و…؟
+  tr: w…?
+  en: And…?
+- who: rim
+  ar: وما بْيَعْرِف يِرْقُص… بسّ رح يِتْعلّم السّبِت!
+  tr: w ma byá3rif yírʔuʂ… bass raɧ yit3állam issábit!
+  en: And he can't dance… but he'll learn on Saturday!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {اِبِن خالي|íbin xāli} my cousin, literally "son of my (maternal) uncle". Arabic has no single word for
+    "cousin": íbin 3ámmi, bint xāli… say exactly which side. {معْزوم|ma3zūm} invited: from {عزم|3ázam} he invited.
+- line: 2
+  at: 5
+  text: >-
+    {كيف هِنِّي؟|kīf hínni?} what are they like?: kīf + a person asks about character. {هِنِّي|hínni} they.
+- line: 3
+  at: 6
+  text: >-
+    {قلْبو طيِّب|ʔálbu ʈáyyib} he's kind-hearted, literally "his heart (is) good": {قلْب|ʔalb} heart (lesson 41).
+- line: 5
+  at: 1
+  text: >-
+    {عمِّتي|3ámmti} my aunt (father's sister): {عمِّة|3ámmi}. Mother's sister: {خالِة|xēli}.
+- line: 5
+  at: 5
+  text: >-
+    {عصبية|3aʂabíyyi} hot-tempered, quick to anger (m {عصبي|3áʂabi}). {كريمِة|karīmi} generous (m {كريم|karīm}:
+    the name Karīm means "generous").
+- line: 7
+  at: 2
+  text: >-
+    {هادي|hēdi} calm, quiet. {ذكي|záki} clever. {بِالعكْس|b-il3áks} on the contrary, the opposite.
+- line: 11
+  at: 4
+  text: >-
+    {مهْضوم|mahɖūm} fun, likeable, sweet: one of the most Lebanese of compliments.
+- line: 13
+  at: 3
+  text: >-
+    {يِرْقُص|yírʔuʂ} to dance: {رقص|ráʔaʂ} he danced.
+culture: >-
+  In Lebanon "family" means the whole tribe: uncles and aunts on both sides, their children, their children's
+  in-laws. Each relative has an exact name (3amm, xāl, 3ámmi, xēli), and a wedding brings them all together. Being
+  invited to a cousin's wedding by a girl you have been dating for a month is not a small thing: it means you are
+  being shown to the family.
+words:
+- {ar: "عِرِس", tr: "3íris", en: "wedding"}
+- {ar: "معْزوم", tr: "ma3zūm", en: "invited"}
+- {ar: "هِنِّي", tr: "hínni", en: "they"}
+- {ar: "قلْبو طيِّب", tr: "ʔálbu ʈáyyib", en: "he's kind-hearted"}
+- {ar: "شاطِر", tr: "šāʈir", en: "good at, clever"}
+- {ar: "عمِّة", tr: "3ámmi", en: "aunt (father's sister)"}
+- {ar: "عصبي", tr: "3áʂabi", en: "hot-tempered"}
+- {ar: "كريم", tr: "karīm", en: "generous"}
+- {ar: "عريس، عروس", tr: "3arīs, 3arūs", en: "groom, bride"}
+- {ar: "هادي", tr: "hēdi", en: "calm, quiet"}
+- {ar: "ذكي", tr: "záki", en: "clever"}
+- {ar: "لطيف", tr: "laʈīf", en: "nice, kind"}
+- {ar: "ضِحِك", tr: "ɖíɧik", en: "he laughed"}
+- {ar: "مهْضوم", tr: "mahɖūm", en: "fun, likeable"}
+- {ar: "رقص", tr: "ráʔaʂ", en: "he danced"}
+exercise1:
+- {ar: "رامي مهْضوم كْتير.", tr: "rāmi mahɖūm ktīr.", en: "Rāmi is really fun."}
+- {ar: "تيْتة قلْبا طيِّب.", tr: "tēta ʔálba ʈáyyib.", en: "Grandma is kind-hearted."}
+- {ar: "اِبِن عمّي شاطِر بِالرِّياضة.", tr: "íbin 3ámmi šāʈir bi-rriyāɖa.", en: "My cousin is good at sport."}
+- {ar: "كيف هُوِّ؟ هادي؟", tr: "kīf húwwi? hēdi?", en: "What's he like? Calm?"}
+- {ar: "ما تْكون عصبي!", tr: "ma tkūn 3áʂabi!", en: "Don't be so hot-tempered!"}
+- {ar: "إنْتَ معْزوم عالعشا.", tr: "ínta ma3zūm 3a-l3áša.", en: "You're invited to dinner."}
+exercise2:
+- {en: "What's your family like?", ar: "كيف هِنِّي عَيْلْتِك؟", tr: "kīf hínni 3áyltik?", gaps: [1, 2]}
+- {en: "He has a good heart.", ar: "قلْبو طيِّب.", tr: "ʔálbu ʈáyyib.", gaps: [1, 2]}
+- {en: "The groom and the bride.", ar: "العريس والعروس.", tr: "il3arīs w il3arūs.", gaps: [1, 2]}
+- {en: "You're invited!", ar: "إنْتَ معْزوم!", tr: "ínta ma3zūm!", gaps: [2]}

@@ -1,0 +1,125 @@
+n: 78
+title: {en: "The old days", ar: "أيّام زمان", tr: "ayyēm zamēn"}
+setting: >-
+  Tuesday evening at Tēta's. Adam and Tēta are going through a box of old photos of Beirut when Karīm calls from
+  Paris on video.
+dialogue:
+- who: father
+  ar: مرْحبا يا إمّي! مرْحبا آدم! شو عم تَعْمْلوا؟
+  tr: márɧaba ya ímmi! márɧaba ādam! šū 3am tá3mlu?
+  en: Hi, Mum! Hi, Adam! What are you up to?
+- who: adam
+  ar: عم نِتْفرّج عَصُوَر قديمِة لَبيْروت. تيْتة عم تِحْكيلي عن أيّام زمان.
+  tr: 3am nitfárraj 3a-ʂúwar ʔadīmi la-bērūt. tēta 3am tiɧkīli 3an ayyēm zamēn.
+  en: We're looking at old photos of Beirut. Grandma's telling me about the old days.
+- who: father
+  ar: أيّام زمان… بيْروت كانِت غيْر شي.
+  tr: ayyēm zamēn… bērūt kēnit ɣēr šī.
+  en: The old days… Beirut was something else.
+- who: teta
+  ar: كانِت أرْخص، والنّاس كانوا يِعْرْفوا بعْض.
+  tr: kēnit árxaʂ, w innēs kēnu yá3rfu ba3ɖ.
+  en: It was cheaper, and people all knew each other.
+- who: adam
+  ar: وهلّق كمان! كِلّ النّاس بْيَعْرْفوا بعْض… وبْيِحْكوا عن بعْض.
+  tr: w hállaʔ kamēn! kill innēs byá3rfu ba3ɖ… w biɧku 3an ba3ɖ.
+  en: Now too! Everybody knows each other… and talks about each other.
+- who: father
+  ar: والسّينِما بِالحمْرا! كِلّ سبِت كِنّا نْروح.
+  tr: w issínima bi-lɧámra! kill sábit kínna nrūɧ.
+  en: And the cinema in Hamra! Every Saturday we used to go.
+- who: adam
+  ar: مع مين، بابا؟
+  tr: ma3 mīn, bāba?
+  en: With whom, Dad?
+- who: father
+  stage: a pause
+  ar: مع… صاحِب.
+  tr: ma3… ʂāɧib.
+  en: With… a friend.
+- who: teta
+  ar: صاحِب؟! مع ليْلي! وأنا كِنِت قاعْدِة وَراكُن بِالسّينِما!
+  tr: ʂāɧib?! ma3 lēli! w ána kínit ʔē3di warākun bi-ssínima!
+  en: A friend?! With Lēli! And I was sitting behind you in the cinema!
+- who: father
+  ar: إمّي!! إنْتي كِنْتي هونيك؟!
+  tr: ímmi!! ínti kínti hunīk?!
+  en: Mum!! You were there?!
+- who: teta
+  ar: 'كِلّ سبِت. وكِنِت قِلّك: رايْحة عِنْد إخْتي.'
+  tr: 'kill sábit. w kínit ʔíllak: rāyɧa 3and íxti.'
+  en: 'Every Saturday. And I used to tell you: I''m going to my sister''s.'
+- who: adam
+  stage: laughing
+  ar: يا ألله… كِلّ قِصص الحيّ بْتِبْدا بِالفُرُن، وبْتِخْلص بِالسّينِما!
+  tr: ya álla… kill ʔíʂaʂ ilɧayy btíbda bi-lfúrun, w btíxlaʂ bi-ssínima!
+  en: Oh my… every story in the neighbourhood starts at the bakery and ends at the cinema!
+- who: father
+  ar: واليوْم؟ إنْتَ وريم، وين بْتْروحوا؟
+  tr: w ilyōm? ínta w rīm, wēn btrūɧu?
+  en: And these days? You and Rīm, where do you go?
+- who: teta
+  ar: ما تْخاف. هلّق ما بْروح وَرا حدا عالسّينِما… رِكْبْتي بْتوجعْني!
+  tr: ma txāf. hállaʔ ma brūɧ wára ɧáda 3a-ssínima… ríkbti btūjá3ni!
+  en: Don't worry. These days I don't follow anyone to the cinema… my knee hurts!
+notes:
+- line: 2
+  at: 3
+  text: >-
+    {صُوَر|ʂúwar} photos: plural of {صورة|ʂūra} photo, picture.
+- line: 2
+  at: 10
+  text: >-
+    {أيّام زمان|ayyēm zamēn} the old days: {أيّام|ayyēm} days (plural of yōm) + zamēn (lesson 75). A phrase full of
+    nostalgia.
+- line: 3
+  at: 5
+  text: >-
+    {غيْر شي|ɣēr šī} something else, a different thing: {غيْر|ɣēr} other, different.
+- line: 4
+  at: 2
+  text: >-
+    {أرْخص|árxaʂ} cheaper: the "more" form of {رْخيص|rxīʂ} cheap (lesson 74).
+- line: 5
+  at: 7
+  text: >-
+    {بْيِحْكوا عن بعْض|biɧku 3an ba3ɖ} they talk about each other: ba3ɖ "each other" (lesson 72) after a
+    preposition.
+- line: 9
+  at: 6
+  text: >-
+    {قاعْدِة|ʔē3di} sitting (f): the participle of {قعد|ʔá3ad} he sat, used for a state, "I was sitting". 
+- line: 9
+  at: 7
+  text: >-
+    {وَراكُن|warākun} behind you (plural): {وَرا|wára} behind + -kun.
+- line: 12
+  at: 4
+  text: >-
+    {قِصص|ʔíʂaʂ} stories: plural of {قِصّة|ʔíʂʂa} (lesson 73).
+culture: >-
+  The Beirut of the 1960s and early 70s, before the civil war of 1975–1990, is remembered as a golden age: the
+  cinemas and cafés of Hamra, the hotels on the seafront, banks, theatres and night life. Every family has its old
+  photos and its stories, and the phrase ayyēm zamēn, "the old days", carries all that nostalgia, along with the
+  memory of what came after.
+words:
+- {ar: "صورة", tr: "ʂūra", en: "photo, picture (plural ʂúwar)"}
+- {ar: "أيّام", tr: "ayyēm", en: "days"}
+- {ar: "غيْر", tr: "ɣēr", en: "other, different (ɣēr šī: something else)"}
+- {ar: "أرْخص", tr: "árxaʂ", en: "cheaper"}
+- {ar: "النّاس", tr: "innēs", en: "people"}
+- {ar: "قاعِد", tr: "ʔē3id", en: "sitting; staying (f ʔē3di)"}
+- {ar: "وَرا", tr: "wára", en: "behind"}
+- {ar: "قِصص", tr: "ʔíʂaʂ", en: "stories"}
+exercise1:
+- {ar: "عِنْدك صُوَر قديمِة؟", tr: "3índak ʂúwar ʔadīmi?", en: "Have you got any old photos?"}
+- {ar: "بِأيّام زمان، كان كِلّ شي أرْخص.", tr: "b-ayyēm zamēn, kēn kill šī árxaʂ.", en: "In the old days, everything was cheaper."}
+- {ar: "هَيْدا غيْر شي!", tr: "háyda ɣēr šī!", en: "That's something else!"}
+- {ar: "النّاس هوْن لطاف كْتير.", tr: "innēs hōn luʈāf ktīr.", en: "People here are very nice."}
+- {ar: "أنا قاعِد بِالبيْت اليوْم.", tr: "ána ʔē3id bi-lbēt ilyōm.", en: "I'm staying at home today."}
+- {ar: "السِّيّارة وَرا البيْت.", tr: "issiyyāra wára -lbēt.", en: "The car is behind the house."}
+exercise2:
+- {en: "The old days.", ar: "أيّام زمان.", tr: "ayyēm zamēn.", gaps: [1, 2]}
+- {en: "Beirut was something else.", ar: "بيْروت كانِت غيْر شي.", tr: "bērūt kēnit ɣēr šī.", gaps: [3]}
+- {en: "I was sitting behind you.", ar: "كِنِت قاعْدِة وَراكُن.", tr: "kínit ʔē3di warākun.", gaps: [2, 3]}
+- {en: "People know each other.", ar: "النّاس بْيَعْرْفوا بعْض.", tr: "innēs byá3rfu ba3ɖ.", gaps: [3]}

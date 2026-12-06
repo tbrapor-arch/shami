@@ -1,0 +1,125 @@
+n: 81
+title: {en: "Another accent", ar: "لهْجِة تانْيِة", tr: "láhji tēnyi"}
+setting: >-
+  Tuesday morning at the bakery. Behind the counter, next to Rīm, a young man Adam has never seen. He speaks a
+  little differently.
+dialogue:
+- who: samir
+  ar: أهْلاً! شو بِدّك؟
+  tr: áhlan! šū bíddak?
+  en: Hello! What would you like?
+- who: adam
+  ar: منْقوشِة، لَوْ سمحْت. إنْتَ جْديد هوْن؟
+  tr: manʔūši, law samáɧt. ínta jdīd hōn?
+  en: A manʔūshe, please. Are you new here?
+- who: samir
+  ar: أيْه، أنا سمير، مِن الشّام. صرْلي يوْميْن هوْن.
+  tr: ē, ána samīr, min iššām. ʂárli yōmēn hōn.
+  en: Yes, I'm Samīr, from Damascus. I've been here two days.
+- who: rim
+  ar: سمير بْيِشْتِغِل معْنا هلّق. وبْيَعْمِل أطْيَب منْقوشِة بِالحيّ!
+  tr: samīr byištíɣil má3na hállaʔ. w byá3mil áʈyab manʔūši bi-lɧayy!
+  en: Samīr works with us now. And he makes the best manʔūshe in the neighbourhood!
+- who: adam
+  ar: ليْش بْتْقول "بِدّك" ومِش "بدّك"؟
+  tr: lēš btʔūl "bíddak" w miš "báddak"?
+  en: Why do you say "bíddak" and not "báddak"?
+- who: samir
+  ar: نِحْنا بِالشّام مْنْقول "بِدّي، بِدّك"… و"هادا" مِش "هَيْدا"، و"كمان" مِش "كمان".
+  tr: 'níɧna bi-ššām mnʔūl "bíddi, bíddak"… w "hāda" miš "háyda", w "kamān" miš "kamēn".'
+  en: 'In Damascus we say "bíddi, bíddak"… and "hāda", not "háyda", and "kamān", not "kamēn".'
+- who: adam
+  ar: و"هاي"؟
+  tr: w "hayy"?
+  en: And "hayy"?
+- who: samir
+  ar: '"هاي" يعْني "هَيْدي" عِنْدكُن. هاي المنْقوشِة إلك.'
+  tr: '"hayy" yá3ni "háydi" 3índkun. hayy ilmanʔūši ílak.'
+  en: '"hayy" means "háydi" for you. This manʔūshe is for you.'
+- who: rim
+  ar: وإنْتَ يا آدم؟ لهْجْتك فيها شي فرنْساوي!
+  tr: w ínta ya ādam? láhjtak fīha šī frinsēwi!
+  en: And you, Adam? Your accent has something French about it!
+- who: adam
+  ar: أنا؟ لهْجْتي لِبْنانِيِّة مِيِّة بِالمِيِّة!
+  tr: ána? láhjti libnēníyyi míyyi bi-lmíyyi!
+  en: Me? My accent is one hundred per cent Lebanese!
+- who: samir
+  stage: smiling
+  ar: طيِّب، قول "ريم".
+  tr: ʈáyyib, ʔūl "rīm".
+  en: OK, say "Rīm".
+- who: adam
+  stage: with a French r
+  ar: غيم.
+  tr: ɣīm.
+  en: Ghīm.
+- who: samir
+  ar: شِفِت؟ "غيم"! هَيْدي لهْجِة فرنْساوِيِّة مِيِّة بِالمِيِّة!
+  tr: šífit? "ɣīm"! háydi láhji frinsēwíyyi míyyi bi-lmíyyi!
+  en: See? "Ghīm"! That's a one hundred per cent French accent!
+- who: rim
+  stage: laughing
+  ar: غيم… حِلْوِة. أنا بْحِبّا!
+  tr: ɣīm… ɧílwi. ána bɧíbba!
+  en: Ghīm… it's cute. I like it!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {بِدّك|bíddak} you want: the Syrian form of {بدّك|báddak}. Lebanese has a for the Syrian i in many words.
+- line: 3
+  at: 5
+  text: >-
+    {الشّام|iššām} Damascus, as Syrians say it. In Beirut: {الشّام|iššēm}, with the Lebanese ē where Syrian keeps ā.
+    The same ā/ē swap gives kamān/kamēn (line 6).
+- line: 6
+  at: 6
+  text: >-
+    {هادا|hāda} this (m), Syrian for háyda; {هاي|hayy} this (f), Syrian for háydi (line 8). Lebanese and Syrians
+    understand each other without effort: these are the differences that tell you where someone is from.
+- line: 8
+  at: 4
+  text: >-
+    {عِنْدكُن|3índkun} at your place, "where you're from": {عِنْد|3and} + -kun (lesson 68: 3ínna).
+- line: 9
+  at: 4
+  text: >-
+    {لهْجْتك|láhjtak} your accent: {لهْجِة|láhji} dialect, accent.
+- line: 10
+  at: 4
+  text: >-
+    {مِيِّة بِالمِيِّة|míyyi bi-lmíyyi} one hundred per cent: "a hundred in the hundred".
+- line: 12
+  at: 1
+  text: >-
+    {غيم|ɣīm}: Adam says the Arabic r like a French r, which sounds like ɣ. The Arabic r is rolled with the tip of the
+    tongue, as in Spanish or Italian.
+- line: 14
+  at: 4
+  text: >-
+    {بْحِبّا|bɧíbba} I like it (f): the accent, {لهْجِة|láhji}, is feminine.
+culture: >-
+  Over a million Syrians have lived in Lebanon since the war in Syria began in 2011, working in bakeries, building
+  sites, farms and shops. Lebanese and Syrian Arabic are close relatives, together called Levantine: speakers
+  understand each other at once, and recognise each other at the first word. This course teaches Beirut's way of
+  speaking; a Damascene will understand you perfectly.
+words:
+- {ar: "لهْجِة", tr: "láhji", en: "accent, dialect"}
+- {ar: "تاني", tr: "tēni", en: "other, another (f tēnyi)"}
+- {ar: "جْديد", tr: "jdīd", en: "new"}
+- {ar: "الشّام", tr: "iššēm", en: "Damascus (Syrian: iššām)"}
+- {ar: "شامي", tr: "šēmi", en: "Damascene, Syrian"}
+- {ar: "مِيِّة بِالمِيِّة", tr: "míyyi bi-lmíyyi", en: "one hundred per cent"}
+exercise1:
+- {ar: "إنْتي جْديدِة هوْن؟", tr: "ínti jdīdi hōn?", en: "Are you new here?"}
+- {ar: "لهْجْتو شامِيِّة.", tr: "láhjtu šēmíyyi.", en: "His accent is Damascene."}
+- {ar: "أنا مِتْأكّد مِيِّة بِالمِيِّة.", tr: "ána mitʔákkid míyyi bi-lmíyyi.", en: "I'm a hundred per cent sure."}
+- {ar: "سافرْت عالشّام مرّة.", tr: "sēfarit 3a-ššēm márra.", en: "I went to Damascus once."}
+- {ar: "عِنْدكُن بِباريس في منْقوشِة؟", tr: "3índkun bi-bārīs fī manʔūši?", en: "Do you have manʔūshe where you are, in Paris?"}
+- {ar: "بِفْهم كِلّ اللّهْجات.", tr: "bífham kill illahjēt.", en: "I understand all the dialects."}
+exercise2:
+- {en: "Another accent.", ar: "لهْجِة تانْيِة.", tr: "láhji tēnyi.", gaps: [1, 2]}
+- {en: "Your accent is French.", ar: "لهْجْتك فرنْساوِيِّة.", tr: "láhjtak frinsēwíyyi.", gaps: [1]}
+- {en: "A hundred per cent.", ar: "مِيِّة بِالمِيِّة.", tr: "míyyi bi-lmíyyi.", gaps: [1, 2]}
+- {en: "Where you're from (plural).", ar: "عِنْدكُن.", tr: "3índkun.", gaps: [1]}

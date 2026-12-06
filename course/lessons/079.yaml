@@ -1,0 +1,120 @@
+n: 79
+title: {en: "The book", ar: "الكْتاب", tr: "ilktēb"}
+setting: >-
+  Wednesday afternoon, a café in Gemmayzeh. Adam has been reading for two hours, his coffee untouched. Náda sits
+  down at his table.
+dialogue:
+- who: nada
+  ar: شو عم تِقْرا، يا آدم؟
+  tr: šū 3am tíʔra, ya ādam?
+  en: What are you reading, Adam?
+- who: adam
+  ar: رِوايِة لِبْنانِيِّة. ريم عطِتْني ياها.
+  tr: riwēyi libnēníyyi. rīm 3aʈítni yēha.
+  en: A Lebanese novel. Rīm gave it to me.
+- who: nada
+  ar: هَيْدي الرِّوايِة، إمّي قرِتا قبِل عِشْرين سِنِة!
+  tr: háydi -rriwēyi, ímmi ʔaríta ʔábil 3išrīn síni!
+  en: This novel, my mum read it twenty years ago!
+- who: adam
+  ar: وإنْتي؟ قرَيْتيها؟
+  tr: w ínti? ʔaraytīha?
+  en: And you? Have you read it?
+- who: nada
+  ar: لأ. بسّ الآخِر، كِلّ الحيّ بْيَعْرْفو!
+  tr: laʔ. bass ilʔēxir, kill ilɧayy byá3rfu!
+  en: No. But the ending, the whole neighbourhood knows it!
+- who: adam
+  ar: ما تْقِلّي! الآخِر، ما بدّي إعْرْفو.
+  tr: ma tʔílli! ilʔēxir, ma báddi í3rfu.
+  en: Don't tell me! The ending, I don't want to know it.
+- who: nada
+  ar: طيِّب، طيِّب. والقهْوِة، شْرِبْتا؟
+  tr: ʈáyyib, ʈáyyib. w ilʔáhwi, šribíta?
+  en: OK, OK. And your coffee, have you drunk it?
+- who: adam
+  ar: لأ، صارِت بارْدِة. بسّ الكْتاب… ما قْدِرِت إتْرْكو!
+  tr: laʔ, ʂārit bērdi. bass ilktēb… ma ʔdírit ítruku!
+  en: No, it's gone cold. But the book… I couldn't put it down!
+- who: nada
+  ar: وريم؟ قرِتا؟
+  tr: w rīm? ʔaríta?
+  en: And Rīm? Has she read it?
+- who: adam
+  ar: ريم، قرِتا تْلات مرّات. وكِلّ مرّة بْتِبْكي بِآخِر صفْحة.
+  tr: rīm, ʔaríta tlēt marrāt. w kill márra btíbki b-ēxir ʂáfɧa.
+  en: Rīm, she's read it three times. And every time she cries at the last page.
+- who: nada
+  ar: يعْني بِالآخِر، رح تِبْكي إنْتَ كمان!
+  tr: yá3ni bi-lʔēxir, raɧ tíbki ínta kamēn!
+  en: So at the end, you'll cry too!
+- who: adam
+  ar: ندى!!
+  tr: náda!!
+  en: Náda!!
+- who: nada
+  ar: شو؟ أنا ما قِلْتِلّك شي!
+  tr: šū? ána ma ʔiltíllak šī!
+  en: What? I didn't tell you anything!
+notes:
+- line: 2
+  at: 1
+  text: >-
+    {رِوايِة|riwēyi} novel. {لِبْنانِيِّة|libnēníyyi} Lebanese (f).
+- line: 2
+  at: 4
+  text: >-
+    {عطِتْني ياها|3aʈítni yēha} she gave it to me: {عطِت|3áʈit} she gave + -ni, then {ياها|yēha} "it (f)", the
+    second object of lesson 44.
+- line: 3
+  at: 1
+  text: >-
+    {هَيْدي الرِّوايِة، إمّي قرِتا|háydi -rriwēyi, ímmi ʔaríta} this novel, my mum read it: the thing you talk
+    about comes first, then the sentence, with a pronoun (-a "it") pointing back to it. Very common in speech.
+- line: 3
+  at: 4
+  text: >-
+    {قرِتا|ʔaríta} she read it: {قرا|ʔára} he read; {قرِت|ʔárit} she read + -a. {قرَيْتيها|ʔaraytīha} you (f) read
+    it (line 4).
+- line: 6
+  at: 3
+  text: >-
+    {الآخِر، ما بدّي إعْرْفو|ilʔēxir, ma báddi í3rfu} the ending, I don't want to know it: the same "topic first"
+    order, with -u "it" at the end.
+- line: 7
+  at: 4
+  text: >-
+    {شْرِبْتا|šribíta} you drank it: {شْرِبِت|šribít} you drank + -a.
+- line: 8
+  at: 8
+  text: >-
+    {إتْرْكو|ítruku} (to) leave it, put it down: {ترك|tárak} he left.
+- line: 10
+  at: 7
+  text: >-
+    {بْتِبْكي|btíbki} she cries: {بِكي|bíki} he cried (lesson 55). {صفْحة|ʂáfɧa} page.
+culture: >-
+  Lebanon has a rich literary scene: Beirut was for decades the publishing capital of the Arab world, and writers
+  like Gibran, Amin Maalouf, Hanan al-Shaykh or Elias Khoury are read across the region and beyond. Novels are
+  written in standard Arabic, French or English, rarely in the dialect. Readers in the spoken language are newer,
+  made for learners like you.
+words:
+- {ar: "قرا", tr: "ʔára", en: "he read"}
+- {ar: "رِوايِة", tr: "riwēyi", en: "novel"}
+- {ar: "كْتاب", tr: "ktēb", en: "book"}
+- {ar: "عطى", tr: "3áʈa", en: "he gave"}
+- {ar: "شِرِب", tr: "šírib", en: "he drank"}
+- {ar: "ترك", tr: "tárak", en: "he left (something)"}
+- {ar: "صفْحة", tr: "ʂáfɧa", en: "page"}
+exercise1:
+- {ar: "هَيْدا الكْتاب، قرَيْتو؟", tr: "háyda -lktēb, ʔarētu?", en: "This book, have you read it?"}
+- {ar: "القهْوِة، شْرِبْتا كِلّا.", tr: "ilʔáhwi, šribíta kílla.", en: "The coffee, I drank it all."}
+- {ar: "الصُّوَر، تيْتة عطِتْني ياهُن.", tr: "iʂʂúwar, tēta 3aʈítni yēhun.", en: "The photos, Grandma gave them to me."}
+- {ar: "بْتِقْرا كْتير؟", tr: "btíʔra ktīr?", en: "Do you read a lot?"}
+- {ar: "ما تِتْرُك الباب مفْتوح.", tr: "ma títruk ilbēb maftūɧ.", en: "Don't leave the door open."}
+- {ar: "بِآخِر صفْحة.", tr: "b-ēxir ʂáfɧa.", en: "On the last page."}
+exercise2:
+- {en: "Rīm gave it to me.", ar: "ريم عطِتْني ياها.", tr: "rīm 3aʈítni yēha.", gaps: [2, 3]}
+- {en: "My mum read it.", ar: "إمّي قرِتا.", tr: "ímmi ʔaríta.", gaps: [2]}
+- {en: "The ending, I don't want to know it.", ar: "الآخِر، ما بدّي إعْرْفو.", tr: "ilʔēxir, ma báddi í3rfu.", gaps: [4]}
+- {en: "I couldn't put it down.", ar: "ما قْدِرِت إتْرْكو.", tr: "ma ʔdírit ítruku.", gaps: [3]}

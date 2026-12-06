@@ -32,7 +32,7 @@ dialogue:
   en: What's wrong with it? Is there no petrol?
 - who: rami
   ar: في… بسّ هَيْدي سِيّارة أبو علي. عُمْرا تْلاتين سِنِة!
-  tr: fī… bass háydi siyyārit ábu 3ali. 3úmra tlētīn síni!
+  tr: fī… bass háydi siyyārit ábu 3áli. 3úmra tlētīn síni!
   en: There is… but this is Abu Ali's car. It's thirty years old!
 - who: rim
   ar: ما في مِشِكْلِة. مْنِمْشي! التّلِج قريب.
@@ -44,7 +44,7 @@ dialogue:
   en: And the car?
 - who: rami
   ar: مْنِرْجعْلا بعْدين. ما حدا بْيِسْرُق سِيّارة أبو علي!
-  tr: mnírja3la ba3dēn. ma ɧáda byísruʔ siyyārit ábu 3ali!
+  tr: mnírja3la ba3dēn. ma ɧáda byísruʔ siyyārit ábu 3áli!
   en: We'll come back for it later. Nobody steals Abu Ali's car!
 - who: adam
   stage: 'half an hour later, round a bend: snow everywhere.'
@@ -58,7 +58,7 @@ dialogue:
 - who: nada
   stage: throwing a snowball at Rāmi
   ar: وهَيْدي كِرْمال سِيّارة أبو علي!
-  tr: w háydi kirmēl siyyārit ábu 3ali!
+  tr: w háydi kirmēl siyyārit ábu 3áli!
   en: And that one's for Abu Ali's car!
 notes:
 - line: 1

@@ -1,0 +1,122 @@
+n: 82
+title: {en: "Stay or go", ar: "إبْقى أوْ روح", tr: "íbʔa aw rūɧ"}
+setting: >-
+  Thursday evening. After his French class, the director of the language school keeps Adam back for a minute.
+dialogue:
+- who: director
+  ar: آدم، الصّفّ كِلّو مبْسوط مِنّك. قرّرْنا نْقدِّملك عقِد لَسِنِة.
+  tr: ādam, iʂʂaff kíllu mabsūʈ mínnak. ʔarrárna nʔaddímlak 3áʔid la-síni.
+  en: Adam, the whole class is happy with you. We've decided to offer you a contract for a year.
+- who: adam
+  ar: عقِد؟ لَسِنِة كِلّا؟
+  tr: 3áʔid? la-síni kílla?
+  en: A contract? For a whole year?
+- who: director
+  ar: مِن أَيْلول لَآب. فكِّر، وقِلّي قبِل آخِر الشّهِر.
+  tr: min aylūl la-ēb. fákkir, w ʔílli ʔábil ēxir iššáhir.
+  en: From September to August. Think about it, and tell me before the end of the month.
+- who: adam
+  stage: that night, on the Corniche with Rīm
+  ar: ريم، عِنْدي موْضوع مْهِمّ.
+  tr: rīm, 3índi mawɖū3 mhimm.
+  en: Rīm, there's something important.
+- who: rim
+  ar: شو؟ صار شي؟
+  tr: šū? ʂār šī?
+  en: What? Has something happened?
+- who: adam
+  ar: قدّمولي عقِد لَسِنِة. يعْني بِبْقى هوْن مِش بسّ لَلصّيْف… لَلصّيْف الجّاي.
+  tr: ʔaddamūli 3áʔid la-síni. yá3ni bíbʔa hōn miš bass la-ʂʂēf… la-ʂʂēf ijjēy.
+  en: They've offered me a contract for a year. So I'd stay here not just till the summer… till next summer.
+- who: rim
+  ar: وإنْتَ؟ شو بدّك؟
+  tr: w ínta? šū báddak?
+  en: And you? What do you want?
+- who: adam
+  ar: بَعْرِف شو بدّي… بسّ بابا، وشِغْلي بِباريس، و…
+  tr: bá3rif šū báddi… bass bāba, w šíɣli bi-bārīs, w…
+  en: I know what I want… but there's Dad, and my job in Paris, and…
+- who: rim
+  ar: و…؟
+  tr: w…?
+  en: And…?
+- who: adam
+  ar: وإنْتي. إنْتي شو رأْيِك؟
+  tr: w ínti. ínti šū ráʔyik?
+  en: And you. What do you think?
+- who: rim
+  ar: رأْيي؟ ما بدّي قِلّك إبْقى أوْ روح. هَيْدا قرارك.
+  tr: ráʔyi? ma báddi ʔíllak íbʔa aw rūɧ. háyda ʔarārak.
+  en: What I think? I don't want to tell you to stay or to go. It's your decision.
+- who: rim
+  ar: بسّ إذا بْقيت… في فُرُن قْبال شِبّاكك، وفي أنا.
+  tr: bass íza bʔīt… fī fúrun ʔbēl šibbēkak, w fī ána.
+  en: But if you stay… there's a bakery opposite your window, and there's me.
+- who: adam
+  stage: smiling
+  ar: هَيْدا مِش رأْي… هَيْدا جواب!
+  tr: háyda miš ráʔi… háyda jawēb!
+  en: That's not an opinion… that's an answer!
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {قرّرْنا|ʔarrárna} we decided: {قرّر|ʔárrar} he decided; {قرار|ʔarār} a decision (line 11).
+- line: 1
+  at: 7
+  text: >-
+    {نْقدِّملك|nʔaddímlak} (to) offer you: {قدّم|ʔáddam} he offered, presented + -lak. {عقِد|3áʔid} contract.
+- line: 3
+  at: 2
+  text: >-
+    {أَيْلول، آب|aylūl, ēb} September, August: two more Syriac months (lesson 58).
+- line: 3
+  at: 4
+  text: >-
+    {فكِّر|fákkir} think!: {فكّر|fákkar} he thought (lesson 65).
+- line: 4
+  at: 3
+  text: >-
+    {موْضوع مْهِمّ|mawɖū3 mhimm} an important matter: {موْضوع|mawɖū3} subject, matter, topic; {مْهِمّ|mhimm}
+    important.
+- line: 6
+  at: 1
+  text: >-
+    {قدّمولي|ʔaddamūli} they offered me: ʔáddamu + -li, the stress moves to the long ū.
+- line: 6
+  at: 11
+  text: >-
+    {الصّيْف الجّاي|ʂʂēf ijjēy} next summer: {الجّاي|ijjēy} the coming, next, after a noun. Next year:
+    {السِّنِة الجّايِة|issíni ijjēyi}.
+- line: 13
+  at: 5
+  text: >-
+    {جواب|jawēb} answer. A question and its answer: {سُؤال|suʔāl} (lesson 67) and jawēb.
+culture: >-
+  For many young people of the diaspora, a long stay "back home" ends with this question: stay, or go back to the
+  life they grew up in? Jobs teaching French or English, in NGOs or in tech are among the few doors open to
+  newcomers, and salaries are low. Those who stay usually do it for the people, not for the money.
+words:
+- {ar: "قرّر", tr: "ʔárrar", en: "he decided"}
+- {ar: "قرار", tr: "ʔarār", en: "decision"}
+- {ar: "قدّم", tr: "ʔáddam", en: "he offered, presented"}
+- {ar: "عقِد", tr: "3áʔid", en: "contract"}
+- {ar: "أَيْلول", tr: "aylūl", en: "September"}
+- {ar: "آب", tr: "ēb", en: "August"}
+- {ar: "فكّر", tr: "fákkar", en: "he thought (fákkir: think!)"}
+- {ar: "موْضوع", tr: "mawɖū3", en: "subject, matter"}
+- {ar: "مْهِمّ", tr: "mhimm", en: "important"}
+- {ar: "الجّاي", tr: "ijjēy", en: "next, coming (f ijjēyi)"}
+- {ar: "جواب", tr: "jawēb", en: "answer"}
+exercise1:
+- {ar: "قرّرْت إبْقى بِبيْروت.", tr: "ʔarrárit íbʔa bi-bērūt.", en: "I've decided to stay in Beirut."}
+- {ar: "فكِّر مْنيح قبِل ما تْقرِّر.", tr: "fákkir mnīɧ ʔábil ma tʔárrir.", en: "Think carefully before you decide."}
+- {ar: "عِنْدي موْضوع مْهِمّ بدّي إحْكيك فيه.", tr: "3índi mawɖū3 mhimm báddi iɧkīk fī.", en: "I've got something important I want to talk to you about."}
+- {ar: "السِّنِة الجّايِة بْروح عَكندا.", tr: "issíni ijjēyi brūɧ 3a-kánada.", en: "Next year I'm going to Canada."}
+- {ar: "ما عِنْدي جواب.", tr: "ma 3índi jawēb.", en: "I don't have an answer."}
+- {ar: "هَيْدا قرارك.", tr: "háyda ʔarārak.", en: "It's your decision."}
+exercise2:
+- {en: "We've decided.", ar: "قرّرْنا.", tr: "ʔarrárna.", gaps: [1]}
+- {en: "A contract for a year.", ar: "عقِد لَسِنِة.", tr: "3áʔid la-síni.", gaps: [1]}
+- {en: "Next summer.", ar: "الصّيْف الجّاي.", tr: "ʂʂēf ijjēy.", gaps: [2]}
+- {en: "That's an answer!", ar: "هَيْدا جواب!", tr: "háyda jawēb!", gaps: [2]}

@@ -195,9 +195,9 @@ const today=()=>new Date().toISOString().slice(0,10);
 const addDays=(d,n)=>{const x=new Date(d+"T12:00:00");x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
 /* ---------- text helpers ---------- */
 function arTxt(a){return S.prefs.vowels?a:a.replace(MARKS,"")}
-function trHtml(t){return esc(t).replace(/\^F/g,'<sup class="F">F</sup>')}
+function trHtml(t){return esc(t).replace(/\^([FE])/g,'<sup class="F">$1</sup>')}
 function rich(text){ // {Arabic|transcription} cites, ^F, and Arabic words left bare in English text (isolated so the order stays right)
-  const F=x=>x.replace(/\^F/g,'<sup class="F">F</sup>');
+  const F=x=>x.replace(/\^([FE])/g,'<sup class="F">$1</sup>');
   return String(text).split(/(\{[^{}|]*\|[^{}]*\})/).map(part=>{
     const m=part.match(/^\{([^{}|]*)\|([^{}]*)\}$/);
     if(m)return `<bdi class="ca">${esc(arTxt(m[1]))}</bdi> <span class="ct">${F(esc(m[2]))}</span>`;

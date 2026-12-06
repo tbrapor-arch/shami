@@ -1,0 +1,126 @@
+n: 68
+title: {en: "No, thank you", ar: "لأ، مِرْسي", tr: "laʔ, ^Fmerci"}
+setting: >-
+  Sunday lunch above the bakery. Abu Rīm has invited Adam to eat with the family for the first time. An hour has
+  gone by, and Adam's plate has been filled three times.
+dialogue:
+- who: abu_rim
+  ar: أهْلا وسهْلا فيك! اِقْعاد قْبالي.
+  tr: áhla w sáhla fīk! ʔ3ād ʔbēli.
+  en: Welcome! Sit opposite me.
+- who: imm_rim
+  stage: an hour later
+  ar: كمان شْوَيّ كِبِّة؟
+  tr: kamēn šwayy kíbbi?
+  en: A bit more kibbeh?
+- who: adam
+  ar: لأ، مِرْسي… يِسْلمو إيدَيْكي، بسّ شْبِعِت.
+  tr: laʔ, ^Fmerci… yíslamu idáyki, bass šbí3it.
+  en: No, thank you… it was delicious, but I'm full.
+- who: imm_rim
+  ar: والمُجدّرة؟ ما جرّبْتا!
+  tr: w ilmujáddara? ma jarrábta!
+  en: And the mujaddara? You haven't tried it!
+- who: adam
+  ar: والله ما فيي… ما عاد في محلّ.
+  tr: wálla ma fíyi… ma 3ād fī maɧáll.
+  en: Honestly, I can't… there's no more room.
+- who: abu_rim
+  ar: طيِّب، كاس عرق؟ صحّْتك!
+  tr: ʈáyyib, kēs 3áraʔ? ʂúɧɧtak!
+  en: All right, a glass of arak? Cheers!
+- who: adam
+  ar: يِسْلمو، بسّ ما بِشْرب عرق.
+  tr: yíslamu, bass ma bíšrab 3áraʔ.
+  en: Thanks, but I don't drink arak.
+- who: rim
+  ar: بابا، خلّيه!
+  tr: bāba, xallī!
+  en: Dad, leave him alone!
+- who: imm_rim
+  stage: bringing in a huge tray
+  ar: طيِّب… بسّ الحِلو، ما فيك تْقول لأ!
+  tr: ʈáyyib… bass ilɧílu, ma fīk tʔūl laʔ!
+  en: All right… but dessert, you can't say no to!
+- who: adam
+  stage: giving up
+  ar: طيِّب، طيِّب… ما بْقول لأ.
+  tr: ʈáyyib, ʈáyyib… ma bʔūl laʔ.
+  en: OK, OK… I won't say no.
+- who: rim
+  stage: laughing
+  ar: شِفِت؟ عِنّا، أوّل "لأ" يعْني "أيْه".
+  tr: 'šífit? 3ínna, áwwal "laʔ" yá3ni "ē".'
+  en: 'You see? With us, the first "no" means "yes".'
+- who: adam
+  ar: وتاني "لأ"؟
+  tr: w tēni "laʔ"?
+  en: And the second "no"?
+- who: rim
+  ar: تاني "لأ" كمان "أيْه". وتالِت "لأ"… يعْني قهْوِة!
+  tr: tēni "laʔ" kamēn "ē". w tēlit "laʔ"… yá3ni ʔáhwi!
+  en: The second "no" is a "yes" too. And the third "no"… means coffee!
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {قْبالي|ʔbēli} opposite me: {قْبال|ʔbēl} (lesson 57) + -i.
+- line: 3
+  at: 1
+  text: >-
+    {لأ، مِرْسي|laʔ, ^Fmerci} no, thank you: the everyday refusal. Softer still with a compliment first:
+    {يِسْلمو إيدَيْكي|yíslamu idáyki} (lesson 50), then the reason, {شْبِعِت|šbí3it} I'm full.
+- line: 4
+  at: 3
+  text: >-
+    {جرّبْتا|jarrábta} you tried it (f): {جرّب|járrab} he tried + -a.
+- line: 5
+  at: 2
+  text: >-
+    {ما عاد في|ma 3ād fī} there's no more, there isn't any longer: {ما عاد|ma 3ād} no longer (lesson 47).
+    {محلّ|maɧáll} room, space; also "shop".
+- line: 6
+  at: 3
+  text: >-
+    {عرق|3áraʔ} arak, the aniseed spirit drunk with mezze. {صحّْتك|ʂúɧɧtak} cheers, to your health; the answer is
+    the same word.
+- line: 8
+  at: 2
+  text: >-
+    {خلّيه|xallī} leave him (alone): {خلّي|xálli} leave, let (lesson 36) + "him", written -h but not pronounced.
+- line: 11
+  at: 2
+  text: >-
+    {عِنّا|3ínna} at our place, with us: {عِنْد|3and} + -na, the d swallowed. Lebanese say it for "in our
+    country, in our family".
+boxes:
+- title: Saying no politely
+  text: >-
+    {لأ، مِرْسي|laʔ, ^Fmerci} no thanks · {يِسْلمو|yíslamu} thanks (bless you) · {شْبِعِت|šbí3it} I'm full ·
+    {ما فيي|ma fíyi} I can't · {والله ما فيي|wálla ma fíyi} I really can't · {ما بِشْرب|ma bíšrab} I don't
+    drink. And when you give in: {طيِّب، شْوَيّ|ʈáyyib, šwayy} OK, a little.
+culture: >-
+  Lebanese hospitality has a rhythm. The host offers, the guest refuses, the host insists, and only then does the
+  guest accept. A refusal the first time is politeness; a host who doesn't insist seems cold. To really stop, say
+  it with a reason and a blessing, and let something stay on the plate. And whatever happens, the coffee at the
+  end is never refused.
+words:
+- {ar: "جرّب", tr: "járrab", en: "he tried"}
+- {ar: "ما عاد", tr: "ma 3ād", en: "no longer, no more"}
+- {ar: "محلّ", tr: "maɧáll", en: "room, space; shop"}
+- {ar: "كاس", tr: "kēs", en: "glass (for drinks)"}
+- {ar: "عرق", tr: "3áraʔ", en: "arak"}
+- {ar: "صحّْتك", tr: "ʂúɧɧtak", en: "cheers, to your health"}
+- {ar: "عِنّا", tr: "3ínna", en: "at our place; with us"}
+exercise1:
+- {ar: "لأ، مِرْسي، ما بِشْرب قهْوِة بِاللّيْل.", tr: "laʔ, ^Fmerci, ma bíšrab ʔáhwi bi-llēl.", en: "No, thank you, I don't drink coffee at night."}
+- {ar: "جرّبِت المنْقوشِة؟", tr: "jarrábit ilmanʔūši?", en: "Have you tried the manʔūshe?"}
+- {ar: "ما عاد في خِبِز.", tr: "ma 3ād fī xíbiz.", en: "There's no more bread."}
+- {ar: "عِنّا بِلِبْنان، الأكِل كْتير.", tr: "3ínna bi-libnēn, ilʔákil ktīr.", en: "Back home in Lebanon, there's always a lot of food."}
+- {ar: "خلّيني إرْتاح شْوَيّ.", tr: "xallīni irtēɧ šwayy.", en: "Let me rest a bit."}
+- {ar: "صحّْتك يا رامي!", tr: "ʂúɧɧtak ya rāmi!", en: "Cheers, Rāmi!"}
+exercise2:
+- {en: "No, thank you, I'm full.", ar: "لأ، مِرْسي، شْبِعِت.", tr: "laʔ, ^Fmerci, šbí3it.", gaps: [3]}
+- {en: "There's no more room.", ar: "ما عاد في محلّ.", tr: "ma 3ād fī maɧáll.", gaps: [2, 4]}
+- {en: "I really can't.", ar: "والله ما فيي.", tr: "wálla ma fíyi.", gaps: [3]}
+- {en: "You haven't tried it!", ar: "ما جرّبْتا!", tr: "ma jarrábta!", gaps: [2]}

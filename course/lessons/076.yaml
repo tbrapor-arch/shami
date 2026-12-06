@@ -1,0 +1,126 @@
+n: 76
+title: {en: "Tabbouleh", ar: "التّبّولِة", tr: "ittabbūli"}
+setting: >-
+  Saturday evening in Tēta's kitchen, after the bakery has closed. Rīm has asked Tēta for her famous tabbouleh, and Tēta has agreed to
+  teach it… to both of them. On the table: parsley, mint, tomatoes, lemons, bulgur.
+dialogue:
+- who: teta
+  ar: 'اليوْم مْنِتْعلّم التّبّولِة. أوّل شي: الغسيل.'
+  tr: 'ilyōm mnit3állam ittabbūli. áwwal šī: ilɣasīl.'
+  en: 'Today we learn tabbouleh. First thing: the washing.'
+- who: rim
+  ar: البقْدونِس والنّعْنع، يا تيْتة؟
+  tr: ilbaʔdūnis w inná3na3, ya tēta?
+  en: The parsley and the mint, Tēta?
+- who: teta
+  ar: أيْه. غسّْلي كِلّ شي مْنيح مْنيح.
+  tr: ē. ɣássli kill šī mnīɧ mnīɧ.
+  en: Yes. Wash everything really well.
+- who: teta
+  ar: بعْدين التِّقْطيع. آدم، قطّع البقْدونِس ناعِم كْتير.
+  tr: ba3dēn ittiʔʈī3. ādam, ʔáʈʈi3 ilbaʔdūnis nē3im ktīr.
+  en: Then the chopping. Adam, chop the parsley very fine.
+- who: adam
+  ar: ناعِم قدّيْ؟
+  tr: nē3im ʔaddē?
+  en: How fine?
+- who: teta
+  ar: ناعِم مِتِل قصِّةْ شعْرك!
+  tr: nē3im mítil ʔáʂʂit šá3rak!
+  en: As fine as your haircut!
+- who: adam
+  stage: half an hour later
+  ar: تيْتة، صرْلي نُصّ ساعة عم قطِّع! التِّقْطيع أطْوَل شي بِالتّبّولِة!
+  tr: tēta, ʂárli nuʂʂ sē3a 3am ʔáʈʈi3! ittiʔʈī3 áʈwal šī bi-ttabbūli!
+  en: Grandma, I've been chopping for half an hour! The chopping is the longest part of tabbouleh!
+- who: teta
+  ar: معك حقّ. التّبّولِة كِلّا تِقْطيع… ووَقِت.
+  tr: má3ak ɧaʔʔ. ittabbūli kílla tiʔʈī3… w wáʔit.
+  en: You're right. Tabbouleh is all chopping… and time.
+- who: rim
+  ar: والبِرْغُل؟ قدّيْ مِنْحُطّ؟
+  tr: w ilbírɣul? ʔaddē minɧúʈʈ?
+  en: And the bulgur? How much do we put in?
+- who: teta
+  ar: شْوَيّ بسّ! التّبّولِة اللِّبْنانِيِّة خضْرا، مِش صفْرا!
+  tr: šwayy bass! ittabbūli -llibnēníyyi xáɖra, miš ʂáfra!
+  en: Just a little! Lebanese tabbouleh is green, not yellow!
+- who: teta
+  ar: 'وبِالآخِر: الزّيْت، المِلِح، والحامُض.'
+  tr: 'w bi-lʔēxir: izzēt, ilmíliɧ, w ilɧāmuɖ.'
+  en: 'And at the end: the oil, the salt and the lemon.'
+- who: rim
+  stage: tasting
+  ar: تيْتة… هَيْدي أطْيَب مِن تبّولِةْ إمّي!
+  tr: tēta… háydi áʈyab min tabbūlit ímmi!
+  en: Grandma… this is better than my mum's tabbouleh!
+- who: teta
+  ar: هُسّ! ما تْقوليلا!
+  tr: huss! ma tʔūlīla!
+  en: Shh! Don't tell her!
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {الغسيل|ilɣasīl} the washing: a verbal noun, the "-ing" of {غسّل|ɣással} he washed. Each verb has one:
+    {طبِخ|ʈábix} cooking (lesson 74), {أكِل|ákil} eating, food.
+- line: 3
+  at: 2
+  text: >-
+    {غسّْلي|ɣássli} wash! (to a woman): {غسّل|ɣással} he washed, Measure II.
+- line: 4
+  at: 2
+  text: >-
+    {التِّقْطيع|ittiʔʈī3} the chopping: the verbal noun of a Measure II verb has the shape ti-CCīC:
+    {قطّع|ʔáʈʈa3} he cut up → tiʔʈī3. {قطّع|ʔáʈʈi3} chop! (to a man).
+- line: 4
+  at: 6
+  text: >-
+    {ناعِم|nē3im} fine (chopped, ground); also "soft, smooth".
+- line: 6
+  at: 3
+  text: >-
+    {قصِّةْ شعْرك|ʔáʂʂit šá3rak} your haircut: {قصّة|ʔáʂʂa} a cut, the verbal noun of {قصّ|ʔaʂʂ} (lesson 59).
+- line: 7
+  at: 8
+  text: >-
+    {أطْوَل شي|áʈwal šī} the longest thing: {طَويل|ʈawīl} long → áʈwal (lesson 61).
+- line: 10
+  at: 5
+  text: >-
+    {خضْرا، صفْرا|xáɖra, ʂáfra} green, yellow (f): colours have a feminine of their own, {أخْضر|áxɖar} →
+    xáɖra, {أصْفر|áʂfar} → ʂáfra.
+- line: 11
+  at: 1
+  text: >-
+    {بِالآخِر|bi-lʔēxir} at the end, finally: {آخِر|ēxir} last, end. {حامُض|ɧāmuɖ} lemon juice; also "sour".
+culture: >-
+  Tabbouleh is a matter of national pride, and of fierce debate. In Lebanon it is a parsley salad with a little
+  bulgur, not a bulgur salad with a little parsley, and every grandmother has her own proportions. It is eaten with
+  lettuce or cabbage leaves as spoons, on Sundays, at every mezze. The parsley must be dry and chopped by hand, very
+  fine: that is why making it takes all afternoon.
+words:
+- {ar: "تبّولِة", tr: "tabbūli", en: "tabbouleh"}
+- {ar: "غسيل", tr: "ɣasīl", en: "washing"}
+- {ar: "غسّل", tr: "ɣással", en: "he washed"}
+- {ar: "بقْدونِس", tr: "baʔdūnis", en: "parsley"}
+- {ar: "نعْنع", tr: "ná3na3", en: "mint"}
+- {ar: "قطّع", tr: "ʔáʈʈa3", en: "he cut up, chopped"}
+- {ar: "تِقْطيع", tr: "tiʔʈī3", en: "chopping, cutting up"}
+- {ar: "ناعِم", tr: "nē3im", en: "fine; soft"}
+- {ar: "بِرْغُل", tr: "bírɣul", en: "bulgur"}
+- {ar: "آخِر", tr: "ēxir", en: "last; end (bi-lʔēxir: at the end)"}
+- {ar: "مِلِح", tr: "míliɧ", en: "salt"}
+- {ar: "حامُض", tr: "ɧāmuɖ", en: "lemon juice; sour"}
+exercise1:
+- {ar: "الغسيل عْلَيّي، والطّبِخ عليْك.", tr: "ilɣasīl 3láyi, w iʈʈábix 3alēk.", en: "Washing up is on me, cooking is on you."}
+- {ar: "قطّْعي البنْدورة ناعْمِة.", tr: "ʔáʈʈ3i -lbanadūra nē3mi.", en: "Chop the tomatoes fine."}
+- {ar: "بِحِبّ الطّبِخ أكْتر مِن الأكِل.", tr: "bɧibb iʈʈábix áktar min ilʔákil.", en: "I like cooking more than eating."}
+- {ar: "حُطّ شْوَيّ مِلِح.", tr: "ɧuʈʈ šwayy míliɧ.", en: "Put in a bit of salt."}
+- {ar: "بِالآخِر، رِجِع عالبيْت.", tr: "bi-lʔēxir, ríji3 3a-lbēt.", en: "In the end, he went back home."}
+- {ar: "هَيْدا آخِر يوْم بِالشّهِر.", tr: "háyda ēxir yōm bi-ššáhir.", en: "This is the last day of the month."}
+exercise2:
+- {en: "First thing: the washing.", ar: "أوّل شي: الغسيل.", tr: "áwwal šī: ilɣasīl.", gaps: [3]}
+- {en: "Chop the parsley very fine.", ar: "قطّع البقْدونِس ناعِم كْتير.", tr: "ʔáʈʈi3 ilbaʔdūnis nē3im ktīr.", gaps: [1, 3]}
+- {en: "Tabbouleh is all chopping.", ar: "التّبّولِة كِلّا تِقْطيع.", tr: "ittabbūli kílla tiʔʈī3.", gaps: [3]}
+- {en: "At the end.", ar: "بِالآخِر.", tr: "bi-lʔēxir.", gaps: [1]}

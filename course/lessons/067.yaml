@@ -1,0 +1,134 @@
+n: 67
+title: {en: "In my opinion", ar: "بِرأْيي", tr: "bi-ráʔyi"}
+setting: >-
+  Saturday the third of January, the café in Mar Mikhael. Náda has decided to tell her brother Rāmi about Canada.
+  Adam is there for moral support.
+dialogue:
+- who: nada
+  ar: رامي، بدّي إسْألك سُؤال. شو رأْيك بِكندا؟
+  tr: rāmi, báddi isʔálak suʔāl. šū ráʔyak bi-kánada?
+  en: Rāmi, I want to ask you something. What do you think of Canada?
+  lit: I-want I-ask-you question. what your-opinion in-Canada
+- who: rami
+  ar: كندا؟ بِرأْيي إنّا بْعيدِة كْتير، وبارْدِة كْتير.
+  tr: kánada? bi-ráʔyi ínna b3īdi ktīr, w bērdi ktīr.
+  en: Canada? I think it's very far away, and very cold.
+- who: nada
+  ar: لِأنّي أخدِت مِنْحة هونيك… لِسِنْتيْن.
+  tr: li-ánni ʔaxádit mínɧa hunīk… la-sintēn.
+  en: Because I've got a scholarship there… for two years.
+- who: rami
+  ar: شو؟! وما قِلْتيلي؟! أنا خيِّك!
+  tr: šū?! w ma ʔiltīli?! ána xáyyik!
+  en: What?! And you didn't tell me?! I'm your brother!
+- who: nada
+  ar: ما قِلِت لحدا… إلّا لآدم.
+  tr: ma ʔílit la-ɧáda… ílla la-ādam.
+  en: I didn't tell anyone… except Adam.
+- who: rami
+  stage: to Adam
+  ar: وإنْتَ؟ شو رأْيك؟
+  tr: w ínta? šū ráʔyak?
+  en: And you? What do you think?
+- who: adam
+  ar: بِرأْيي لازِم تْروح. هَيْدي فُرْصة ما بْتِجي كِلّ يوْم.
+  tr: bi-ráʔyi lēzim trūɧ. háydi fúrʂa ma btíji kill yōm.
+  en: I think she should go. That's a chance that doesn't come every day.
+- who: rami
+  ar: وأنا مِش معك. بِرأْيي إنّو البلد بدّو شباب مِتِل ندى.
+  tr: w ána miš má3ak. bi-ráʔyi ínnu ilbálad báddu šabēb mítil náda.
+  en: And I don't agree with you. In my opinion the country needs young people like Náda.
+  lit: and I not with-you. in-my-opinion that the-country it-wants youth like Náda
+- who: nada
+  ar: الشّباب؟ نُصّ شباب الجامْعة سافروا!
+  tr: iššabēb? nuʂʂ šabēb iljēm3a sēfaru!
+  en: Young people? Half the students at my university have left!
+- who: adam
+  ar: وبابا راح خمْسة وعِشْرين سِنِة، ورِجِع. يعْني فيكي تِرْجعي.
+  tr: w bāba rāɧ xámsa w 3išrīn síni, w ríji3. yá3ni fīki tírja3i.
+  en: And Dad was gone for twenty-five years, and he came back. So you can come back too.
+- who: rami
+  stage: after a long silence
+  ar: طيِّب… بسّ بِشرْط.
+  tr: ʈáyyib… bass b-šarʈ.
+  en: OK… but on one condition.
+- who: nada
+  ar: شو؟
+  tr: šū?
+  en: What?
+- who: rami
+  ar: كِلّ صيْف بْتِرْجعي… وما بْتِنْسي خيِّك!
+  tr: kill ʂēf btírja3i… w ma btínsi xáyyik!
+  en: Every summer you come back… and you don't forget your brother!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {إسْألك|isʔálak} (that) I ask you: {سأل|sáʔal} he asked (lesson 52), plain form after báddi. {سُؤال|suʔāl} a
+    question.
+- line: 1
+  at: 5
+  text: >-
+    {شو رأْيك بِـ…؟|šū ráʔyak bi-…?} what do you think of…?: {رأْي|ráʔi} opinion; to a woman {رأْيِك|ráʔyik}.
+- line: 2
+  at: 2
+  text: >-
+    {بِرأْيي إنّو|bi-ráʔyi ínnu} in my opinion, I think that: bi- + ráʔyi "my opinion" + ínnu (which takes endings:
+    {إنّا|ínna} that she, that it (f)).
+- line: 4
+  at: 5
+  text: >-
+    {خيِّك|xáyyik} your (f) brother: {خيّ|xayy} brother (lesson 4).
+- line: 7
+  at: 5
+  text: >-
+    {فُرْصة|fúrʂa} chance, opportunity.
+- line: 8
+  at: 2
+  text: >-
+    {مِش معك|miš má3ak} I don't agree with you, literally "not with you". Agreeing: {أنا معك|ána má3ak}, or {معك
+    حقّ|má3ak ɧaʔʔ} (lesson 51).
+- line: 8
+  at: 6
+  text: >-
+    {البلد بدّو|ilbálad báddu} the country needs, literally "wants": báddu also means "needs, takes". {شباب|šabēb}
+    young people; also "guys!".
+- line: 11
+  at: 3
+  text: >-
+    {بِشرْط|b-šarʈ} on (one) condition: {شرْط|šarʈ} condition.
+boxes:
+- title: Opinions
+  text: >-
+    {شو رأْيك؟|šū ráʔyak?} what do you think? · {بِرأْيي إنّو…|bi-ráʔyi ínnu…} I think that… · {أنا معك|ána má3ak}
+    I agree · {أنا مِش معك|ána miš má3ak} I don't agree · {معك حقّ، بسّ…|má3ak ɧaʔʔ, bass…} you're right,
+    but…
+culture: >-
+  For a young Lebanese, leaving is less a question of "if" than of "when". Since 2019, hundreds of thousands have
+  gone, most of them young and educated: doctors to the Gulf, engineers to Germany, students to France and Canada.
+  Families debate it at every dinner. Those who stay often say it the same way Rāmi does: the country needs people
+  who stay.
+words:
+- {ar: "سُؤال", tr: "suʔāl", en: "question"}
+- {ar: "رأْي", tr: "ráʔi", en: "opinion (šū ráʔyak? what do you think?)"}
+- {ar: "بِرأْيي", tr: "bi-ráʔyi", en: "in my opinion, I think"}
+- {ar: "بْعيد", tr: "b3īd", en: "far (f b3īdi)"}
+- {ar: "بارِد", tr: "bērid", en: "cold (f bērdi)"}
+- {ar: "فُرْصة", tr: "fúrʂa", en: "chance, opportunity"}
+- {ar: "بلد", tr: "bálad", en: "country; town"}
+- {ar: "شباب", tr: "šabēb", en: "young people; guys"}
+- {ar: "جامْعة", tr: "jēm3a", en: "university"}
+- {ar: "شرْط", tr: "šarʈ", en: "condition"}
+- {ar: "نِسي", tr: "nísi", en: "he forgot"}
+exercise1:
+- {ar: "شو رأْيك بِالفيلْم؟", tr: "šū ráʔyak bi-lfilm?", en: "What did you think of the film?"}
+- {ar: "بِرأْيي إنّو المطْعم غالي كْتير.", tr: "bi-ráʔyi ínnu ilmáʈ3am ɣāli ktīr.", en: "I think the restaurant is very expensive."}
+- {ar: "أنا معك، بسّ تيْتة مِش معك.", tr: "ána má3ak, bass tēta miš má3ak.", en: "I agree with you, but Grandma doesn't."}
+- {ar: "عِنْدي سُؤال، لَوْ سمحْت.", tr: "3índi suʔāl, law samáɧt.", en: "I have a question, please."}
+- {ar: "ما تِنْسي المِفْتاح!", tr: "ma tínsi ilmiftēɧ!", en: "Don't forget the key!"}
+- {ar: "هَيْدي فُرْصة حِلْوِة.", tr: "háydi fúrʂa ɧílwi.", en: "That's a great opportunity."}
+exercise2:
+- {en: "What do you think?", ar: "شو رأْيك؟", tr: "šū ráʔyak?", gaps: [2]}
+- {en: "In my opinion, she should go.", ar: "بِرأْيي لازِم تْروح.", tr: "bi-ráʔyi lēzim trūɧ.", gaps: [1]}
+- {en: "I don't agree with you.", ar: "أنا مِش معك.", tr: "ána miš má3ak.", gaps: [2, 3]}
+- {en: "On one condition.", ar: "بِشرْط.", tr: "b-šarʈ.", gaps: [1]}

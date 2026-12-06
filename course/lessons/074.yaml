@@ -1,0 +1,122 @@
+n: 74
+title: {en: "The news at dinner", ar: "الأخْبار عالعشا", tr: "ilʔaxbār 3a-l3áša"}
+setting: >-
+  Wednesday evening, dinner at Abu Rāmi and Imm Rāmi's flat. The whole family is at the table, and the TV is on, as
+  always. Since Náda told her parents about Canada, every dinner has been a little tense.
+dialogue:
+- who: abu_rami
+  ar: اِسْمعوا! بلّشِت النّشْرة.
+  tr: smá3u! bállašit innášra.
+  en: Listen! The news has started.
+- who: abu_rami
+  stage: a few minutes later
+  ar: شِفْتو؟ الأسْعار طِلْعِت كمان مرّة. كِلّ شي غالي!
+  tr: šíftu? ilʔas3ār ʈíl3it kamēn márra. kill šī ɣāli!
+  en: See? Prices have gone up again. Everything is expensive!
+- who: imm_rami
+  ar: يا أبو رامي، كِلّ يوْم نفْس الشّي. اِقْعاد وكول.
+  tr: ya ábu rāmi, kill yōm nafs iššī. ʔ3ād w kūl.
+  en: Abu Rāmi, it's the same thing every day. Sit down and eat.
+- who: abu_rami
+  ar: والكهْربا؟ قالوا عِشْرين ساعة بِالنّْهار… وما في إلّا ساعْتيْن!
+  tr: w ilkáhraba? ʔālu 3išrīn sē3a bi-nnhār… w ma fī ílla sē3tēn!
+  en: And the electricity? They said twenty hours a day… and there are only two!
+- who: nada
+  ar: وبِكندا في كهْربا كِلّ النّْهار…
+  tr: w bi-kánada fī káhraba kill innhār…
+  en: And in Canada there's power all day…
+- who: abu_rami
+  stage: turning to her
+  ar: وبِكندا ما في بَيِّك.
+  tr: w bi-kánada ma fī báyyik.
+  en: And in Canada there's no dad.
+- who: nada
+  ar: بابا…
+  tr: bāba…
+  en: Dad…
+- who: rami
+  stage: pointing at the TV
+  ar: اِسْمعوا، اِسْمعوا! بُكْرا في عاصْفِة قَوية عَبيْروت.
+  tr: smá3u, smá3u! búkra fī 3āʂfi ʔawíyyi 3a-bērūt.
+  en: Listen, listen! Tomorrow there's a big storm coming to Beirut.
+- who: imm_rami
+  stage: picking up the remote
+  ar: 'بسّ! ما بدّي أخْبار عالعشا. هَيْدا أحْسن: بِرْنامِج طبِخ!'
+  tr: 'bass! ma báddi axbār 3a-l3áša. háyda áɧsan: birnēmij ʈábix!'
+  en: 'Enough! I don''t want news at dinner. This is better: a cooking show!'
+- who: abu_rami
+  ar: طبِخ؟! أنا بدّي إعْرِف شو صايِر بِالبلد!
+  tr: ʈábix?! ána báddi í3rif šū ʂāyir bi-lbálad!
+  en: Cooking?! I want to know what's going on in the country!
+- who: imm_rami
+  ar: شو صايِر؟ الأكِل صار بارِد. هَيْدا شو صايِر.
+  tr: šū ʂāyir? ilʔákil ʂār bērid. háyda šū ʂāyir.
+  en: What's going on? The food has gone cold. That's what's going on.
+- who: abu_rami
+  stage: the power goes off
+  ar: شِفْتو؟ حتّى الكهْربا معي!
+  tr: šíftu? ɧátta ilkáhraba má3i!
+  en: See? Even the electricity agrees with me!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {النّشْرة|innášra} the news bulletin, the TV news: {نشْرة|nášra}. The news in general: {الأخْبار|ilʔaxbār},
+    plural of {خبر|xábar} (lesson 64).
+- line: 2
+  at: 2
+  text: >-
+    {الأسْعار|ilʔas3ār} prices: plural of {سِعِر|sí3ir} price. {طِلْعِت|ʈíl3it} they went up: things in the plural
+    take the "she" form of the verb.
+- line: 2
+  at: 8
+  text: >-
+    {غالي|ɣāli} expensive. The opposite: {رْخيص|rxīʂ} cheap.
+- line: 4
+  at: 5
+  text: >-
+    {بِالنّْهار|bi-nnhār} a day, per day: bi- + a length of time, as {بِالشّهِر|bi-ššáhir} a month (lesson 54).
+- line: 8
+  at: 5
+  text: >-
+    {عاصْفِة|3āʂfi} storm. {قَوية|ʔawíyyi} strong (f): {قَوي|ʔáwi} (lesson 51).
+- line: 9
+  at: 1
+  text: >-
+    {بسّ!|bass!} enough!, stop!: the "only, but" you know, said on its own.
+- line: 9
+  at: 8
+  text: >-
+    {بِرْنامِج طبِخ|birnēmij ʈábix} a cooking programme: {طبِخ|ʈábix} cooking, the "verbal noun" of {طبخ|ʈábax} he
+    cooked. More of these in lesson 76.
+- line: 10
+  at: 5
+  text: >-
+    {شو صايِر؟|šū ʂāyir?} what's going on?: {صايِر|ʂāyir} happening, the participle of {صار|ʂār} (lesson 61).
+culture: >-
+  The evening news on Lebanese TV is a family ritual, and so are the arguments it starts. Each big channel is close
+  to one political camp, so families often know who watches which. The topics barely change: the exchange rate,
+  prices, electricity, roads, the weather in winter. Many people now get their news from WhatsApp groups and
+  social media instead, but the TV in the living room is still on at eight.
+words:
+- {ar: "نشْرة", tr: "nášra", en: "news bulletin"}
+- {ar: "أخْبار", tr: "axbār", en: "news"}
+- {ar: "سِعِر", tr: "sí3ir", en: "price (plural as3ār)"}
+- {ar: "غالي", tr: "ɣāli", en: "expensive"}
+- {ar: "رْخيص", tr: "rxīʂ", en: "cheap"}
+- {ar: "عاصْفِة", tr: "3āʂfi", en: "storm"}
+- {ar: "بِرْنامِج", tr: "birnēmij", en: "programme, show"}
+- {ar: "طبِخ", tr: "ʈábix", en: "cooking"}
+- {ar: "صايِر", tr: "ʂāyir", en: "happening (šū ʂāyir? what's going on?)"}
+exercise1:
+- {ar: "شو صايِر؟ ليْش زعْلان؟", tr: "šū ʂāyir? lēš za3lēn?", en: "What's going on? Why are you upset?"}
+- {ar: "الأسْعار غالْيِة كْتير.", tr: "ilʔas3ār ɣālyi ktīr.", en: "Prices are very high."}
+- {ar: "بسّ! ما بدّي شي.", tr: "bass! ma báddi šī.", en: "Stop! I don't want anything."}
+- {ar: "بِتْحِبّ الطّبْخ؟", tr: "bitɧíbb iʈʈábix?", en: "Do you like cooking?"}
+- {ar: "في عاصْفِة بُكْرا، ما تْروح عالبحِر.", tr: "fī 3āʂfi búkra, ma trūɧ 3a-lbáɧir.", en: "There's a storm tomorrow, don't go to the sea."}
+- {ar: "هَيْدا البِرْنامِج حِلو كْتير.", tr: "háyda -lbirnēmij ɧílu ktīr.", en: "This show is really good."}
+exercise2:
+- {en: "The news has started.", ar: "بلّشِت النّشْرة.", tr: "bállašit innášra.", gaps: [2]}
+- {en: "Everything is expensive.", ar: "كِلّ شي غالي.", tr: "kill šī ɣāli.", gaps: [3]}
+- {en: "What's going on?", ar: "شو صايِر؟", tr: "šū ʂāyir?", gaps: [2]}
+- {en: "Enough! I don't want anything.", ar: "بسّ! ما بدّي شي.", tr: "bass! ma báddi šī.", gaps: [1]}

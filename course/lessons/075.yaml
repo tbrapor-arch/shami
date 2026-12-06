@@ -1,0 +1,122 @@
+n: 75
+title: {en: "The village", ar: "الضّيْعة", tr: "iɖɖē3a"}
+setting: >-
+  Sunday morning. Rāmi drives Tēta and Adam an hour up into the mountains, to the village where the family comes
+  from. Stone houses, terraces, olive trees and a cold wind.
+dialogue:
+- who: rami
+  ar: وْصُلْنا! هَيْدي ضيْعِةْ تيْتة.
+  tr: wʂúlna! háydi ɖē3it tēta.
+  en: We're here! This is Grandma's village.
+- who: teta
+  ar: وضيْعْتك إنْتَ كمان يا آدم. هوْن خِلِق جدّك.
+  tr: w ɖē3tak ínta kamēn ya ādam. hōn xíliʔ jáddak.
+  en: And yours too, Adam. Your grandfather was born here.
+- who: adam
+  ar: وهَيْدا البيْت؟ قديم كْتير…
+  tr: w háyda -lbēt? ʔadīm ktīr…
+  en: And this house? It's very old…
+- who: teta
+  ar: هَيْدا بيْت جدّك. عُمْرو مِيةْ سِنِة، وكِلّ حجر فيه إلو قِصّة.
+  tr: háyda bēt jáddak. 3úmru mīt síni, w kill ɧájar fī ílu ʔíʂʂa.
+  en: This is your grandfather's house. It's a hundred years old, and every stone in it has a story.
+- who: villager
+  stage: an old man waves from the next field
+  ar: أهْلا وسهْلا! مِن زمان ما شِفْناكُن!
+  tr: áhla w sáhla! min zamēn ma šifnēkun!
+  en: Welcome! We haven't seen you for ages!
+- who: teta
+  ar: أبو نبيل! هَيْدا آدم، اِبِن كريم. إجا مِن باريس.
+  tr: ábu nabīl! háyda ādam, íbin karīm. íja min bārīs.
+  en: Abu Nabīl! This is Adam, Karīm's son. He's come from Paris.
+- who: villager
+  ar: اِبِن كريم؟! نفْس العْيون. تعوا، القهْوِة جاهْزِة.
+  tr: íbin karīm?! nafs il3yūn. tá3u, ilʔáhwi jēhzi.
+  en: Karīm's son?! The same eyes. Come, the coffee's ready.
+- who: villager
+  ar: وقبِل ما تْروحوا، خِدوا زيْت وزيْتون مِن عِنْدي.
+  tr: w ʔábil ma trūɧu, xídu zēt w zētūn min 3índi.
+  en: And before you go, take some oil and olives from my place.
+- who: teta
+  stage: later, under the olive trees
+  ar: شايِف هالزّيْتونِة؟ جدّك زرعا يوْم خِلِق بَيّك.
+  tr: šēyif ha-zzētūni? jáddak zára3a yōm xíliʔ báyyak.
+  en: See this olive tree? Your grandfather planted it the day your father was born.
+- who: adam
+  ar: يعْني عُمْرا مِتِل عُمُر بابا.
+  tr: yá3ni 3úmra mítil 3úmur bāba.
+  en: So it's as old as Dad.
+- who: teta
+  ar: ومِن اليوْم، هِيِّ إلك.
+  tr: w min ilyōm, híyyi ílak.
+  en: And from today, it's yours.
+- who: adam
+  ar: إلي؟! بسّ أنا ما بَعْرِف شي عالزّيْتون!
+  tr: íli?! bass ána ma bá3rif šī 3a-zzētūn!
+  en: Mine?! But I don't know anything about olives!
+- who: rami
+  ar: ما تْخاف. الزّيْتون ما بْيِطْلُب شي… إلّا إنّك تِرْجع كِلّ سِنِة.
+  tr: ma txāf. izzētūn ma byíʈlub šī… ílla ínnak tírja3 kill síni.
+  en: Don't worry. Olive trees don't ask for anything… except that you come back every year.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {ضيْعِةْ تيْتة|ɖē3it tēta} Grandma's village: {ضيْعة|ɖē3a} village, the word every Lebanese uses for "where
+    my family comes from", even after three generations in the city. Line 2: {ضيْعْتك|ɖē3tak} your village.
+- line: 2
+  at: 7
+  text: >-
+    {خِلِق|xíliʔ} he was born; I was born: {خْلِقِت|xlíʔit}.
+- line: 4
+  at: 5
+  text: >-
+    {مِيةْ سِنِة|mīt síni} a hundred years: {مِيِّة|míyyi} before a noun becomes mīt (lesson 54).
+- line: 4
+  at: 10
+  text: >-
+    {إلو قِصّة|ílu ʔíʂʂa} it has a story: {إلو|ílu} "to it, its", like ʔíli "mine", ílak "yours": here, "it has".
+- line: 5
+  at: 3
+  text: >-
+    {مِن زمان|min zamēn} for a long time, a long time ago: {زمان|zamēn} time, the old days.
+- line: 7
+  at: 4
+  text: >-
+    {العْيون|il3yūn} the eyes: {عيْن|3ēn} eye.
+- line: 9
+  at: 2
+  text: >-
+    {زيْتونِة|zētūni} an olive tree, an olive: the one-piece form of {زيْتون|zētūn} olives.
+    {زرعا|zára3a} he planted it: {زرع|zára3} he planted.
+- line: 13
+  at: 5
+  text: >-
+    {بْيِطْلُب|byíʈlub} it asks for: {طلب|ʈálab} (lesson 62).
+culture: >-
+  Almost every Lebanese family has its ɖē3a, the mountain village it came from before moving to Beirut. Families go
+  back on Sundays, in summer, for weddings and funerals, and they are buried there. The olive trees, often very old,
+  are shared out between the children, and the olive harvest in October brings the family back together. Your
+  official records even name your village, wherever you were born.
+words:
+- {ar: "ضيْعة", tr: "ɖē3a", en: "village"}
+- {ar: "خِلِق", tr: "xíliʔ", en: "he was born"}
+- {ar: "حجر", tr: "ɧájar", en: "stone"}
+- {ar: "إلو", tr: "ílu", en: "his, its (it has)"}
+- {ar: "زمان", tr: "zamēn", en: "time; the old days (min zamēn: for a long time)"}
+- {ar: "عيْن", tr: "3ēn", en: "eye (plural 3yūn)"}
+- {ar: "زيْتون", tr: "zētūn", en: "olives (zētūni: an olive tree)"}
+- {ar: "زرع", tr: "zára3", en: "he planted"}
+- {ar: "زيْت", tr: "zēt", en: "oil"}
+exercise1:
+- {ar: "وين خْلِقِت؟", tr: "wēn xlíʔit?", en: "Where were you born?"}
+- {ar: "أنا خْلِقِت بِباريس.", tr: "ána xlíʔit bi-bārīs.", en: "I was born in Paris."}
+- {ar: "مِن زمان ما حكيْنا!", tr: "min zamēn ma ɧkīna!", en: "We haven't talked for ages!"}
+- {ar: "ضيْعِتْنا حِلْوِة بِالصّيْف.", tr: "ɖē3itna ɧílwi bi-ʂʂēf.", en: "Our village is lovely in summer."}
+- {ar: "عْيونك مِتِل عْيون بَيّك.", tr: "3yūnak mítil 3yūn báyyak.", en: "You have your father's eyes."}
+- {ar: "كِلّ بيْت إلو قِصّة.", tr: "kill bēt ílu ʔíʂʂa.", en: "Every house has a story."}
+exercise2:
+- {en: "Grandma's village.", ar: "ضيْعِةْ تيْتة.", tr: "ɖē3it tēta.", gaps: [1]}
+- {en: "He was born here.", ar: "هوْن خِلِق.", tr: "hōn xíliʔ.", gaps: [2]}
+- {en: "We haven't seen you for ages.", ar: "مِن زمان ما شِفْناكُن.", tr: "min zamēn ma šifnēkun.", gaps: [1, 2]}
+- {en: "Every stone has a story.", ar: "كِلّ حجر إلو قِصّة.", tr: "kill ɧájar ílu ʔíʂʂa.", gaps: [3, 4]}

@@ -1,0 +1,134 @@
+n: 72
+title: {en: "The wedding", ar: "العِرِس", tr: "il3íris"}
+setting: >-
+  Saturday night, a wedding hall in the mountains above Beirut. Three hundred guests, a band, the bride and groom on
+  a stage. Adam sits next to Rīm; Tēta, an old friend of Rīm's family, is invited too.
+dialogue:
+- who: adam
+  ar: كيف تْعرّفوا فادي ومايا؟
+  tr: kīf t3árrafu fādi w māya?
+  en: How did Fādi and Maya meet?
+- who: rim
+  ar: بِالجامْعة. بسّ أوّل سِنِة، ما كانوا يِتْفاهموا أبداً!
+  tr: bi-ljēm3a. bass áwwal síni, ma kēnu yitfēhamu ábadan!
+  en: At university. But the first year, they didn't get on at all!
+- who: adam
+  ar: صحّ؟ ليْش؟
+  tr: ʂaɧɧ? lēš?
+  en: Really? Why?
+- who: rim
+  ar: 'كانوا يِتْخانْقوا عَكِلّ شي: عالسِّياسِة، عالأكِل، عالفوتْبوْل…'
+  tr: 'kēnu yitxēnʔu 3a-kill šī: 3a-ssiyēsi, 3a-lʔákil, 3a-lfūtbōl…'
+  en: 'They used to argue about everything: politics, food, football…'
+- who: adam
+  ar: وبعْدين؟
+  tr: w ba3dēn?
+  en: And then?
+- who: rim
+  ar: 'بعْدين، بْيوْم، تْفاجأوا: لقوا إنُّن بِيْحِبّوا بعْض!'
+  tr: 'ba3dēn, b-yōm, tfējaʔu: láʔu ínnun biɧíbbu ba3ɖ!'
+  en: 'Then, one day, they got a surprise: they found they loved each other!'
+- who: adam
+  ar: وهلّق؟
+  tr: w hállaʔ?
+  en: And now?
+- who: rim
+  ar: هلّق ما بْيِتْخانْقوا إلّا عالفوتْبوْل.
+  tr: hállaʔ ma byitxēnʔu ílla 3a-lfūtbōl.
+  en: Now they only argue about football.
+- who: barber
+  stage: the band strikes up. Abu Fādi pulls Adam into the circle of dancers.
+  ar: يَلّا آدم! قوم اُرْقُص معْنا!
+  tr: yálla ādam! ʔūm úrʔuʂ má3na!
+  en: Come on, Adam! Get up and dance with us!
+- who: adam
+  ar: بسّ أنا ما بَعْرِف!
+  tr: bass ána ma bá3rif!
+  en: But I don't know how!
+- who: barber
+  ar: ما في مِشِكْلِة. أوّل شي، إجْرك اليَمين، بعْدين الشْمال…
+  tr: ma fī mišíkli. áwwal šī, íjrak ilyamīn, ba3dēn iššmēl…
+  en: No problem. First your right foot, then the left…
+- who: rim
+  stage: ten minutes later
+  ar: آدم! إجْرك عَإجِر خالي!
+  tr: ādam! íjrak 3a-íjir xāli!
+  en: Adam! Your foot's on my uncle's foot!
+- who: barber
+  stage: hopping on one leg
+  ar: 'ما في مِشِكْلِة! مِتِل فادي ومايا: اليوْم ما مْنِتْفاهم… بُكْرا مْنِتْفاهم!'
+  tr: 'ma fī mišíkli! mítil fādi w māya: ilyōm ma mnitfēham… búkra mnitfēham!'
+  en: 'No problem! Like Fādi and Maya: today we don''t get on… tomorrow we will!'
+- who: teta
+  stage: from her chair, clapping
+  ar: يَلّا آدم! أنا رقصْت أكْتر مِنّك بِعِرْسي!
+  tr: yálla ādam! ána raʔáʂit áktar mínnak b-3írsi!
+  en: Come on, Adam! I danced more than that at my own wedding!
+  lit: I danced more than-you at-my-wedding
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {تْعرّفوا|t3árrafu} they got to know each other, they met: {تْعرّف عَ|t3árraf 3a} he got to know someone (a
+    t- verb like lesson 37).
+- line: 2
+  at: 7
+  text: >-
+    {يِتْفاهموا|yitfēhamu} they get on, they understand each other: a verb of Measure VI, t- + a long ē after the
+    first letter. These are often "each other" verbs. {أبداً|ábadan} at all, never.
+- line: 4
+  at: 2
+  text: >-
+    {يِتْخانْقوا|yitxēnʔu} they argue, quarrel (with each other), Measure VI: {تْخانق|txēnaʔ} he argued. With
+    kēnu: "they used to argue" (lesson 39).
+- line: 4
+  at: 5
+  text: >-
+    {السِّياسِة|issiyēsi} politics. {فوتْبوْل|fūtbōl} football, from English.
+- line: 6
+  at: 3
+  text: >-
+    {تْفاجأوا|tfējaʔu} they were surprised, Measure VI again. {بعْض|ba3ɖ} each other: biɧíbbu ba3ɖ, they love
+    each other.
+- line: 9
+  at: 4
+  text: >-
+    {اُرْقُص|úrʔuʂ} dance!: the imperative of {رقص|ráʔaʂ} (lesson 71). {معْنا|má3na} with us.
+- line: 11
+  at: 6
+  text: >-
+    {إجْرك|íjrak} your foot, your leg: {إجِر|íjir} leg, foot. {اليَمين|ilyamīn} the right, {الشْمال|iššmēl} the
+    left.
+- line: 14
+  at: 4
+  text: >-
+    {رقصْت|raʔáʂit} I danced. {أكْتر مِنّك|áktar mínnak} more than you (lesson 61: the "more" form + min).
+culture: >-
+  A Lebanese wedding is a show. It starts with the zaffe, the procession of drummers and dancers who bring in the
+  couple, goes on with a long dinner and loud music, and ends with dancing until the early morning: pop, Arabic
+  classics and, of course, the dabke, the line dance with linked arms and stamping feet. Weddings are often held in
+  the mountains in summer and in big halls in winter, and three or four hundred guests is not unusual.
+words:
+- {ar: "تْعرّف عَ", tr: "t3árraf 3a", en: "he got to know, met"}
+- {ar: "تْفاهم", tr: "tfēham", en: "he got on (with someone)"}
+- {ar: "أبداً", tr: "ábadan", en: "at all, never"}
+- {ar: "تْخانق", tr: "txēnaʔ", en: "he argued, quarrelled"}
+- {ar: "سِياسِة", tr: "siyēsi", en: "politics"}
+- {ar: "فوتْبوْل", tr: "fūtbōl", en: "football"}
+- {ar: "تْفاجأ", tr: "tfējaʔ", en: "he was surprised"}
+- {ar: "بعْض", tr: "ba3ɖ", en: "each other"}
+- {ar: "إجِر", tr: "íjir", en: "leg, foot"}
+- {ar: "يَمين", tr: "yamīn", en: "right (side)"}
+- {ar: "شْمال", tr: "šmēl", en: "left (side)"}
+exercise1:
+- {ar: "كيف تْعرّفْتو؟", tr: "kīf t3arráftu?", en: "How did you (two) meet?"}
+- {ar: "ما مْنِتْفاهم أبداً.", tr: "ma mnitfēham ábadan.", en: "We don't get on at all."}
+- {ar: "ليْش عم تِتْخانْقوا؟", tr: "lēš 3am titxēnʔu?", en: "Why are you arguing?"}
+- {ar: "تْفاجأْت لمّا شِفْتك!", tr: "tfējáʔit lámma šíftak!", en: "I was surprised when I saw you!"}
+- {ar: "بِيْحِبّوا بعْض كْتير.", tr: "biɧíbbu ba3ɖ ktīr.", en: "They love each other a lot."}
+- {ar: "لِفّ عاليَمين، بعْدين عالشْمال.", tr: "liff 3a-lyamīn, ba3dēn 3a-ššmēl.", en: "Turn right, then left."}
+exercise2:
+- {en: "How did they meet?", ar: "كيف تْعرّفوا؟", tr: "kīf t3árrafu?", gaps: [2]}
+- {en: "They didn't get on at all.", ar: "ما كانوا يِتْفاهموا أبداً.", tr: "ma kēnu yitfēhamu ábadan.", gaps: [3, 4]}
+- {en: "They love each other.", ar: "بِيْحِبّوا بعْض.", tr: "biɧíbbu ba3ɖ.", gaps: [2]}
+- {en: "Your right foot.", ar: "إجْرك اليَمين.", tr: "íjrak ilyamīn.", gaps: [1, 2]}

@@ -1,0 +1,128 @@
+n: 86
+title: {en: "At the gym", ar: "بِالنّادي", tr: "bi-nnēdi"}
+setting: >-
+  Thursday morning, seven o'clock. Rāmi has dragged Adam to a gym in Ashrafieh. He has a plan for the year.
+dialogue:
+- who: rami
+  ar: 'قرّرْت: السِّنِة الجْديدِة، رِياضة كِلّ يوْم!'
+  tr: 'ʔarrárit: issíni -ljdīdi, riyāɖa kill yōm!'
+  en: 'I''ve decided: new year, sport every day!'
+- who: adam
+  ar: السِّنِة الجْديدِة؟ صِرْنا بِشْباط!
+  tr: issíni -ljdīdi? ʂírna b-šbāʈ!
+  en: New year? We're in February!
+- who: coach
+  ar: أهْلا وسهْلا بِالنّادي! أوّل مرّة؟
+  tr: áhla w sáhla bi-nnēdi! áwwal márra?
+  en: Welcome to the gym! First time?
+- who: rami
+  ar: أيْه. بدّي خفِّف وَزْني، ويْصير عِنْدي عضلات.
+  tr: ē. báddi xáffif wázni, w yʂīr 3índi 3aɖalēt.
+  en: Yes. I want to lose weight and get some muscles.
+- who: coach
+  ar: طيِّب. أوّل شي، رْكُضوا عشْر دْقايِق.
+  tr: ʈáyyib. áwwal šī, rkúɖu 3ašr dʔāyiʔ.
+  en: OK. First, run for ten minutes.
+- who: rami
+  stage: five minutes later
+  ar: آدم… ما فيي… ما عم بِقْدر إتْنفّس.
+  tr: ādam… ma fíyi… ma 3am bíʔdar itnáffas.
+  en: Adam… I can't… I can't breathe.
+- who: adam
+  ar: صرْلك خمْس دْقايِق بسّ!
+  tr: ʂárlak xams dʔāyiʔ bass!
+  en: You've only been running for five minutes!
+- who: coach
+  ar: يَلّا، كمان خمْس دْقايِق! وبعْدين الأوْزان.
+  tr: yálla, kamēn xams dʔāyiʔ! w ba3dēn ilʔawzēn.
+  en: Come on, five more minutes! And then the weights.
+- who: rami
+  ar: بِرأْيي إنّو لَأوّل يوْم، هَيْدا كْفايِة.
+  tr: bi-ráʔyi ínnu la-áwwal yōm, háyda kfēyi.
+  en: I think that for a first day, that's enough.
+- who: adam
+  ar: وقرارك؟ رِياضة كِلّ يوْم؟
+  tr: w ʔarārak? riyāɖa kill yōm?
+  en: And your decision? Sport every day?
+- who: rami
+  ar: أيْه، كِلّ يوْم… بسّ مِن بُكْرا.
+  tr: ē, kill yōm… bass min búkra.
+  en: Yes, every day… but from tomorrow.
+- who: samir
+  stage: ten minutes later, at the bakery
+  ar: أهْلاً شباب! شو بِدّكُن؟
+  tr: áhlan šabēb! šū bíddkun?
+  en: Hi guys! What would you like?
+- who: rami
+  ar: تْنيْن منْقوشِة… كِرْمال العضلات!
+  tr: tnēn manʔūši… kirmēl il3aɖalēt!
+  en: Two manʔūshes… for the muscles!
+- who: adam
+  ar: والوَزْن؟
+  tr: w ilwázin?
+  en: And your weight?
+- who: rami
+  ar: الوَزْن… مِن بُكْرا كمان.
+  tr: ilwázin… min búkra kamēn.
+  en: My weight… from tomorrow too.
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {رِياضة|riyāɖa} sport, exercise. The gym: {النّادي|innēdi}, "the club".
+- line: 2
+  at: 3
+  text: >-
+    {صِرْنا بِشْباط|ʂírna b-šbāʈ} we're (already) in February: {صار|ʂār} it became (lesson 61); ʂírna "we've
+    reached".
+- line: 4
+  at: 3
+  text: >-
+    {خفِّف وَزْني|xáffif wázni} (to) lose weight, literally "lighten my weight": {خفّف|xáffaf} he lightened, from
+    {خفيف|xafīf} light; {وَزِن|wázin} weight.
+- line: 4
+  at: 7
+  text: >-
+    {عضلات|3aɖalēt} muscles.
+- line: 5
+  at: 4
+  text: >-
+    {رْكُضوا|rkúɖu} run! (plural): {ركض|rákaɖ} he ran.
+- line: 6
+  at: 7
+  text: >-
+    {إتْنفّس|itnáffas} (to) breathe: {تْنفّس|tnáffas} he breathed, a t- verb (lesson 37).
+- line: 8
+  at: 6
+  text: >-
+    {الأوْزان|ilʔawzēn} the weights: plural of wázin.
+- line: 9
+  at: 6
+  text: >-
+    {كْفايِة|kfēyi} enough.
+culture: >-
+  Gyms have multiplied in Beirut, along with running clubs on the Corniche and the yearly Beirut Marathon in
+  November. But the classic Lebanese New Year's resolution follows the same path as everywhere else: strong in
+  January, weaker in February, and defeated by a warm manʔūshe on the way home.
+words:
+- {ar: "نادي", tr: "nēdi", en: "club, gym"}
+- {ar: "رِياضة", tr: "riyāɖa", en: "sport, exercise"}
+- {ar: "خفّف", tr: "xáffaf", en: "he lightened, reduced"}
+- {ar: "وَزِن", tr: "wázin", en: "weight (plural awzēn)"}
+- {ar: "عضلات", tr: "3aɖalēt", en: "muscles"}
+- {ar: "ركض", tr: "rákaɖ", en: "he ran"}
+- {ar: "تْنفّس", tr: "tnáffas", en: "he breathed"}
+- {ar: "كْفايِة", tr: "kfēyi", en: "enough"}
+- {ar: "شْباط", tr: "šbāʈ", en: "February"}
+exercise1:
+- {ar: "بِعْمِل رِياضة كِلّ يوْم.", tr: "bá3mil riyāɖa kill yōm.", en: "I do sport every day."}
+- {ar: "بدّي خفِّف السُّكّر.", tr: "báddi xáffif issúkkar.", en: "I want to cut down on sugar."}
+- {ar: "بْتِرْكُض عالكوْرْنيش؟", tr: "btírkuɖ 3a-lkōrnīš?", en: "Do you run on the Corniche?"}
+- {ar: "تْنفّس شْوَيّ!", tr: "tnáffas šwayy!", en: "Breathe a little!"}
+- {ar: "هَيْدا كْفايِة، شُكْراً.", tr: "háyda kfēyi, šúkran.", en: "That's enough, thank you."}
+- {ar: "صِرْنا بِآخِر الشّهِر.", tr: "ʂírna b-ēxir iššáhir.", en: "We're already at the end of the month."}
+exercise2:
+- {en: "Sport every day!", ar: "رِياضة كِلّ يوْم!", tr: "riyāɖa kill yōm!", gaps: [1]}
+- {en: "I want to lose weight.", ar: "بدّي خفِّف وَزْني.", tr: "báddi xáffif wázni.", gaps: [2, 3]}
+- {en: "I can't breathe.", ar: "ما عم بِقْدر إتْنفّس.", tr: "ma 3am bíʔdar itnáffas.", gaps: [4]}
+- {en: "That's enough.", ar: "هَيْدا كْفايِة.", tr: "háyda kfēyi.", gaps: [2]}

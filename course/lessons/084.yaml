@@ -1,0 +1,90 @@
+n: 84
+review: true
+title: {en: "Revision 12", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of stories and a big decision. You have met the old days, the "topic first" order, exclamations, another
+  accent, offers and decisions, and the words of a family debate.
+setting: >-
+  Sunday night, after the family lunch. Adam writes in his diary, the window open on the bakery.
+dialogue:
+- who: adam
+  ar: التّلاتا، عْرِفِت إنّو تيْتة كانِت قاعْدِة وَرا بابا وليْلي بِالسّينِما… مِن أرْبْعين سِنِة!
+  tr: ittalēta, 3rífit ínnu tēta kēnit ʔē3di wára bāba w lēli bi-ssínima… min arb3īn síni!
+  en: On Tuesday I found out that Grandma used to sit behind Dad and Lēli at the cinema… forty years ago!
+- who: adam
+  ar: الكْتاب يَلّي عطِتْني ياه ريم، خلّصْتو. وما بْقِلّك شو صار بِالآخِر.
+  tr: ilktēb yálli 3aʈítni yēh rīm, xalláʂtu. w ma bʔíllak šū ʂār bi-lʔēxir.
+  en: The book Rīm gave me, I've finished it. And I won't tell you what happened at the end.
+- who: adam
+  ar: الأحد الماضي، تيْتة رِبْحِت تْلات مرّات بِالشّدِّة… قدّيْ شاطْرة!
+  tr: ilʔáɧad ilmāɖi, tēta ríbɧit tlēt marrāt bi-ššáddi… ʔaddē šāʈra!
+  en: Last Sunday Grandma won at cards three times… what a player!
+- who: adam
+  ar: الخميس، المُدير قدّملي عقِد لَسِنِة، وريم عطِتْني جواب… بلا ما تْقول "إبْقى".
+  tr: ilxamīs, ilmudīr ʔaddámli 3áʔid la-síni, w rīm 3aʈítni jawēb… bála ma tʔūl "íbʔa".
+  en: On Thursday the director offered me a contract for a year, and Rīm gave me an answer… without saying "stay".
+- who: adam
+  ar: واليوْم، قرّرْت. بِبْقى. وتيْتة قالِت الكِلْمِة الأخيرة، مِتِل دايْماً.
+  tr: w ilyōm, ʔarrárit. bíbʔa. w tēta ʔālit ilkílmi -lʔaxīri, mítil dēyman.
+  en: And today I decided. I'm staying. And Grandma had the last word, as always.
+notes:
+- line: 2
+  at: 6
+  text: >-
+    {خلّصْتو|xalláʂtu} I finished it: {خلّص|xállaʂ} he finished (something) + -u.
+- line: 4
+  at: 9
+  text: >-
+    {بلا ما|bála ma} without (+ verb): {بلا|bála} without (lesson 55) + ma + the plain form.
+review_sections:
+- title: "1 The old days"
+  rows:
+  - ["أيّام زمان", "ayyēm zamēn", "the old days (lesson 78)"]
+  - ["كانِت أرْخص", "kēnit árxaʂ", "it was cheaper"]
+  - ["كِنِت قاعْدِة وَراكُن", "kínit ʔē3di warākun", "I was sitting behind you"]
+- title: "2 Topic first"
+  text: >-
+    Name the thing first, then say the sentence with a pronoun pointing back to it.
+  rows:
+  - ["هَيْدي الرِّوايِة، إمّي قرِتا", "háydi -rriwēyi, ímmi ʔaríta", "this novel, my mum read it (lesson 79)"]
+  - ["الآخِر، ما بدّي إعْرْفو", "ilʔēxir, ma báddi í3rfu", "the ending, I don't want to know it"]
+- title: "3 Exclaiming"
+  rows:
+  - ["قدّيْ غريب!", "ʔaddē ɣarīb!", "how strange! (lesson 80)"]
+  - ["شو شاطْرة!", "šū šāʈra!", "what a good player!"]
+  - ["معْقول؟!", "ma3ʔūl?!", "really?!"]
+- title: "4 Beirut and Damascus"
+  rows:
+  - ["بدّك / بِدّك", "báddak / bíddak", "you want (Lebanese / Syrian) (lesson 81)"]
+  - ["هَيْدا، هَيْدي / هادا، هاي", "háyda, háydi / hāda, hayy", "this (m, f)"]
+  - ["كمان / كمان", "kamēn / kamān", "also"]
+- title: "5 Deciding"
+  rows:
+  - ["قرّرْت", "ʔarrárit", "I decided (lesson 82)"]
+  - ["هَيْدا قرارك", "háyda ʔarārak", "it's your decision"]
+  - ["الصّيْف الجّاي، السِّنِة الجّايِة", "ʂʂēf ijjēy, issíni ijjēyi", "next summer, next year"]
+- title: "6 Debating"
+  rows:
+  - ["بِرأْيي إنّو هَيْدا غلط", "bi-ráʔyi ínnu háyda ɣálaʈ", "I think this is a mistake (lesson 83)"]
+  - ["أنا مع…", "ána ma3…", "I'm with…"]
+  - ["معك حقّ بِهَيْدي", "má3ak ɧaʔʔ b-háydi", "you've got a point there"]
+  - ["بِصراحة", "b-ʂarāɧa", "honestly"]
+closing: >-
+  Eighty-four lessons. Adam is staying, and so are you: the last stretch of this course goes towards the summer,
+  with television, sport, a few quarrels and some goodbyes.
+words:
+- {ar: "خلّص", tr: "xállaʂ", en: "he finished (something)"}
+- {ar: "بلا ما", tr: "bála ma", en: "without (+ verb)"}
+- {ar: "أخير", tr: "axīr", en: "last (f axīri)"}
+exercise1:
+- {ar: "بِأيّام زمان، النّاس كانوا يِمْشوا كْتير.", tr: "b-ayyēm zamēn, innēs kēnu yímšu ktīr.", en: "In the old days, people used to walk a lot."}
+- {ar: "القهْوِة، شْرِبْتا كِلّا.", tr: "ilʔáhwi, šribíta kílla.", en: "The coffee, I drank it all."}
+- {ar: "قدّيْ حِلو هالشِّبّاك!", tr: "ʔaddē ɧílu ha-ššibbēk!", en: "What a lovely window!"}
+- {ar: "راح بلا ما يْقول باي.", tr: "rāɧ bála ma yʔūl ^Ebye.", en: "He left without saying bye."}
+- {ar: "خلّصْت الشِّغِل.", tr: "xalláʂit iššíɣil.", en: "I've finished the work."}
+- {ar: "بِصراحة، أنا مع تيْتة.", tr: "b-ʂarāɧa, ána ma3 tēta.", en: "Honestly, I'm with Grandma."}
+exercise2:
+- {en: "The old days.", ar: "أيّام زمان.", tr: "ayyēm zamēn.", gaps: [2]}
+- {en: "How strange!", ar: "قدّيْ غريب!", tr: "ʔaddē ɣarīb!", gaps: [1]}
+- {en: "It's your decision.", ar: "هَيْدا قرارك.", tr: "háyda ʔarārak.", gaps: [2]}
+- {en: "Without saying anything.", ar: "بلا ما تْقول شي.", tr: "bála ma tʔūl šī.", gaps: [1, 2]}

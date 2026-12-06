@@ -1,0 +1,125 @@
+n: 83
+title: {en: "A family debate", ar: "نِقاش بِالعَيْلِة", tr: "niʔāš bi-l3áyli"}
+setting: >-
+  Sunday lunch at Abu Rāmi and Imm Rāmi's. Everyone is there, and Karīm is on the phone, on speaker, from Paris.
+  Adam taps his glass: he has an announcement.
+dialogue:
+- who: adam
+  ar: 'قرّرْت: بدّي إبْقى بِبيْروت لَلسِّنِة الجّايِة.'
+  tr: 'ʔarrárit: báddi íbʔa bi-bērūt la-ssíni ijjēyi.'
+  en: 'I''ve decided: I want to stay in Beirut until next year.'
+- who: imm_rami
+  ar: صحّ؟! يا قلْبي! أهْلا وسهْلا فيك!
+  tr: ʂaɧɧ?! ya ʔálbi! áhla w sáhla fīk!
+  en: Really?! Oh, sweetheart! You're so welcome!
+- who: father
+  stage: on the phone
+  ar: آدم، بِرأْيي إنّو هَيْدا غلط. وشِغْلك بِباريس؟
+  tr: ādam, bi-ráʔyi ínnu háyda ɣálaʈ. w šíɣlak bi-bārīs?
+  en: Adam, I think this is a mistake. And your job in Paris?
+- who: adam
+  ar: بابا، ما كِنِت مبْسوط بِشِغْلي بِباريس. هوْن عم علِّم، وعم إتْعلّم.
+  tr: bāba, ma kínit mabsūʈ b-šíɣli bi-bārīs. hōn 3am 3állim, w 3am it3állam.
+  en: Dad, I wasn't happy in my job in Paris. Here I'm teaching, and I'm learning.
+- who: abu_rami
+  ar: أنا مع آدم. البلد بدّو شباب!
+  tr: ána ma3 ādam. ilbálad báddu šabēb!
+  en: I'm with Adam. The country needs young people!
+- who: father
+  ar: معك حقّ، بسّ المصاري هوْن قليلِة، والكهْربا…
+  tr: má3ak ɧaʔʔ, bass ilmaʂāri hōn ʔalīli, w ilkáhraba…
+  en: You're right, but there's not much money here, and the electricity…
+- who: rami
+  ar: والمصاري بِباريس كْتير؟ قدّيْ الأجار بِباريس يا عمّي؟
+  tr: w ilmaʂāri bi-bārīs ktīr? ʔaddē -lʔajār bi-bārīs ya 3ámmi?
+  en: And is there lots of money in Paris? How much is rent in Paris, uncle?
+- who: father
+  ar: طيِّب… معك حقّ بِهَيْدي.
+  tr: ʈáyyib… má3ak ɧaʔʔ b-háydi.
+  en: OK… you've got a point there.
+- who: imm_rami
+  ar: بسّ خلّينا نِحْكي بِصراحة. القرار قرارك، أوْ قرار ريم؟
+  tr: bass xallīna níɧki b-ʂarāɧa. ilʔarār ʔarārak, aw ʔarār rīm?
+  en: But let's be honest. Is the decision yours, or Rīm's?
+- who: adam
+  ar: قراري… وشْوَيّ قرار الفُرُن.
+  tr: ʔarāri… w šwayy ʔarār ilfúrun.
+  en: Mine… and a little bit the bakery's.
+- who: nada
+  ar: وأنا رايْحة عكندا بِالصّيْف. يعْني آدم رح ياخُد مطْرحي!
+  tr: w ána rāyɧa 3a-kánada bi-ʂʂēf. yá3ni ādam raɧ yēxud máʈraɧi!
+  en: And I'm off to Canada in the summer. So Adam is taking my place!
+- who: teta
+  stage: tapping the table
+  ar: بسّ! آدم بْيِبْقى. وإنْتَ يا كريم، بْتِجي بِالصّيْف وبْتْجِبْلو تْيابو!
+  tr: bass! ādam byíbʔa. w ínta ya karīm, btíji bi-ʂʂēf w btjíblu tyēbu!
+  en: Enough! Adam stays. And you, Karīm, you come in the summer and bring him his clothes!
+- who: father
+  stage: a silence, then a laugh
+  ar: طيِّب يا إمّي. معِك حقّ… مِتِل دايْماً.
+  tr: ʈáyyib ya ímmi. má3ik ɧaʔʔ… mítil dēyman.
+  en: All right, Mum. You're right… as always.
+notes:
+- line: 2
+  at: 2
+  text: >-
+    {يا قلْبي|ya ʔálbi} "my heart", sweetheart: a tender exclamation, mostly said by women.
+- line: 3
+  at: 5
+  text: >-
+    {غلط|ɣálaʈ} a mistake; also "wrong". bi-ráʔyi ínnu háyda ɣálaʈ: I think this is a mistake.
+- line: 4
+  at: 9
+  text: >-
+    {علِّم|3állim} I teach: {علّم|3állam} he taught (lesson 36), and {إتْعلّم|it3állam} I learn, the t- form (lesson
+    37). Teach and learn, side by side.
+- line: 6
+  at: 6
+  text: >-
+    {قليلِة|ʔalīli} little, not much (f): {قليل|ʔalīl}; it agrees with maʂāri, a plural of things (lesson 74).
+- line: 8
+  at: 2
+  text: >-
+    {معك حقّ بِهَيْدي|má3ak ɧaʔʔ b-háydi} you're right about that: conceding one point, not the whole argument.
+- line: 9
+  at: 4
+  text: >-
+    {بِصراحة|b-ʂarāɧa} honestly, frankly: {صراحة|ʂarāɧa} frankness. {خلّينا|xallīna} let's (lesson 36).
+- line: 11
+  at: 9
+  text: >-
+    {مطْرحي|máʈraɧi} my place: {مطْرح|máʈraɧ} (lesson 64).
+- line: 12
+  at: 1
+  text: >-
+    {بسّ!|bass!} enough! (lesson 74). Tēta ends the debate the way the eldest in the family is allowed to.
+boxes:
+- title: Debating
+  text: >-
+    {بِرأْيي إنّو…|bi-ráʔyi ínnu…} I think that… · {أنا مع…|ána ma3…} I'm with… · {هَيْدا غلط|háyda ɣálaʈ} that's
+    wrong · {معك حقّ بِهَيْدي|má3ak ɧaʔʔ b-háydi} you've got a point · {بسّ…|bass…} but… · {بِصراحة|b-ʂarāɧa}
+    honestly.
+culture: >-
+  Big decisions in a Lebanese family are rarely made alone: a move, a marriage, a job abroad are discussed around the
+  Sunday table by parents, uncles, aunts and cousins, each with an opinion. The final word often belongs to the
+  oldest woman of the house. The person concerned still decides, but only after everyone has been heard.
+words:
+- {ar: "نِقاش", tr: "niʔāš", en: "discussion, debate"}
+- {ar: "يا قلْبي", tr: "ya ʔálbi", en: "sweetheart (my heart)"}
+- {ar: "غلط", tr: "ɣálaʈ", en: "mistake; wrong"}
+- {ar: "علّم", tr: "3állam", en: "he taught"}
+- {ar: "قليل", tr: "ʔalīl", en: "little, not much"}
+- {ar: "مصاري", tr: "maʂāri", en: "money"}
+- {ar: "صراحة", tr: "ʂarāɧa", en: "frankness (b-ʂarāɧa: honestly)"}
+exercise1:
+- {ar: "بِرأْيي إنّو هَيْدا مِش غلط.", tr: "bi-ráʔyi ínnu háyda miš ɣálaʈ.", en: "I don't think this is a mistake."}
+- {ar: "أنا مع ندى.", tr: "ána ma3 náda.", en: "I'm with Náda."}
+- {ar: "بِصراحة، ما عِنْدي مصاري.", tr: "b-ʂarāɧa, ma 3índi maʂāri.", en: "Honestly, I don't have any money."}
+- {ar: "معك حقّ بِهَيْدي، بسّ…", tr: "má3ak ɧaʔʔ b-háydi, bass…", en: "You've got a point there, but…"}
+- {ar: "بْعلِّم فرنْساوي تْلات مرّات بِالجِمْعة.", tr: "b3állim frinsēwi tlēt marrāt bi-ljím3a.", en: "I teach French three times a week."}
+- {ar: "في ناس قليل هوْن اليوْم.", tr: "fī nēs ʔalīl hōn ilyōm.", en: "There are only a few people here today."}
+exercise2:
+- {en: "I think this is a mistake.", ar: "بِرأْيي إنّو هَيْدا غلط.", tr: "bi-ráʔyi ínnu háyda ɣálaʈ.", gaps: [4]}
+- {en: "I'm with Adam.", ar: "أنا مع آدم.", tr: "ána ma3 ādam.", gaps: [2]}
+- {en: "Let's be honest.", ar: "خلّينا نِحْكي بِصراحة.", tr: "xallīna níɧki b-ʂarāɧa.", gaps: [3]}
+- {en: "You've got a point there.", ar: "معك حقّ بِهَيْدي.", tr: "má3ak ɧaʔʔ b-háydi.", gaps: [3]}

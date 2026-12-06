@@ -1,0 +1,91 @@
+n: 77
+review: true
+title: {en: "Revision 11", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  The first week of B1: the stories are longer, and Adam is getting to know the families around him. Words for
+  people's characters, "each other" verbs, the "had done" past, the news, the village and the verbal nouns.
+setting: >-
+  Sunday night, the first of February, in the flat in Gemmayzeh. A bag of olives from the village on the table, and parsley stuck under
+  Adam's nails.
+dialogue:
+- who: adam
+  ar: 'الخميس، ريم خبّرْتْني عن عَيْلِتْها: خالا بْيِحْكي كْتير، والعريس هادي وذكي.'
+  tr: 'ilxamīs, rīm xabbarítni 3an 3áylita: xāla byíɧki ktīr, w il3arīs hēdi w záki.'
+  en: 'Two weeks ago, on Thursday, Rīm told me about her family: her uncle talks a lot, and the groom is calm and clever.'
+- who: adam
+  ar: السّبِت بِالعِرِس، رقصْت مع خالا… عَإجْرو.
+  tr: issábit bi-l3íris, raʔáʂit ma3 xāla… 3a-íjru.
+  en: That Saturday, at the wedding, I danced with her uncle… on his foot.
+- who: adam
+  ar: الأحد، تيْتة خبّرْتْني إنّو جدّي كان اِشْترى خِبِز لَكِلّ الحيّ… كِرْمالا.
+  tr: ilʔáɧad, tēta xabbarítni ínnu jáddi kēn štára xíbiz la-kill ilɧayy… kirmēla.
+  en: The next day, Grandma told me that Grandpa had bought bread for the whole neighbourhood… for her.
+- who: adam
+  ar: الأحد التّاني، بِالضّيْعة، صار عِنْدي زيْتونِة.
+  tr: ilʔáɧad ittēni, bi-ɖɖē3a, ʂār 3índi zētūni.
+  en: The next Sunday, in the village, I became the owner of an olive tree.
+- who: adam
+  ar: ومْبارِح، تْعلّمْت التّبّولِة. التِّقْطيع طَويل… بسّ الأكِل طيِّب.
+  tr: w mbēriɧ, t3allámit ittabbūli. ittiʔʈī3 ʈawīl… bass ilʔákil ʈáyyib.
+  en: And yesterday I learnt tabbouleh. The chopping takes ages… but the food is delicious.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {خبّرْتْني|xabbarítni} she told me (about something): {خبّر|xábbar} he told, informed, from {خبر|xábar} news.
+    Used for telling a story or a piece of news; ʔāl is for words said.
+review_sections:
+- title: "1 What are they like?"
+  rows:
+  - ["كيف هُوِّ؟ كيف هِنِّي؟", "kīf húwwi? kīf hínni?", "what's he like? what are they like? (lesson 71)"]
+  - ["قلْبو طيِّب، مهْضوم", "ʔálbu ʈáyyib, mahɖūm", "kind-hearted, fun"]
+  - ["هادي، ذكي، لطيف", "hēdi, záki, laʈīf", "calm, clever, nice"]
+  - ["عصبي، كريم، شاطِر", "3áʂabi, karīm, šāʈir", "hot-tempered, generous, good at"]
+- title: "2 Each other: Measure VI"
+  text: >-
+    t- + a long ē after the first letter.
+  rows:
+  - ["تْفاهموا", "tfēhamu", "they got on (lesson 72)"]
+  - ["تْخانْقوا", "txēnʔu", "they argued"]
+  - ["تْفاجأوا", "tfējaʔu", "they were surprised"]
+  - ["بْيِحْبّوا بعْض", "biɧíbbu ba3ɖ", "they love each other"]
+- title: "3 Had done"
+  text: >-
+    kēn + the past: before another past moment.
+  rows:
+  - ["كان اِشْترى", "kēn štára", "he had bought (lesson 73)"]
+  - ["كِنِت حضّرْت القهْوِة", "kínit ɧaɖɖárit ilʔáhwi", "I had made the coffee"]
+  - ["لمّا وْصِلِت، كانوا راحوا", "lámma wʂílit, kēnu rāɧu", "when I arrived, they had gone"]
+- title: "4 The news"
+  rows:
+  - ["النّشْرة، الأخْبار", "innášra, ilʔaxbār", "the news bulletin, the news (lesson 74)"]
+  - ["الأسْعار طِلْعِت", "ilʔas3ār ʈíl3it", "prices have gone up"]
+  - ["شو صايِر؟", "šū ʂāyir?", "what's going on?"]
+- title: "5 The village"
+  rows:
+  - ["هوْن خِلِق جدّك", "hōn xíliʔ jáddak", "your grandfather was born here (lesson 75)"]
+  - ["مِن زمان ما شِفْناكُن", "min zamēn ma šifnēkun", "we haven't seen you for ages"]
+  - ["إلو قِصّة", "ílu ʔíʂʂa", "it has a story"]
+- title: "6 Verbal nouns"
+  text: >-
+    Measure II verbs make ti-CCīC: ʔáʈʈa3 → tiʔʈī3.
+  rows:
+  - ["الغسيل، التِّقْطيع", "ilɣasīl, ittiʔʈī3", "washing, chopping (lesson 76)"]
+  - ["الطّبِخ، الأكِل", "iʈʈábix, ilʔákil", "cooking, eating"]
+closing: >-
+  Seventy-seven lessons. Adam has a family, a girlfriend's family, a village and an olive tree. Next week: the old
+  days of Beirut, a book, a card game… and a decision.
+words:
+- {ar: "خبّر", tr: "xábbar", en: "he told, informed"}
+exercise1:
+- {ar: "خبّرْني عن الضّيْعة.", tr: "xábbirni 3an iɖɖē3a.", en: "Tell me about the village."}
+- {ar: "إخْتي وأنا ما مْنِتْفاهم أبداً.", tr: "íxti w ána ma mnitfēham ábadan.", en: "My sister and I don't get on at all."}
+- {ar: "لمّا تلْفنِت، كان نام.", tr: "lámma talfánit, kēn nēm.", en: "When I called, he had gone to sleep."}
+- {ar: "شو صايِر بِالبلد؟", tr: "šū ʂāyir bi-lbálad?", en: "What's going on in the country?"}
+- {ar: "أبو نبيل خِلِق بِالضّيْعة.", tr: "ábu nabīl xíliʔ bi-ɖɖē3a.", en: "Abu Nabīl was born in the village."}
+- {ar: "الغسيل عليْك اليوْم.", tr: "ilɣasīl 3alēk ilyōm.", en: "The washing up is your job today."}
+exercise2:
+- {en: "She's fun and kind-hearted.", ar: "هِيِّ مهْضومِة وقلْبا طيِّب.", tr: "híyyi mahɖūmi w ʔálba ʈáyyib.", gaps: [2]}
+- {en: "They argued.", ar: "تْخانْقوا.", tr: "txēnʔu.", gaps: [1]}
+- {en: "He had bought bread.", ar: "كان اِشْترى خِبِز.", tr: "kēn štára xíbiz.", gaps: [1, 2]}
+- {en: "The chopping.", ar: "التِّقْطيع.", tr: "ittiʔʈī3.", gaps: [1]}

@@ -1,0 +1,87 @@
+n: 70
+review: true
+title: {en: "Revision 10", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  Seventy lessons: the end of A2. You can now give your opinion, refuse politely, say "if I were you", "although" and
+  "only", and mix in French like a real Beiruti. This week the secret is out: someone has told Tēta about Canada.
+setting: >-
+  Sunday afternoon at Tēta's. Náda has come for lunch. Tēta closes the kitchen door.
+dialogue:
+- who: teta
+  ar: ندى، تعي لهوْن. صحّ إنِّك رايْحة عكندا؟
+  tr: náda, tá3i la-hōn. ʂaɧɧ ínnik rāyɧa 3a-kánada?
+  en: Náda, come here. Is it true you're going to Canada?
+- who: nada
+  ar: مين قلِّك؟!
+  tr: mīn ʔállik?!
+  en: Who told you?!
+- who: teta
+  ar: كِلّ الحيّ بْيَعْرِف يا حبيبْتي. أنا بَعْرِف مِن جِمْعة.
+  tr: kill ilɧayy byá3rif ya ɧabībti. ána bá3rif min jím3a.
+  en: The whole neighbourhood knows, darling. I've known for a week.
+- who: nada
+  ar: و… إنْتي زعْلانِة؟
+  tr: w… ínti za3lēni?
+  en: And… are you upset?
+- who: teta
+  ar: زعْلانِة؟ لأ. بِرأْيي لازِم تْروحي. بسّ قبِل ما تْسافْري… كِلي!
+  tr: za3lēni? laʔ. bi-ráʔyi lēzim trūɧi. bass ʔábil ma tsēfri… kíli!
+  en: Upset? No. I think you should go. But before you leave… eat!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {صحّ إنِّك…؟|ʂaɧɧ ínnik…?} is it true that you (f)…?: ínnu with the ending -ik.
+- line: 2
+  at: 2
+  text: >-
+    {قلِّك|ʔállik} he told you (f): ʔāl + -lik.
+review_sections:
+- title: "1 Opinions"
+  rows:
+  - ["شو رأْيك بِـ…؟", "šū ráʔyak bi-…?", "what do you think of…? (lesson 67)"]
+  - ["بِرأْيي إنّو…", "bi-ráʔyi ínnu…", "I think that…"]
+  - ["أنا معك، أنا مِش معك", "ána má3ak, ána miš má3ak", "I agree, I don't agree"]
+- title: "2 Saying no"
+  rows:
+  - ["لأ، مِرْسي، شْبِعِت", "laʔ, ^Fmerci, šbí3it", "no thanks, I'm full (lesson 68)"]
+  - ["والله ما فيي", "wálla ma fíyi", "I really can't"]
+  - ["ما عاد في محلّ", "ma 3ād fī maɧáll", "there's no more room"]
+- title: "3 Borrowed words"
+  rows:
+  - ["هاي، كيفك، سا ڤا؟", "^Ehi, kīfak, ^Fça va?", "hi, how are you, all right? (lesson 69)"]
+  - ["مِرْسي، سوْري، أوْكيْ", "^Fmerci, ^Esorry, okē", "thanks, sorry, okay"]
+- title: "4 If"
+  text: >-
+    {إذا|íza} for what may happen; {لَوْ|law} + kēn for what is not true, and kēn + the past in the result.
+  rows:
+  - ["إذا عِرْفِت، بْتِزْعل", "íza 3írfit, btíz3al", "if she finds out, she'll be upset (lesson 64)"]
+  - ["لَوْ كِنِت مطْرحِك، كِنِت رِحِت", "law kínit maʈráɧik, kínit ríɧit", "if I were you, I'd go"]
+- title: "5 Although, even if"
+  rows:
+  - ["مع إنّو دفعِت", "ma3 ínnu dafá3it", "even though you paid (lesson 65)"]
+  - ["حتّى لَوْ ما في كهْربا", "ɧátta law ma fī káhraba", "even if there's no power"]
+- title: "6 Only"
+  text: >-
+    ma + verb + ílla: "not… except".
+  rows:
+  - ["ما في إلّا وِحْدِة", "ma fī ílla wíɧdi", "there's only one (lesson 66)"]
+  - ["ما بقى إلّا عشْر دْقايِق", "ma báʔa ílla 3ašr dʔāyiʔ", "only ten minutes left"]
+closing: >-
+  You have finished A2. From lesson 71 the dialogues grow longer, the stories more personal, and you will meet
+  Lebanon outside Beirut: a wedding, a village, an old story of Tēta's.
+words:
+- {ar: "صحّ", tr: "ʂaɧɧ", en: "true, right (ʂaɧɧ? really?)"}
+- {ar: "جِمْعة", tr: "jím3a", en: "week"}
+exercise1:
+- {ar: "شو رأْيك بِالشِّقّة؟", tr: "šū ráʔyak bi-ššíʔʔa?", en: "What do you think of the flat?"}
+- {ar: "لأ، مِرْسي، والله ما فيي.", tr: "laʔ, ^Fmerci, wálla ma fíyi.", en: "No, thank you, I really can't."}
+- {ar: "لَوْ كان عِنْدي وَقِت، كِنِت جيت.", tr: "law kēn 3índi wáʔit, kínit jīt.", en: "If I had time, I'd come."}
+- {ar: "مع إنّو تعْبان، طلِع.", tr: "ma3 ínnu ta3bān, ʈíli3.", en: "Even though he's tired, he went out."}
+- {ar: "ما بْيِحْكي إلّا فرنْساوي.", tr: "ma byíɧki ílla frinsēwi.", en: "He only speaks French."}
+- {ar: "صحّ إنّك بْتِشْتِغِل بِمعْهد؟", tr: "ʂaɧɧ ínnak btištíɣil b-má3had?", en: "Is it true you work at a language school?"}
+exercise2:
+- {en: "What do you think?", ar: "شو رأْيك؟", tr: "šū ráʔyak?", gaps: [2]}
+- {en: "If I were you…", ar: "لَوْ كِنِت مطْرحك…", tr: "law kínit maʈráɧak…", gaps: [1, 2]}
+- {en: "Even though…", ar: "مع إنّو…", tr: "ma3 ínnu…", gaps: [1, 2]}
+- {en: "There's only one.", ar: "ما في إلّا وِحْدِة.", tr: "ma fī ílla wíɧdi.", gaps: [3]}
