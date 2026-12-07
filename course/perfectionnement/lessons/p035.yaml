@@ -1,0 +1,94 @@
+n: 135
+review: true
+title: {en: "Revision 5", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of stories: old photos, a folk tale, a power cut, a birthday, sayings and a village. The grammar of the
+  week was the relative clause, the "that" of Lebanese, with all its little pronouns. Read the recap slowly, then go
+  back to the six theme boxes: family, animals, feelings, set phrases, personality, the land.
+setting: >-
+  Sunday 13 February, evening. Adam writes in his diary, the old shears from the village on the desk next to him.
+dialogue:
+- who: adam
+  ar: السّبِت، أبو علي فرْجاني الصُّوَر يَلّي ما حدا شافا مِن عِشْرين سِنِة… وبيْنْها صورة تيْتة حدّ الشِّبّاك.
+  tr: issábit, ábu 3áli farjēni -ʂʂúwar yálli ma ɧáda šēfa min 3išrīn síni… w bēnha ʂūrit tēta ɧadd iššibbēk.
+  en: On Saturday, Abu Ali showed me the photos nobody had seen for twenty years… and among them a photo of Grandma by the window.
+- who: adam
+  ar: الأحد، تيْتة خبّرِتْنا قِصّة جِحا والحْمار، وبابا ضوّى الدّرج… وهِيِّ رح تِدْفع الفاتورة.
+  tr: ilʔáɧad, tēta xabbarítna ʔíʂʂit jíɧa w ilɧmār, w bāba ɖáwwa -ddáraj… w híyyi raɧ tídfa3 ilfētūra.
+  en: On Sunday, Grandma told us the story of Juḥa and the donkey, and Dad put the stair lights on… and she's going to pay the bill.
+- who: adam
+  ar: الأرْبْعا، الكهْربا نْقطعِت، وعَضَوّ الشّمْعة عْرِفِت إنّو بابا كان يِبْكي بِالملْجأ… وإنّو إمّ ريم ما كانِت تْخاف مِن شي.
+  tr: ilʔárba3a, ilkáhraba nʔáʈa3it, w 3a-ɖaww iššám3a 3rífit ínnu bāba kēn yíbki bi-lmáljaʔ… w ínnu imm rīm ma kēnit txāf min šī.
+  en: On Wednesday the power went off, and by candlelight I found out that Dad used to cry in the shelter… and that Imm Rīm wasn't afraid of anything.
+- who: adam
+  ar: الأحد، تيْتة صار عُمْرا تْمانين سِنِة. شو ما عْمِلْنا، كانِت عارْفِة… مِن سيّارة أبو ريم.
+  tr: ilʔáɧad, tēta ʂār 3úmra tmēnīn síni. šū ma 3mílna, kēnit 3ērfi… min sayyārit ábu rīm.
+  en: On Sunday Grandma turned eighty. Whatever we did, she knew… from Abu Rīm's car.
+- who: adam
+  ar: ومْبارِح، بِالضّيْعة، أبو نبيل عطاني المْقصّ يَلّي كان جدّي يْقُصّ فيه. الزّيْتونِة صارِت عِنْدا فلّاح.
+  tr: w mbēriɧ, bi-ɖɖē3a, ábu nabīl 3aʈāni ilmʔaʂʂ yálli kēn jáddi yʔuʂʂ fī. izzētūni ʂārit 3índa fallēɧ.
+  en: And yesterday, in the village, Abu Nabīl gave me the shears my grandfather used to prune with. The olive tree now has a farmer.
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {فرْجاني|farjēni} he showed me: fárja + -ni (P29).
+- line: 3
+  at: 6
+  text: >-
+    {عْرِفِت إنّو|3rífit ínnu} I found out that: 3írif in the past often means "found out, learnt".
+- line: 4
+  at: 11
+  text: >-
+    {عارْفِة|3ērfi} knowing (f): she knew all along. The participle of 3írif, like šēyif, seeing.
+review_sections:
+- title: "1 yálli + a pronoun"
+  rows:
+  - ["الصُّوَر يَلّي شافا", "ilʂúwar yálli šēfa", "the photos (that) he saw (P29)"]
+  - ["الرِّجّال يَلّي قاعْدين حدّو", "irrijjēl yálli ʔā3dīn ɧáddu", "the man they're sitting next to"]
+  - ["البِنِت يَلّي شايْفِها بِكِلّ صورة", "ilbínit yálli šēyífha b-kill ʂūra", "the girl I see in every photo"]
+  - ["وْلادو، يَلّي وِلْدوا هونيك", "wlēdu, yálli wíldu hunīk", "his children, who were born there (no pronoun: yálli is the subject)"]
+- title: "2 No yálli after an indefinite noun"
+  rows:
+  - ["في ناس ما بْيَعْرْفوا شو بدُّن", "fī nēs ma byá3rfu šū báddun", "there are people who don't know what they want (P30)"]
+  - ["قِصّة سْمِعْتا مِن جدّي", "ʔíʂʂa smí3ta min jáddi", "a story I heard from my grandfather"]
+  - ["كان في رِجّال إسْمو جِحا", "kēn fī rijjēl ísmu jíɧa", "there was a man called Juḥa"]
+- title: "3 Telling the past: kēn + participle, kēn + imperfect"
+  rows:
+  - ["كِنّا قاعْدين عَضَوّ الشّمْعة", "kínna ʔā3dīn 3a-ɖaww iššám3a", "we were sitting by candlelight (P31)"]
+  - ["كِنّا نِلْعب شدِّة ونْغنّي", "kínna níl3ab šáddi w nɣánni", "we used to play cards and sing"]
+  - ["كان يَعْمِل حالو كْبير", "kēn yá3mil ɧālu kbīr", "he used to act the big man"]
+- title: "4 Whatever, whoever, wherever"
+  rows:
+  - ["شو ما صار", "šū ma ʂār", "whatever happens (P32)"]
+  - ["مين ما تلْفنِلّو", "mīn ma talfanítlu", "whoever she phones"]
+  - ["وَيْن ما حطّيْناه", "wēn ma ɧaʈʈēnē", "wherever we put it"]
+  - ["كيف ما كان – قدّيْ ما كِنْتي بْعيدِة", "kīf ma kēn – ʔaddē ma kínti b3īdi", "either way – however far away you are"]
+- title: "5 yálli without a noun: he who, what"
+  rows:
+  - ["يَلّي بيْقولوا الكْبار", "yálli biʔūlu likbār", "what the old folks say (P33)"]
+  - ["يَلّي بْيِشْتِغِل كْتير، بْيِتْعب كْتير", "yálli byištíɣil ktīr, byít3ab ktīr", "he who works a lot gets very tired"]
+  - ["جارك القريب ولا خيّك البْعيد", "jārak ilʔarīb wála xáyyak ilb3īd", "better a neighbour close by than a brother far away"]
+- title: "6 With a preposition: the pronoun stays"
+  rows:
+  - ["البيْت يَلّي خْلِقِت فيه", "ilbēt yálli xlíʔit fī", "the house I was born in (P34)"]
+  - ["الشّجْرة يَلّي كِنّا نِلْعب تحْتا", "iššájra yálli kínna níl3ab táɧta", "the tree we used to play under"]
+  - ["البِنِت يَلّي حكِتْني عنّا", "ilbínit yálli ɧakítni 3ánna", "the girl she told me about"]
+  - ["الأرُض يَلّي وَراها", "ilʔáruɖ yálli warāha", "the land behind it"]
+closing: >-
+  Five weeks of the Perfectionnement. You can now tell a story the Lebanese way, with all its "that"s, and you have
+  met some of the sayings every grandmother uses. Next week is about messages and letters: an invitation, a
+  condolence, congratulations, a formal e-mail, voice notes and a complaint.
+words: []
+exercise1:
+- {ar: "هَيْدا الرِّجّال يَلّي حكيْتِلّك عنّو.", tr: "háyda -rrijjēl yálli ɧakētillak 3ánnu.", en: "This is the man I told you about."}
+- {ar: "عِنْدي صاحْبِة بْتِحْكي خمِس لُغات.", tr: "3índi ʂāɧbi btíɧki xams luɣāt.", en: "I have a friend (f) who speaks five languages."}
+- {ar: "كِنّا ساكْنين بِبيْت صْغير.", tr: "kínna sēknīn b-bēt ʂɣīr.", en: "We were living in a small house."}
+- {ar: "وَيْن ما رِحْت، بْلاقي حدا بْيَعْرِفْني.", tr: "wēn ma ríɧit, blēʔi ɧáda byá3rifni.", en: "Wherever I go, I find someone who knows me."}
+- {ar: "يَلّي ما بْيِضْحك، بْيِبْكي.", tr: "yálli ma byíɖɧak, byíbki.", en: "He who doesn't laugh, cries."}
+exercise2:
+- {en: "The photos nobody has seen.", ar: "الصُّوَر يَلّي ما حدا شافا.", tr: "ilʂúwar yálli ma ɧáda šēfa.", gaps: [5]}
+- {en: "A story I heard.", ar: "قِصّة سْمِعْتا.", tr: "ʔíʂʂa smí3ta.", gaps: [2]}
+- {en: "We used to play cards.", ar: "كِنّا نِلْعب شدِّة.", tr: "kínna níl3ab šáddi.", gaps: [1]}
+- {en: "Whoever comes.", ar: "مين ما إجا.", tr: "mīn ma íja.", gaps: [1, 2]}
+- {en: "The house I was born in.", ar: "البيْت يَلّي خْلِقِت فيه.", tr: "ilbēt yálli xlíʔit fī.", gaps: [4]}

@@ -149,4 +149,12 @@ P22–P28 (10–23 Jan 2028, fuṣḥa in daily life): the evening news at Tēta
 for Thursday, Tēta's knee knew first); the building meeting, where Karīm raises his hand to ask a question and is
 elected chairman; parking hunt and a closed museum; the school's tenth birthday, Adam's speech in Lebanese and
 Abu Ali's endless one; a second storm on the radio, ended at noon as Tēta's knee predicted; Samīr asks for a raise
-and Abu Rīm's "we'll talk" now means yes. Next: week 5 (P29–P35), tales and memories, relative clauses.
+and Abu Rīm's "we'll talk" now means yes.
+P29–P35 (29 Jan–13 Feb 2028, relative clauses): Abu Ali's box of old photos (his grandfather's thirty grandchildren,
+a cousin in Australia, his late wife Imm Ali, his cousin; and young Tēta by her window, "your grandfather got her");
+Tēta tells Juḥa and his donkey to Karīm, worn out by the neighbours (Tēta is the neighbour downstairs); a power cut,
+by candlelight the war years: the shelter, cards (Tēta cheated even then), Karīm at eight crying at night and little
+Lēli bringing him ka3k; Tēta's 80th (Sun 6 Feb), a failed surprise (Abu Rīm drove two streets), the family photo
+book, Náda on video; sayings and characters (Abu Ali is "sociable, not nosy"); the village with Karīm and Rīm, the
+house where Karīm's father was born, the fig tree, Adam is given his grandfather's pruning shears. Next: week 6
+(P36–P42), messages and letters.

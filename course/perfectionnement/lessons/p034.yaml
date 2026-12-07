@@ -1,0 +1,168 @@
+n: 134
+title: {en: "The olive tree", ar: "الزّيْتونِة", tr: "izzētūni"}
+setting: >-
+  Saturday 12 February, a cold sunny morning in the family village, an hour up in the mountains. Karīm has driven Adam
+  and Rīm up for the day: it is Rīm's first visit, and Karīm has not been back for thirty years. Abu Nabīl, the old
+  neighbour, is waiting at the door.
+dialogue:
+- who: villager
+  ar: أهْلا وسهْلا! كريم! قدّيْ صارْلك ما طْلِعِت عالضّيْعة؟
+  tr: áhla w sáhla! karīm! ʔaddē ʂārlak ma ʈlí3it 3a-ɖɖē3a?
+  en: Welcome! Karīm! How long is it since you last came up to the village?
+- who: father
+  ar: تلاتين سِنِة يا أبو نبيل. وهَيْدي ريم، خطيبِة آدم.
+  tr: tlētīn síni ya ábu nabīl. w háydi rīm, xaʈībit ādam.
+  en: Thirty years, Abu Nabīl. And this is Rīm, Adam's fiancée.
+- who: villager
+  ar: مبْروك! يَعْني هَيْدي البِنِت يَلّي حكِتْني عنّا تيْتة عالتِّلِفوْن!
+  tr: mabrūk! yá3ni háydi -lbínit yálli ɧakítni 3ánna tēta 3a-ttelefōn!
+  en: Congratulations! So this is the girl Grandma told me about on the phone!
+  lit: … the girl that Grandma told-me about-her …
+- who: rim
+  ar: قدّيْ حِلْوِة الضّيْعة! ووَيْن البيْت يَلّي خْلِقِت فيه يا عمّو؟
+  tr: ʔaddē ɧílwi -ɖɖē3a! w wēn ilbēt yálli xlíʔit fī ya 3ámmu?
+  en: The village is so pretty! And where's the house you were born in, Uncle?
+  lit: … the house that I-was-born in-it …
+- who: father
+  ar: هَيْدا هُوِّ. نفْس الحجر، بسّ الباب جْديد. وهَيْدي الشّجْرة يَلّي كِنّا نِلْعب تحْتا أنا وأبو رامي، وناكُل تين.
+  tr: háyda húwwi. nafs ilɧájar, bass ilbēb jdīd. w háydi iššájra yálli kínna níl3ab táɧta ána w ábu rāmi, w nēkul tīn.
+  en: This is it. The same stone, but a new door. And this is the tree Abu Rāmi and I used to play under, eating figs.
+  lit: … the tree that we-used-to play under-it …
+- who: adam
+  ar: ووَيْن زيْتونْتي؟ الزّيْتونِة يَلّي جدّي زرعا يوْم خِلِق بابا؟
+  tr: w wēn zētūnti? izzētūni yálli jáddi zára3a yōm xíliʔ bāba?
+  en: And where's my olive tree? The olive tree my grandfather planted the day Dad was born?
+- who: villager
+  ar: هونيك، بِآخِر الحقْلِة. شوف قدّيْ كِبْرِت!
+  tr: hunīk, b-ēxir ilɧáʔli. šūf ʔaddē kíbrit!
+  en: Over there, at the end of the field. Look how big it's grown!
+- who: adam
+  ar: كِبْرِت، بسّ شو هالوَرق الأصْفر؟ هِيِّ مريضة؟
+  tr: kíbrit, bass šū ha-lwáraʔ ilʔáʂfar? híyyi marīɖa?
+  en: It has grown, but what are these yellow leaves? Is it ill?
+- who: villager
+  ar: لأ، بسّ لازِم تْقُصّ الفْروع يَلّي ما فيها زيْتون. بِشْباط مْنِقُصّ.
+  tr: laʔ, bass lēzim tʔuʂʂ ilfrū3 yálli ma fīha zētūn. b-šbāʈ minʔúʂʂ.
+  en: No, but you have to cut the branches that have no olives on them. In February we prune.
+  lit: … the branches that not in-them olives …
+- who: adam
+  ar: أنا؟ أنا ما بعْرِف قُصّ شي… إلّا المنْقوشِة!
+  tr: ána? ána ma bá3rif ʔuʂʂ šī… ílla -lmanʔūši!
+  en: Me? I don't know how to cut anything… except a manʔūshe!
+- who: villager
+  ar: ما تْخاف. المْقصّ يَلّي كان جدّك يْقُصّ فيه بعْدو عِنْدي.
+  tr: ma txāf. ilmʔaʂʂ yálli kēn jáddak yʔuʂʂ fī bá3du 3índi.
+  en: Don't worry. The shears your grandfather used to cut with are still at my place.
+  lit: the shears that was your-grandfather cutting with-it still-it at-me
+- who: rim
+  ar: والأرُض هوْن لَمين؟
+  tr: w ilʔáruɖ hōn la-mīn?
+  en: And whose is the land here?
+- who: villager
+  ar: الأرُض يَلّي فيها الزّيْتونِة لَتيْتة، والأرُض يَلّي وَراها إلي.
+  tr: ilʔáruɖ yálli fīha -zzētūni la-tēta, w ilʔáruɖ yálli warāha íli.
+  en: The land the olive tree is on is Grandma's, and the land behind it is mine.
+  lit: the land that in-it the olive tree …
+- who: father
+  ar: وكِلّ زيْتونِة هوْن إلا قِصّة.
+  tr: w kill zētūni hōn íla ʔíʂʂa.
+  en: And every olive tree here has a story.
+- who: villager
+  ar: وكِلّ واحد بْيِزْرع شجْرة هوْن، بْيِرْجع. هَيْدي الضّيْعة.
+  tr: w kill wāɧad byízra3 šájra hōn, byírja3. háydi -ɖɖē3a.
+  en: And everyone who plants a tree here comes back. That's the village for you.
+- who: rim
+  ar: يَعْني لازِم نِزْرع شجْرة كمان، أنا وآدم؟
+  tr: yá3ni lēzim nízra3 šájra kamēn, ána w ādam?
+  en: So we have to plant a tree too, Adam and I?
+- who: villager
+  ar: أكيد. يوْم عِرِسْكُن بْتِزْرعوا زيْتونِة، وبعْد خمْسين سِنِة وْلادْكُن بْيِقْعْدوا تحْتا.
+  tr: akīd. yōm 3iriskun btízra3u zētūni, w ba3d xamsīn síni wlēdkun byíʔ3du táɧta.
+  en: Of course. On your wedding day you plant an olive tree, and in fifty years your children will sit under it.
+- who: adam
+  ar: ومين بْيُقُصّ الفْروع؟
+  tr: w mīn byʔúʂʂ ilfrū3?
+  en: And who's going to prune the branches?
+- who: villager
+  stage: handing him the old shears
+  ar: إنْتَ. مِن اليوْم.
+  tr: ínta. min ilyōm.
+  en: You. Starting today.
+notes:
+- line: 3
+  at: 6
+  text: >-
+    {حكِتْني عنّا|ɧakítni 3ánna} she told me about her: 3an + -a. With a preposition, the pronoun after yálli is
+    never dropped: ilbínit yálli ɧakítni 3ánna, the girl (that) she told me about.
+- line: 4
+  at: 7
+  text: >-
+    {خْلِقِت فيه|xlíʔit fī} I was born in (it): fī + -h, "in it", is said fī. The English "the house I was born in"
+    leaves the preposition alone at the end; Lebanese always gives it a pronoun.
+- line: 5
+  at: 3
+  text: >-
+    {نفْس|nafs} the same, + a noun: nafs ilɧájar, the same stone.
+- line: 5
+  at: 13
+  text: >-
+    {تحْتا|táɧta} under it (f): táɧit + -a, for the tree, šájra. {تين|tīn} figs.
+- line: 6
+  at: 2
+  text: >-
+    {زيْتونْتي|zētūnti} my olive tree: {زيْتونِة|zētūni} an olive tree, an olive; {زيْتون|zētūn} olives
+    (lesson 75).
+- line: 9
+  at: 4
+  text: >-
+    {تْقُصّ|tʔuʂʂ} you cut, prune: {قصّ|ʔaʂʂ} he cut (lesson 59), imperfect yʔuʂʂ. {فْروع|frū3} branches: fíri3, a branch.
+- line: 11
+  at: 3
+  text: >-
+    {المْقصّ|ilmʔaʂʂ} the scissors, the shears: from ʔaʂʂ, to cut. yálli kēn jáddak yʔuʂʂ fī, that your grandfather
+    used to cut with: fī here means "with it".
+- line: 13
+  at: 1
+  text: >-
+    {الأرُض|ilʔáruɖ} the land, the ground (f). {وَراها|warāha} behind it (f): wára + -ha.
+- line: 17
+  at: 3
+  text: >-
+    {عِرِسْكُن|3iriskun} your (pl) wedding: {عِرِس|3íris} a wedding (lesson 59).
+boxes:
+- title: "Words of the theme: the land and plants"
+  text: >-
+    {زِراعة|zirā3a} agriculture · {مزْرعة|mázra3a} farm · {فلّاح|fallēɧ} farmer, peasant · {حقْلِة|ɧáʔli} field ·
+    {بِسْتان|bistēn} orchard · {زرع|zára3} he planted · {سقى|sáʔa} he watered · {حصاد|ɧaʂād} harvest · {قمِح|ʔámiɧ}
+    wheat · {جرّار|jarrār} tractor · {بقْرة|báʔra} cow · {مِعْزايِة|mi3zēyi} goat · {خروف|xarūf} sheep ·
+    {دْجاجِة|djēji} hen · {بطّ|baʈʈ} ducks · {شجْرة|šájra} tree · {وَرق|wáraʔ} leaves · {فِرِع|fíri3} branch ·
+    {جِذِع|jízi3} trunk · {بلّوط|ballūʈ} oak · {صْنَوْبر|ʂnáwbar} pine · {نخْلِة|náxli} palm tree · {وَرِد|wárid}
+    flowers · {زهِر|záhir} blossom, roses · {كرم|káram} vine · {بِذْرِة|bízri} seed · {كِبِر|kíbir} it grew ·
+    {جْنيْنِة|jnēni} garden.
+culture: >-
+  Every Lebanese family keeps a link to its village, even after three generations in the city: a house of yellow
+  stone, a few terraces of olive trees, a neighbour who looks after everything. Olives are picked in October and
+  November, pressed for oil at the village press, and the trees are pruned in late winter. Planting a tree for a
+  birth or a wedding is an old custom that many families keep.
+words:
+- {ar: "خطيبِة", tr: "xaʈībi", en: "fiancée"}
+- {ar: "نفْس", tr: "nafs", en: "the same (+ noun)"}
+- {ar: "شجْرة", tr: "šájra", en: "tree"}
+- {ar: "تين", tr: "tīn", en: "figs"}
+- {ar: "زيْتونِة", tr: "zētūni", en: "olive tree, an olive"}
+- {ar: "حقْلِة", tr: "ɧáʔli", en: "field"}
+- {ar: "فِرِع، فْروع", tr: "fíri3, frū3", en: "branch, branches"}
+- {ar: "مْقصّ", tr: "mʔaʂʂ", en: "scissors, shears"}
+- {ar: "أرُض", tr: "áruɖ", en: "land, ground"}
+exercise1:
+- {ar: "هَيْدا البيْت يَلّي سكنّا فيه.", tr: "háyda -lbēt yálli sakánna fī.", en: "This is the house we lived in."}
+- {ar: "وَيْن المْقصّ يَلّي قصّيْت فيه الوَرق؟", tr: "wēn ilmʔaʂʂ yálli ʔaʂʂēt fī -lwáraʔ?", en: "Where are the scissors you cut the paper with?"}
+- {ar: "هَيْدي الصّبِيِّة يَلّي حكيْتِلّك عنّا.", tr: "háydi -ʂʂabíyyi yálli ɧakētillak 3ánna.", en: "This is the girl I told you about."}
+- {ar: "قعدْنا تحِت الشّجْرة.", tr: "ʔa3ádna táɧt iššájra.", en: "We sat under the tree."}
+- {ar: "جدّي زرع هالزّيْتونِة.", tr: "jáddi zára3 ha-zzētūni.", en: "My grandfather planted this olive tree."}
+exercise2:
+- {en: "The house I was born in.", ar: "البيْت يَلّي خْلِقِت فيه.", tr: "ilbēt yálli xlíʔit fī.", gaps: [4]}
+- {en: "The tree we used to play under.", ar: "الشّجْرة يَلّي كِنّا نِلْعب تحْتا.", tr: "iššájra yálli kínna níl3ab táɧta.", gaps: [5]}
+- {en: "The branches that have no olives.", ar: "الفْروع يَلّي ما فيها زيْتون.", tr: "ilfrū3 yálli ma fīha zētūn.", gaps: [4]}
+- {en: "The land behind it is mine.", ar: "الأرُض يَلّي وَراها إلي.", tr: "ilʔáruɖ yálli warāha íli.", gaps: [3]}
+- {en: "On your wedding day.", ar: "يوْم عِرِسْكُن.", tr: "yōm 3iriskun.", gaps: [2]}

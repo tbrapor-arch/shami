@@ -1,0 +1,163 @@
+n: 131
+title: {en: "By candlelight", ar: "عَضَوّ الشّمْعة", tr: "3a-ɖaww iššám3a"}
+setting: >-
+  Wednesday 2 February, nine in the evening, Tēta's living room. Adam and Rīm have come over for a coffee when the
+  power goes off in the whole street. Abu Ali arrives from next door a minute later, with a torch.
+dialogue:
+- who: rim
+  ar: شو صار؟ الكهْربا نْقطعِت بِكِلّ الشّارِع!
+  tr: šū ʂār? ilkáhraba nʔáʈa3it b-kill iššēri3!
+  en: What happened? The power's gone off in the whole street!
+- who: teta
+  ar: ولا يْهِمِّك. آدم، جيب الشّمْعة يَلّي عالطّاوْلِة، والكبْريت حدّا.
+  tr: wála yhímmik. ādam, jīb iššám3a yálli 3a-ʈʈāwli, w ilkabrīt ɧádda.
+  en: Never mind. Adam, bring the candle on the table, and the matches next to it.
+- who: adam
+  ar: تيْتة، إنْتي قاعْدِة بِالعتْمِة وبعْدِك مبْسوطة؟
+  tr: tēta, ínti ʔā3di bi-l3átmi w bá3dik mabsūʈa?
+  en: Grandma, you're sitting in the dark and you're still happy?
+- who: teta
+  ar: يا إبْني، بِإيّام الحرِب، كِنّا قاعْدين عَضَوّ الشّمْعة كِلّ ليْلِة.
+  tr: ya íbni, b-iyyām ilɧárib, kínna ʔā3dīn 3a-ɖaww iššám3a kill lēli.
+  en: My boy, in the war years, we spent every evening by candlelight.
+  lit: … we-were sitting on the light of the candle every night
+- who: rim
+  ar: وكِنْتو خايْفين؟
+  tr: w kíntu xāyfīn?
+  en: And were you frightened?
+- who: teta
+  ar: أكيد كِنّا خايْفين. بسّ ما كِنّا نِحْكي عن الخوْف. كِنّا نِحْكي قِصَص، ونِلْعب شدِّة، ونْغنّي.
+  tr: akīd kínna xāyfīn. bass ma kínna níɧki 3an ilxōf. kínna níɧki ʔíʂaʂ, w níl3ab šáddi, w nɣánni.
+  en: Of course we were frightened. But we didn't talk about fear. We told stories, played cards and sang.
+- who: driver
+  stage: coming in with his torch
+  ar: وأنا كِنِت إرْبح عَكِلّ الملْجأ كِلّ ليْلِة!
+  tr: w ána kínit írbaɧ 3a-kill ilmáljaʔ kill lēli!
+  en: And I used to beat the whole shelter every night!
+  lit: … I-was I-win on all the shelter …
+- who: teta
+  ar: كان يْقول إنّو بْيِرْبح. بسّ كان يْغِشّ!
+  tr: kēn yʔūl ínnu byírbaɧ. bass kēn yɣišš!
+  en: He used to say he won. But he cheated!
+- who: driver
+  ar: أنا؟! إنْتي يَلّي كِنْتي تْغِشّي… وبعْدِك بْتْغِشّي!
+  tr: ána?! ínti yálli kínti tɣíšši… w bá3dik btɣíšši!
+  en: Me?! You were the one who cheated… and you still do!
+- who: rim
+  ar: ووَيْن كِنْتو تْناموا؟
+  tr: w wēn kíntu tnēmu?
+  en: And where did you sleep?
+- who: driver
+  ar: 'تحِت، بِالملْجأ. كان الحيّ كِلّو نايِم بِأوضة وِحْدِة: الوْلاد، والإمّات، والخِتْيارِيِّة.'
+  tr: 'táɧit, bi-lmáljaʔ. kēn ilɧayy kíllu nēyim b-ūɖa wíɧdi: ilwlēd, w ilʔimmēt, w ilxityāríyyi.'
+  en: 'Downstairs, in the shelter. The whole neighbourhood slept in one room: the children, the mothers, the old people.'
+- who: adam
+  ar: وبابا؟ كان زْغير؟
+  tr: w bāba? kēn zɣīr?
+  en: And Dad? Was he little?
+- who: teta
+  ar: كان عُمْرو تْمِن سْنين. بِالنّهار كان يَعْمِل حالو كْبير، وبِاللّيْل كان يِبْكي ويْقول إنّو خايِف.
+  tr: kēn 3úmru tmin snīn. bi-nnhār kēn yá3mil ɧālu kbīr, w bi-llēl kēn yíbki w yʔūl ínnu xāyif.
+  en: He was eight. In the daytime he acted the big man, and at night he would cry and say he was scared.
+  lit: … he-was he-makes himself big …
+- who: driver
+  ar: وكانِت في بِنِت زْغيرة، بِنْت الفرّان، تِجيبْلو كعْكِة وتْقِلّو "ما تْخاف".
+  tr: w kēnit fī bínit zɣīri, bint ilfarrān, tjíblu ká3ki w tʔíllu "ma txāf".
+  en: And there was a little girl, the baker's daughter, who used to bring him a ka3ke and tell him "don't be afraid".
+- who: rim
+  ar: إمّي؟! هِيِّ ما حكِتْلي ولا مرّة!
+  tr: ímmi?! híyyi ma ɧakítli wála márra!
+  en: My mum?! She's never once told me!
+- who: teta
+  ar: إمِّك كان عُمْرا سِتّ سْنين، وما كانِت تْخاف مِن شي.
+  tr: ímmik kēn 3úmra sitt snīn, w ma kēnit txāf min šī.
+  en: Your mum was six, and she wasn't afraid of anything.
+- who: adam
+  ar: تيْتة، كيف كِنْتو تِضْحكوا بْهيْك إيّام؟
+  tr: tēta, kīf kíntu tíɖɧaku b-hēk iyyām?
+  en: Grandma, how could you laugh in days like those?
+- who: teta
+  ar: لازِم تِضْحك يا إبْني. إذا ما بْتِضْحك، بْتِبْكي.
+  tr: lēzim tíɖɧak ya íbni. íza ma btíɖɧak, btíbki.
+  en: You have to laugh, my boy. If you don't laugh, you cry.
+- who: driver
+  stage: the lights come back on
+  ar: وهيْ الكهْربا رِجْعِت!
+  tr: w hē ilkáhraba ríj3it!
+  en: And there's the power back!
+- who: teta
+  ar: يَلّا، طفّي الشّمْعة يا آدم… وجيب الشّدِّة يا أبو علي. اليوْم في ضَوّ، وما حدا بْيِقْدر يْغِشّ.
+  tr: yálla, ʈáffi -ššám3a ya ādam… w jīb iššáddi ya ábu 3áli. ilyōm fī ɖaww, w ma ɧáda byíʔdar yɣišš.
+  en: Right, blow out the candle, Adam… and get the cards, Abu Ali. Tonight there's light, and nobody can cheat.
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {نْقطعِت|nʔáʈa3it} it (f) was cut off: the passive of week 3 (P17). ilkáhraba nʔáʈa3it, the power's gone off,
+    a sentence every Lebanese says several times a week.
+- line: 4
+  at: 5
+  text: >-
+    {كِنّا قاعْدين|kínna ʔā3dīn} we were sitting, we used to sit: kēn + a participle describes a state in the past,
+    the scene of a story. kēn + the plain imperfect (line 6, kínna níɧki) says what used to happen.
+- line: 5
+  at: 2
+  text: >-
+    {خايْفين|xāyfīn} afraid (pl): {خايِف|xāyif} (P5), the participle of {خاف|xāf} he was afraid. {الخوْف|ilxōf} fear.
+- line: 6
+  at: 13
+  text: >-
+    {نِلْعب شدِّة|níl3ab šáddi} we play cards: {شدِّة|šáddi} cards (lesson 80).
+- line: 7
+  at: 3
+  text: >-
+    {إرْبح عَ|írbaɧ 3a} I beat, I win against: {رِبِح|ríbiɧ} he won.
+- line: 8
+  at: 7
+  text: >-
+    {يْغِشّ|yɣišš} he cheats: {غشّ|ɣašš} he cheated.
+- line: 11
+  at: 2
+  text: >-
+    {الملْجأ|ilmáljaʔ} the shelter, a word of fuṣḥa: in the war, the basement of a building, where the neighbours spent
+    the nights together.
+- line: 13
+  at: 7
+  text: >-
+    {يَعْمِل حالو كْبير|yá3mil ɧālu kbīr} he acted the big man, "he made himself big": 3ímil ɧālu + adjective, to
+    pretend to be.
+- line: 19
+  at: 1
+  text: >-
+    {هيْ|hē} there's, here's: pointing at something that has just happened. hē ilkáhraba ríj3it!
+boxes:
+- title: "Words of the theme: feelings"
+  text: >-
+    {إحْساس|iɧsēs} a feeling · {عاطْفِة، عَواطِف|3āʈfi, 3awāʈif} emotion, emotions · {حسّ بْـ|ɧass bi-} he felt ·
+    {مبْسوط|mabsūʈ} happy · {زعْلان|za3lēn} sad, upset · {مْعصّب|m3áʂʂab} angry · {مِتْضايِق|mitɖāyiʔ} annoyed, fed
+    up · {مِزْعِج|míz3ij} annoying · {ضِحِك|ɖíɧik} he laughed · {ضِحْكِة|ɖíɧki} laughter · {بِكي|bíki} he cried ·
+    {بْتسم|btásam} he smiled · {كشّر|káššar} he frowned · {خاف مِن|xāf min} he was afraid of · {خوْف|xōf} fear ·
+    {فاجأ|fējaʔ} he surprised · {مِتْفاجِئ|mitfējiʔ} surprised · {مِتْحمِّس|mitɧámmis} excited · {مْحمِّس|mɧámmis}
+    exciting · {تعْبان|ta3bēn} tired · {مِتْعِب|mít3ib} tiring · {فخور بْـ|faxūr bi-} proud of ·
+    {مِسْتحي|místaɧi} embarrassed · {شاكِر|šēkir} grateful.
+culture: >-
+  The Lebanese civil war (1975–1990) is in every family's memory, but it is rarely told as history: it comes out in
+  small stories, the shelter nights, the candles, the card games, the neighbours who became family. Most families
+  avoid politics when they tell them. Power cuts, still frequent, are often the moment the stories come back.
+words:
+- {ar: "حرِب", tr: "ɧárib", en: "war"}
+- {ar: "خوْف", tr: "xōf", en: "fear"}
+- {ar: "ملْجأ", tr: "máljaʔ", en: "shelter"}
+- {ar: "طفّى", tr: "ʈáffa", en: "he put out, switched off"}
+exercise1:
+- {ar: "كِنّا قاعْدين عالبلْكوْن لمّا إجا.", tr: "kínna ʔā3dīn 3a-lbalkōn lámma íja.", en: "We were sitting on the balcony when he came."}
+- {ar: "كان يِلْعب شدِّة كِلّ سبِت.", tr: "kēn yíl3ab šáddi kill sábit.", en: "He used to play cards every Saturday."}
+- {ar: "ما تْخافي، أنا هوْن.", tr: "ma txāfi, ána hōn.", en: "Don't be afraid (f), I'm here."}
+- {ar: "الكهْربا نْقطعِت مِن ساعْتيْن.", tr: "ilkáhraba nʔáʈa3it min sē3tēn.", en: "The power went off two hours ago."}
+- {ar: "طفّي الضَّوّ وتعا نام.", tr: "ʈáffi -ɖɖaww w tá3a nēm.", en: "Switch off the light and come to bed."}
+exercise2:
+- {en: "We were frightened.", ar: "كِنّا خايْفين.", tr: "kínna xāyfīn.", gaps: [2]}
+- {en: "We used to play cards.", ar: "كِنّا نِلْعب شدِّة.", tr: "kínna níl3ab šáddi.", gaps: [3]}
+- {en: "If you don't laugh, you cry.", ar: "إذا ما بْتِضْحك، بْتِبْكي.", tr: "íza ma btíɖɧak, btíbki.", gaps: [4]}
+- {en: "He cheated!", ar: "كان يْغِشّ!", tr: "kēn yɣišš!", gaps: [2]}
+- {en: "The power's gone off.", ar: "الكهْربا نْقطعِت.", tr: "ilkáhraba nʔáʈa3it.", gaps: [2]}

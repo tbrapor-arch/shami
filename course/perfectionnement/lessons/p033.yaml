@@ -1,0 +1,168 @@
+n: 133
+title: {en: "As the old folks say", ar: "مِتِل ما بيْقولوا الكْبار", tr: "mítil ma biʔūlu likbār"}
+setting: >-
+  Tuesday 8 February, evening, by the window in Tēta's living room. Tēta and Abu Ali are going through the book of
+  family photos she was given for her birthday. Adam has a new little notebook.
+dialogue:
+- who: adam
+  ar: تيْتة، أنا مْقرِّر إتْعلّم كِلّ يوْم شي مِن يَلّي بيْقولوا الكْبار. عِنْدِك شي لَليوْم؟
+  tr: tēta, ána mʔárrir it3állam kill yōm šī min yálli biʔūlu likbār. 3índik šī la-lyōm?
+  en: Grandma, I've decided to learn something every day from what the old folks say. Have you got something for today?
+  lit: … something from that they-say the-old-ones …
+- who: teta
+  ar: 'عِنْدي. بسّ أوّل، شوف هَيْدا: أبو رامي، وهُوِّ زْغير. بِكِلّ الصُّوَر جدّي، ما بْيِضْحك أبداً.'
+  tr: '3índi. bass áwwal, šūf háyda: ábu rāmi, w húwwi zɣīr. b-kill ilʂúwar jáddi, ma byíɖɧak ábadan.'
+  en: 'I have. But first, look at this: Abu Rāmi as a little boy. In every photo he''s serious, he never laughs.'
+- who: driver
+  ar: وهلّق كمان! أبو رامي صاحْبي، بسّ ما بْيِضْحك ولا مرّة عَقِصَصي.
+  tr: w hállaʔ kamēn! ábu rāmi ʂāɧbi, bass ma byíɖɧak wála márra 3a-ʔiʂáʂi.
+  en: And now too! Abu Rāmi is my friend, but he never once laughs at my stories.
+- who: teta
+  ar: لِأنّو قِصَصك مِش مهْضومِة يا أبو علي.
+  tr: li-ánnu ʔiʂáʂak miš mahɖūmi ya ábu 3áli.
+  en: Because your stories aren't funny, Abu Ali.
+- who: adam
+  stage: writing
+  ar: جدّي… ومهْضوم… وهَيْدا مين؟
+  tr: jáddi… w mahɖūm… w háyda mīn?
+  en: Serious… and funny… and who's this?
+- who: teta
+  ar: هَيْدا رامي. أشْطر واحد بِالعَيْلِة، وأحْلى واحد، وأكْرم واحد.
+  tr: háyda rāmi. ášʈar wāɧad bi-l3áyli, w áɧla wāɧad, w ákram wāɧad.
+  en: That's Rāmi. The cleverest in the family, the most handsome, and the most generous.
+- who: driver
+  ar: القِرِد بِعيْن إمّو غزال!
+  tr: ilʔírid b-3ēn ímmu ɣazēl!
+  en: In his mother's eyes, the monkey is a gazelle!
+- who: adam
+  ar: شو يَعْني؟
+  tr: šū yá3ni?
+  en: What does that mean?
+- who: driver
+  ar: يَعْني كِلّ إمّ بِتْشوف إبْنا أحْلى واحد بِالدِّنْيِا. وكِلّ تيْتة… أكْتر!
+  tr: yá3ni kill imm bitšūf íbna áɧla wāɧad bi-ddínyi. w kill tēta… áktar!
+  en: It means every mother sees her son as the most beautiful boy in the world. And every grandmother… even more so!
+- who: teta
+  ar: رامي مِش قِرِد! رامي طيِّب وحبّوب… بسّ شْوَيّ كسْلان.
+  tr: rāmi miš ʔírid! rāmi ʈáyyib w ɧabbūb… bass šwayy kislēn.
+  en: Rāmi's no monkey! Rāmi's kind and friendly… just a bit lazy.
+- who: adam
+  ar: وأنا؟ شو أنا؟
+  tr: w ána? šū ána?
+  en: And me? What am I?
+- who: driver
+  ar: إنْتَ مُجْتهِد، بسّ مِسْتحي. لمّا جيت عَلِبْنان، ما كِنِت تِحْكي مع حدا!
+  tr: ínta mújtahid, bass místaɧi. lámma jīt 3a-libnēn, ma kínit tíɧki ma3 ɧáda!
+  en: You're hard-working, but shy. When you came to Lebanon, you didn't talk to anyone!
+- who: teta
+  ar: 'وإنْتَ يا أبو علي فُضولي: بْتَعْرِف مين بِكِلّ صورة، وشو قال، وقدّيْ عُمْرو، وقدّيْ معاشو.'
+  tr: 'w ínta ya ábu 3áli fuɖūli: btá3rif mīn b-kill ʂūra, w šū ʔāl, w ʔaddē 3úmru, w ʔaddē ma3āšu.'
+  en: 'And you, Abu Ali, are nosy: you know who''s in every photo, what they said, how old they are, and how much they earn.'
+- who: driver
+  ar: أنا مِش فُضولي! أنا اِجْتِماعي. في فرِق.
+  tr: ána miš fuɖūli! ána ijtimē3i. fī fáriʔ.
+  en: I'm not nosy! I'm sociable. There's a difference.
+- who: adam
+  ar: ويَلّي بيْقولوا الكْبار لَليوْم، تيْتة؟
+  tr: w yálli biʔūlu likbār la-lyōm, tēta?
+  en: And today's old folks' saying, Grandma?
+- who: teta
+  stage: looking at Abu Ali
+  ar: '"جارك القريب ولا خيّك البْعيد."'
+  tr: '"jārak ilʔarīb wála xáyyak ilb3īd."'
+  en: '"Better your neighbour close by than your brother far away."'
+  lit: your-neighbour the-near and-not your-brother the-far
+- who: adam
+  ar: يَعْني الجار يَلّي حدّك أحْسن مِن الخيّ يَلّي بِآخِر الدِّنْيِا؟
+  tr: yá3ni iljār yálli ɧáddak áɧsan min ilxayy yálli b-ēxir iddínyi?
+  en: You mean the neighbour next door is better than the brother at the other end of the world?
+- who: teta
+  ar: بِالزّبْط. مين بْيِجيبْلي الخِبِز كِلّ يوْم الصُّبُح؟ مِش خيّ يَلّي بِآخِر الدِّنْيِا.
+  tr: bi-zzábʈ. mīn bijíbli -lxíbiz kill yōm iʂʂúbuɧ? miš xayy yálli b-ēxir iddínyi.
+  en: Exactly. Who brings me bread every morning? Not a brother at the other end of the world.
+- who: driver
+  stage: very pleased
+  ar: سْمِعِت يا آدم؟ أنا جار، مِش فُضولي!
+  tr: smí3it ya ādam? ána jār, miš fuɖūli!
+  en: Did you hear that, Adam? I'm a neighbour, not nosy!
+- who: teta
+  ar: جار فُضولي… بسّ قريب.
+  tr: jār fuɖūli… bass ʔarīb.
+  en: A nosy neighbour… but close by.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {مْقرِّر|mʔárrir} having decided (P3): ána mʔárrir it3állam, I've decided to learn. {يَلّي بيْقولوا الكْبار|yálli
+    biʔūlu likbār} what the old folks say: yálli without a noun before it, "that which, what".
+- line: 2
+  at: 12
+  text: >-
+    {جدّي|jáddi} serious (also "my grandfather": the context decides). {أبداً|ábadan} never, at all (lesson 72).
+- line: 3
+  at: 9
+  text: >-
+    {ولا مرّة|wála márra} not once, never: ma byíɖɧak wála márra, he never laughs.
+- line: 4
+  at: 4
+  text: >-
+    {مهْضومِة|mahɖūmi} funny, likeable (f): {مهْضوم|mahɖūm} (lesson 71) is the Lebanese word for someone pleasant and funny.
+- line: 6
+  at: 8
+  text: >-
+    {أكْرم|ákram} the most generous: {كريم|karīm} generous, like the name. ášʈar, áɧla, ákram + wāɧad: "the
+    cleverest one": the superlative.
+- line: 7
+  at: 1
+  text: >-
+    {القِرِد|ilʔírid} the monkey (lesson 89); {غزال|ɣazēl} gazelle, the image of beauty. A saying for proud parents.
+- line: 12
+  at: 2
+  text: >-
+    {مُجْتهِد|mújtahid} hard-working, studious. {مِسْتحي|místaɧi} shy, embarrassed: the participle of stáɧa, to feel
+    shy (P30).
+- line: 13
+  at: 5
+  text: >-
+    {فُضولي|fuɖūli} nosy, curious. {معاشو|ma3āšu} his salary: {معاش|ma3āš} (P5).
+- line: 16
+  at: 1
+  text: >-
+    {جارك القريب ولا خيّك البْعيد|jārak ilʔarīb wála xáyyak ilb3īd} "your near neighbour and not your far brother":
+    X wála Y, better X than Y.
+boxes:
+- title: "Words of the theme: personality"
+  text: >-
+    {شخْصِيِّة|šaxʂíyyi} personality, character · {طيِّب|ʈáyyib} kind · {كريم|karīm} generous · {طمّاع|ʈammā3}
+    greedy · {مُتَواضِع|mutawāɖi3} modest · {مِسْتحي|místaɧi} shy · {حبّوب|ɧabbūb} friendly · {اِجْتِماعي|ijtimē3i}
+    sociable · {قاسي|ʔāsi} harsh, cruel · {مُجْتهِد|mújtahid} hard-working · {كسْلان|kislēn} lazy · {جدّي|jáddi}
+    serious · {مهْضوم|mahɖūm} funny, likeable · {طَيوب|ʈayūb} sweet, pleasant · {مِرِح|míriɧ} lively, merry ·
+    {غريب|ɣarīb} strange · {غَيور|ɣayūr} jealous · {فُضولي|fuɖūli} nosy, curious · {شاطِر|šāʈir} clever, good at
+    things · {مْعصّب|m3áʂʂab} bad-tempered, angry · {هادي|hēdi} calm · {صادِق|ʂādiʔ} honest, sincere.
+culture: >-
+  Lebanese speech is full of sayings, and older people drop them into every conversation: about neighbours, money,
+  children, patience. Most begin with yálli, "he who…", or set two things side by side, "X wála Y". Young people
+  use them half in jest, and every family has its own favourites.
+words:
+- {ar: "الكْبار", tr: "likbār", en: "the old folks, the elders"}
+- {ar: "جدّي", tr: "jáddi", en: "serious"}
+- {ar: "غزال", tr: "ɣazēl", en: "gazelle"}
+- {ar: "حبّوب", tr: "ɧabbūb", en: "friendly"}
+- {ar: "كسْلان", tr: "kislēn", en: "lazy"}
+- {ar: "مُجْتهِد", tr: "mújtahid", en: "hard-working"}
+- {ar: "مِسْتحي", tr: "místaɧi", en: "shy"}
+- {ar: "فُضولي", tr: "fuɖūli", en: "nosy, curious"}
+- {ar: "اِجْتِماعي", tr: "ijtimē3i", en: "sociable"}
+- {ar: "فرِق", tr: "fáriʔ", en: "difference"}
+exercise1:
+- {ar: "خيّي جدّي كْتير، ما بْيِضْحك أبداً.", tr: "xáyyi jáddi ktīr, ma byíɖɧak ábadan.", en: "My brother is very serious, he never laughs."}
+- {ar: "هَيْدي البِنِت مهْضومِة وحبّوبِة.", tr: "háydi -lbínit mahɖūmi w ɧabbūbi.", en: "This girl is funny and friendly."}
+- {ar: "ما تْكون فُضولي!", tr: "ma tkūn fuɖūli!", en: "Don't be nosy!"}
+- {ar: "شو الفرِق بيْن هَيْدا وهَيْدا؟", tr: "šū -lfáriʔ bēn háyda w háyda?", en: "What's the difference between this one and that one?"}
+- {ar: "يَلّي بْيِشْتِغِل كْتير، بْيِتْعب كْتير.", tr: "yálli byištíɣil ktīr, byít3ab ktīr.", en: "He who works a lot gets very tired."}
+exercise2:
+- {en: "What the old folks say.", ar: "يَلّي بيْقولوا الكْبار.", tr: "yálli biʔūlu likbār.", gaps: [3]}
+- {en: "He never laughs.", ar: "ما بْيِضْحك أبداً.", tr: "ma byíɖɧak ábadan.", gaps: [3]}
+- {en: "You're hard-working, but shy.", ar: "إنْتَ مُجْتهِد، بسّ مِسْتحي.", tr: "ínta mújtahid, bass místaɧi.", gaps: [2, 4]}
+- {en: "I'm sociable. There's a difference.", ar: "أنا اِجْتِماعي. في فرِق.", tr: "ána ijtimē3i. fī fáriʔ.", gaps: [2, 4]}
+- {en: "The most generous one.", ar: "أكْرم واحد.", tr: "ákram wāɧad.", gaps: [1]}

@@ -1,0 +1,167 @@
+n: 132
+title: {en: "Eighty candles", ar: "تْمانين شمْعة", tr: "tmēnīn šám3a"}
+setting: >-
+  Sunday 6 February, half past six in the evening. Tēta turns eighty today, and the whole family is hiding in Abu
+  Ali's flat next door to surprise her: Karīm, Abu Rāmi and Imm Rāmi, Rāmi, Adam, Rīm and her parents. Náda is
+  waiting on Rāmi's phone in Montreal.
+dialogue:
+- who: rami
+  ar: شْشْش! شو ما صار، حدا ما يِحْكي. تيْتة ما لازِم تَعْرِف شي.
+  tr: ššš! šū ma ʂār, ɧáda ma yíɧki. tēta ma lēzim tá3rif šī.
+  en: Shhh! Whatever happens, nobody say a word. Grandma mustn't know a thing.
+- who: imm_rami
+  ar: والغاتو؟ وَيْن ما حطّيْناه، بِتْلاقيه. بْتَعْرْفوها.
+  tr: w ilgātō? wēn ma ɧaʈʈēnē, bitlēʔī. btá3rfūha.
+  en: And the cake? Wherever we put it, she finds it. You know her.
+- who: driver
+  ar: الغاتو عِنْدي بِالتّلاجِة. تيْتة بْتَعْرِف كِلّ شي بِالحيّ… إلّا شو في بِتلاجْتي.
+  tr: ilgātō 3índi bi-ttalēji. tēta btá3rif kill šī bi-lɧayy… ílla šū fī b-talējti.
+  en: The cake's in my fridge. Grandma knows everything in the neighbourhood… except what's in my fridge.
+- who: adam
+  ar: وإذا تلْفنِتْلي وسألِتْني وَيْني؟
+  tr: w íza talfanítli w saʔalítni wēni?
+  en: And if she phones me and asks me where I am?
+- who: abu_rami
+  ar: مين ما تلْفنِلّو، يْقِلّا إنّو مشْغول. وما حدا يْقول "أيْه، أنا حدّ بيْتِك".
+  tr: mīn ma talfanítlu, yʔílla ínnu mašɣūl. w ma ɧáda yʔūl "ē, ána ɧadd bētik".
+  en: Whoever she phones, he tells her he's busy. And nobody says "yes, I'm next door".
+- who: rim
+  ar: 'والهْدِيِّة جاهْزِة: كْتاب فيه كِلّ صُوَر العَيْلِة، يَلّي جمعْناها مِن عِنْد أبو علي ومِن عِنْد عمّو كريم.'
+  tr: 'w ilhdíyyi jēhzi: ktēb fī kill ʂúwar il3áyli, yálli jama3nēha min 3ind ábu 3áli w min 3ind 3ámmu karīm.'
+  en: 'And the present''s ready: a book with all the family photos in it, which we collected from Abu Ali''s and from Uncle Karīm''s.'
+  lit: a book in-it all photos …
+- who: father
+  ar: يَلّا، أنا بْروح جيبا. بْقِلّا إنّو أبو علي عِنْدو مِشْكْلِة بِالكهْربا.
+  tr: yálla, ána brūɧ jība. bʔílla ínnu ábu 3áli 3índu míškli bi-lkáhraba.
+  en: Right, I'll go and fetch her. I'll tell her Abu Ali has a problem with his electricity.
+- who: driver
+  ar: كيف ما كان، هِيِّ بْتْصدِّق. أنا عِنْدي مِشْكْلِة بِالكهْربا كِلّ جِمْعة.
+  tr: kīf ma kēn, híyyi bitʂáddiʔ. ána 3índi míškli bi-lkáhraba kill jím3a.
+  en: Either way, she'll believe it. I have a problem with my electricity every week.
+  lit: however it was …
+- who: teta
+  stage: at the open door, in her best dress, with a plate of ka3k
+  ar: ما في مِشْكْلِة بِالكهْربا يا كريم. بعْرِف إنّو كِلّْكُن هوْن.
+  tr: ma fī míškli bi-lkáhraba ya karīm. bá3rif ínnu kíllkun hōn.
+  en: There's no problem with the electricity, Karīm. I know you're all here.
+- who: rami
+  ar: تيْتة! كيف عْرِفْتي؟!
+  tr: tēta! kīf 3rífti?!
+  en: Grandma! How did you find out?!
+- who: teta
+  ar: يا إبْني، شو ما عْمِلْتو بِهالحيّ، أنا بعْرِف. وبعْديْن، أبو ريم إجا بِسيّارْتو مِن شارْعيْن بسّ، وهِيِّ قِدّام بيْتي مِن ساعْتيْن.
+  tr: ya íbni, šū ma 3míltu b-ha-lɧayy, ána bá3rif. w ba3dēn, ábu rīm íja b-sayyārtu min šēri3ēn bass, w hiyyi ʔiddēm bēti min sē3tēn.
+  en: My boy, whatever you do in this neighbourhood, I know. And besides, Abu Rīm drove here from two streets away, and his car has been outside my house for two hours.
+- who: abu_rim
+  ar: صحّ… كان لازِم إجي ماشي.
+  tr: ʂaɧɧ… kēn lēzim íji mēši.
+  en: True… I should have walked.
+- who: nada
+  stage: on Rāmi's phone
+  ar: كِلّ سِنِة وإنْتي سالْمِة يا تيْتة! وعُقْبال المِيِّة!
+  tr: kill síni w ínti sālmi ya tēta! w 3uʔbēl ilmíyyi!
+  en: Happy birthday, Grandma! And here's to a hundred!
+  lit: every year and you safe … and (may you reach) the hundred
+- who: teta
+  ar: يا حبيبْتي… قدّيْ ما كِنْتي بْعيدِة، إنْتي بِقلْبي.
+  tr: ya ɧabībti… ʔaddē ma kínti b3īdi, ínti b-ʔálbi.
+  en: My darling… however far away you are, you're in my heart.
+- who: adam
+  stage: giving her the book
+  ar: وهَيْدا مِن عِنْدْنا كِلّْنا، يا تيْتة.
+  tr: w háyda min 3índna kíllna, ya tēta.
+  en: And this is from all of us, Grandma.
+- who: teta
+  stage: turning the pages, then stopping
+  ar: مين جاب هالصّورة؟! أنا وعِشْرين سِنِة، حدّ الشِّبّاك! ما في حدا كان عِنْدو هالصّورة إلّا…
+  tr: mīn jēb ha-ʂʂūra?! ána w 3išrīn síni, ɧadd iššibbēk! ma fī ɧáda kēn 3índu ha-ʂʂūra ílla…
+  en: Who brought this photo?! Me at twenty, by the window! Nobody had this photo except…
+- who: driver
+  stage: looking at the ceiling
+  ar: ما بعْرِف… بسّ مين ما جابا، الصّورة حِلْوِة.
+  tr: ma bá3rif… bass mīn ma jēba, iʂʂūra ɧílwi.
+  en: I don't know… but whoever brought it, it's a lovely photo.
+- who: father
+  ar: يَلّا، صُحّْتِك يا إمّي! تْمانين سِنِة، وبعْدِك أشْطر واحْدِة فينا.
+  tr: yálla, ʂúɧɧtik ya ímmi! tmēnīn síni, w bá3dik ášʈar wāɧdi fīna.
+  en: Come on, your health, Mum! Eighty years old, and still the cleverest of us all.
+- who: teta
+  stage: blowing out the candles
+  ar: وبعْدْني بْغِشّ بِالشّدِّة!
+  tr: w bá3dni bɣišš bi-ššáddi!
+  en: And I still cheat at cards!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {شو ما صار|šū ma ʂār} whatever happens, "what that happened": šū ma + a verb in the perfect (or the plain
+    imperfect) means whatever. The perfect here does not mean the past: šū ma ʂār, whatever happens.
+- line: 2
+  at: 2
+  text: >-
+    {وَيْن ما حطّيْناه|wēn ma ɧaʈʈēnē} wherever we put it: wēn ma, wherever (lesson 100). ɧaʈʈēna + -ē, it.
+- line: 3
+  at: 3
+  text: >-
+    {تلاجِة|talēji} fridge (P15): b-talējti, in my fridge.
+- line: 5
+  at: 1
+  text: >-
+    {مين ما|mīn ma} whoever: mīn ma talfanítlu, whoever she phones. yʔílla, he tells her: yʔūl + la + -a.
+- line: 6
+  at: 1
+  text: >-
+    {الهْدِيِّة|ilhdíyyi} the present: {هْدِيِّة|hdíyyi} a present (lesson 27).
+- line: 8
+  at: 1
+  text: >-
+    {كيف ما كان|kīf ma kēn} however it is, either way, anyway: kīf ma, however, in whatever way.
+- line: 13
+  at: 1
+  text: >-
+    {كِلّ سِنِة وإنْتي سالْمِة|kill síni w ínti sālmi} happy birthday (to a woman), "every year and you safe";
+    to a man: kill síni w ínta sēlim. The answer: w ínti / w ínta sēlim. {عُقْبال المِيِّة|3uʔbēl ilmíyyi} here's
+    to a hundred: {عُقْبال|3uʔbēl} may (you) reach.
+- line: 14
+  at: 3
+  text: >-
+    {قدّيْ ما|ʔaddē ma} however much, however (far): ʔaddē ma kínti b3īdi, however far away you are.
+boxes:
+- title: "Words of the theme: set phrases"
+  text: >-
+    {عن إذْنك|3an íznak} excuse me · {لَوْ سمحِت|law samáɧit} please · {تْفضّل|tfáɖɖal} here you are, go ahead ·
+    {بِعْتِذِر، سامِحْني|bi3tízir, sēmíɧni} I'm sorry · {يَلّي زمان ما شِفْتك|yálli zmān mā šíftak} long time no
+    see · {تِصْبح على خيْر|tíʂbaɧ 3ála xēr} good night · {توصل بِالسّلامِة|tūʂal bi-ssalēmi} have a good trip ·
+    {شْتقْنالك|štaʔnēlak} we've missed you · {تْشرّفِت بْمعْرِفْتك|tšarráfit b-ma3ríftak} pleased to meet you · {مبْروك|mabrūk}
+    congratulations · {الله يْبارِك فيك|álla ybērik fīk} thank you (the answer) · {الله يْوَفّْقك|álla ywáffʔak}
+    good luck · {الله يِشْفيك|álla yišfīk} get well soon · {البقِيِّة بْحَياتك|ilbaʔíyyi b-ɧayētak} my
+    condolences · {تْعيش|t3īš} thank you (the answer) · {باِسْمِ الله|b-ismi llāh} in God's name (before eating) ·
+    {سِفْرة عامْرة|sífra 3āmra} said to someone who has finished eating ·
+    {يَعْطيك العافْيِة|ya3ʈīk il3āfyi} thank you for your work · {الله يْعافيك|álla y3āfīk} the answer ·
+    {نعيْمن|na3ēman} said after a shower or a haircut · {مشالله|mašāllah} said to admire, to avert the evil eye.
+culture: >-
+  A Lebanese birthday is a family affair: a cake from the pastry shop, candles that never match the age, songs in
+  three languages, and the wish kill síni w ínti sālmi repeated by everyone who calls. For an eightieth, the
+  phone does not stop ringing, and cousins call from every country in the family.
+words:
+- {ar: "شو ما", tr: "šū ma", en: "whatever"}
+- {ar: "مين ما", tr: "mīn ma", en: "whoever"}
+- {ar: "كيف ما كان", tr: "kīf ma kēn", en: "either way, anyway"}
+- {ar: "قدّيْ ما", tr: "ʔaddē ma", en: "however much, however"}
+- {ar: "غاتو", tr: "gātō", en: "cake (^F)"}
+- {ar: "مشْغول", tr: "mašɣūl", en: "busy"}
+- {ar: "لاقى", tr: "lēʔa", en: "he found"}
+- {ar: "كِلّ سِنِة وإنْتي سالْمِة", tr: "kill síni w ínti sālmi", en: "happy birthday (to a woman)"}
+- {ar: "عُقْبال", tr: "3uʔbēl", en: "may (you) reach…, here's to…"}
+exercise1:
+- {ar: "شو ما قال، ما تْصدّْقو.", tr: "šū ma ʔāl, ma tʂáddʔu.", en: "Whatever he says, don't believe him."}
+- {ar: "مين ما إجا، قِلّو إنّي مِش هوْن.", tr: "mīn ma íja, ʔíllu ínni miš hōn.", en: "Whoever comes, tell him I'm not here."}
+- {ar: "كيف ما كان، رح نْروح بُكْرا.", tr: "kīf ma kēn, raɧ nrūɧ búkra.", en: "Either way, we're going tomorrow."}
+- {ar: "قدّيْ ما تْعِبْت، بِكمِّل.", tr: "ʔaddē ma t3íbit, bkámmil.", en: "However tired I get, I carry on."}
+- {ar: "كِلّ سِنِة وإنْتَ سالِم يا بابا!", tr: "kill síni w ínta sēlim ya bāba!", en: "Happy birthday, Dad!"}
+exercise2:
+- {en: "Whatever happens.", ar: "شو ما صار.", tr: "šū ma ʂār.", gaps: [1, 2]}
+- {en: "Wherever we put it, she finds it.", ar: "وَيْن ما حطّيْناه، بِتْلاقيه.", tr: "wēn ma ɧaʈʈēnē, bitlēʔī.", gaps: [4]}
+- {en: "Whoever brought it.", ar: "مين ما جابا.", tr: "mīn ma jēba.", gaps: [1]}
+- {en: "However far away you are (f).", ar: "قدّيْ ما كِنْتي بْعيدِة.", tr: "ʔaddē ma kínti b3īdi.", gaps: [1, 4]}
+- {en: "Here's to a hundred!", ar: "عُقْبال المِيِّة!", tr: "3uʔbēl ilmíyyi!", gaps: [1]}

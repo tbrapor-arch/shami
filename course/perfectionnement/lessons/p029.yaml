@@ -1,0 +1,183 @@
+n: 129
+title: {en: "Abu Ali's stories", ar: "قِصَص أبو علي", tr: "ʔíʂaʂ ábu 3áli"}
+intro: >-
+  A new week, a new subject: relative clauses. You have used yálli, who, which, that, since the first course. Now
+  look at what comes after it: very often a small pronoun at the end, "the man that I saw him".
+setting: >-
+  Saturday 29 January 2028, a rainy afternoon next door to Tēta's. Adam has come to change a light bulb for Abu Ali,
+  who has taken a shoebox of old photos down from the top of his wardrobe.
+dialogue:
+- who: driver
+  stage: opening the box on the table
+  ar: تعا قعود حدّي يا آدم. هَيْدي صُوَر العَيْلِة، يَلّي ما حدا شافا مِن عِشْرين سِنِة.
+  tr: tá3a ʔ3ūd ɧáddi ya ādam. háydi ʂúwar il3áyli, yálli ma ɧáda šēfa min 3išrīn síni.
+  en: Come and sit next to me, Adam. These are the family photos, which nobody has looked at for twenty years.
+  lit: … that nobody saw-them since twenty years
+- who: adam
+  ar: ومين هَيْدا الرِّجّال الكْبير، يَلّي كِلّ الوْلاد قاعْدين حدّو؟
+  tr: w mīn háyda -rrijjēl ilkbīr, yálli kill ilwlēd ʔā3dīn ɧáddu?
+  en: And who's this old man, the one all the children are sitting around?
+  lit: … that all the children sitting next-to-him
+- who: driver
+  ar: هَيْدا جدّي، بيّ بَيّي. كان عِنْدو تْمِن وْلاد وتلاتين حفيد، وأنا كِنِت أصْغر واحد فيهُن.
+  tr: háyda jáddi, bayy báyyi. kēn 3índu tmin wlēd w tlētīn ɧafīd, w ána kínit áʂɣar wāɧad fīhun.
+  en: That's my grandfather, my father's father. He had eight children and thirty grandchildren, and I was the youngest of them.
+- who: adam
+  ar: تلاتين حفيد؟! يَعْني عِنْدك قرايِب بِكِلّ لِبْنان!
+  tr: tlētīn ɧafīd?! yá3ni 3índak ʔarāyib b-kill libnēn!
+  en: Thirty grandchildren?! So you have relatives all over Lebanon!
+- who: driver
+  ar: بِكِلّ لِبْنان؟ بِكِلّ الدِّنْيِا! شايِف هَيْدا الشّبّ يَلّي عم يِضْحك؟ هَيْدا اِبِن عمّي، يَلّي سافر عَأُسْتْرالْيا قبِل خمْسين سِنِة.
+  tr: b-kill libnēn? b-kill iddínyi! šēyif háyda iššább yálli 3am yíɖɧak? háyda íbin 3ámmi, yálli sēfar 3a-ustrālya ʔábil xamsīn síni.
+  en: All over Lebanon? All over the world! See this young man who's laughing? That's my cousin, who went to Australia fifty years ago.
+- who: adam
+  ar: وبعْدك بْتِحْكي معو؟
+  tr: w bá3dak btíɧki má3u?
+  en: And do you still talk to him?
+- who: driver
+  ar: كِلّ سِنِة بِالعيد. بسّ وْلادو، يَلّي وِلْدوا هونيك، ما بْيِحْكوا ولا كِلْمِة عربي.
+  tr: kill síni bi-l3īd. bass wlēdu, yálli wíldu hunīk, ma byíɧku wála kílmi 3árabi.
+  en: Every year, on the holidays. But his children, who were born there, don't speak a single word of Arabic.
+- who: adam
+  ar: وكيف بْتِحْكي معُن إنْتَ؟ إنْتَ ما بْتَعْرِف إنْكْليزي.
+  tr: w kīf btíɧki má3un ínta? ínta ma btá3rif inglīzi.
+  en: Then how do you talk to them? You don't know any English.
+- who: driver
+  ar: بِالفْرِنْساوي يَلّي تْعلّمْتو عِنْدك! وهِنِّي ما بْيِفْهموا شي، بسّ بْيِضْحكوا كْتير.
+  tr: bi-lfrinsēwi yálli t3allámtu 3índak! w hínni ma byífhamu šī, bass byíɖɧaku ktīr.
+  en: In the French I learnt in your class! They don't understand a thing, but they laugh a lot.
+  lit: in-the-French that I-learnt-it at-you
+- who: adam
+  stage: turning a photo over
+  ar: وهَيْدي الصّبِيِّة الحِلْوِة، يَلّي شايْفِها بِكِلّ صورة؟
+  tr: w háydi -ʂʂabíyyi -lɧílwi, yálli šēyífha b-kill ʂūra?
+  en: And this pretty girl, the one I see in every photo?
+  lit: … that I seeing-her in every photo
+- who: driver
+  ar: هَيْدي إمّ علي، الله يِرْحما. كانِت بِنْت خالْتي، وكِنّا نِلْعب سَوا ونِحْنا زْغار.
+  tr: háydi imm 3áli, álla yírɧama. kēnit bint xālti, w kínna níl3ab sáwa w níɧna zɣār.
+  en: That's Imm Ali, God rest her soul. She was my cousin, and we used to play together when we were little.
+  lit: … my maternal aunt's daughter …
+- who: adam
+  ar: يَعْني تْجوّزْت بِنْت خالْتك؟
+  tr: yá3ni tjawwázit bint xāltak?
+  en: So you married your cousin?
+- who: driver
+  ar: أيْه. وكانِت أحْلى بِنِت بِالحيّ… بِالتِّنيْن.
+  tr: ē. w kēnit áɧla bínit bi-lɧayy… bi-ttnēn.
+  en: Yes. And she was the prettiest girl in the neighbourhood… well, one of the two.
+  lit: … in the two
+- who: adam
+  ar: بِالتِّنيْن؟ ومين التّانْيِة؟
+  tr: bi-ttnēn? w mīn ittēnyi?
+  en: One of the two? And who was the other one?
+- who: driver
+  stage: pulling out another photo
+  ar: هَيْدي. البِنِت يَلّي كِلّ شباب الحيّ كانوا يِمْرقوا مِن تحِت شِبّاكا.
+  tr: háydi. ilbínit yálli kill šabēb ilɧayy kēnu yímruʔu min táɧit šibbēka.
+  en: Her. The girl whose window all the boys of the neighbourhood used to walk past.
+  lit: the girl that all the young men … pass from under her-window
+- who: adam
+  ar: بسّ… هَيْدي تيْتة!
+  tr: bass… háydi tēta!
+  en: But… that's Grandma!
+- who: driver
+  ar: أيْه. وجدّك هُوِّ يَلّي أخدا. كان أسْرع مِنّا كِلّْنا.
+  tr: ē. w jáddak húwwi yálli ʔáxada. kēn ásra3 mínna kíllna.
+  en: Yes. And your grandfather was the one who got her. He was quicker than all of us.
+  lit: … he who took-her …
+- who: teta
+  stage: at the door, with a plate of ka3k
+  ar: أبو علي! شو عم تْخبِّر الصّبي؟
+  tr: ábu 3áli! šū 3am txábbir iʂʂábi?
+  en: Abu Ali! What are you telling the boy?
+- who: driver
+  stage: closing the box very quickly
+  ar: ولا شي، ولا شي… عم فرْجيه صُوَر القرايِب.
+  tr: wála šī, wála šī… 3am fárjī ʂúwar ilʔarāyib.
+  en: Nothing, nothing… I'm showing him photos of the relatives.
+notes:
+- line: 1
+  at: 9
+  text: >-
+    {يَلّي ما حدا شافا|yálli ma ɧáda šēfa} that nobody has seen, "that nobody saw it": šēf + -a. When yálli is the
+    object of the verb, Lebanese repeats it as a pronoun at the end: ilʂúwar yálli šēfa, the photos (that) he saw.
+- line: 2
+  at: 9
+  text: >-
+    {حدّو|ɧáddu} next to him: the -u refers back to the man. After a preposition the pronoun is never left out:
+    irrijjēl yálli ʔā3dīn ɧáddu, the man they're sitting next to.
+- line: 3
+  at: 3
+  text: >-
+    {بيّ بَيّي|bayy báyyi} my father's father: {بيّ|bayy} father, in the family tree. {جِدّو|jíddu} is grandpa, what a child calls him.
+- line: 5
+  at: 12
+  text: >-
+    {اِبِن عمّي|íbin 3ámmi} my cousin, "my paternal uncle's son". Lebanese has no single word for cousin: íbin 3amm,
+    bint 3amm, íbin xāl, bint xāli… it says from which side, as in the box below.
+- line: 7
+  at: 7
+  text: >-
+    {وِلْدوا|wíldu} they were born: {وِلِد|wílid} he was born (lesson 35). When yálli is the
+    subject, nothing is repeated: wlēdu yálli wíldu hunīk.
+- line: 10
+  at: 5
+  text: >-
+    {شايْفِها|šēyífha} (I) see her: the participle šēyif + -ha. The pronoun can hang on a participle too.
+- line: 11
+  at: 4
+  text: >-
+    {الله يِرْحما|álla yírɧama} God rest her soul, "may God have mercy on her": always said after the name of
+    someone who has died. For a man: {الله يِرْحمو|álla yírɧamu}.
+- line: 15
+  at: 11
+  text: >-
+    {شِبّاكا|šibbēka} her window: here the pronoun sits on a noun. ilbínit yálli šabēb ilɧayy byímruʔu min táɧit
+    šibbēka, "the girl that the boys pass under her window": English says "whose".
+- line: 17
+  at: 5
+  text: >-
+    {أخدا|ʔáxada} he took her, he married her: ʔáxad + -a. In village speech "he took her" is "he married her".
+boxes:
+- title: "Words of the theme: the family"
+  text: >-
+    {عَيْلِة|3áyli} (extended) family · {أُسْرة|úsra} immediate family · {أهِل|áhil} parents · {اِبِن، بِنِت|íbin,
+    bínit} son, daughter · {إخْوِة|íxwi} brothers and sisters · {خيّ، إخِت|xayy, íxit} brother, sister ·
+    {أكْبر خيّ|ákbar xayy} eldest brother · {وَلد وَحيد|wálad waɧīd} only child · {توم|tūm} twin ·
+    {جوْز، مرْت|jōz, mart} husband, wife (of) · {جِدّو، تيْتة|jíddu, tēta} grandpa, grandma · {حفيد، حفيدِة|ɧafīd,
+    ɧafīdi} grandson, granddaughter · {أحْفاد|aɧfēd} grandchildren, descendants · {أجْداد|ajdēd} ancestors ·
+    {عمّ، عمِّة|3amm, 3ámmi} father's brother, father's sister · {خال، خالِة|xāl, xāli} mother's brother, mother's
+    sister · {مرْت عمّ|mart 3amm} the wife of a father's brother · {اِبِن خالِة|íbin xāli} a mother's sister's son ·
+    {وْلاد عمّ|wlēd 3amm} cousins · {مرْت البيّ|mart ilbayy} stepmother · {جوْز الإمّ|jōz ilʔimm} stepfather ·
+    {يَتيم|yatīm} orphan · {تْبنّى|tbánna} he adopted · {بْيِقْرب لَـ|byíʔrab la-} he is related to ·
+    {أبو جِدّو|ábu jíddu} great-grandfather.
+- title: "Proverb"
+  text: >-
+    {الدّمّ ما بيْصير مَيّ|iddamm ma biʂīr mayy} blood doesn't turn into water: family is family, however far away
+    it lives.
+culture: >-
+  A Lebanese family reaches far beyond the house: cousins by the dozen, relatives in Australia, Brazil, Canada or
+  West Africa, and a village where everyone is someone's íbin 3amm. Marriages between cousins were common in
+  grandparents' days and are much rarer now. Every family also has its box of black-and-white photos, brought
+  out on rainy afternoons, with the stories that go with them.
+words:
+- {ar: "قِصّة، قِصَص", tr: "ʔíʂʂa, ʔíʂaʂ", en: "story, stories"}
+- {ar: "صورة، صُوَر", tr: "ʂūra, ʂúwar", en: "photo, photos"}
+- {ar: "حفيد", tr: "ɧafīd", en: "grandson, grandchild"}
+- {ar: "قرايِب", tr: "ʔarāyib", en: "relatives"}
+- {ar: "الدِّنْيِا", tr: "iddínyi", en: "the world"}
+- {ar: "بِنْت خالِة", tr: "bint xāli", en: "cousin (mother's sister's daughter)"}
+- {ar: "الله يِرْحمو", tr: "álla yírɧamu", en: "God rest his soul"}
+exercise1:
+- {ar: "هَيْدا الكْتاب يَلّي جِبْتو مِن باريس.", tr: "háyda -lktēb yálli jíbtu min bārīs.", en: "This is the book I brought from Paris."}
+- {ar: "وَيْن الصُّوَر يَلّي جِبْتا؟", tr: "wēn ilʂúwar yálli jíbta?", en: "Where are the photos you brought?"}
+- {ar: "خالْتي وِلْدِت بِأُسْتْرالْيا.", tr: "xālti wíldit b-ustrālya.", en: "My aunt was born in Australia."}
+- {ar: "هَيْدا الشّبّ يَلّي سكنْت حدّو.", tr: "háyda iššább yálli sakánit ɧáddu.", en: "This is the young man I lived next to."}
+- {ar: "جدّي، الله يِرْحمو، كان عِنْدو تْمِن وْلاد.", tr: "jáddi, álla yírɧamu, kēn 3índu tmin wlēd.", en: "My grandfather, God rest his soul, had eight children."}
+exercise2:
+- {en: "The photos nobody has seen.", ar: "الصُّوَر يَلّي ما حدا شافا.", tr: "ilʂúwar yálli ma ɧáda šēfa.", gaps: [5]}
+- {en: "The man they're sitting next to.", ar: "الرِّجّال يَلّي قاعْدين حدّو.", tr: "irrijjēl yálli ʔā3dīn ɧáddu.", gaps: [4]}
+- {en: "His children, who were born there.", ar: "وْلادو، يَلّي وِلْدوا هونيك.", tr: "wlēdu, yálli wíldu hunīk.", gaps: [3]}
+- {en: "Do you have relatives in Australia?", ar: "عِنْدك قرايِب بِأُسْتْرالْيا؟", tr: "3índak ʔarāyib b-ustrālya?", gaps: [2]}
+- {en: "God rest her soul.", ar: "الله يِرْحما.", tr: "álla yírɧama.", gaps: [2]}

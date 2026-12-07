@@ -34,12 +34,12 @@ lessons:
 - {n: 127, en: "A raise", grammar: "verbal nouns as subjects", theme: "work and jobs"}
 - {n: 128, en: "Revision 4", review: true}
 # Week 5 · Tales and memories · relative clauses
-- {n: 129, en: "Abu Ali's stories", grammar: "yálli with a pronoun pointing back"}
-- {n: 130, en: "Juḥa and the donkey", grammar: "relative clause without yálli after an indefinite noun"}
-- {n: 131, en: "The war years", grammar: "kēn + participle in narration"}
-- {n: 132, en: "Tēta's eightieth birthday", grammar: "mīn ma, šū ma, wēn ma, kīf ma"}
-- {n: 133, en: "A proverb a day", grammar: "proverbs and their grammar"}
-- {n: 134, en: "The old house", grammar: "relative clauses with prepositions: yálli fī, yálli ma3u"}
+- {n: 129, en: "Abu Ali's stories", grammar: "yálli with a pronoun pointing back", theme: "the family"}
+- {n: 130, en: "Juḥa and his donkey", grammar: "relative clause without yálli after an indefinite noun", theme: "animals"}
+- {n: 131, en: "By candlelight", grammar: "kēn + participle and kēn + imperfect in narration", theme: "feelings"}
+- {n: 132, en: "Eighty candles", grammar: "mīn ma, šū ma, wēn ma, kīf ma, ʔaddē ma", theme: "set phrases"}
+- {n: 133, en: "As the old folks say", grammar: "yálli without a noun: he who, what; X wála Y", theme: "personality"}
+- {n: 134, en: "The olive tree", grammar: "relative clauses with prepositions: yálli … fī, táɧta, 3ánna", theme: "agriculture and plants"}
 - {n: 135, en: "Revision 5", review: true}
 # Week 6 · Messages and letters · discourse markers
 - {n: 136, en: "An invitation", grammar: "written Lebanese: messages and invitations"}

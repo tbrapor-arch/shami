@@ -1,0 +1,173 @@
+n: 130
+title: {en: "Juḥa and his donkey", ar: "جِحا والحْمار", tr: "jíɧa w ilɧmār"}
+setting: >-
+  Sunday 30 January, evening, in Tēta's kitchen. Karīm comes down from the second floor after a long day as chairman
+  of the building committee. Adam is drying the dishes.
+dialogue:
+- who: father
+  stage: sitting down heavily
+  ar: يا إمّي، أنا تعْبان. في ناس بِالبِنايِة ما بْيَعْرْفوا شو بدُّن!
+  tr: ya ímmi, ána ta3bēn. fī nēs bi-lbinēyi ma byá3rfu šū báddun!
+  en: Mum, I'm tired. There are people in this building who don't know what they want!
+  lit: … there-are people in-the-building not they-know what they-want
+- who: father
+  ar: في جارة بدّا نْضوّي الدّرج كِلّ اللّيْل، وفي جار بْيِقول إنّو الكهْربا غالْيِة كْتير.
+  tr: fī jāra bádda nɖáwwi -ddáraj kill illēl, w fī jār biʔūl ínnu -lkáhraba ɣālyi ktīr.
+  en: There's a neighbour who wants us to light the stairs all night, and there's a neighbour who says electricity is very expensive.
+  lit: there-is a neighbour (f) she-wants we-light …
+- who: teta
+  ar: ومين هَيْدا الجار يَلّي بْيِقول هيْك؟
+  tr: w mīn háyda -ljār yálli biʔūl hēk?
+  en: And who's this neighbour who says that?
+- who: father
+  ar: إنْتي يا إمّي. مْبارِح قِلْتيلي إنّو فاتورة الكهْربا صارِت نار.
+  tr: ínti ya ímmi. mbēriɧ ʔiltīli ínnu fētūrit ilkáhraba ʂārit nār.
+  en: You, Mum. Yesterday you told me the electricity bill had gone sky-high.
+  lit: … became fire
+- who: teta
+  stage: laughing
+  ar: صحّ. طيِّب، إسْمعوا قِصّة سْمِعْتا مِن جدّي وأنا زْغيرة.
+  tr: ʂaɧɧ. ʈáyyib, ísma3u ʔíʂʂa smí3ta min jáddi w ána zɣīri.
+  en: True. All right, listen to a story I heard from my grandfather when I was little.
+  lit: … a story I-heard-it …
+- who: teta
+  ar: كان في رِجّال إسْمو جِحا، عِنْدو حْمار وإبِن زْغير.
+  tr: kēn fī rijjēl ísmu jíɧa, 3índu ɧmār w íbin zɣīr.
+  en: There was a man called Juḥa, who had a donkey and a little son.
+  lit: there-was a man his-name Juḥa, he-has …
+- who: teta
+  ar: 'نْهار مِن الإيّام، راحوا عالسّوق: جِحا راكِب عالحْمار، والصّبي ماشي حدّو.'
+  tr: 'nhār min ilʔiyyām, rāɧu 3a-ssūʔ: jíɧa rēkib 3a-lɧmār, w iʂʂábi mēši ɧáddu.'
+  en: 'One day, they went to the market: Juḥa riding the donkey, and the boy walking beside him.'
+- who: teta
+  ar: 'مرقوا حدّ ناس قاعْدين عالطّريق، قالوا: "شوفوا هالبيّ! هُوِّ راكِب، وإبْنو الزْغير ماشي!"'
+  tr: 'máraʔu ɧadd nēs ʔā3dīn 3a-ʈʈarīʔ, ʔālu: "šūfu ha-lbayy! húwwi rēkib, w íbnu lizzɣīr mēši!"'
+  en: 'They passed some people sitting by the road, who said: "Look at that father! He''s riding, and his little son is walking!"'
+- who: adam
+  ar: فَنِزِل جِحا، وركّب الصّبي عالحْمار.
+  tr: fa-nízil jíɧa, w rákkab iʂʂábi 3a-lɧmār.
+  en: So Juḥa got off, and put the boy on the donkey.
+- who: teta
+  ar: 'شاطِر. بعْد شْوَيّ، مرقوا حدّ خِتْيار قاعِد قِدّام بيْتو، قال: "شوفوا هالصّبي! ما بْيِسْتحي؟ بيّو الكْبير ماشي!"'
+  tr: 'šāʈir. ba3d šwayy, máraʔu ɧadd xityār ʔā3id ʔiddēm bētu, ʔāl: "šūfu ha-ʂʂábi! ma byistáɧi? báyyu -lkbīr mēši!"'
+  en: 'Clever boy. A bit later, they passed an old man sitting in front of his house, who said: "Look at that boy! Has he no shame? His old father is walking!"'
+- who: father
+  ar: فَرِكْبوا التّْنيْن.
+  tr: fa-ríkbu -ttnēn.
+  en: So they both got on.
+- who: teta
+  ar: 'أيْه. وبعْدا، مرقوا حدّ مرا معا دْجاج، قالِت: "تْنيْن عَضهْرو؟ بدُّن يِقْتْلوا الحْمار!"'
+  tr: 'ē. w ba3dēn, máraʔu ɧadd mára má3a djēj, ʔālit: "tnēn 3a-ɖáhru? báddun yíʔtlu -lɧmār!"'
+  en: 'Yes. And then they passed a woman with some chickens, who said: "Two on its back? They want to kill the donkey!"'
+  lit: … a woman with-her chickens …
+- who: adam
+  ar: ونِزْلوا التّْنيْن، ومِشْيوا حدّ الحْمار.
+  tr: w nízlu -ttnēn, w míšyu ɧadd ilɧmār.
+  en: And they both got off, and walked beside the donkey.
+- who: teta
+  ar: 'ووصْلوا عالسّوق، وكِلّ النّاس ضِحْكوا علَيْهُن: "شوفوا هالمجانين! عِنْدُن حْمار وماشْيين!"'
+  tr: 'w wíʂlu 3a-ssūʔ, w kill innēs ɖíɧku 3aláyhun: "šūfu ha-lmajanīn! 3índun ɧmār w mēšyīn!"'
+  en: 'And they reached the market, and everybody laughed at them: "Look at those madmen! They have a donkey and they''re walking!"'
+- who: father
+  ar: وشو عِمِل جِحا بِالآخِر؟
+  tr: w šū 3ímil jíɧa bi-lʔāxir?
+  en: And what did Juḥa do in the end?
+- who: teta
+  ar: حِمِل الحْمار عَضهْرو، ورِجِع عالبيْت.
+  tr: ɧímil ilɧmār 3a-ɖáhru, w ríji3 3a-lbēt.
+  en: He picked the donkey up on his back, and went home.
+- who: adam
+  ar: والمعْنى يا تيْتة؟
+  tr: w ilmá3na ya tēta?
+  en: And the moral, Grandma?
+  lit: and the meaning …
+- who: teta
+  ar: 'ما في حدا بْيِقْدر يِعْجِب كِلّ النّاس. ضوّي الدّرج يا كريم، وأنا بِدْفع الفاتورة.'
+  tr: 'ma fī ɧáda byíʔdar yí3jib kill innēs. ɖáwwi -ddáraj ya karīm, w ána bídfa3 ilfētūra.'
+  en: 'Nobody can please everybody. Light the stairs, Karīm, and I''ll pay the bill.'
+- who: father
+  stage: kissing her on the head
+  ar: وأنا ما بِحْمُل الحْمار عَضهْري.
+  tr: w ána ma bíɧmul ilɧmār 3a-ɖáhri.
+  en: And I won't carry the donkey on my back.
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {ناس ما بْيَعْرْفوا|nēs ma byá3rfu} people who don't know: after a noun without the article, Lebanese leaves out
+    yálli. fī nēs ma byá3rfu šū báddun, there are people who don't know what they want. With the article, yálli is
+    needed: innēs yálli…
+- line: 2
+  at: 2
+  text: >-
+    {جارة|jāra} a neighbour (f), {جار|jār} a neighbour (m). fī jāra bádda…, "there is a neighbour, she wants…":
+    no yálli after fī + an indefinite noun.
+- line: 2
+  at: 4
+  text: >-
+    {نْضوّي|nɖáwwi} we light (up): {ضوّى|ɖáwwa} he lit, switched on the light. {الدّرج|iddáraj} the stairs.
+- line: 4
+  at: 9
+  text: >-
+    {صارِت نار|ʂārit nār} "it has become fire": of a price, sky-high.
+- line: 5
+  at: 4
+  text: >-
+    {قِصّة سْمِعْتا|ʔíʂʂa smí3ta} a story I heard: no yálli after the indefinite ʔíʂʂa, but the pronoun -a, "it", is
+    still there.
+- line: 6
+  at: 4
+  text: >-
+    {إسْمو جِحا|ísmu jíɧa} called Juḥa, "his name Juḥa": the way every Lebanese tale begins, kēn fī…, there was…
+- line: 8
+  at: 1
+  text: >-
+    {مرقوا|máraʔu} they passed: {مرق|máraʔ} he passed (by). máraʔ ɧadd, he passed by; máraʔ ʔiddēm, he went past.
+- line: 10
+  at: 13
+  text: >-
+    {ما بْيِسْتحي؟|ma byistáɧi?} has he no shame?, "doesn't he feel shy?": the reproach of every grandmother.
+- line: 16
+  at: 1
+  text: >-
+    {حِمِل|ɧímil} he carried, he lifted: imperfect yíɧmul: ma bíɧmul, I won't carry.
+boxes:
+- title: "Words of the theme: animals"
+  text: >-
+    {حَيَوان|ɧayawēn} animal · {حَيَوان أليف|ɧayawēn alīf} pet · {كلِب، كْلاب|kálib, klēb} dog, dogs ·
+    {بْسيْنِة|bsēni} cat · {قفص|ʔáfaʂ} cage · {درّب|dárrab} he trained · {حْصان|ɧʂān} horse · {بقْرة|báʔra} cow ·
+    {ديك|dīk} rooster · {طيْر، طْيور|ʈēr, ʈyūr} bird, birds · {عصْفور|3aʂfūr} small bird · {حمامِة|ɧamēmi}
+    pigeon, dove · {غُراب|ɣurāb} crow · {نِسِر|nísir} eagle · {أسد|ásad} lion · {دِبّ|dibb} bear ·
+    {تعْلب|tá3lab} fox · {زِئِب|zíʔib} wolf · {غزالِة|ɣazēli} gazelle · {أرْنب|árnab} rabbit · {فارة|fāra} mouse ·
+    {فيل|fīl} elephant · {سمك|sámak} fish · {حيِّة|ɧáyyi} snake · {زِلْحفِة|zílɧafi} tortoise ·
+    {نحِل|náɧil} bees · {نمِل|námil} ants · {فراشِة|farāši} butterfly · {برِغْشِة|báriɣši} mosquito ·
+    {صرْصور|ʂarʂūr} cockroach · {عنْكبوت|3ankabūt} spider.
+culture: >-
+  Juḥa, the wise fool, is the hero of countless short tales told from Morocco to Turkey, where he is Nasreddin
+  Hodja. Grandparents tell them in a few lines, always ending with a moral, and the same story comes out
+  differently in every family. The donkey of this one, too, has as many endings as tellers.
+words:
+- {ar: "حْمار", tr: "ɧmār", en: "donkey"}
+- {ar: "جار، جارة", tr: "jār, jāra", en: "neighbour (m, f)"}
+- {ar: "ضوّى", tr: "ɖáwwa", en: "he lit, switched on the light"}
+- {ar: "درج", tr: "dáraj", en: "stairs"}
+- {ar: "فاتورة", tr: "fētūra", en: "bill, invoice"}
+- {ar: "سوق", tr: "sūʔ", en: "market"}
+- {ar: "مرق", tr: "máraʔ", en: "he passed (by)"}
+- {ar: "خِتْيار", tr: "xityār", en: "old man"}
+- {ar: "دْجاج", tr: "djēj", en: "chickens, chicken"}
+- {ar: "مجانين", tr: "majanīn", en: "madmen (sing. majnūn)"}
+- {ar: "حِمِل", tr: "ɧímil", en: "he carried, lifted"}
+- {ar: "معْنى", tr: "má3na", en: "meaning, moral"}
+exercise1:
+- {ar: "عِنْدي رْفيق بْيِحْكي سِتّ لُغات.", tr: "3índi rfīʔ byíɧki sitt luɣāt.", en: "I have a friend who speaks six languages."}
+- {ar: "في مرا برّا بدّا تِحْكي معك.", tr: "fī mára bárra bádda tíɧki má3ak.", en: "There's a woman outside who wants to talk to you."}
+- {ar: "هَيْدي قِصّة سْمِعْتا مِن بَيّي.", tr: "háydi ʔíʂʂa smí3ta min báyyi.", en: "This is a story I heard from my father."}
+- {ar: "مرقْت حدّ بيْتك مْبارِح.", tr: "maráʔit ɧadd bētak mbēriɧ.", en: "I passed by your house yesterday."}
+- {ar: "ضوّي، ما عم شوف شي.", tr: "ɖáwwi, ma 3am šūf šī.", en: "Turn the light on, I can't see a thing."}
+exercise2:
+- {en: "People who don't know what they want.", ar: "ناس ما بْيَعْرْفوا شو بدُّن.", tr: "nēs ma byá3rfu šū báddun.", gaps: [3]}
+- {en: "There was a man called Juḥa.", ar: "كان في رِجّال إسْمو جِحا.", tr: "kēn fī rijjēl ísmu jíɧa.", gaps: [4]}
+- {en: "They passed some people sitting by the road.", ar: "مرقوا حدّ ناس قاعْدين عالطّريق.", tr: "máraʔu ɧadd nēs ʔā3dīn 3a-ʈʈarīʔ.", gaps: [1]}
+- {en: "Nobody can please everybody.", ar: "ما في حدا بْيِقْدر يِعْجِب كِلّ النّاس.", tr: "ma fī ɧáda byíʔdar yí3jib kill innēs.", gaps: [5]}
+- {en: "The electricity bill.", ar: "فاتورة الكهْربا.", tr: "fētūrit ilkáhraba.", gaps: [1]}
