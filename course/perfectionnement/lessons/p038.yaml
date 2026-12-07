@@ -1,0 +1,161 @@
+n: 138
+title: {en: "Congratulations", ar: "مبْروك", tr: "mabrūk"}
+setting: >-
+  Saturday 11 March, nine in the evening, the Cedar restaurant in Gemmayzeh: the engagement party. Rīm in green,
+  Adam in a new suit, his tie tied by Tēta. Abu Rīm is in a white shirt. Náda is on a video call from Montreal.
+dialogue:
+- who: abu_rami
+  stage: hugging Adam
+  ar: مبْروك يا إبِن خيّي! صِرِت مِن عَيْلِة الفرّان!
+  tr: mabrūk ya íbin xáyyi! ʂírit min 3áylit ilfarrān!
+  en: Congratulations, nephew! You're part of the baker's family now!
+- who: adam
+  ar: الله يْبارِك فيك يا عمّي.
+  tr: álla ybērik fīk ya 3ámmi.
+  en: Thank you, Uncle.
+- who: imm_rami
+  stage: kissing Rīm three times
+  ar: مبْروك يا حبيبْتي! الله يْتمِّما، يا ريم، عْلَيْكُن بِالخيْر.
+  tr: mabrūk ya ɧabībti! álla ytámmima, ya rīm, 3láykun bi-lxēr.
+  en: Congratulations, darling! May God see it through happily for you both, Rīm.
+- who: rim
+  ar: الله يْبارِك فيكي يا إمّ رامي.
+  tr: álla ybērik fīki ya imm rāmi.
+  en: Thank you, Imm Rāmi.
+- who: samir
+  ar: مبْروك! وعُقْبال العِرِس!
+  tr: mabrūk! w 3uʔbēl il3íris!
+  en: Congratulations! And here's to the wedding!
+- who: rim
+  ar: وعَقْبالك يا سمير!
+  tr: w 3a-ʔbēlak ya samīr!
+  en: And may your turn come soon, Samīr!
+- who: driver
+  ar: قْبالو قريب. سمير عِنْدو صبِيِّة بِالشّام، إمّو اِخْتارِتْلو ياها.
+  tr: ʔbēlu ʔarīb. samīr 3índu ʂabíyyi bi-ššēm, ímmu xtarítlu yēha.
+  en: His turn's close. Samīr has a girl in Damascus, his mother chose her for him.
+- who: samir
+  ar: أبو علي! مين قلّك؟! بعْد ما في شي رسْمي!
+  tr: ábu 3áli! mīn ʔállak?! ba3d ma fī šī rásmi!
+  en: Abu Ali! Who told you?! There's nothing official yet!
+- who: driver
+  ar: يا إبْني، أنا كِلّ شي بعْرِفو. هَيْدا اِخْتِصاصي.
+  tr: ya íbni, ána kill šī ba3rífu. háyda ixtiʂāʂi.
+  en: I know everything, my boy. It's my speciality.
+- who: nada
+  stage: on Rāmi's phone, held up high
+  ar: مبْروك يا ريم! مبْروك يا آدم! قدّيْ صرْلي ناطْرة هاليوْم!
+  tr: mabrūk ya rīm! mabrūk ya ādam! ʔaddē ʂárli nāʈra ha-lyōm!
+  en: Congratulations, Rīm! Congratulations, Adam! I've been waiting so long for this day!
+- who: adam
+  ar: الله يْبارِك فيكي يا ندى، وعَقْبالِك!
+  tr: álla ybērik fīki ya náda, w 3a-ʔbēlik!
+  en: Thank you, Náda, and may your turn come soon!
+- who: nada
+  ar: قْبالي بْعيد… أنا عم إدْرُس!
+  tr: ʔbēli b3īd… ána 3am ídrus!
+  en: My turn's a long way off… I'm studying!
+- who: father
+  stage: standing up, a glass in his hand
+  ar: 'بِإسِم العَيْلْتيْن، بقول لَآدم وريم: مبْروك، والله يْخلّيكُن لَبعْض.'
+  tr: 'b-ísm il3ayltēn, bʔūl la-ādam w rīm: mabrūk, w álla yxallīkun la-ba3ɖ.'
+  en: 'In the name of both families, I say to Adam and Rīm: congratulations, and may God keep you for each other.'
+- who: teta
+  ar: 'وأنا بقول: جدّك يا آدم، لَوْ كان هوْن، كان حبّ ريم مِن أوّل نظْرة… مِتِل ما حبّْني أنا بِالفُرُن.'
+  tr: 'w ána bʔūl: jáddak ya ādam, law kēn hōn, kēn ɧabb rīm min áwwal náʐra… mítil ma ɧabbni ána bi-lfúrun.'
+  en: 'And I say: your grandfather, Adam, if he were here, would have loved Rīm at first sight… the way he loved me at the bakery.'
+- who: abu_rim
+  ar: والمنْقوشِة عَحْسابي كِلّ يوْم… طول العُمُر!
+  tr: w ilmanʔūši 3a-ɧsēbi kill yōm… ʈūl il3úmur!
+  en: And the manʔūshe's on me every day… for the rest of your lives!
+- who: imm_rim
+  stage: quietly, to Karīm
+  ar: مين كان يْقول، يا كريم، لمّا كِنّا نِلْعب بِالشّارِع، إنّو إبْنك وبِنْتي…
+  tr: mīn kēn yʔūl, ya karīm, lámma kínna níl3ab bi-ššēri3, ínnu íbnak w bínti…
+  en: Who would have said, Karīm, when we used to play in the street, that your son and my daughter…
+- who: father
+  ar: الحيّ يا ليْلي. بالآخِر، الحيّ بْيِجْمع الكِلّ.
+  tr: ilɧayy ya lēli. bi-lʔāxir, ilɧayy byíjma3 ilkill.
+  en: The neighbourhood, Lēli. In the end, the neighbourhood brings everyone together.
+- who: rami
+  ar: وأنا؟ ما حدا بدّو يْقِلّي "عَقْبالك"؟
+  tr: w ána? ma ɧáda báddu yʔílli "3a-ʔbēlak"?
+  en: And me? Isn't anyone going to say "may your turn come soon" to me?
+- who: teta
+  ar: عَقْبالك يا رامي… بسّ أوّل، غسِّل الرّكْوِة.
+  tr: 3a-ʔbēlak ya rāmi… bass áwwal, ɣássil irrákwi.
+  en: May your turn come soon, Rāmi… but first, wash the coffee pot.
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {مبْروك|mabrūk} congratulations (lesson 64), for everything: an engagement, a new flat, a degree. The answer: {الله يْبارِك
+    فيك|álla ybērik fīk} "may God bless you", fīki to a woman, fīkun to several.
+- line: 1
+  at: 3
+  text: >-
+    {إبِن خيّي|íbin xáyyi} my nephew, "my brother's son": Abu Rāmi is Karīm's brother.
+- line: 3
+  at: 4
+  text: >-
+    {الله يْتمِّما عْلَيْكُن بِالخيْر|álla ytámmima 3láykun bi-lxēr} "may God complete it for you in happiness": said for
+    an engagement. Imm Rāmi puts Rīm's name in the middle.
+- line: 5
+  at: 2
+  text: >-
+    {عُقْبال العِرِس|3uʔbēl il3íris} here's to the wedding: 3uʔbēl, may (you) reach (P32).
+- line: 6
+  at: 1
+  text: >-
+    {عَقْبالك|3a-ʔbēlak} may your turn come, "on your coming": the answer of the engaged to an unmarried friend.
+    To a woman, 3a-ʔbēlik.
+- line: 7
+  at: 8
+  text: >-
+    {اِخْتارِتْلو ياها|xtarítlu yēha} she chose her for him: {اِخْتار|xtār} he chose (imperfect yixtār), + -lu "for him" + yēha "her".
+- line: 9
+  at: 8
+  text: >-
+    {اِخْتِصاصي|ixtiʂāʂi} my speciality: {اِخْتِصاص|ixtiʂāʂ} speciality, field.
+- line: 10
+  at: 8
+  text: >-
+    {صرْلي ناطْرة|ʂárli nāʈra} I've been waiting (f): {ناطِر|nāʈir} waiting, the participle of {نطر|náʈar} he waited.
+- line: 13
+  at: 7
+  text: >-
+    {الله يْخلّيكُن لَبعْض|álla yxallīkun la-ba3ɖ} may God keep you for each other: álla yxallīk (lesson 50) is the wish for a couple.
+boxes:
+- title: "Words of the theme: love and marriage"
+  text: >-
+    {حُبّ|ɧubb} love · {حبّ|ɧabb} he loved · {حبيبي، حبيبْتي|ɧabībi, ɧabībti} my darling · {عِشِق|3íšiʔ} he fell
+    madly in love · {عِشْق|3išʔ} passion · {مَوْعد|máw3ad} a date · {كسر قلْبو|kásar ʔálbu} he broke his heart ·
+    {مكْسور قلْبو|maksūr ʔálbu} heartbroken · {خُطْبِة|xúʈbi} engagement · {نْخطب|nxáʈab} he got engaged ·
+    {طلب إيدا|ʈálab īda} he asked for her hand · {خطيب، خطيبِة|xaʈīb, xaʈībi} fiancé, fiancée · {زَواج|zawēj}
+    marriage · {عريس، عروس|3arīs, 3arūs} groom, bride · {شهِر العسل|šahr il3ásal} honeymoon · {عيد زَواج|3īd
+    zawēj} wedding anniversary · {أعزب|á3zab} single · {مْزوّج|mzáwwaj} married · {طلاق|ʈalāʔ} divorce ·
+    {أرْمل، أرْملِة|ármal, ármali} widower, widow · {بوْسِة|báwsi} a kiss · {باس|bēs} he kissed.
+culture: >-
+  An engagement party, ɧáflit xúʈbi, is often as big as a small wedding: a restaurant or a hall, a cake, music,
+  the rings, if they are not on yet, and a queue of relatives saying mabrūk, three kisses each. To the unmarried
+  guests the couple answers 3a-ʔbēlak, "may your turn come", which young people hear at every party until they marry.
+words:
+- {ar: "الله يْبارِك فيك", tr: "álla ybērik fīk", en: "thank you (answer to mabrūk)"}
+- {ar: "إبِن خيّي", tr: "íbin xáyyi", en: "my nephew (brother's son)"}
+- {ar: "عَقْبالك", tr: "3a-ʔbēlak", en: "may your turn come soon"}
+- {ar: "اِخْتار", tr: "xtār", en: "he chose"}
+- {ar: "اِخْتِصاص", tr: "ixtiʂāʂ", en: "speciality"}
+- {ar: "ناطِر", tr: "nāʈir", en: "waiting"}
+- {ar: "طول العُمُر", tr: "ʈūl il3úmur", en: "all one's life"}
+exercise1:
+- {ar: "مبْروك البيْت الجْديد! – الله يْبارِك فيك.", tr: "mabrūk ilbēt ijjdīd! – álla ybērik fīk.", en: "Congratulations on the new house! – Thank you."}
+- {ar: "عَقْبالِك يا ندى!", tr: "3a-ʔbēlik ya náda!", en: "May your turn come soon, Náda!"}
+- {ar: "إنْتي يَلّي اِخْتارْتي هالمطْعم؟", tr: "ínti yálli xtārti ha-lmáʈ3am?", en: "Was it you (f) who chose this restaurant?"}
+- {ar: "صرْلي ساعة ناطْرك.", tr: "ʂárli sē3a nāʈrak.", en: "I've been waiting for you for an hour."}
+- {ar: "بِإسِم العَيْلِة، شُكْراً.", tr: "b-ísm il3áyli, šúkran.", en: "In the name of the family, thank you."}
+exercise2:
+- {en: "Congratulations! – Thank you.", ar: "مبْروك! – الله يْبارِك فيك.", tr: "mabrūk! – álla ybērik fīk.", gaps: [1, 4]}
+- {en: "Here's to the wedding!", ar: "عُقْبال العِرِس!", tr: "3uʔbēl il3íris!", gaps: [2]}
+- {en: "May your turn come soon, Samīr!", ar: "عَقْبالك يا سمير!", tr: "3a-ʔbēlak ya samīr!", gaps: [1]}
+- {en: "Who told you?", ar: "مين قلّك؟", tr: "mīn ʔállak?", gaps: [2]}
+- {en: "May God keep you for each other.", ar: "الله يْخلّيكُن لَبعْض.", tr: "álla yxallīkun la-ba3ɖ.", gaps: [2]}

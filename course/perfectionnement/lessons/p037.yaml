@@ -1,0 +1,175 @@
+n: 137
+title: {en: "Condolences", ar: "البقِيِّة بْحَياتك", tr: "ilbaʔíyyi b-ɧayētak"}
+setting: >-
+  Thursday 24 February, morning, Tēta's kitchen. A message arrives on her phone from the village. The next afternoon,
+  Tēta, Karīm and Adam drive up for the funeral, then go to Abu Nabīl's house to offer condolences.
+dialogue:
+- who: teta
+  stage: sitting down slowly, the phone in her hand
+  ar: آدم… إمّ نبيل تْوَفّت.
+  tr: ādam… imm nabīl twáffit.
+  en: Adam… Imm Nabīl has passed away.
+- who: adam
+  ar: إمّ نبيل؟ مرْت أبو نبيل؟ الله يِرْحما. شو صار؟
+  tr: imm nabīl? mart ábu nabīl? álla yírɧama. šū ʂār?
+  en: Imm Nabīl? Abu Nabīl's wife? God rest her soul. What happened?
+- who: teta
+  ar: صرْلا سِنْتيْن مريضة، وما خبّرِت إلّا أنا. صار عُمْرا تِسْعة وسبْعين سِنِة.
+  tr: ʂárla sintēn marīɖa, w ma xabbárit ílla ána. ʂār 3úmra tís3a w sab3īn síni.
+  en: She'd been ill for two years, and she told no one but me. She was seventy-nine.
+- who: adam
+  stage: reading the message
+  ar: '"بِكِلّ حِزِن، عَيْلِة أبو نبيل بِتْخبِّر عن وَفاة إمّ نبيل. الجْنازِة بُكْرا السّاعة تْنيْن بِالضّيْعة، والتّعْزِيِة بِالبيْت."'
+  tr: '"b-kill ɧízin, 3áylit ábu nabīl bitxábbir 3an wáfa imm nabīl. ijjnēzi búkra issē3a tnēn bi-ɖɖē3a, w ittá3zíyyi bi-lbēt."'
+  en: '"With great sadness, the family of Abu Nabīl announces the passing of Imm Nabīl. The funeral is tomorrow at two in the village, and condolences at the house."'
+- who: adam
+  ar: هالرِّسالِة كْتير رسْمِيِّة… "وَفاة"، "تعْزِيِة". هيْك بْيِكْتْبوا دايْماً؟
+  tr: ha-rrisēli ktīr rasmíyyi… "wáfa", "tá3zíyyi". hēk byíktbu dēyman?
+  en: This message is very formal… "passing", "condolences". Is that how people always write?
+- who: teta
+  ar: بِالموْت، أيْه. النّاس بِيِكْتْبوا رسْمي، وبْيِحْكوا لِبْناني. بُكْرا مْنِطْلع سَوا.
+  tr: bi-lmōt, ē. innēs byíktbu rásmi, w byíɧku libnēni. búkra mníʈla3 sáwa.
+  en: For a death, yes. People write formally, and speak Lebanese. Tomorrow we'll go up together.
+- who: adam
+  ar: وشو بْقول هونيك؟ ما بعْرِف شو بْيِنْقال.
+  tr: w šū bʔūl hunīk? ma bá3rif šū byinʔāl.
+  en: And what do I say there? I don't know what to say.
+- who: teta
+  ar: '"البقِيِّة بْحَياتك" لَأبو نبيل، و"البقِيِّة بْحَياتْكُن" لَوْلادو. وهِنِّي بْيِقولوا "تْعيش".'
+  tr: '"ilbaʔíyyi b-ɧayētak" la-ábu nabīl, w "ilbaʔíyyi b-ɧayētkun" la-wlēdu. w hínni biʔūlu "t3īš".'
+  en: '"May the rest (of her years) be added to your life" to Abu Nabīl, and "to your lives" to his children. And they answer "may you live long".'
+- who: teta
+  ar: وبعْديْن بْتُقْعُد، بْتِشْرب فِنْجان القهْوِة، وما بْتِحْكي كْتير. هيْك بْيِتْعزّى الواحد.
+  tr: w ba3dēn btíʔ3ud, btíšrab finjēn ilʔáhwi, w ma btíɧki ktīr. hēk byit3ázza -lwāɧad.
+  en: Then you sit, you drink the cup of coffee, and you don't talk much. That's how one offers condolences.
+- who: father
+  stage: the next day, after the funeral, at Abu Nabīl's door
+  ar: البقِيِّة بْحَياتك يا أبو نبيل. الله يِرْحما.
+  tr: ilbaʔíyyi b-ɧayētak ya ábu nabīl. álla yírɧama.
+  en: My condolences, Abu Nabīl. God rest her soul.
+- who: villager
+  ar: تْعيش يا كريم. خمْسين سِنِة سَوا… وهلّق البيْت فاضي.
+  tr: t3īš ya karīm. xamsīn síni sáwa… w hállaʔ ilbēt fāɖi.
+  en: Thank you, Karīm. Fifty years together… and now the house is empty.
+- who: teta
+  ar: كانِت أطْيب مرا بِالضّيْعة. كِلّ سِنِة كانِت تِبْعتْلي زيْت وزيْتون، وما تاخُد ولا قِرِش.
+  tr: kēnit áʈyab mára bi-ɖɖē3a. kill síni kēnit tib3átli zēt w zētūn, w ma tēxud wála ʔíriš.
+  en: She was the kindest woman in the village. Every year she used to send me oil and olives, and wouldn't take a penny.
+- who: villager
+  ar: وكانِت تْحِبِّك كْتير يا إمّ كريم.
+  tr: w kēnit tɧíbbik ktīr ya imm karīm.
+  en: And she was very fond of you, Imm Karīm.
+- who: adam
+  ar: البقِيِّة بْحَياتك يا أبو نبيل. الله يْصبّْرك.
+  tr: ilbaʔíyyi b-ɧayētak ya ábu nabīl. álla yʂábbrak.
+  en: My condolences, Abu Nabīl. May God give you patience.
+- who: villager
+  stage: taking Adam's hand
+  ar: تْعيش يا إبْني. والزّيْتونِة؟ عم تْقُصّ الفْروع؟
+  tr: t3īš ya íbni. w izzētūni? 3am tʔuʂʂ ilfrū3?
+  en: Thank you, my boy. And the olive tree? Are you pruning the branches?
+- who: adam
+  ar: أيْه، بِالمْقصّ يَلّي عْطيْتْني ياه.
+  tr: ē, bi-lmʔaʂʂ yálli 3ʈētni yēh.
+  en: Yes, with the shears you gave me.
+- who: villager
+  stage: smiling for the first time
+  ar: 'مْنيح. إمّ نبيل كانِت تْقول: الشّجْرة يَلّي حدا بْيِهْتمّ فيها ما بْتْموت.'
+  tr: 'mnīɧ. imm nabīl kēnit tʔūl: iššájra yálli ɧáda byihtámm fīha ma btmūt.'
+  en: 'Good. Imm Nabīl used to say: a tree that someone looks after never dies.'
+- who: teta
+  stage: in the car, on the way down
+  ar: بِهالعُمُر، يا آدم، بْتْروح عالتّعْزِيِة أكْتر ما بْتْروح عالعِرِس.
+  tr: bi-ha-l3úmur, ya ādam, btrūɧ 3a-ttá3zíyyi áktar ma btrūɧ 3a-l3íris.
+  en: At my age, Adam, you go to more condolences than weddings.
+- who: adam
+  ar: بسّ بعْد جِمِعْتيْن، عِنّا عِرِس… يَعْني خُطْبِة.
+  tr: bass ba3d jimi3tēn, 3ínna 3íris… yá3ni xúʈbi.
+  en: But in two weeks we have a wedding… I mean, an engagement.
+- who: teta
+  ar: أيْه، الحَياة بِتْكمِّل. وهيْك لازِم.
+  tr: ē, ilɧayēt bitkámmil. w hēk lēzim.
+  en: Yes, life goes on. And that's how it should be.
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {تْوَفّت|twáffit} she passed away: {تْوَفّى|twáffa} he passed away, the polite word; {مات|mēt} he died is
+    plainer.
+- line: 4
+  at: 8
+  text: >-
+    {وَفاة|wáfa} death, passing: a word of the written notice. {بِكِلّ حِزِن|b-kill ɧízin} with great sadness:
+    {حِزِن|ɧízin} sadness.
+- line: 4
+  at: 11
+  text: >-
+    {الجْنازِة|ijjnēzi} the funeral. {التّعْزِيِة|ittá3zíyyi} the condolences, the visits to the family after a
+    death; also called ayyēm ittá3zíyyi, the days of mourning.
+- line: 7
+  at: 7
+  text: >-
+    {بْيِنْقال|byinʔāl} it is said: the passive of ʔāl (P15). šū byinʔāl? what does one say?
+- line: 8
+  at: 1
+  text: >-
+    {البقِيِّة بْحَياتك|ilbaʔíyyi b-ɧayētak} my condolences, "the rest (of her life) in your life". The answer:
+    {تْعيش|t3īš} "may you live".
+- line: 9
+  at: 10
+  text: >-
+    {بْيِتْعزّى الواحد|byit3ázza -lwāɧad} one offers condolences: ilwāɧad, "the one", is the English "one", "you" in
+    general.
+- line: 12
+  at: 13
+  text: >-
+    {ولا قِرِش|wála ʔíriš} not a penny: {قِرِش|ʔíriš} a piastre, the smallest coin of old.
+- line: 14
+  at: 6
+  text: >-
+    {الله يْصبّْرك|álla yʂábbrak} may God give you patience: said to the family of the dead.
+- line: 16
+  at: 4
+  text: >-
+    {عْطيْتْني ياه|3ʈētni yēh} you gave it (m) to me: when a verb has two objects, the second hangs on yē-: yēh (it, m),
+    yēha (it, f), yēhun (them), as in 3ʈīni yēha (lesson 37).
+boxes:
+- title: "Words of the theme: life and death"
+  text: >-
+    {حَياة|ɧayēt} life · {عاش|3āš} he lived · {عايِش|3āyiš} alive · {وِلادِة|wilēdi} birth · {رضيع|raɖī3} baby ·
+    {طُفولِة|ʈufūli} childhood · {مُراهِق|murāhiq} teenager · {شباب|šabēb} youth · {كِبِر|kíbir} he grew up ·
+    {عُمُر|3úmur} age, life · {بْنُصّ عُمْرو|b-nuʂʂ 3úmru} middle-aged · {عُمُر كْبير|3úmur kbīr} old age ·
+    {خِتْيار، خِتْيارة|xityār, xityāra} old man, old woman · {موْت|mōt} death · {مات|mēt} he died ·
+    {ميِّت، أمْوات|máyyit, amwēt} dead · {تْوَفّى|twáffa} he passed away · {جْنازِة|jnēzi} funeral ·
+    {دفن|dáfan} he buried · {مقْبرة|máʔbara} cemetery · {قبُر|ʔábur} grave · {حِزِن|ɧízin} he mourned; sadness ·
+    {أيّام التّعْزِيِة|ayyēm ittá3zíyyi} the days of mourning · {البقِيِّة بْحَياتك|ilbaʔíyyi b-ɧayētak} my
+    condolences · {تْعيش|t3īš} the answer · {الله يِرْحمو|álla yírɧamu} God rest his soul.
+culture: >-
+  When someone dies, the news goes out the same day, by message and by the printed notices pasted on walls. The
+  funeral is held quickly, often the next day, and for several days the family receives visitors at home or in a
+  hall: people come in, say ilbaʔíyyi b-ɧayētkun, sit a while, drink a small cup of bitter coffee and leave.
+  Nobody is expected to talk much; being there is what counts.
+words:
+- {ar: "تْوَفّى", tr: "twáffa", en: "he passed away"}
+- {ar: "مريض", tr: "marīɖ", en: "ill, sick (f marīɖa)"}
+- {ar: "حِزِن", tr: "ɧízin", en: "sadness; he mourned"}
+- {ar: "وَفاة", tr: "wáfa", en: "death, passing (written)"}
+- {ar: "جْنازِة", tr: "jnēzi", en: "funeral"}
+- {ar: "تعْزِيِة", tr: "tá3zíyyi", en: "condolences"}
+- {ar: "موْت", tr: "mōt", en: "death"}
+- {ar: "البقِيِّة بْحَياتك", tr: "ilbaʔíyyi b-ɧayētak", en: "my condolences"}
+- {ar: "تْعيش", tr: "t3īš", en: "thank you (answer to condolences)"}
+- {ar: "قِرِش", tr: "ʔíriš", en: "piastre, penny"}
+- {ar: "الله يْصبّْرك", tr: "álla yʂábbrak", en: "may God give you patience"}
+exercise1:
+- {ar: "جدّي تْوَفّى مِن عشْر سْنين.", tr: "jáddi twáffa min 3ašr snīn.", en: "My grandfather passed away ten years ago."}
+- {ar: "البقِيِّة بْحَياتِك. – تْعيشي.", tr: "ilbaʔíyyi b-ɧayētik. – t3īši.", en: "My condolences (to a woman). – Thank you."}
+- {ar: "الجْنازِة بُكْرا الصُّبُح.", tr: "ijjnēzi búkra iʂʂúbuɧ.", en: "The funeral is tomorrow morning."}
+- {ar: "البيْت فاضي، كِلّ النّاس فلّوا.", tr: "ilbēt fāɖi, kill innēs fállu.", en: "The house is empty, everyone has left."}
+- {ar: "عطيني ياه.", tr: "3ʈīni yēh.", en: "Give it to me."}
+exercise2:
+- {en: "She passed away.", ar: "تْوَفّت.", tr: "twáffit.", gaps: [1]}
+- {en: "My condolences (to a man).", ar: "البقِيِّة بْحَياتك.", tr: "ilbaʔíyyi b-ɧayētak.", gaps: [1, 2]}
+- {en: "The house is empty.", ar: "البيْت فاضي.", tr: "ilbēt fāɖi.", gaps: [2]}
+- {en: "May God give you patience.", ar: "الله يْصبّْرك.", tr: "álla yʂábbrak.", gaps: [2]}
+- {en: "Life goes on.", ar: "الحَياة بِتْكمِّل.", tr: "ilɧayēt bitkámmil.", gaps: [2]}

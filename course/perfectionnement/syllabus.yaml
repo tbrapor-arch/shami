@@ -42,12 +42,12 @@ lessons:
 - {n: 134, en: "The olive tree", grammar: "relative clauses with prepositions: yálli … fī, táɧta, 3ánna", theme: "agriculture and plants"}
 - {n: 135, en: "Revision 5", review: true}
 # Week 6 · Messages and letters · discourse markers
-- {n: 136, en: "An invitation", grammar: "written Lebanese: messages and invitations"}
-- {n: 137, en: "Condolences", grammar: "set phrases for sad news"}
-- {n: 138, en: "Congratulations", grammar: "set phrases for good news"}
-- {n: 139, en: "A formal e-mail", grammar: "register switching"}
-- {n: 140, en: "Voice notes", grammar: "discourse markers: ya3ni, ʔa3dan, ba3dēn, bi-lʔāxir"}
-- {n: 141, en: "A complaint", grammar: "contrast and concession: bass, ma3 ínnu, bi-lʕaks"}
+- {n: 136, en: "The invitation", grammar: "written Lebanese: a formal invitation", theme: "clothes"}
+- {n: 137, en: "Condolences", grammar: "set phrases for sad news; two objects with yē-", theme: "life and death"}
+- {n: 138, en: "Congratulations", grammar: "set phrases for good news", theme: "love and marriage"}
+- {n: 139, en: "A formal e-mail", grammar: "register switching: fuṣḥa openings and link words", theme: "computers, phones and post"}
+- {n: 140, en: "Voice messages", grammar: "discourse markers: yá3ni, limhímm, 3a-kill ɧāl, áʂlan, bi-lʔāxir, fa-", theme: "health"}
+- {n: 141, en: "A complaint", grammar: "contrast and concession: ʂaɧīɧ… bass, ma3 ínnu, ámma, b-il3áks", theme: "restaurants and shops"}
 - {n: 142, en: "Revision 6", review: true}
 # Week 7 · Work and money · numbers in depth
 - {n: 143, en: "Samīr's project", grammar: "large numbers, percentages"}

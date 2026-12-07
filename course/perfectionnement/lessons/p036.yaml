@@ -1,0 +1,159 @@
+n: 136
+title: {en: "The invitation", ar: "مْنِعْزُمْكُن", tr: "mni3zúmkun"}
+intro: >-
+  A new week: messages and letters. Lebanese is a spoken language, but people write it every day, in messages,
+  invitations and greetings. When the occasion is formal, they slip in a few words of fuṣḥa and keep the rest
+  Lebanese. This week you write with them.
+setting: >-
+  Saturday 19 February, afternoon, upstairs at the bakery. The engagement party is set for Saturday 11 March, in a
+  restaurant in Gemmayzeh. Rīm, Imm Rīm, Tēta and Adam are writing the message that will go to the whole family.
+dialogue:
+- who: rim
+  ar: ماما، الحفْلِة بعْد تْلات أسابيع، وبعْدْنا ما بعتْنا شي لَحدا!
+  tr: māma, ilɧáfli ba3d tlēt asabī3, w bá3dna ma ba3átna šī la-ɧáda!
+  en: Mum, the party's in three weeks, and we still haven't sent anything to anyone!
+- who: imm_rim
+  ar: صحّ. يَلّا، مْنِكْتُب رِسالِة ومْنِبْعتا لَكِلّ العَيْلِة.
+  tr: ʂaɧɧ. yálla, mníktub risēli w mnib3átha la-kill il3áyli.
+  en: That's right. Come on, let's write a message and send it to the whole family.
+- who: rim
+  ar: 'طيِّب، أنا بِكْتُب: "مرْحبا يا شباب! خُطْبِتْنا بِحْداعِش آزار، تعوا!"'
+  tr: 'ʈáyyib, ána bíktub: "márɧaba ya šabēb! xúʈbitna b-ɧdā3iš āzār, tá3u!"'
+  en: 'OK, I''ll write: "Hi guys! Our engagement party''s on the eleventh of March, come!"'
+- who: teta
+  ar: لأ يا تيْتة! هيْك بْتِكْتْبي لَرْفيقاتِك. بسّ عمِّة بَيِّك وخالْتِك الكْبيرة بدُّن شي رسْمي شْوَيّ.
+  tr: laʔ ya tēta! hēk btíktbi la-rfiʔātik. bass 3ámmit báyyik w xāltik ilkbīri báddun šī rásmi šwayy.
+  en: No, darling! That's how you write to your girlfriends. But your father's aunt and your eldest aunt want something a bit formal.
+- who: adam
+  ar: وكيف مْنِكْتُب رسْمي؟ بِالفُصْحى؟
+  tr: w kīf mníktub rásmi? bi-lfúʂɧa?
+  en: And how do we write formally? In fuṣḥa?
+- who: teta
+  ar: مِش كِلّا فُصْحى. بْتْحُطّ كم كِلْمِة فُصْحى بِالأوّل وبِالآخِر، وبْتْخلّي الباقي لِبْناني. كْتِبي، أنا بْقِلِّك.
+  tr: miš kílla fúʂɧa. btɧuʈʈ kam kílmi fúʂɧa bi-lʔáwwal w bi-lʔāxir, w btxálli -lbēʔi libnēni. ktíbi, ána bʔíllik.
+  en: Not all fuṣḥa. You put a few words of fuṣḥa at the beginning and at the end, and leave the rest Lebanese. Write, I'll dictate.
+- who: teta
+  ar: '"عَيْلِة أبو ريم وعَيْلِة كريم بْيِتْشرّفوا يِعْزْموكُن عَحفْلِة خُطْبِة ريم وآدم…"'
+  tr: '"3áylit ábu rīm w 3áylit karīm byitšárrafu yi3zmūkun 3a-ɧáflit xúʈbit rīm w ādam…"'
+  en: '"The families of Abu Rīm and of Karīm have the honour of inviting you to the engagement party of Rīm and Adam…"'
+- who: rim
+  stage: typing
+  ar: '"…نْهار السّبِت حْداعِش آزار، السّاعة تمانة بِاللّيْل، بِمطْعم الأرْزة بِالجمّيْزِة."'
+  tr: '"…nhār issábit ɧdā3iš āzār, issē3a tmēna bi-llēl, b-máʈ3am ilʔárzi bi-ljimmēzi."'
+  en: '"…on Saturday the eleventh of March, at eight in the evening, at the Cedar restaurant in Gemmayzeh."'
+- who: imm_rim
+  ar: '"…مِنْكون كْتير مبْسوطين نْشوفْكُن." هيْك حِلو، رسْمي بسّ مِن القلْب.'
+  tr: '"…minkūn ktīr mabsūʈīn nšūfkun." hēk ɧílu, rásmi bass min ilʔálb.'
+  en: '"…and we will be very happy to see you." That''s nice: formal, but from the heart.'
+- who: adam
+  ar: وأنا شو بِلْبُس؟
+  tr: w ána šū bílbus?
+  en: And what do I wear?
+- who: imm_rim
+  ar: بدْلِة وكْرافات، أكيد.
+  tr: bádli w grāvāt, akīd.
+  en: A suit and tie, of course.
+- who: adam
+  ar: البدْلِة يَلّي وُصْلِت مِن باريس صارِت ضيّْقة عْلَيي… مِن أكِل تيْتة. وما بعْرِف إرْبُط كْرافات!
+  tr: ilbádli yálli wúʂlit min bārīs ʂārit ɖáyyʔa 3láyi… min ákil tēta. w ma bá3rif úrbuʈ grāvāt!
+  en: The suit that arrived from Paris has got tight on me… from Grandma's cooking. And I can't tie a tie!
+- who: teta
+  ar: جدّك كان يُرْبُط الكْرافات وعْيونو مسكّرة. بُكْرا مِنْروح نِشْتِري بدْلِة جْديدة، وأنا بْعلّْمك.
+  tr: jáddak kēn yúrbuʈ ilgrāvāt w 3yūnu msákkra. búkra minrūɧ níštiri bádli jdīdi, w ána b3allmak.
+  en: Your grandfather used to tie his tie with his eyes shut. Tomorrow we'll go and buy a new suit, and I'll teach you.
+- who: rim
+  ar: وأنا فُسْتان أخْضر؟
+  tr: w ána fustān áxɖar?
+  en: And me, a green dress?
+- who: abu_rim
+  stage: coming up from the bakery, covered in flour
+  ar: أكيد أخْضر! وأنا بِلْبُس قميص أخْضر.
+  tr: akīd áxɖar! w ána bílbus ʔamīʂ áxɖar.
+  en: Green of course! And I'll wear a green shirt.
+- who: imm_rim
+  ar: 'لأ! مِيت مرّة قِلْتِلك: بِالحفْلِة، قميص أبْيض.'
+  tr: 'laʔ! mīt márra ʔiltílak: bi-lɧáfli, ʔamīʂ ábyaɖ.'
+  en: 'No! I''ve told you a hundred times: at the party, a white shirt.'
+- who: rim
+  ar: ومين بْيِبْعت الرِّسالِة؟ عِنّا خمْسين رقِم!
+  tr: w mīn byíb3at irrisēli? 3ínna xamsīn ráʔam!
+  en: And who's sending the message? We've got fifty numbers!
+- who: teta
+  ar: ما في داعي. بْبعتا لَأبو علي، وبعْد ساعة كِلّ العَيْلِة بْتَعْرِف… وكِلّ الحيّ كمان.
+  tr: ma fī dē3i. bib3átha la-ábu 3áli, w ba3d sē3a kill il3áyli btá3rif… w kill ilɧayy kamēn.
+  en: No need. I'll send it to Abu Ali, and in an hour the whole family will know… and the whole neighbourhood too.
+notes:
+- line: 2
+  at: 5
+  text: >-
+    {مْنِبْعتا|mnib3átha} we send it (f): {بعت|bá3at} he sent (lesson 36), + -ha. A message: {رِسالِة|risēli}, plural rasēyil.
+- line: 4
+  at: 8
+  text: >-
+    {عمِّة بَيِّك|3ámmit báyyik} your father's aunt, "your father's paternal aunt"; {خالْتِك|xāltik} your aunt (mother's
+    side). Tēta thinks of the oldest readers first.
+- line: 4
+  at: 14
+  text: >-
+    {رسْمي|rásmi} formal, official (lesson 92): šī rásmi, something formal.
+- line: 7
+  at: 6
+  text: >-
+    {بْيِتْشرّفوا يِعْزْموكُن|byitšárrafu yi3zmūkun} have the honour of inviting you: tšárraf, to be honoured (as
+    in tšarráfit, pleased to meet you), and {عزم|3ázam} he invited. The opening words of every written invitation.
+- line: 8
+  at: 3
+  text: >-
+    {حْداعِش|ɧdā3iš} eleven. Dates are said with the number and the month: ɧdā3iš āzār, the eleventh of March.
+- line: 9
+  at: 1
+  text: >-
+    {مِنْكون كْتير مبْسوطين نْشوفْكُن|minkūn ktīr mabsūʈīn nšūfkun} we will be very happy to see you: the polite
+    closing, in plain Lebanese.
+- line: 12
+  at: 7
+  text: >-
+    {ضيّْقة|ɖáyyʔa} tight (f): {ضيِّق|ɖáyyiʔ} tight, narrow (P18); {واسِع|wēsi3} loose, wide.
+- line: 12
+  at: 14
+  text: >-
+    {إرْبُط كْرافات|úrbuʈ grāvāt} tie a tie: {ربط|rábaʈ} he tied, imperfect yúrbuʈ. {كْرافات|grāvāt}, from the French
+    cravate.
+boxes:
+- title: "Words of the theme: clothes"
+  text: >-
+    {تْياب|tyēb} clothes · {قميص، قُمْصان|ʔamīʂ, ʔumʂān} shirt, shirts · {بْلوزة|blūzi} blouse · {كِمّ|kimm} sleeve ·
+    {بونْطلوْن|bānʈalōn} trousers · {جينْز|jīnz} jeans · {أْشاط|ʔšāʈ} belt · {بدْلِة|bádli} suit ·
+    {جاكيْتّ|jākētt} jacket · {مونْتو|mōntō} coat · {كنْزِة صوف|kánzi ʂūf} jumper · {فُسْتان|fustān} dress ·
+    {تنّورة|tanūra} skirt · {شيْل|šēl} scarf · {كْفوف|kfūf} gloves · {بُرْنَيْطة|burnáyʈa} hat · {بيجاما|bījama}
+    pyjamas · {مايّوْه|mayyōh} swimsuit · {جيْبِة|jēbi} pocket · {زِرّ، زْرار|zirr, zrār} button, buttons ·
+    {سِحّاب|siɧɧāb} zip · {صُبّاط|ʂubbāʈ} shoes · {كعِب عالي|ká3ib 3āli} high heels · {كلْسات|kalsēt} socks ·
+    {لِبِس|líbis} he put on, wore · {شِلِح|šíliɧ} he took off · {غيّر تْيابو|ɣáyyar tyēbu} he changed his clothes ·
+    {مقاس|maʔās} size · {واسِع، ضيِّق|wēsi3, ɖáyyiʔ} loose, tight · {عالقدّ|3a-lʔadd} just right.
+culture: >-
+  Invitations go out by message now, to a family group or one by one, but the wording has kept the old formal
+  touch: "the families of… have the honour of inviting you". Young people often write Lebanese in Latin letters,
+  with numbers for the sounds Latin lacks (3 for ع, 7 for ح, 2 for the glottal stop); for the old aunts, a
+  formal invitation is still written in Arabic script.
+words:
+- {ar: "حفْلِة", tr: "ɧáfli", en: "party"}
+- {ar: "أسابيع", tr: "asabī3", en: "weeks"}
+- {ar: "رِسالِة، رسايِل", tr: "risēli, rasēyil", en: "message, letter; messages"}
+- {ar: "عزم", tr: "3ázam", en: "he invited"}
+- {ar: "حْداعِش", tr: "ɧdā3iš", en: "eleven"}
+- {ar: "بدْلِة", tr: "bádli", en: "suit"}
+- {ar: "كْرافات", tr: "grāvāt", en: "tie (^F)"}
+- {ar: "ربط", tr: "rábaʈ", en: "he tied"}
+- {ar: "فُسْتان", tr: "fustān", en: "dress"}
+exercise1:
+- {ar: "بعتْلك رِسالِة مْبارِح.", tr: "ba3átlak risēli mbēriɧ.", en: "I sent you a message yesterday."}
+- {ar: "عزمْنا كِلّ العَيْلِة عَالعشا.", tr: "3azámna kill il3áyli 3a-l3áša.", en: "We invited the whole family to dinner."}
+- {ar: "هالبونْطلوْن ضيِّق عْلَيي.", tr: "ha-lbānʈalōn ɖáyyiʔ 3láyi.", en: "These trousers are tight on me."}
+- {ar: "شو بِتْلْبْسي بِالحفْلِة؟", tr: "šū bitílbsi bi-lɧáfli?", en: "What are you (f) wearing at the party?"}
+- {ar: "عطيني رقْمك.", tr: "3ʈīni ráʔmak.", en: "Give me your number."}
+exercise2:
+- {en: "We haven't sent anything yet.", ar: "بعْدْنا ما بعتْنا شي.", tr: "bá3dna ma ba3átna šī.", gaps: [3]}
+- {en: "Something a bit formal.", ar: "شي رسْمي شْوَيّ.", tr: "šī rásmi šwayy.", gaps: [2]}
+- {en: "We will be very happy to see you.", ar: "مِنْكون كْتير مبْسوطين نْشوفْكُن.", tr: "minkūn ktīr mabsūʈīn nšūfkun.", gaps: [3]}
+- {en: "I can't tie a tie.", ar: "ما بعْرِف إرْبُط كْرافات.", tr: "ma bá3rif úrbuʈ grāvāt.", gaps: [3]}
+- {en: "A white shirt.", ar: "قميص أبْيض.", tr: "ʔamīʂ ábyaɖ.", gaps: [2]}

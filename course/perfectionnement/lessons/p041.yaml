@@ -1,0 +1,149 @@
+n: 141
+title: {en: "A complaint", ar: "شكْوى", tr: "šákwa"}
+setting: >-
+  Saturday 18 March, eleven in the morning, the Cedar restaurant, still closed. Karīm and Abu Rīm, who are sharing the
+  bill for the engagement party, have come to see the owner, the bill in Karīm's hand.
+dialogue:
+- who: father
+  ar: صباح الخيْر. نِحْنا مِن حفْلِة الخُطْبِة، السّبِت الماضي. عِنّا شكْوى زْغيرة.
+  tr: ʂabāɧ ilxēr. níɧna min ɧáflit ilxúʈbi, issábit ilmāɖi. 3ínna šákwa zɣīri.
+  en: Good morning. We're from the engagement party, last Saturday. We have a small complaint.
+- who: restaurant
+  ar: أهْلا وسهْلا! الحفْلِة كانِت كْتير حِلْوِة، كِلّ الحيّ عم يِحْكي عنّا. شو المِشْكْلِة؟
+  tr: áhla w sáhla! ilɧáfli kēnit ktīr ɧílwi, kill ilɧayy 3am yíɧki 3ánna. šū -lmíškli?
+  en: Welcome! The party was lovely, the whole neighbourhood is talking about it. What's the problem?
+- who: abu_rim
+  ar: صحيح، الحفْلِة كانِت حِلْوِة. بسّ الفاتورة غلط.
+  tr: ʂaɧīɧ, ilɧáfli kēnit ɧílwi. bass ilfētūra ɣálaʈ.
+  en: True, the party was lovely. But the bill is wrong.
+- who: abu_rim
+  ar: 'شوف هوْن: مْكتوب "مِيِّة وعِشْرين شخِص". بسّ ما إجا إلّا تِسْعين.'
+  tr: 'šūf hōn: maktūb "míyyi w 3išrīn šáxiʂ". bass ma íja ílla tis3īn.'
+  en: 'Look here: it says "a hundred and twenty people". But only ninety came.'
+- who: restaurant
+  ar: مع إنّو نِحْنا حضّرْنا أكِل لَمِيِّة وعِشْرين؟ الأكِل كان عالطّاوْلِة، إجوا أو ما إجوا.
+  tr: ma3 ínnu níɧna ɧaɖɖárna ákil la-míyyi w 3išrīn? ilʔákil kēn 3a-ʈʈāwli, íju aw ma íju.
+  en: Even though we prepared food for a hundred and twenty? The food was on the table, whether they came or not.
+- who: father
+  ar: طبْعاً، بسّ نِحْنا قِلْنالك تِسْعين بِالتِّلِفوْن قبِل جِمْعة، وإنْتَ قِلِت "ما في مِشْكْلِة".
+  tr: ʈáb3an, bass níɧna ʔilnēlak tis3īn bi-ttelefōn ʔábil jím3a, w ínta ʔílit "ma fī míškli".
+  en: Of course, but we told you ninety on the phone a week before, and you said "no problem".
+- who: restaurant
+  ar: أنا؟ ما بِتْذكّر.
+  tr: ána? ma bitzákkar.
+  en: Me? I don't remember.
+- who: abu_rim
+  ar: وكمان، الكِبِّة ما إجِت أبداً. بِالمِنْيُو في كِبِّة، أمّا عالطّاوْلِة، ولا حبِّة.
+  tr: w kamēn, ilkíbbi ma íjit ábadan. bi-lményū fī kíbbi, ámma 3a-ʈʈāwli, wála ɧábbi.
+  en: And also, the kibbeh never came. On the menu there's kibbeh, but on the table, not a single one.
+- who: restaurant
+  ar: الكِبِّة؟ بِالعكْس! الكِبِّة خِلْصِت بِنُصّ ساعة، لِأنّو النّاس حبّوها كْتير.
+  tr: ilkíbbi? b-il3áks! ilkíbbi xílʂit b-nuʂʂ sē3a, li-ánnu innēs ɧabbūha ktīr.
+  en: The kibbeh? On the contrary! The kibbeh was gone in half an hour, because people loved it so much.
+- who: driver
+  stage: coming in behind them
+  ar: ما حدا أكل كِبِّة. أنا كِنِت قاعِد حدّ المطْبخ كِلّ اللّيْل.
+  tr: ma ɧáda ákal kíbbi. ána kínit ʔā3id ɧadd ilmáʈbax kill illēl.
+  en: Nobody ate any kibbeh. I was sitting by the kitchen all night.
+- who: restaurant
+  ar: وإنْتَ مين؟
+  tr: w ínta mīn?
+  en: And who are you?
+- who: driver
+  ar: 'أنا أبو علي. وأنا عدّيْت النّاس عالباب: واحد، تْنيْن… تِسْعين. والكِبِّة طِلْعِت بِكيس، مع الطّبّاخ، عَبيْتو.'
+  tr: 'ána ábu 3áli. w ána 3addēt innēs 3a-lbēb: wāɧad, tnēn… tis3īn. w ilkíbbi ʈíl3it b-kīs, ma3 iʈʈabbāx, 3a-bētu.'
+  en: 'I''m Abu Ali. And I counted the people at the door: one, two… ninety. And the kibbeh went out in a bag, with the cook, to his house.'
+- who: restaurant
+  stage: after a long silence
+  ar: طيِّب، طيِّب. مع إنّو الحفْلِة كانِت ناجْحة… بعْطيكُن خصِم عِشْرين بِالمِيِّة.
+  tr: ʈáyyib, ʈáyyib. ma3 ínnu ilɧáfli kēnit nēj3a… b3ʈīkun xáʂim 3išrīn bi-lmíyyi.
+  en: All right, all right. Even though the party was a success… I'll give you a twenty per cent discount.
+- who: abu_rim
+  ar: عِشْرين؟ تلاتين واحد ما إجوا، يَعْني رِبِع الفاتورة… وبْلا كِبِّة كمان!
+  tr: 3išrīn? tlētīn wāɧad ma íju, yá3ni ríbi3 ilfētūra… w bála kíbbi kamēn!
+  en: Twenty? Thirty people didn't come, that's a quarter of the bill… and no kibbeh on top!
+- who: restaurant
+  ar: 'إنْتو صعْبين! خلص: تلاتين بِالمِيِّة، والكِبِّة عَحْسابي بِالعِرِس.'
+  tr: 'íntu ʂa3bīn! xalaʂ: tlētīn bi-lmíyyi, w ilkíbbi 3a-ɧsēbi bi-l3íris.'
+  en: 'You''re hard men! Fine: thirty per cent, and the kibbeh''s on me at the wedding.'
+- who: father
+  ar: مع إنّو بعْد ما قرّرْنا وَيْن العِرِس… اِتّفقْنا.
+  tr: ma3 ínnu ba3d ma ʔarrárna wēn il3íris… ttafáʔna.
+  en: Although we haven't decided yet where the wedding will be… it's a deal.
+- who: driver
+  ar: وأنا، بِالعِرِس، بُقْعُد حدّ المطْبخ مرّة تانْيِة.
+  tr: w ána, bi-l3íris, bíʔ3ud ɧadd ilmáʈbax márra tēnyi.
+  en: And at the wedding, I'll sit by the kitchen again.
+notes:
+- line: 3
+  at: 1
+  text: >-
+    {صحيح… بسّ|ʂaɧīɧ… bass} true… but: the polite way to disagree, agree first, then "but". {غلط|ɣálaʈ} wrong (lesson 83).
+- line: 4
+  at: 3
+  text: >-
+    {مْكتوب|maktūb} written (P5): "it says", of a bill, a sign, a letter. {شخِص|šáxiʂ} a person.
+- line: 5
+  at: 1
+  text: >-
+    {مع إنّو|ma3 ínnu} even though, although (lesson 65): ma3 ínnu níɧna ɧaɖɖárna ákil…, even though we prepared food…
+- line: 5
+  at: 11
+  text: >-
+    {إجوا أو ما إجوا|íju aw ma íju} whether they came or not, "they came or they didn't come".
+- line: 7
+  at: 2
+  text: >-
+    {ما بِتْذكّر|ma bitzákkar} I don't remember: {تْذكّر|tzákkar} he remembered (lesson 89).
+- line: 8
+  at: 9
+  text: >-
+    {أمّا|ámma} but, as for: it sets one thing against another. bi-lményū fī kíbbi, ámma 3a-ʈʈāwli…, on the menu
+    there's kibbeh, but on the table…
+- line: 9
+  at: 2
+  text: >-
+    {بِالعكْس|b-il3áks} on the contrary (P15): the strongest "no" in a discussion.
+- line: 13
+  at: 9
+  text: >-
+    {خصِم|xáʂim} discount: xáʂim tlētīn bi-lmíyyi, a thirty per cent discount. {ناجْحة|nēj3a} successful (f).
+- line: 15
+  at: 2
+  text: >-
+    {صعْبين|ʂa3bīn} difficult (pl): {صعِب|ʂá3ib} hard, difficult (lesson 85); of people, tough to deal with.
+boxes:
+- title: "Words of the theme: restaurants and shops"
+  text: >-
+    {مطْعم، مطاعِم|máʈ3am, maʈā3im} restaurant, restaurants · {غارْسون|garsōn} waiter · {مِنْيُو|ményū} menu ·
+    {طلب|ʈálab} he ordered · {فاتورة|fētūra} bill · {طبّاخ|ʈabbāx} cook · {تِب|tip} tip · {اشْترى|štára} he
+    bought · {باع|bē3} he sold · {دفع كاش|dáfa3 kāš} he paid cash · {الباقي|ilbēʔi} the change · {سِعِر،
+    أسْعار|sí3ir, as3ār} price, prices · {رْخيص|rxīʂ} cheap · {غالي|ɣāli} expensive · {ببلاش|b-ballēš} free ·
+    {خصِم|xáʂim} discount · {ساوم|sēwam} he bargained · {سِعِر ثابِت|sí3ir sēbit} fixed price · {محلّ|maɧáll}
+    shop · {سوبِر مارْكِت|sūpir mārkit} supermarket · {زْبون، زبايِن|zbūn, zabēyin} customer, customers ·
+    {كيس|kīs} plastic bag · {رجّع|rájja3} he returned (something) · {غيّر|ɣáyyar} he exchanged · {شكْوى|šákwa}
+    complaint.
+culture: >-
+  Complaining in Lebanon is an art of its own: praise first, then the problem, then the bargaining, with every side
+  saving face. A good restaurant owner will rarely give in on the price, but will add something: a discount, a
+  dish, a promise for next time. And there is always someone who saw everything.
+words:
+- {ar: "شكْوى", tr: "šákwa", en: "complaint"}
+- {ar: "صحيح", tr: "ʂaɧīɧ", en: "true, right"}
+- {ar: "شخِص", tr: "šáxiʂ", en: "person"}
+- {ar: "أمّا", tr: "ámma", en: "but, as for"}
+- {ar: "عدّ", tr: "3add", en: "he counted"}
+- {ar: "طبّاخ", tr: "ʈabbāx", en: "cook"}
+- {ar: "خصِم", tr: "xáʂim", en: "discount"}
+exercise1:
+- {ar: "صحيح، الأكِل طيِّب. بسّ غالي.", tr: "ʂaɧīɧ, ilʔákil ʈáyyib. bass ɣāli.", en: "True, the food is good. But it's expensive."}
+- {ar: "مع إنّو تعْبان، إجا عالشِّغِل.", tr: "ma3 ínnu ta3bēn, íja 3a-ššíɣil.", en: "Even though he's tired, he came to work."}
+- {ar: "ما بِتْذكّر وَيْن حطّيْت المفاتيح.", tr: "ma bitzákkar wēn ɧaʈʈēt ilmafatīɧ.", en: "I don't remember where I put the keys."}
+- {ar: "أنا بْحِبّ البحِر، أمّا خيّي بْيِحِبّ الجبل.", tr: "ána bɧibb ilbáɧir, ámma xáyyi byɧibb iljábal.", en: "I love the sea, but my brother loves the mountains."}
+- {ar: "في خصِم عَهالقميص؟", tr: "fī xáʂim 3a-ha-lʔamīʂ?", en: "Is there a discount on this shirt?"}
+exercise2:
+- {en: "True… but the bill is wrong.", ar: "صحيح… بسّ الفاتورة غلط.", tr: "ʂaɧīɧ… bass ilfētūra ɣálaʈ.", gaps: [1, 4]}
+- {en: "Even though we prepared food.", ar: "مع إنّو حضّرْنا أكِل.", tr: "ma3 ínnu ɧaɖɖárna ákil.", gaps: [1, 2]}
+- {en: "I don't remember.", ar: "ما بِتْذكّر.", tr: "ma bitzákkar.", gaps: [2]}
+- {en: "On the contrary!", ar: "بِالعكْس!", tr: "b-il3áks!", gaps: [1]}
+- {en: "A thirty per cent discount.", ar: "خصِم تلاتين بِالمِيِّة.", tr: "xáʂim tlētīn bi-lmíyyi.", gaps: [1]}

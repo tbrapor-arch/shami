@@ -1,0 +1,164 @@
+n: 140
+title: {en: "Voice messages", ar: "رسايِل بِالصّوْت", tr: "rasēyil bi-ʂʂōt"}
+setting: >-
+  Thursday 16 March, evening, Tēta's kitchen. Náda has sent Rāmi three voice messages from Montreal, "to play to
+  Grandma". Rāmi puts his phone on the table between the coffee cups.
+dialogue:
+- who: rami
+  ar: تيْتة، ندى بعتِت تْلات رسايِل بِصوْتا. اِسْمعي.
+  tr: tēta, náda ba3átit tlēt rasēyil b-ʂōta. ísma3i.
+  en: Grandma, Náda has sent three voice messages. Listen.
+  lit: … three messages with her voice
+- who: nada
+  stage: the first message
+  ar: آلو تيْتة… يَعْني، مرْحبا. المْهِمّ، أنا مْنيحة، بسّ صرْلي أرْبع إيّام عِنْدي غْريب.
+  tr: ālō tēta… yá3ni, márɧaba. limhímm, ána mnīɧa, bass ʂárli árba3 iyyām 3índi grīb.
+  en: Hello, Grandma… I mean, hi. Anyway, I'm fine, but I've had the flu for four days.
+- who: teta
+  stage: half rising from her chair
+  ar: غْريب؟!
+  tr: grīb?!
+  en: The flu?!
+- who: rami
+  ar: اِسْتنّي يا تيْتة، بعْد في.
+  tr: stánni ya tēta, ba3d fī.
+  en: Wait, Grandma, there's more.
+- who: nada
+  ar: أوّل يوْم كِنِت ساخْنِة كْتير، وعم إسْعُل ليْل ونْهار. فَرِحْت عالعْيادِة حدّ الجامْعة.
+  tr: áwwal yōm kínit sēxni ktīr, w 3am ís3ul lēl w nhār. fa-ríɧit 3a-l3yēdi ɧadd ijjēm3a.
+  en: The first day I had a high temperature, and I was coughing night and day. So I went to the clinic near the university.
+- who: nada
+  ar: 'والحكيم قال إنّو مِش شي خطير. عطاني دَوا وقلّي: مَيّ، نوْم، وما تِطْلعي بِالبرِد. طبْعاً… هوْن كِلّ يوْم برِد!'
+  tr: 'w ilɧakīm ʔāl ínnu miš šī xaʈīr. 3aʈāni dáwa w ʔálli: mayy, nōm, w ma tíʈla3i bi-lbárid. ʈáb3an… hōn kill yōm bárid!'
+  en: 'And the doctor said it''s nothing serious. He gave me some medicine and told me: water, sleep, and don''t go out in the cold. Of course… here it''s cold every day!'
+- who: teta
+  ar: 'قِلْتِلّا! قِلْتِلّا بِالمطار: "هونيك برِد كْتير"!'
+  tr: 'ʔiltílla! ʔiltílla bi-lmaʈār: "hunīk bárid ktīr"!'
+  en: 'I told her! I told her at the airport: "it''s very cold over there"!'
+- who: rami
+  ar: الرِّسالِة التّانْيِة.
+  tr: irrisēli -ttēnyi.
+  en: The second message.
+- who: nada
+  ar: عَكِلّ حال، ما تْقولوا لَماما، يَعْني… بْتِطْلع عالطّيّارة. المْهِمّ، غسّان عم يْجيبْلي شوْربِة عدس كِلّ يوْم مِن فُرُن أهْلو.
+  tr: 3a-kill ɧāl, ma tʔūlu la-māma, yá3ni… btíʈla3 3a-ʈʈayyāra. limhímm, ɣassān 3am yjíbli šūrbit 3ádas kill yōm min fúrun áhlu.
+  en: Anyway, don't tell Mum, I mean… she'd get on a plane. The main thing is, Ghassān brings me lentil soup every day from his parents' bakery.
+- who: teta
+  ar: شوْربِة عدس؟ مْنيح. هالصّبي شاطِر.
+  tr: šūrbit 3ádas? mnīɧ. ha-ʂʂábi šāʈir.
+  en: Lentil soup? Good. That boy's clever.
+- who: nada
+  stage: the third message
+  ar: وبعْديْن، أصْلاً… شو كِنِت بدّي قول؟ آه! بِالآخِر، بِحْداعِش آزار حْضِرِت الخُطْبِة عالتِّلِفوْن، وهيْك ما حسّيْت إنّي بْعيدِة.
+  tr: w ba3dēn, áʂlan… šū kínit báddi ʔūl? ah! bi-lʔāxir, b-ɧdā3iš āzār ɧɖírit ilxúʈbi 3a-ttelefōn, w hēk ma ɧassēt ínni b3īdi.
+  en: And then, actually… what was I going to say? Oh yes! In the end, on the eleventh of March I was at the engagement party on the phone, so I didn't feel far away.
+- who: rami
+  ar: بِتْلاحْظي يا تيْتة؟ تْلات رسايِل تا تْقول "أنا مْنيحة".
+  tr: 'bitlēɧʐi ya tēta? tlēt rasēyil ta tʔūl "ána mnīɧa".'
+  en: 'Do you notice, Grandma? Three messages to say "I''m fine".'
+- who: teta
+  ar: 'هيْك بْتِحْكي البنات هلّق: "يَعْني"، "المْهِمّ"، "عَكِلّ حال"… وتْلات رسايِل لَخبر واحد. أنا بدّي جاوِبا.'
+  tr: 'hēk btíɧki -lbanēt hállaʔ: "yá3ni", "limhímm", "3a-kill ɧāl"… w tlēt rasēyil la-xábar wāɧad. ána báddi jēwíba.'
+  en: 'That''s how girls talk nowadays: "I mean", "anyway", "in any case"… and three messages for one piece of news. I want to answer her.'
+- who: rami
+  ar: كْبُسي عَهالزِّرّ وضلّْك كابْسِة، واحْكي.
+  tr: kbúsi 3a-ha-zzirr w ɖállik kābsi, w íɧki.
+  en: Press this button and keep it pressed, and talk.
+- who: teta
+  stage: holding the phone far away, speaking very loudly
+  ar: يا تيْتة! يَعْني… المْهِمّ… عَكِلّ حال… إشْرْبي مَيّ، كِلي الشّوْربِة، ونامي بكّير!
+  tr: ya tēta! yá3ni… limhímm… 3a-kill ɧāl… íšrabi mayy, kíli iššūrba, w nēmi bakkīr!
+  en: Darling! I mean… anyway… in any case… drink water, eat the soup, and go to bed early!
+- who: teta
+  ar: 'وقولي لَغسّان: تيْتة بْتِسْلِّم عليْه… وبْتِسْتنّاه بِالصّيْف.'
+  tr: 'w ʔūli la-ɣassān: tēta btsállim 3alē… w btistannē bi-ʂʂēf.'
+  en: 'And tell Ghassān: Grandma says hello… and she''s expecting him in the summer.'
+- who: rami
+  stage: laughing
+  ar: تيْتة! هلّق نْبعتِت… وماما؟ ما بْتَعْرِف شي عن غسّان!
+  tr: tēta! hállaʔ nba3átit… w māma? ma btá3rif šī 3an ɣassān!
+  en: Grandma! It's been sent… and Mum? She doesn't know anything about Ghassān!
+- who: teta
+  ar: إمّك؟ أنا بْقِلّا، عَفِنْجان قهْوِة.
+  tr: ímmak? ána bʔílla, 3a-finjēn ʔáhwi.
+  en: Your mum? I'll tell her myself, over a cup of coffee.
+notes:
+- line: 2
+  at: 3
+  text: >-
+    {يَعْني|yá3ni} I mean, well: the first word of half the voice messages in Lebanon, a way of starting.
+    {المْهِمّ|limhímm} anyway, the main thing is: to get back to the point.
+- line: 2
+  at: 13
+  text: >-
+    {غْريب|grīb} the flu (lesson 40), from the French grippe: 3índi grīb, I've got the flu.
+- line: 5
+  at: 4
+  text: >-
+    {ساخْنِة|sēxni} feverish (f), "hot": {ساخِن|sēxin}. {إسْعُل|ís3ul} I cough: {سعل|sá3al} he coughed.
+- line: 5
+  at: 10
+  text: >-
+    {فَ|fa-} so, and so: fa-ríɧit 3a-l3yēdi, so I went to the clinic. {عْيادِة|3yēdi} clinic, doctor's surgery.
+- line: 6
+  at: 6
+  text: >-
+    {خطير|xaʈīr} serious, dangerous: miš šī xaʈīr, nothing serious.
+- line: 9
+  at: 1
+  text: >-
+    {عَكِلّ حال|3a-kill ɧāl} anyway, in any case: to change the subject, or to come back to it.
+- line: 11
+  at: 2
+  text: >-
+    {أصْلاً|áʂlan} actually, in fact (P25), here just a filler. {شو كِنِت بدّي قول؟|šū kínit báddi ʔūl?} what was I
+    going to say? {بِالآخِر|bi-lʔāxir} in the end, finally.
+- line: 14
+  at: 1
+  text: >-
+    {كْبُسي|kbúsi} press (f): {كبس|kábas} he pressed. {كابْسِة|kābsi} pressing, holding down: ɖállik kābsi, keep
+    holding it down.
+- line: 16
+  at: 4
+  text: >-
+    {بْتِسْلِّم عليْه|btsállim 3alē} she says hello to him, she sends her greetings. {بْتِسْتنّاه|btistannē} she's
+    waiting for him: stánna + -h.
+boxes:
+- title: "Words of the theme: health"
+  text: >-
+    {صحّة|ʂáɧɧa} health · {مرض|máraɖ} illness · {مريض|marīɖ} ill; patient · {حكيم، دُكْتوْر|ɧakīm, doktōr} doctor ·
+    {مِسْتشْفى|mistášfa} hospital · {عْيادِة|3yēdi} clinic · {مُمرِّض|mumárriɖ} nurse · {أخد مَوْعِد|áxad máw3id} he
+    made an appointment · {فحص|fáɧaʂ} he examined · {وجع|wája3} pain · {وِجِعو راسو|wíji3u rāsu} he had a headache ·
+    {دايِخ|dēyix} dizzy · {أخد برِد|áxad bárid} he caught a cold · {غْريب|grīb} flu · {ساخِن|sēxin} feverish ·
+    {سعل|sá3al} he coughed · {مْرشّح|mráššaɧ} with a runny nose · {مجْروح|majrūɧ} injured · {مكْسور|maksūr}
+    broken · {دَوا، أدْوية|dáwa, adwíyyi} medicine · {روشِتّا|rūšítta} prescription · {حبِّة دوا|ɧábbit dáwa} a
+    pill · {اِبْرِة|íbri} injection · {فحُص دمّ|fáɧuʂ damm} blood test · {عملية|3amalíyyi} operation ·
+    {مِعْدي|mí3di} contagious · {صحّ|ʂaɧɧ} he got well.
+culture: >-
+  Lebanese love voice messages: long, rambling, recorded while walking or cooking, full of yá3ni, limhímm and
+  3a-kill ɧāl, with the real news somewhere near the end. Families abroad live on them, and grandparents, who
+  rarely type, often become the champions of the genre.
+words:
+- {ar: "صوْت", tr: "ʂōt", en: "voice; sound"}
+- {ar: "المْهِمّ", tr: "limhímm", en: "anyway, the main thing is"}
+- {ar: "ساخِن", tr: "sēxin", en: "feverish, hot"}
+- {ar: "سعل", tr: "sá3al", en: "he coughed"}
+- {ar: "عْيادِة", tr: "3yēdi", en: "clinic, surgery"}
+- {ar: "خطير", tr: "xaʈīr", en: "serious, dangerous"}
+- {ar: "عَكِلّ حال", tr: "3a-kill ɧāl", en: "anyway, in any case"}
+- {ar: "شوْربة", tr: "šūrba", en: "soup"}
+- {ar: "لاحظ", tr: "lēɧaʐ", en: "he noticed"}
+- {ar: "كبس", tr: "kábas", en: "he pressed"}
+- {ar: "زِرّ", tr: "zirr", en: "button"}
+exercise1:
+- {ar: "عِنْدي غْريب مِن تْلات إيّام.", tr: "3índi grīb min tlēt iyyām.", en: "I've had the flu for three days."}
+- {ar: "رِحْت عالحكيم وعطاني دَوا.", tr: "ríɧit 3a-lɧakīm w 3aʈāni dáwa.", en: "I went to the doctor and he gave me some medicine."}
+- {ar: "المْهِمّ، كِلّ شي مْنيح.", tr: "limhímm, kill šī mnīɧ.", en: "Anyway, everything's fine."}
+- {ar: "عَكِلّ حال، بْشوفك بُكْرا.", tr: "3a-kill ɧāl, bšūfak búkra.", en: "In any case, I'll see you tomorrow."}
+- {ar: "كْبُس عالزِّرّ الأحْمر.", tr: "kbus 3a-zzirr ilʔáɧmar.", en: "Press the red button."}
+exercise2:
+- {en: "Anyway, I'm fine (f).", ar: "المْهِمّ، أنا مْنيحة.", tr: "limhímm, ána mnīɧa.", gaps: [1]}
+- {en: "It's nothing serious.", ar: "مِش شي خطير.", tr: "miš šī xaʈīr.", gaps: [3]}
+- {en: "Don't tell Mum.", ar: "ما تْقولوا لَماما.", tr: "ma tʔūlu la-māma.", gaps: [2]}
+- {en: "What was I going to say?", ar: "شو كِنِت بدّي قول؟", tr: "šū kínit báddi ʔūl?", gaps: [2]}
+- {en: "In the end.", ar: "بِالآخِر.", tr: "bi-lʔāxir.", gaps: [1]}

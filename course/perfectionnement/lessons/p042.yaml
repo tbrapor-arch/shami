@@ -1,0 +1,96 @@
+n: 142
+review: true
+title: {en: "Revision 6", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of messages and set phrases: an invitation, a condolence, a party full of congratulations, a formal
+  e-mail, voice messages and a complaint. Nothing new today. Read the recap, then go back to the six theme boxes:
+  clothes, life and death, love and marriage, computers and phones, health, restaurants and shops.
+setting: >-
+  Sunday 19 March, evening. Adam writes in his diary, the new tie Tēta taught him to knot hanging on the back of his
+  chair.
+dialogue:
+- who: adam
+  ar: 'مِن شهِر، تيْتة قالِت لَريم: "هيْك بْتِكْتْبي لَرْفيقاتِك". ونْبعتِت الرِّسالِة الرّسْمِيِّة… عن طريق أبو علي، لَكِلّ العَيْلِة ونُصّ الحيّ.'
+  tr: 'min šáhir, tēta ʔālit la-rīm: "hēk btíktbi la-rfiʔātik". w nba3átit irrisēli -rrasmíyyi… 3an ʈarīʔ ábu 3áli, la-kill il3áyli w nuʂʂ ilɧayy.'
+  en: 'A month ago, Grandma said to Rīm: "That''s how you write to your girlfriends". And the formal message went out… by way of Abu Ali, to the whole family and half the neighbourhood.'
+- who: adam
+  ar: بعْدا بْكم يوْم، إمّ نبيل تْوَفّت. بِالضّيْعة تْعلّمْت شو بْيِنْقال، وأبو نبيل سألْني عن الزّيْتونِة.
+  tr: bá3da b-kam yōm, imm nabīl twáffit. bi-ɖɖē3a t3allámit šū byinʔāl, w ábu nabīl saʔálni 3an izzētūni.
+  en: A few days later, Imm Nabīl passed away. In the village I learnt what is said, and Abu Nabīl asked me about the olive tree.
+- who: adam
+  ar: السّبِت الماضي، الخُطْبِة. مِيت مرّة "مبْروك"، وتلاتين مرّة "عَقْبالك" لَرامي، بعْد شكْوْتو… وسمير صار عِنْدو خطيبِة بِالشّام، حسب أبو علي.
+  tr: issábit ilmāɖi, ilxúʈbi. mīt márra "mabrūk", w tlētīn márra "3a-ʔbēlak" la-rāmi, ba3d šákwtu… w samīr ʂār 3índu xaʈībi bi-ššēm, ɧásab ábu 3áli.
+  en: Last Saturday, the engagement party. A hundred "congratulations", and, after he complained, thirty "may your turn come" for Rāmi… and Samīr now has a fiancée in Damascus, according to Abu Ali.
+- who: adam
+  ar: بابا كتب لَلبلدِيِّة إيميْل رسْمي، وصلّحوا الضَّوّ تاني يوْم… إبِن خالِة أبو علي.
+  tr: bāba kátab la-lbaladíyyi īmēl rásmi, w ʂállaɧu iɖɖaww tēni yōm… íbin xālit ábu 3áli.
+  en: Dad wrote a formal e-mail to the municipality, and they fixed the light the next day… Abu Ali's cousin did.
+- who: adam
+  ar: وندى مْنيحة، تيْتة بعتِتْلا رِسالِة بِصوْتا، ومْبارِح، مع أبو علي، رْبِحْنا تلاتين بِالمِيِّة. هالجِمْعة كان أبو علي البطل.
+  tr: w náda mnīɧa, tēta ba3atítla risēli b-ʂōta, w mbēriɧ, ma3 ábu 3áli, rbíɧna tlētīn bi-lmíyyi. ha-ljím3a kēn ábu 3áli ilbáʈal.
+  en: And Náda is getting better, Grandma sent her a voice message, and yesterday, with Abu Ali's help, we got thirty per cent off. This week Abu Ali was the hero.
+notes:
+- line: 1
+  at: 12
+  text: >-
+    {عن طريق|3an ʈarīʔ} by way of, through: 3an ʈarīʔ ábu 3áli, through Abu Ali.
+- line: 4
+  at: 6
+  text: >-
+    {صلّحوا|ʂállaɧu} they repaired: {صلّح|ʂállaɧ} he repaired. Lebanese often says "they" where English uses a passive.
+- line: 5
+  at: 18
+  text: >-
+    {البطل|ilbáʈal} the hero: {بطل|báʈal} hero; also a sports champion.
+review_sections:
+- title: "1 Writing formally"
+  rows:
+  - ["عَيْلِة… بْيِتْشرّفوا يِعْزْموكُن عَ…", "3áylit… byitšárrafu yi3zmūkun 3a…", "the family of… have the honour of inviting you to… (P36)"]
+  - ["مِنْكون كْتير مبْسوطين نْشوفْكُن", "minkūn ktīr mabsūʈīn nšūfkun", "we will be very happy to see you"]
+  - ["حضْرِة رئيس البلدِيِّة المُحْترم", "ɧáɖrit raʔīs ilbaladíyyi ilmuɧtáram", "the esteemed head of the municipality (P39)"]
+  - ["الموْضوع: …", "ilmawɖū3: …", "subject: …"]
+  - ["لِذلِك مْنُطْلُب… بِأقْرب وَقِت", "li-zēlik mníʈlub… b-áʔrab wáʔit", "therefore we ask… as soon as possible"]
+- title: "2 Sad news"
+  rows:
+  - ["تْوَفّى – تْوَفّت", "twáffa – twáffit", "he / she passed away (P37)"]
+  - ["البقِيِّة بْحَياتك – تْعيش", "ilbaʔíyyi b-ɧayētak – t3īš", "my condolences – thank you"]
+  - ["الله يِرْحمو – الله يِرْحما", "álla yírɧamu – álla yírɧama", "God rest his / her soul"]
+  - ["الله يْصبّْرك", "álla yʂábbrak", "may God give you patience"]
+- title: "3 Good news"
+  rows:
+  - ["مبْروك – الله يْبارِك فيك", "mabrūk – álla ybērik fīk", "congratulations – thank you (P38)"]
+  - ["عُقْبال العِرِس – عَقْبالك", "3uʔbēl il3íris – 3a-ʔbēlak", "here's to the wedding – may your turn come"]
+  - ["الله يْخلّيكُن لَبعْض", "álla yxallīkun la-ba3ɖ", "may God keep you for each other"]
+  - ["كِلّ سِنِة وإنْتي سالْمِة", "kill síni w ínti sālmi", "happy birthday (to a woman) (P32)"]
+- title: "4 Talking: the little words"
+  rows:
+  - ["يَعْني – المْهِمّ – عَكِلّ حال", "yá3ni – limhímm – 3a-kill ɧāl", "I mean – anyway – in any case (P40)"]
+  - ["أصْلاً – بِالآخِر – فَ…", "áʂlan – bi-lʔāxir – fa-…", "actually – in the end – so…"]
+  - ["شو كِنِت بدّي قول؟", "šū kínit báddi ʔūl?", "what was I going to say?"]
+- title: "5 Disagreeing politely"
+  rows:
+  - ["صحيح… بسّ", "ʂaɧīɧ… bass", "true… but (P41)"]
+  - ["مع إنّو…", "ma3 ínnu…", "even though…"]
+  - ["أمّا…", "ámma…", "but, as for…"]
+  - ["بِالعكْس!", "b-il3áks!", "on the contrary!"]
+- title: "6 Two objects: yē-"
+  rows:
+  - ["عْطيْتْني ياه", "3ʈētni yēh", "you gave it (m) to me (P37)"]
+  - ["اِخْتارِتْلو ياها", "xtarítlu yēha", "she chose her for him (P38)"]
+closing: >-
+  Six weeks of the Perfectionnement: you can now write an invitation, offer condolences, congratulate everyone at a
+  party, send a formal e-mail, ramble in a voice message and complain with style. Next week is about work and money:
+  Samīr dreams of a bakery of his own.
+words: []
+exercise1:
+- {ar: "البقِيِّة بْحَياتْكُن. – تْعيشوا.", tr: "ilbaʔíyyi b-ɧayētkun. – t3īšu.", en: "My condolences (to several people). – Thank you."}
+- {ar: "مبْروك الشِّغِل الجْديد!", tr: "mabrūk iššíɣil ijjdīd!", en: "Congratulations on the new job!"}
+- {ar: "المْهِمّ، وْصُلْنا بِالسّلامِة.", tr: "limhímm, wʂúlna bi-ssalēmi.", en: "Anyway, we arrived safely."}
+- {ar: "مع إنّو بِشْتِغِل كْتير، مبْسوط.", tr: "ma3 ínnu bištíɣil ktīr, mabsūʈ.", en: "Even though I work a lot, I'm happy."}
+- {ar: "صحيح، بسّ ما معك حقّ.", tr: "ʂaɧīɧ, bass ma má3ak ɧaʔʔ.", en: "True, but you're not right."}
+exercise2:
+- {en: "My condolences.", ar: "البقِيِّة بْحَياتك.", tr: "ilbaʔíyyi b-ɧayētak.", gaps: [1]}
+- {en: "May your turn come soon!", ar: "عَقْبالك!", tr: "3a-ʔbēlak!", gaps: [1]}
+- {en: "In any case.", ar: "عَكِلّ حال.", tr: "3a-kill ɧāl.", gaps: [1, 2]}
+- {en: "On the contrary!", ar: "بِالعكْس!", tr: "b-il3áks!", gaps: [1]}
+- {en: "As soon as possible.", ar: "بِأقْرب وَقِت.", tr: "b-áʔrab wáʔit.", gaps: [1, 2]}

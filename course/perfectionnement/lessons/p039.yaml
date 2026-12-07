@@ -1,0 +1,162 @@
+n: 139
+title: {en: "A formal e-mail", ar: "إيميْل رسْمي", tr: "īmēl rásmi"}
+setting: >-
+  Monday 13 March, evening, Karīm's flat on the second floor. The street light in front of the yellow house has been
+  broken for a month. As chairman of the building committee, Karīm is writing to the municipality. Rāmi, who writes
+  formal letters all day at the bank, has come up to help; Adam is there too.
+dialogue:
+- who: father
+  stage: at the laptop
+  ar: 'سْمعوا شو كتبْت: "مرْحبا يا ريِّس، كيفك؟ الضَّوّ تبعْنا مكْسور، دخيلك صلّْحو!"'
+  tr: 'smá3u šū katábit: "márɧaba ya ráyyis, kīfak? iɖɖaww tabá3na maksūr, daxīlak ʂallíɧu!"'
+  en: 'Listen to what I''ve written: "Hi boss, how are you? Our light''s broken, please fix it!"'
+- who: rami
+  ar: لأ يا عمّي! هَيْدا مِش رِسالِة لَأبو علي. هَيْدا إيميْل لَرئيس البلدِيِّة.
+  tr: laʔ ya 3ámmi! háyda miš risēli la-ábu 3áli. háyda īmēl la-raʔīs ilbaladíyyi.
+  en: No, Uncle! This isn't a message to Abu Ali. It's an e-mail to the head of the municipality.
+- who: father
+  ar: شو يَعْني؟ بِباريس كنْت إكْتُب لَلمُدير "Bonjour" وخلص.
+  tr: šū yá3ni? bi-bārīs kínit íktub la-lmudīr "^Fbonjour" w xalaʂ.
+  en: So? In Paris I used to write "Bonjour" to my boss and that was it.
+- who: rami
+  ar: 'هوْن الإيميْل الرّسْمي بِيْبلِّش بِالفُصْحى. إكْتُب: "حضْرِة رئيس البلدِيِّة المُحْترم".'
+  tr: 'hōn ilʔīmēl irrásmi bibálliš bi-lfúʂɧa. íktub: "ɧáɖrit raʔīs ilbaladíyyi ilmuɧtáram".'
+  en: 'Here a formal e-mail starts in fuṣḥa. Write: "The esteemed head of the municipality".'
+- who: adam
+  ar: '"حضْرِة"؟ شو يَعْني؟'
+  tr: '"ɧáɖrit"? šū yá3ni?'
+  en: '"ɧáɖrit"? What does that mean?'
+- who: rami
+  ar: يَعْني "إنْتَ"، بسّ رسْمي. وبعْديْن بْتْحُطّ الموْضوع بِكِلْمْتيْن، تا الموَظّف يَلّي بْيِقْرا يِفْهم دِغْري.
+  tr: yá3ni "ínta", bass rásmi. w ba3dēn btɧuʈʈ ilmawɖū3 b-kilmtēn, ta ilmwáʐʐaf yálli byíʔra yífham díɣri.
+  en: It means "you", but formally. Then you put the subject in two words, so the clerk who reads it understands straight away.
+- who: father
+  stage: typing
+  ar: '"الموْضوع: عمود الضَّوّ قِدّام البيْت الأصْفر، شارِع الجمّيْزِة."'
+  tr: '"ilmawɖū3: 3amūd iɖɖaww ʔiddēm ilbēt ilʔáʂfar, šēri3 ijjimmēzi."'
+  en: '"Subject: the street light in front of the yellow house, Gemmayzeh Street."'
+- who: adam
+  ar: وبعْديْن؟ بْتِكْتُب بِالفُصْحى لَلآخِر؟
+  tr: w ba3dēn? btíktub bi-lfúʂɧa la-lʔāxir?
+  en: And then? Do you write in fuṣḥa all the way through?
+- who: rami
+  ar: لأ، النّاس بْيِكْتْبوا نُصّ ونُصّ. بسّ بْلا "يا ريِّس" وبْلا "دخيلك". إكْتُب يا عمّي، أنا بْقِلّك.
+  tr: laʔ, innēs byíktbu nuʂʂ w nuʂʂ. bass bála "ya ráyyis" w bála "daxīlak". íktub ya 3ámmi, ána bʔíllak.
+  en: No, people write half and half. But without "boss" and without "please, I beg you". Write, Uncle, I'll dictate.
+- who: rami
+  ar: '"عمود الضَّوّ صرْلو شهِر مكْسور، والشّارِع بِاللّيْل عتْمِة. مْبارِح وِقْعِت جارْتْنا بِالشّارِع، قِدّام الباب."'
+  tr: '"3amūd iɖɖaww ʂárlu šáhir maksūr, w iššēri3 bi-llēl 3átmi. mbēriɧ wíʔ3it jārítna bi-ššēri3, ʔiddēm ilbēb."'
+  en: '"The street light has been broken for a month, and the street is dark at night. Yesterday our neighbour fell in the street, right in front of the door."'
+- who: adam
+  ar: جارْتْنا؟ مين؟
+  tr: jārítna? mīn?
+  en: Our neighbour? Who?
+- who: father
+  ar: الجارة يَلّي فوْق. ما تْخاف، هِيِّ مْنيحة… بسّ خبّرِت كِلّ الحيّ.
+  tr: iljāra yálli fōʔ. ma txāf, híyyi mnīɧa… bass xabbárit kill ilɧayy.
+  en: The neighbour from the top floor. Don't worry, she's fine… but she's told the whole neighbourhood.
+- who: rami
+  ar: '"لِذلِك مْنُطْلُب مِن حضْرِتْكُن تْبعْتوا حدا يْصلّْحو بِأقْرب وَقِت. وشُكْراً."'
+  tr: '"li-zēlik mníʈlub min ɧaɖrítkun tbá3tu ɧáda yʂallíɧu b-áʔrab wáʔit. w šúkran."'
+  en: '"Therefore we ask you to send someone to repair it as soon as possible. Thank you."'
+- who: adam
+  ar: '"لِذلِك"! هَيْدي كِلْمِة فُصْحى كمان.'
+  tr: '"li-zēlik"! háydi kílmi fúʂɧa kamēn.'
+  en: '"Therefore"! That''s a fuṣḥa word too.'
+- who: rami
+  ar: 'أكيد. وبِالآخِر: "كريم، رئيس لجْنِة البِنايِة". يَلّا، كْبُس على send.'
+  tr: 'akīd. w bi-lʔāxir: "karīm, raʔīs lájnit ilbinēyi". yálla, kbus 3ála ^Esend.'
+  en: 'Of course. And at the end: "Karīm, chairman of the building committee". Now click on "send".'
+- who: father
+  ar: وإذا ما جاوبوا؟
+  tr: w íza ma jēwabu?
+  en: And if they don't answer?
+- who: rami
+  ar: مْنِكْتُب مرّة تانْيِة. وبعْديْن تالْت مرّة.
+  tr: mníktub márra tēnyi. w ba3dēn tēlit márra.
+  en: We write again. And then a third time.
+- who: driver
+  stage: putting his head round the door
+  ar: ليْش كِلّ هالكِتابِة؟ الموَظّف يَلّي بْيِصلّْح الضَّوّ إبِن خالْتي. بْتلْفِنْلو هلّق.
+  tr: lēš kill ha-lkitēbi? ilmwáʐʐaf yálli biʂálliɧ iɖɖaww íbin xālti. btalfínlu hállaʔ.
+  en: Why all this writing? The man who repairs the lights is my cousin. I'll phone him now.
+- who: rami
+  ar: بِلِبْنان، يا آدم، الإيميْل الرّسْمي مْنيح… بسّ إبِن خالِة أبو علي أسْرع.
+  tr: b-libnēn, ya ādam, ilʔīmēl irrásmi mnīɧ… bass íbin xālit ábu 3áli ásra3.
+  en: In Lebanon, Adam, a formal e-mail is good… but Abu Ali's cousin is quicker.
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {ريِّس|ráyyis} boss, chief: the friendly word for any man in charge. {دخيلك|daxīlak} please, I beg you, very
+    informal.
+- line: 4
+  at: 4
+  text: >-
+    {بِيْبلِّش|bibálliš} it starts: {بلّش|bállaš} he started. hōn ilʔīmēl irrásmi bibálliš bi-lfúʂɧa: here a
+    formal e-mail opens in fuṣḥa.
+- line: 4
+  at: 7
+  text: >-
+    {حضْرِة … المُحْترم|ɧáɖrit … ilmuɧtáram} the esteemed…, "his presence… the respected": the opening of a formal
+    letter. {حضْرِتْكُن|ɧaɖrítkun} you (polite, plural), line 13.
+- line: 6
+  at: 7
+  text: >-
+    {الموْضوع|ilmawɖū3} the subject (lesson 82): also the "Subject" line of an e-mail. {تا|ta} so that (lesson 95).
+- line: 9
+  at: 4
+  text: >-
+    {نُصّ ونُصّ|nuʂʂ w nuʂʂ} half and half. A formal Lebanese letter mixes: fuṣḥa at the start and the
+    end, Lebanese in between.
+- line: 10
+  at: 1
+  text: >-
+    {عمود الضَّوّ|3amūd iɖɖaww} the street light, "the light pole": {عمود|3amūd} pole, column.
+- line: 13
+  at: 1
+  text: >-
+    {لِذلِك|li-zēlik} therefore: fuṣḥa, at home in formal letters and speeches. {بِأقْرب وَقِت|b-áʔrab wáʔit} as soon
+    as possible, "at the nearest time".
+- line: 17
+  at: 5
+  text: >-
+    {تالْت مرّة|tēlit márra} a third time: tēlit, third (lesson 58), before the noun.
+boxes:
+- title: "Words of the theme: computers, phones and post"
+  text: >-
+    {كوْمْبْيوتِر|kōmpyūtir} computer · {لاب توب|láptop} laptop · {شاشِة|šēši} screen · {كيبوْرْد|kībōrd} keyboard ·
+    {كبس على|kábas 3ála} he clicked, pressed · {ملفّ|maláff} file · {فتح ملفّ|fátaɧ maláff} he opened a file ·
+    {محّى|máɧɧa} he deleted · {إنْتِرْنت|íntirnet} internet · {على النّت|3ála nnet} online · {مَوْقِع|máwʔi3}
+    website · {صفْحة|ʂáfɧa} page · {نزّل|názzal} he downloaded · {حمّل|ɧámmal} he uploaded · {إيميْل|īmēl} e-mail ·
+    {كِلْمِة سِرّ|kílmit sirr} password · {مطْبع|máʈba3} printer · {طبع|ʈába3} he printed · {موْبايْل|mōbāyl}
+    mobile phone · {رنّ|rann} it rang · {تّصل بْـ|ttáʂal b-} he called · {ردّ عالتِّلِفوْن|radd 3a-ttelefōn} he
+    answered the phone · {سكّر الخطّ|sákkar ilxaʈʈ} he hung up · {صامِت|ʂāmit} silent mode · {عِنْوان|3inwān}
+    address · {شكْوى|šákwa} complaint.
+culture: >-
+  Formal Lebanese writing is a mixed register: a fuṣḥa opening (ɧáɖrit… ilmuɧtáram), a fuṣḥa link word or two
+  (li-zēlik, b-áʔrab wáʔit), and the facts in whatever comes naturally. Everyone knows, too, that a phone call to
+  the right cousin often works faster than the best-written letter, a habit people joke about and complain about
+  in the same breath.
+words:
+- {ar: "إيميْل", tr: "īmēl", en: "e-mail"}
+- {ar: "ريِّس", tr: "ráyyis", en: "boss, chief"}
+- {ar: "دخيلك", tr: "daxīlak", en: "please, I beg you (informal)"}
+- {ar: "حضْرِة", tr: "ɧáɖrit", en: "(the esteemed) …, polite address"}
+- {ar: "مُحْترم", tr: "muɧtáram", en: "respected, esteemed"}
+- {ar: "نُصّ ونُصّ", tr: "nuʂʂ w nuʂʂ", en: "half and half"}
+- {ar: "عمود", tr: "3amūd", en: "pole, column"}
+- {ar: "لِذلِك", tr: "li-zēlik", en: "therefore"}
+- {ar: "بِأقْرب وَقِت", tr: "b-áʔrab wáʔit", en: "as soon as possible"}
+exercise1:
+- {ar: "بعتْلك إيميْل الصُّبُح.", tr: "ba3átlak īmēl iʂʂúbuɧ.", en: "I sent you an e-mail this morning."}
+- {ar: "الموْبايْل مكْسور.", tr: "ilmōbāyl maksūr.", en: "The mobile is broken."}
+- {ar: "شو موْضوع الاِجْتِماع؟", tr: "šū mawɖū3 ilʔijtimē3?", en: "What's the subject of the meeting?"}
+- {ar: "بدّي جَواب بِأقْرب وَقِت.", tr: "báddi jawēb b-áʔrab wáʔit.", en: "I need an answer as soon as possible."}
+- {ar: "ليْش ما جاوبْت عالتِّلِفوْن؟", tr: "lēš ma jēwabit 3a-ttelefōn?", en: "Why didn't you answer the phone?"}
+exercise2:
+- {en: "The esteemed head of the municipality.", ar: "حضْرِة رئيس البلدِيِّة المُحْترم.", tr: "ɧáɖrit raʔīs ilbaladíyyi ilmuɧtáram.", gaps: [1, 4]}
+- {en: "Subject.", ar: "الموْضوع.", tr: "ilmawɖū3.", gaps: [1]}
+- {en: "Half and half.", ar: "نُصّ ونُصّ.", tr: "nuʂʂ w nuʂʂ.", gaps: [2]}
+- {en: "Therefore we ask you.", ar: "لِذلِك مْنُطْلُب مِن حضْرِتْكُن.", tr: "li-zēlik mníʈlub min ɧaɖrítkun.", gaps: [1]}
+- {en: "If they don't answer.", ar: "إذا ما جاوبوا.", tr: "íza ma jēwabu.", gaps: [3]}

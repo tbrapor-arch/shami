@@ -156,5 +156,11 @@ Tēta tells Juḥa and his donkey to Karīm, worn out by the neighbours (Tēta i
 by candlelight the war years: the shelter, cards (Tēta cheated even then), Karīm at eight crying at night and little
 Lēli bringing him ka3k; Tēta's 80th (Sun 6 Feb), a failed surprise (Abu Rīm drove two streets), the family photo
 book, Náda on video; sayings and characters (Abu Ali is "sociable, not nosy"); the village with Karīm and Rīm, the
-house where Karīm's father was born, the fig tree, Adam is given his grandfather's pruning shears. Next: week 6
-(P36–P42), messages and letters.
+house where Karīm's father was born, the fig tree, Adam is given his grandfather's pruning shears.
+P36–P42 (19 Feb–19 Mar 2028, messages and registers): the formal invitation to the engagement party (Sat 11 Mar,
+Cedar restaurant, Gemmayzeh), sent through Abu Ali; Adam's Paris suit too tight, Tēta teaches him the tie; Imm Nabīl
+dies (Thu 24 Feb), funeral and condolences in the village; the party: mabrūk and 3a-ʔbēlak, Samīr has a girl his
+mother chose in Damascus ("nothing official yet"); Karīm's formal e-mail to the municipality about the street
+light, fixed next day by Abu Ali's cousin; Náda's flu in voice messages, Ghassān brings her soup, Tēta invites him
+for the summer and will tell Imm Rāmi herself; the complaint at the Cedar (30% off; kibbeh promised for the
+wedding, place not yet decided). Next: week 7 (P43–P49), work and money.
