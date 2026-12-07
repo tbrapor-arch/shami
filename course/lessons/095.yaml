@@ -1,0 +1,119 @@
+n: 95
+title: {en: "The last day", ar: "آخِر يوْم", tr: "ēxir yōm"}
+setting: >-
+  Thursday 18 June, the last French class before the summer at the language school in Ashrafieh. Eight students,
+  and Abu Ali in the front row, as always.
+dialogue:
+- who: adam
+  ar: يَلّا، هَيْدا آخِر صفّ قبِل الصّيْف. مْنِرْجع بْأيْلول.
+  tr: yálla, háyda ēxir ʂaff ʔábil iʂʂēf. mnírja3 b-aylūl.
+  en: Right, this is the last class before the summer. We're back in September.
+- who: driver
+  stage: standing up, a sheet of paper in his hand
+  ar: بِإسِم الصّفّ، بدّي قول كِلْمِة.
+  tr: bi-ísim iʂʂáff, báddi ʔūl kílmi.
+  en: On behalf of the class, I'd like to say a few words.
+  lit: in-name the-class, I-want say a-word
+- who: adam
+  ar: بِالفْرِنْساوي، يا أبو علي!
+  tr: bi-lfrinsēwi, ya ábu 3áli!
+  en: In French, Abu Ali!
+- who: driver
+  ar: بوْنْجور… مرْسي… و… سا ڤا!
+  tr: ^Fbonjour… ^Fmerci… w… ^Fça va!
+  en: Bonjour… merci… and… ça va!
+- who: adam
+  ar: سِتّ شْهور، وتْلات كلِمات!
+  tr: sitt šhūr, w tlēt kalimēt!
+  en: Six months, and three words!
+- who: driver
+  ar: بسّ أحْلى تْلات كلِمات! وهَيْدي هْدية مِن كِلّ الصّفّ.
+  tr: bass áɧla tlēt kalimēt! w háydi hdíyyi min kill iʂʂáff.
+  en: But the three nicest words! And this is a present from the whole class.
+- who: adam
+  stage: opening the parcel
+  ar: قاموس؟ فْرِنْساوي عربي؟
+  tr: ʔāmūs? frinsēwi 3árabi?
+  en: A dictionary? French–Arabic?
+- who: driver
+  ar: لأ، فْرِنْساوي لِبْناني. تَتِحْكي مِتْلْنا!
+  tr: laʔ, frinsēwi libnēni. ta-tíɧki mítlna!
+  en: No, French–Lebanese. So that you talk like us!
+- who: adam
+  ar: وأنا مْفكِّر إنّي صِرِت بِحْكي مِتْلْكُن!
+  tr: w ána mfákkir ínni ʂírit bíɧki mítlkun!
+  en: And there I was thinking I talked like you already!
+- who: driver
+  ar: لأ، بعْدك بِتْقول "غيم".
+  tr: laʔ, bá3dak bitʔūl "ɣīm".
+  en: No, you still say "Ghīm".
+- who: adam
+  ar: وإنْتَ؟ رح تِرْجع بْأيْلول؟
+  tr: w ínta? raɧ tírja3 b-aylūl?
+  en: And you? Are you coming back in September?
+- who: driver
+  ar: أكيد! ومِش لَحالي. سجّلِت حدا جْديد.
+  tr: akīd! w miš la-ɧāli. sajjálit ɧáda jdīd.
+  en: Of course! And not on my own. I've signed someone new up.
+- who: adam
+  ar: مين؟
+  tr: mīn?
+  en: Who?
+- who: driver
+  ar: 'إمّ كريم، تيْتك! بِتْقول: المرّة الجّايِة لمّا إنْتَ وكريم بْتِحْكوا فْرِنْساوي عالطّاوْلِة، بدّا تِفْهم شو عم تْقولوا عنّا!'
+  tr: 'imm karīm, tētak! bitʔūl: ilmárra -jjēyi lámma ínta w karīm btíɧku frinsēwi 3a-ʈʈāwli, bádda tífham šū 3am tʔūlu 3ánna!'
+  en: 'Imm Karīm, your grandmother! She says: next time you and Karīm speak French at the table, she wants to understand what you''re saying about her!'
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {آخِر صفّ|ēxir ʂaff} the last class: {آخِر|ēxir} + a noun, with no article, like áwwal (lesson 58).
+    {صفّ|ʂaff} class (lesson 69).
+- line: 1
+  at: 8
+  text: >-
+    {أيْلول|aylūl} September (lesson 82). The summer months: {حْزيْران|ɧzērān} June, tammūz July (lesson 87), {آب|ēb} August.
+- line: 2
+  at: 1
+  text: >-
+    {بِإسِم|bi-ísim} in the name of, on behalf of: {إسِم|ísim} name.
+- line: 6
+  at: 6
+  text: >-
+    {هْدية|hdíyyi} a present (lesson 27): from the whole class.
+- line: 8
+  at: 4
+  text: >-
+    {تَتِحْكي|ta-tíɧki} so that you speak: {تَـ|ta-} so that, + the plain form. {مِتْلْنا|mítlna} like us: mítil
+    (lesson 61) + -na.
+- line: 9
+  at: 2
+  text: >-
+    {مْفكِّر|mfákkir} thinking, under the impression: the participle of fákkar (lesson 65).
+- line: 12
+  at: 4
+  text: >-
+    {سجّلِت|sajjálit} I signed up, registered (someone): {سجّل|sájjal} he registered, he recorded.
+culture: >-
+  Lebanon has lived with French for a century: many schools teach in French from the first year, shop signs mix
+  three alphabets, and a sentence can start in Arabic, borrow a French word and end in English. Grandmothers who
+  went to the nuns' school often know their French verbs better than their grandchildren do.
+words:
+- {ar: "حْزيْران", tr: "ɧzērān", en: "June"}
+- {ar: "بِإسِم", tr: "bi-ísim", en: "on behalf of"}
+- {ar: "تَـ", tr: "ta-", en: "so that"}
+- {ar: "مْفكِّر", tr: "mfákkir", en: "thinking, under the impression"}
+- {ar: "سجّل", tr: "sájjal", en: "he registered, signed up"}
+- {ar: "طاوْلِة", tr: "ʈāwli", en: "table"}
+exercise1:
+- {ar: "هَيْدا آخِر يوْم بِالمدْرسِة.", tr: "háyda ēxir yōm bi-lmádrasi.", en: "This is the last day at school."}
+- {ar: "رح نِرْجع عَبيْروت بِآب.", tr: "raɧ nírja3 3a-bērūt b-ēb.", en: "We'll go back to Beirut in August."}
+- {ar: "جِبْتِلّك هْدية صْغيرِة.", tr: "jibtíllak hdíyyi ʂɣīri.", en: "I've brought you a little present."}
+- {ar: "حْكي شْوَيّ شْوَيّ، تَإفْهم.", tr: "ɧkī šwayy šwayy, ta-ífham.", en: "Speak slowly, so I can understand."}
+- {ar: "كِنِت مْفكِّر إنّو اليوْم السّبِت!", tr: "kínit mfákkir ínnu ilyōm issábit!", en: "I thought today was Saturday!"}
+- {ar: "سجّلِت بِالنّادي.", tr: "sajjálit bi-nnēdi.", en: "I've signed up at the gym."}
+exercise2:
+- {en: "The last class.", ar: "آخِر صفّ.", tr: "ēxir ʂaff.", gaps: [1]}
+- {en: "We're back in September.", ar: "مْنِرْجع بْأيْلول.", tr: "mnírja3 b-aylūl.", gaps: [2]}
+- {en: "A present from the whole class.", ar: "هْدية مِن كِلّ الصّفّ.", tr: "hdíyyi min kill iʂʂáff.", gaps: [1]}
+- {en: "So that you talk like us.", ar: "تَتِحْكي مِتْلْنا.", tr: "ta-tíɧki mítlna.", gaps: [1]}

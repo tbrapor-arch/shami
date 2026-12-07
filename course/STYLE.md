@@ -110,7 +110,15 @@ Adam needn't come to Paris, Karīm comes to Beirut at the end of July for a mont
 to… everything" (Tēta's proverbs); spring cleaning at Tēta's, Rāmi arrives when it's over and washes the pot; the
 owner of the language school (new cast `owner`) turns out to be Karīm's old classmate who let him copy; Rīm hears
 from Náda that Adam "might" go back to Paris after the year: their first quarrel in the street, and Abu Rīm takes
-Adam in for a coffee. Open threads: making up, Náda's departure, Karīm's arrival. Lesson 94 is next.
+Adam in for a coffee. Weeks 14–15 (94–100): Adam and Rīm make up at dawn
+with a burnt manʔūshe baked with Abu Rīm all night; Adam's last French class of the year, Abu Ali's three words of
+French and a French–Lebanese dictionary, Tēta signs up for September; Náda's departure at the airport on 15 July
+(Adam sends Karīm a photo of himself and Rīm; Rāmi waves at the wrong girl, as in lesson 1); Náda's voice message
+from Canada (Karīm already knew: Tēta told him; the Lebanese baker there knows Abu Ali); Karīm lands on 30 July,
+Adam's suitcase stays in Paris again; lesson 100 (Sun 2 Aug), everyone on Tēta's balcony: Abu Rīm says yes to
+Paris with Rīm next year (Rīm sleeps at Karīm's, Adam at a hotel), Karīm will come back to Gemmayzeh when he stops
+working, Adam washes the pot and is "one hundred per cent Lebanese". **The first course is complete.** Open threads
+for the Perfectionnement: Paris with Rīm, Karīm's return, Náda in Canada, Adam's second year (contract Sept–Aug).
 
 Before a week is committed, have its story read cold by a reviewer who sees only the settings and the dialogues:
 every surprise must be understandable without the notes, days and places must follow from one lesson to the next,

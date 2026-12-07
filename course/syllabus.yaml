@@ -1,4 +1,4 @@
-# The plan of the 100 lessons. Every 7th lesson is a revision. Titles of lessons not yet written are provisional.
+# The plan of the 100 lessons (all written). Every 7th lesson is a revision. The second course: perfectionnement/syllabus.yaml.
 # Levels: 1–35 ≈ A1 · 36–70 ≈ A2 · 71–100 ≈ B1. Second wave from lesson 50.
 lessons:
 - {n: 1, en: "Hello!", grammar: "ána, ínta, ínti; no verb “to be”"}
@@ -87,17 +87,17 @@ lessons:
 - {n: 84, en: "Revision 12", review: true}
 - {n: 85, en: "The series", grammar: "idioms"}
 - {n: 86, en: "At the gym"}
-- {n: 87, en: "A trip abroad"}
-- {n: 88, en: "If only", grammar: "yā rēt"}
+- {n: 87, en: "A ticket to Canada", grammar: "travel: ɧájaz, ráwɧa bass / ráwɧa ráj3a, áyya"}
+- {n: 88, en: "If only", grammar: "ya rēt"}
 - {n: 89, en: "Proverbs"}
-- {n: 90, en: "Housework", grammar: "xálli + object"}
+- {n: 90, en: "Housework", grammar: "xálli + person + verb"}
 - {n: 91, en: "Revision 13", review: true}
-- {n: 92, en: "A formal meeting", grammar: "polite register"}
-- {n: 93, en: "A quarrel"}
-- {n: 94, en: "Making up", grammar: "apologies"}
-- {n: 95, en: "The last day"}
-- {n: 96, en: "Goodbye", grammar: "farewells and blessings"}
-- {n: 97, en: "A letter home"}
+- {n: 92, en: "A formal meeting", grammar: "polite register: ɧáɖirtak"}
+- {n: 93, en: "A quarrel", grammar: "yímkin, li-ánnu"}
+- {n: 94, en: "Making up", grammar: "apologies: sēmíɧni"}
+- {n: 95, en: "The last day", grammar: "ēxir + noun; ta- so that"}
+- {n: 96, en: "Goodbye", grammar: "farewells and blessings; áwwal ma"}
+- {n: 97, en: "A message from Canada"}
 - {n: 98, en: "Revision 14", review: true}
-- {n: 99, en: "Coming back"}
+- {n: 99, en: "Coming back", grammar: "welcome back: ɧamdílla 3a-ssalēmi"}
 - {n: 100, en: "Welcome back"}

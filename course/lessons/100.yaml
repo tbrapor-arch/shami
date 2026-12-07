@@ -1,0 +1,130 @@
+n: 100
+title: {en: "Welcome back", ar: "حمْدِالله عالسّلامِة", tr: "ɧamdílla 3a-ssalēmi"}
+intro: >-
+  The hundredth lesson. Read it slowly, out loud, and enjoy it: every word of it is a word you know.
+setting: >-
+  Sunday 2 August, a warm evening on Tēta's balcony in Gemmayzeh. Everyone is there: Karīm, Adam and Rīm, Abu
+  Rīm and Imm Rīm, Abu Rāmi, Imm Rāmi and Rāmi, Abu Ali, Samīr… and Náda, on a video call from Canada.
+dialogue:
+- who: teta
+  stage: raising her glass
+  ar: يَلّا، صُحّْتْكُن! الكِلّ هوْن… إلّا ندى.
+  tr: yálla, ʂúɧɧitkun! ilkill hōn… ílla náda.
+  en: Come on, cheers! Everyone's here… except Náda.
+- who: nada
+  stage: on Rāmi's phone
+  ar: أنا هوْن كمان! مرْحبا مِن كندا!
+  tr: ána hōn kamēn! márɧaba min kánada!
+  en: I'm here too! Hello from Canada!
+- who: abu_rim
+  ar: وأنا بدّي قول كِلْمِة. آدم، تعا لَهوْن.
+  tr: w ána báddi ʔūl kílmi. ādam, tá3a la-hōn.
+  en: And I'd like to say a few words. Adam, come here.
+- who: adam
+  ar: أنا؟ شو عْمِلِت؟
+  tr: ána? šū 3mílit?
+  en: Me? What have I done?
+- who: abu_rim
+  ar: 'بِالرّبيع قِلْتِلّك "مْنِحْكي". هلّق مْنِحْكي: باريس مع ريم، السِّنِة الجّايِة… أيْه.'
+  tr: 'bi-rrabī3 ʔiltílak "mníɧki". hállaʔ mníɧki: bārīs ma3 rīm, issíni -jjēyi… ē.'
+  en: 'In the spring I told you "we''ll talk". Now we''re talking: Paris with Rīm, next year… yes.'
+- who: abu_rim
+  ar: بسّ ريم بْتْنام عِنْد بَيّك… وإنْتَ بِالفِنْدُق!
+  tr: bass rīm btnēm 3ind báyyak… w ínta bi-lfínduʔ!
+  en: But Rīm sleeps at your dad's… and you at a hotel!
+- who: rim
+  ar: بابا!!
+  tr: bāba!!
+  en: Dad!!
+- who: father
+  ar: وأنا عِنْدي خبر كمان. لمّا بْوَقِّف شِغِل، بِرْجع عَبيْروت… عالجمّيْزِة.
+  tr: w ána 3índi xábar kamēn. lámma bwáʔʔif šíɣil, bírja3 3a-bērūt… 3a-ljimmēzi.
+  en: And I have some news too. When I stop working, I'm coming back to Beirut… to Gemmayzeh.
+- who: imm_rim
+  stage: to Abu Rīm, smiling
+  ar: سْمِعِت؟ كِلّ الحيّ راجِع.
+  tr: smí3it? kill ilɧayy rēji3.
+  en: Did you hear? The whole neighbourhood is coming back.
+- who: teta
+  stage: laughing and crying at once
+  ar: قلْبي عَإبْني… وقلْب إبْني رِجِع لَعِنْدي!
+  tr: ʔálbi 3a-íbni… w ʔálb íbni ríji3 la-3índi!
+  en: My heart is on my son… and my son's heart has come back to me!
+- who: adam
+  stage: standing up
+  ar: لمّا وْصِلِت، كِنِت قول "كيفك" بْلهْجِة فْرِنْساوِيِّة. هلّق عِنْدي عيْلِة، وحيّ، وفُرُن… ووَيْن ما بْروح، حدا بْيَعْرِفْني.
+  tr: lámma wʂílit, kínit ʔūl "kīfak" b-láhji frinsēwíyyi. hállaʔ 3índi 3áyli, w ɧayy, w fúrun… w wēn ma brūɧ, ɧáda byá3rifni.
+  en: When I arrived, I said "kīfak" with a French accent. Now I have a family, a neighbourhood, a bakery… and wherever I go, somebody knows me.
+- who: samir
+  ar: وبعْدك بِتْقول "غيم"!
+  tr: w bá3dak bitʔūl "ɣīm"!
+  en: And you still say "Ghīm"!
+- who: teta
+  ar: يَلّا، القهْوِة جاهْزِة. ومين بْيْغسِّل الرّكْوِة؟
+  tr: yálla, ilʔáhwi jēhzi. w mīn byɣássil irrákwi?
+  en: Right, the coffee's ready. And who's washing the pot?
+- who: rami
+  stage: everyone turns to look at him
+  ar: أنا؟! دايْماً أنا!
+  tr: ána?! dēyman ána!
+  en: Me?! Always me!
+- who: adam
+  ar: لأ، تيْتة. أنا بْغسِّلا.
+  tr: laʔ, tēta. ána bɣassíla.
+  en: No, Grandma. I'll wash it.
+- who: teta
+  ar: هلّق… صِرِت لِبْناني مِيِّة بِالمِيِّة!
+  tr: hállaʔ… ʂírit libnēni míyyi bi-lmíyyi!
+  en: Now… you're one hundred per cent Lebanese!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {صُحّْتْكُن|ʂúɧɧitkun} cheers!, "your health" (to several people); to one person {صُحّْتك|ʂúɧɧtak} (lesson 68).
+- line: 5
+  at: 1
+  text: >-
+    {بِالرّبيع|bi-rrabī3} in the spring: {ربيع|rabī3} spring. The four seasons: ʂēf summer, xarīf autumn, šíti
+    winter (lesson 96), rabī3 spring.
+- line: 6
+  at: 7
+  text: >-
+    {بِالفِنْدُق|bi-lfínduʔ} at a hotel: {فِنْدُق|fínduʔ} hotel. Abu Rīm is half joking… only half.
+- line: 8
+  at: 6
+  text: >-
+    {بْوَقِّف شِغِل|bwáʔʔif šíɣil} I stop working: {وقّف|wáʔʔaf} he stopped (lesson 25).
+- line: 11
+  at: 13
+  text: >-
+    {وَيْن ما|wēn ma} wherever, + a verb: wēn ma brūɧ, wherever I go. Like šū ma, whatever, and mīn ma, whoever.
+- line: 15
+  at: 4
+  text: >-
+    {بْغسِّلا|bɣassíla} I'll wash it (f): bɣássil + -a. The pot, rákwi, is feminine.
+- line: 16
+  at: 4
+  text: >-
+    {مِيِّة بِالمِيِّة|míyyi bi-lmíyyi} one hundred per cent, as Adam said of his accent in lesson 81… a little
+    too early.
+culture: >-
+  The Lebanese summer is the season of reunions: emigrants back for August, weddings every Saturday, dinners on
+  balconies that go on past midnight, and plans for next year made over the last coffee. Adam's year in Beirut is
+  only half over. His story, and yours with Lebanese Arabic, goes on in the next course.
+words:
+- {ar: "ربيع", tr: "rabī3", en: "spring"}
+- {ar: "خريف", tr: "xarīf", en: "autumn"}
+- {ar: "فِنْدُق", tr: "fínduʔ", en: "hotel"}
+- {ar: "وَيْن ما", tr: "wēn ma", en: "wherever"}
+exercise1:
+- {ar: "صُحّْتك يا بابا!", tr: "ʂúɧɧtak ya bāba!", en: "Cheers, Dad!"}
+- {ar: "بِالرّبيع الجّبل كْتير حِلو.", tr: "bi-rrabī3 iljábal ktīr ɧílu.", en: "In spring the mountains are very beautiful."}
+- {ar: "نْزِلْنا بِفِنْدُق حدّ البحِر.", tr: "nzílna b-fínduʔ ɧadd ilbáɧir.", en: "We stayed at a hotel by the sea."}
+- {ar: "وَقِّف السّيّارة هوْن.", tr: "wáʔʔif issayyāra hōn.", en: "Stop the car here."}
+- {ar: "وَيْن ما رِحْت، في فُرُن لِبْناني.", tr: "wēn ma ríɧit, fī fúrun libnēni.", en: "Wherever I went, there was a Lebanese bakery."}
+- {ar: "تيْتة، شْتقْتِلِك!", tr: "tēta, štáʔtilik!", en: "Grandma, I miss you!"}
+exercise2:
+- {en: "Cheers!", ar: "صُحّْتْكُن!", tr: "ʂúɧɧitkun!", gaps: [1]}
+- {en: "In the spring.", ar: "بِالرّبيع.", tr: "bi-rrabī3.", gaps: [1]}
+- {en: "Wherever I go.", ar: "وَيْن ما بْروح.", tr: "wēn ma brūɧ.", gaps: [1, 2]}
+- {en: "One hundred per cent Lebanese.", ar: "لِبْناني مِيِّة بِالمِيِّة.", tr: "libnēni míyyi bi-lmíyyi.", gaps: [2, 3]}

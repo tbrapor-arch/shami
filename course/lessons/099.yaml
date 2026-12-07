@@ -1,0 +1,117 @@
+n: 99
+title: {en: "Coming back", ar: "الرّجْعة", tr: "irráj3a"}
+setting: >-
+  Thursday 30 July, Beirut airport, the arrivals hall. Adam, Rīm and Rāmi are waiting for Karīm; Rāmi has parked
+  his taxi, Abu Ali's old one, outside.
+dialogue:
+- who: rami
+  ar: وَيْنو عمّي؟ الطّيّارة وُصْلِت مِن ساعة!
+  tr: wēnu 3ámmi? iʈʈayyāra wúʂlit min sē3a!
+  en: Where's my uncle? The plane landed an hour ago!
+- who: adam
+  ar: هَيْدا هُوِّ! بابا!
+  tr: háyda húwwi! bāba!
+  en: There he is! Dad!
+- who: rami
+  ar: حمْدِالله عالسّلامِة يا عمّي!
+  tr: ɧamdílla 3a-ssalēmi ya 3ámmi!
+  en: Welcome back, uncle!
+- who: father
+  ar: الله يْسلّْمك يا رامي. وإنْتي يا ريم، كيفِك؟ وكيف البيْت؟
+  tr: álla ysállmak ya rāmi. w ínti ya rīm, kīfik? w kīf ilbēt?
+  en: Thank you, Rāmi. And you, Rīm, how are you? And how's the family?
+  lit: and how the-house
+- who: rim
+  ar: 'كِلّْنا مْناح. وبَيّي قال: بُكْرا، المنْقوشِة عَحْسابو!'
+  tr: 'kíllna mnēɧ. w báyyi ʔāl: búkra, ilmanʔūši 3a-ɧsēbu!'
+  en: 'We''re all fine. And Dad says: tomorrow, the manʔūshe is on him!'
+  lit: … on-his-account
+- who: adam
+  ar: بابا، جِبِت الشّنْطة تبع تْيابي؟
+  tr: bāba, jíbit iššánʈa tába3 tyēbi?
+  en: Dad, did you bring the suitcase with my clothes?
+- who: father
+  ar: في خبر حِلو، وخبر مِش حِلو.
+  tr: fī xábar ɧílu, w xábar miš ɧílu.
+  en: There's good news, and not so good news.
+- who: adam
+  ar: الحِلو أوّل.
+  tr: ilɧílu áwwal.
+  en: The good news first.
+- who: father
+  ar: شنْطْتي وُصْلِت.
+  tr: šánʈti wúʂlit.
+  en: My suitcase has arrived.
+- who: adam
+  ar: والمِش حِلو؟
+  tr: w ilmiš ɧílu?
+  en: And the not so good?
+- who: father
+  ar: شنْطْتك… ضلّت بِباريس.
+  tr: šánʈtak… ɖállit bi-bārīs.
+  en: Yours… stayed in Paris.
+- who: adam
+  ar: تْيابي؟! مرّة تانْية؟!
+  tr: tyēbi?! márra tēnyi?!
+  en: My clothes?! Again?!
+- who: rim
+  stage: laughing
+  ar: ولا يْهِمّك. بَيّي عِنْدو قُمْصان كْتير… كِلّا خضْرا!
+  tr: wála yhímmak. báyyi 3índu ʔumʂān ktīr… kílla xáɖra!
+  en: Never mind. My dad has plenty of shirts… all of them green!
+- who: father
+  stage: seeing the old taxi outside
+  ar: والتّكْسي القديم! رامي، عطيني المفاتيح… مِتِل المرّة الماضْيِة!
+  tr: w ittáksi ilʔadīm! rāmi, 3ʈīni -lmafatīɧ… mítil ilmárra -lmāɖyi!
+  en: And the old taxi! Rāmi, give me the keys… like last time!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {وُصْلِت|wúʂlit} it (f) arrived, landed: wúʂil he arrived, wʂílit I arrived.
+- line: 4
+  at: 1
+  text: >-
+    {الله يْسلّْمك|álla ysállmak} the answer to ɧamdílla 3a-ssalēmi (lesson 96): "may God keep you safe" (lesson
+    85).
+- line: 5
+  at: 7
+  text: >-
+    {عَحْسابو|3a-ɧsēbu} on him, at his expense: 3a + {حْساب|ɧsēb} the bill (lesson 34) + -u. ilʔáhwi 3a-ɧsēbi, the
+    coffee's on me.
+- line: 11
+  at: 2
+  text: >-
+    {ضلّت|ɖállit} it (f) stayed, remained: {ضلّ|ɖall} he stayed (lesson 45).
+- line: 13
+  at: 1
+  text: >-
+    {ولا يْهِمّك|wála yhímmak} never mind, don't worry about it, "let nothing worry you". To a woman:
+    {ولا يْهِمِّك|wála yhímmik}.
+- line: 13
+  at: 5
+  text: >-
+    {قُمْصان|ʔumʂān} shirts: plural of ʔamīʂ (lesson 48). The green shirts of lesson 49 are not forgotten.
+culture: >-
+  July and August are the months of the "mughtaribīn", the emigrants who come home for the summer. Flights from
+  Paris, Montreal, Sydney and the Gulf are full, families wait at arrivals with flowers and balloons, and lost
+  suitcases are as much a part of the ritual as the first manʔūshe on the way home.
+words:
+- {ar: "رجْعة", tr: "ráj3a", en: "coming back, return"}
+- {ar: "الله يْسلّْمك", tr: "álla ysállmak", en: "thank you (answer to a welcome)"}
+- {ar: "عَحْسابو", tr: "3a-ɧsēbu", en: "on him, at his expense"}
+- {ar: "ولا يْهِمّك", tr: "wála yhímmak", en: "never mind"}
+- {ar: "قُمْصان", tr: "ʔumʂān", en: "shirts"}
+- {ar: "مفاتيح", tr: "mafatīɧ", en: "keys"}
+exercise1:
+- {ar: "حمْدِالله عالسّلامِة! كيف كانِت الرِّحْلِة؟", tr: "ɧamdílla 3a-ssalēmi! kīf kēnit irríɧli?", en: "Welcome back! How was the trip?"}
+- {ar: "الله يْسلّْمِك.", tr: "álla ysállmik.", en: "Thank you. (to a woman)"}
+- {ar: "القهْوِة عَحْسابي!", tr: "ilʔáhwi 3a-ɧsēbi!", en: "The coffee's on me!"}
+- {ar: "ولا يْهِمّك، بْجِبْلك غيْرا.", tr: "wála yhímmak, bjíblak ɣēra.", en: "Never mind, I'll get you another one."}
+- {ar: "وَيْن المفاتيح؟", tr: "wēn ilmafatīɧ?", en: "Where are the keys?"}
+- {ar: "ضلّيْنا بِالبيْت كِلّ النّهار.", tr: "ɖalláyna bi-lbēt kill innhār.", en: "We stayed home all day."}
+exercise2:
+- {en: "Welcome back, uncle!", ar: "حمْدِالله عالسّلامِة يا عمّي!", tr: "ɧamdílla 3a-ssalēmi ya 3ámmi!", gaps: [1, 2]}
+- {en: "Never mind.", ar: "ولا يْهِمّك.", tr: "wála yhímmak.", gaps: [2]}
+- {en: "We're all fine.", ar: "كِلّْنا مْناح.", tr: "kíllna mnēɧ.", gaps: [1]}
+- {en: "Give me the keys.", ar: "عطيني المفاتيح.", tr: "3ʈīni -lmafatīɧ.", gaps: [2]}

@@ -1,0 +1,129 @@
+n: 94
+title: {en: "Making up", ar: "سامِحْني", tr: "sēmíɧni"}
+setting: >-
+  Saturday 9 May, seven in the morning. Rīm comes down to open the bakery. Adam is already there, sitting on the
+  step with a paper bag. He doesn't look as if he has slept much.
+dialogue:
+- who: rim
+  ar: إنْتَ هوْن؟ عالصُّبُح؟
+  tr: ínta hōn? 3a-ʂʂúbuɧ?
+  en: You're here? This early?
+- who: adam
+  ar: ريم، سامِحْني. ما كان لازِم تِسْمعي هالشّي مِن ندى.
+  tr: rīm, sēmíɧni. ma kēn lēzim tísma3i ha-ššī min náda.
+  en: Rīm, forgive me. You shouldn't have heard that from Náda.
+- who: rim
+  ar: كمِّل.
+  tr: kámmil.
+  en: Go on.
+- who: adam
+  ar: ما بدّي قرِّر لَحالي. بدّي قرِّر معِك… كِلّ شي، سوا.
+  tr: ma báddi ʔárrir la-ɧāli. báddi ʔárrir má3ik… kill šī, sáwa.
+  en: I don't want to decide on my own. I want to decide with you… everything, together.
+- who: rim
+  ar: 'وأنا كمان، سامِحْني. كان معك حقّ: قِلِت "قرارك"… وكان قراري أنا.'
+  tr: 'w ána kamēn, sēmíɧni. kēn má3ak ɧaʔʔ: ʔílit "ʔarārak"… w kēn ʔarāri ána.'
+  en: 'Forgive me too. You were right: I said "your decision"… and it was my decision.'
+- who: adam
+  stage: holding out the bag
+  ar: جِبْتِلّك شي.
+  tr: jibtíllik šī.
+  en: I've brought you something.
+- who: rim
+  ar: منْقوشِة؟… محْروقة!
+  tr: manʔūši?… maɧrūʔa!
+  en: A manʔūshe?… Burnt!
+- who: adam
+  ar: عْمِلْتا أنا، السّاعة خمْسِة الصُّبُح.
+  tr: 3mílta ána, issē3a xámsi -ʂʂúbuɧ.
+  en: I made it myself, at five in the morning.
+- who: rim
+  ar: خمْسِة الصُّبُح؟ وَيْن؟
+  tr: xámsi -ʂʂúbuɧ? wēn?
+  en: Five in the morning? Where?
+- who: adam
+  ar: هوْن، بِالفُرُن. بَيِّك ما خلّاني نام.
+  tr: hōn, bi-lfúrun. báyyik ma xallēni nēm.
+  en: Here, in the bakery. Your dad didn't let me sleep.
+- who: abu_rim
+  stage: coming out with a tray
+  ar: قهْوِة، وحكي، وعجين… كِلّ اللّيْل. هيك بْيِتْعلّم الواحد.
+  tr: ʔáhwi, w ɧáki, w 3ajīn… kill illēl. hēk byit3állam ilwāɧad.
+  en: Coffee, talk and dough… all night. That's how you learn.
+- who: rim
+  ar: وشو تْعلّمِت؟
+  tr: w šū t3allámit?
+  en: And what did you learn?
+- who: adam
+  ar: إنّو المنْقوشِة بدّا وَقِت… وقلْبِك كمان.
+  tr: ínnu ilmanʔūši bádda wáʔit… w ʔálbik kamēn.
+  en: That a manʔūshe needs time… and so does your heart.
+- who: rim
+  stage: laughing, she takes a bite
+  ar: محْروقة… بسّ طيّْبة.
+  tr: maɧrūʔa… bass ʈáyybi.
+  en: Burnt… but good.
+- who: samir
+  stage: arriving for work
+  ar: شو صار هوْن؟ في ريحة حريق!
+  tr: šū ʂār hōn? fī rīɧit ɧarīʔ!
+  en: What's happened here? Something's burning!
+- who: abu_rim
+  ar: ولا شي. بسّ مشْكل مْبارِح.
+  tr: wála šī. bass máškal mbēriɧ.
+  en: Nothing. Just yesterday's quarrel.
+notes:
+- line: 2
+  at: 2
+  text: >-
+    {سامِحْني|sēmíɧni} forgive me, I'm sorry: the imperative of {سامح|sēmaɧ} he forgave, + -ni. The same to a man or
+    a woman in everyday speech.
+- line: 3
+  at: 1
+  text: >-
+    {كمِّل|kámmil} go on!, carry on: {كمّل|kámmal} he continued.
+- line: 4
+  at: 4
+  text: >-
+    {لَحالي|la-ɧāli} on my own, by myself: la-ɧālak, la-ɧāla… {سوا|sáwa} together.
+- line: 6
+  at: 1
+  text: >-
+    {جِبْتِلّك|jibtíllik} I've brought you (f): jibt + -lik (lesson 44).
+- line: 7
+  at: 2
+  text: >-
+    {محْروقة|maɧrūʔa} burnt (f): {محْروق|maɧrūʔ}, from ɧáraʔ he burnt (lesson 37). {حريق|ɧarīʔ} a fire.
+- line: 10
+  at: 5
+  text: >-
+    {خلّاني نام|xallēni nēm} he let me sleep: xálla he let (lesson 90) + -ni. "He didn't let me sleep."
+- line: 11
+  at: 8
+  text: >-
+    {الواحد|ilwāɧad} one, you (in general), "the one": hēk byit3állam ilwāɧad, that's how one learns.
+culture: >-
+  Bakeries in Beirut start long before sunrise: the dough for the day's manʔūshe (za3tar, cheese, kishk) is made in
+  the dark, and by six the first customers are queuing on their way to work. A night spent talking with the baker
+  over coffee and dough is a very Lebanese way to be adopted by a family.
+words:
+- {ar: "سامح", tr: "sēmaɧ", en: "he forgave (sēmíɧni: forgive me)"}
+- {ar: "كمّل", tr: "kámmal", en: "he continued"}
+- {ar: "لَحالي", tr: "la-ɧāli", en: "on my own"}
+- {ar: "سوا", tr: "sáwa", en: "together"}
+- {ar: "محْروق", tr: "maɧrūʔ", en: "burnt"}
+- {ar: "عجين", tr: "3ajīn", en: "dough"}
+- {ar: "الواحد", tr: "ilwāɧad", en: "one, you (in general)"}
+- {ar: "حريق", tr: "ɧarīʔ", en: "fire"}
+exercise1:
+- {ar: "سامِحْني، ما كان قصْدي.", tr: "sēmíɧni, ma kēn ʔáʂdi.", en: "Forgive me, I didn't mean it."}
+- {ar: "كمِّل، عم إسْمعك.", tr: "kámmil, 3am ísma3ak.", en: "Go on, I'm listening."}
+- {ar: "ساكِن لَحالو.", tr: "sēkin la-ɧālu.", en: "He lives on his own."}
+- {ar: "خلّينا نْروح سوا.", tr: "xallīna nrūɧ sáwa.", en: "Let's go together."}
+- {ar: "في ريحة قهْوِة طيّْبة.", tr: "fī rīɧit ʔáhwi ʈáyybi.", en: "There's a nice smell of coffee."}
+- {ar: "بَيّي ما خلّاني روح.", tr: "báyyi ma xallēni rūɧ.", en: "My dad didn't let me go."}
+exercise2:
+- {en: "Forgive me.", ar: "سامِحْني.", tr: "sēmíɧni.", gaps: [1]}
+- {en: "Everything, together.", ar: "كِلّ شي، سوا.", tr: "kill šī, sáwa.", gaps: [3]}
+- {en: "I made it myself.", ar: "عْمِلْتا أنا.", tr: "3mílta ána.", gaps: [1]}
+- {en: "That's how you learn.", ar: "هيك بْيِتْعلّم الواحد.", tr: "hēk byit3állam ilwāɧad.", gaps: [3]}

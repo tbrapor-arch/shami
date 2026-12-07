@@ -1,0 +1,109 @@
+n: 97
+title: {en: "A message from Canada", ar: "رِسالِة مِن كندا", tr: "risēli min kánada"}
+setting: >-
+  Saturday 18 July, lunch at Abu Rāmi and Imm Rāmi's; Tēta has brought Abu Ali along, as usual. Imm Rāmi's phone beeps: a long voice message from Náda. She
+  puts it on speaker, and the whole table goes quiet.
+dialogue:
+- who: nada
+  ar: مرْحبا ماما، بابا، تيْتة، وكِلّ العيْلِة!
+  tr: márɧaba māma, bāba, tēta, w kill il3áyli!
+  en: Hello Mum, Dad, Grandma, and the whole family!
+- who: nada
+  ar: أنا مْنيحة، الحمْدِلله، بسّ شْوَيّ تعْبانة.
+  tr: ána mnīɧa, ilɧámdilla, bass šwayy ta3bāni.
+  en: I'm fine, thank God, but a little tired.
+- who: nada
+  ar: بِباريس، نِمِت عِنْد عمّي كريم، وعِمِلّي مُجدّرة.
+  tr: bi-bārīs, nímit 3ind 3ámmi karīm, w 3imílli mujáddara.
+  en: In Paris I slept at Uncle Karīm's, and he made me mujaddara.
+- who: nada
+  ar: 'وتيْتة، قبِل ما تِسْألي: تبعِك أطْيب.'
+  tr: 'w tēta, ʔábil ma tísʔali: tába3ik áʈyab.'
+  en: 'And Grandma, before you ask: yours is better.'
+- who: teta
+  stage: very satisfied
+  ar: طبْعاً.
+  tr: ʈáb3an.
+  en: Of course.
+- who: nada
+  ar: 'وعمّي شاف الصّورة، وضِحِك، وقال: "بعْرِف! إمّي خبّرِتْني مِن شْهور!"'
+  tr: 'w 3ámmi šēf iʂʂūra, w ɖíɧik, w ʔāl: "bá3rif! ímmi xabbarítni min šhūr!"'
+  en: 'And my uncle saw the photo, and laughed, and said: "I know! My mum told me months ago!"'
+- who: adam
+  ar: تيْتة؟!
+  tr: tēta?!
+  en: Grandma?!
+- who: teta
+  ar: شو؟ هُوِّ إبْني!
+  tr: šū? húwwi íbni!
+  en: What? He's my son!
+- who: nada
+  ar: هوْن بِكندا، كِلّ شي كْبير، والنّاس بْيِقولوا "سوْري" كِلّ دقيقة.
+  tr: hōn b-kánada, kill šī kbīr, w innēs biʔūlu "^Esorry" kill daʔīʔa.
+  en: Here in Canada everything is big, and people say "sorry" every minute.
+- who: nada
+  ar: بسّ في فُرُن لِبْناني حدّ الجامْعة! وصاحِب الفُرُن مِن بيْروت… وبْيَعْرف أبو علي!
+  tr: bass fī fúrun libnēni ɧadd ijjēm3a! w ʂāɧib ilfúrun min bērūt… w byá3rif ábu 3áli!
+  en: But there's a Lebanese bakery next to the university! And the owner is from Beirut… and he knows Abu Ali!
+- who: driver
+  stage: proudly
+  ar: طبْعاً بْيَعْرِفْني. كِلّ الدِّنْيِا بْتَعْرِفْني!
+  tr: ʈáb3an byá3rifni. kill iddínyi bta3rífni!
+  en: Of course he knows me. The whole world knows me!
+- who: nada
+  ar: وإنْتَ يا رامي… غسّلِت الرّكْوِة؟
+  tr: w ínta ya rāmi… ɣassálit irrákwi?
+  en: And you, Rāmi… have you washed the coffee pot?
+- who: rami
+  ar: كيف عِرْفِت إنّي ما غسّلْتا؟!
+  tr: kīf 3írfit ínni ma ɣassálta?!
+  en: How did she know I haven't washed it?!
+notes:
+- line: 2
+  at: 3
+  text: >-
+    {الحمْدِلله|ilɧámdilla} thank God: the same words as in lesson 7, Adam's first voice message. Now it is Náda's
+    turn to be the new arrival.
+- line: 3
+  at: 6
+  text: >-
+    {عِمِلّي|3imílli} he made me, he made for me: 3ímil + -li (lesson 44).
+- line: 4
+  at: 2
+  text: >-
+    {قبِل ما تِسْألي|ʔábil ma tísʔali} before you ask (f): ʔábil ma + the plain form (lesson 46).
+- line: 6
+  at: 4
+  text: >-
+    {ضِحِك|ɖíɧik} he laughed (lesson 71): šēf, ɖíɧik, ʔāl, three verbs in a row, as in a story.
+- line: 10
+  at: 7
+  text: >-
+    {صاحِب الفُرُن|ʂāɧib ilfúrun} the owner of the bakery: {صاحِب|ʂāɧib} owner (lesson 31).
+- line: 11
+  at: 4
+  text: >-
+    {الدِّنْيِا|iddínyi} the world: kill iddínyi, everybody, "the whole world". Also the weather: iddínyi 3am
+    tšátti, it's raining.
+- line: 13
+  at: 5
+  text: >-
+    {غسّلْتا|ɣassálta} I washed it: ɣassálit + -a, the i drops (lesson 26).
+culture: >-
+  Wherever the Lebanese go, a Lebanese bakery, restaurant or grocery seems to be there already, from Montreal to
+  São Paulo and Abidjan. Montreal alone has tens of thousands of Lebanese, and the first question between two of
+  them abroad is always the same: "where are you from in Lebanon?"… usually followed by a cousin in common.
+words:
+- {ar: "دِنْيِا", tr: "dínyi", en: "world; weather"}
+exercise1:
+- {ar: "ضِحْكِت كْتير لمّا شافِت الصّورة.", tr: "ɖíɧkit ktīr lámma šēfit iʂʂūra.", en: "She laughed a lot when she saw the photo."}
+- {ar: "طبْعاً بِجي معك.", tr: "ʈáb3an bíji má3ak.", en: "Of course I'll come with you."}
+- {ar: "مين صاحِب هالسّيّارة؟", tr: "mīn ʂāɧib ha-ssayyāra?", en: "Who's the owner of this car?"}
+- {ar: "قبِل ما تْروح، عِمِلّي قهْوِة.", tr: "ʔábil ma trūɧ, 3imílli ʔáhwi.", en: "Before he left, he made me a coffee."}
+- {ar: "كِلّ الدِّنْيِا بْتَعْرف هالقِصّة.", tr: "kill iddínyi btá3rif ha-lʔíʂʂa.", en: "Everybody knows this story."}
+- {ar: "ريم بعتِتْلي رِسالِة طَويلِة.", tr: "rīm ba3atítli risēli ʈawīli.", en: "Rīm sent me a long message."}
+exercise2:
+- {en: "Náda is fine, thank God.", ar: "ندى مْنيحة، الحمْدِلله.", tr: "náda mnīɧa, ilɧámdilla.", gaps: [3]}
+- {en: "Before you ask.", ar: "قبِل ما تِسْألي.", tr: "ʔábil ma tísʔali.", gaps: [3]}
+- {en: "The whole world knows me!", ar: "كِلّ الدِّنْيِا بْتَعْرِفْني!", tr: "kill iddínyi bta3rífni!", gaps: [2]}
+- {en: "He laughed.", ar: "ضِحِك.", tr: "ɖíɧik.", gaps: [1]}

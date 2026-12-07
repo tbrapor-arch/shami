@@ -1,0 +1,127 @@
+n: 96
+title: {en: "Goodbye", ar: "بِالسّلامِة", tr: "bi-ssalēmi"}
+setting: >-
+  Wednesday 15 July, five in the morning, Beirut airport. The whole family has come to see Náda off, with one
+  suitcase of clothes and one of makdūs.
+dialogue:
+- who: imm_rami
+  stage: in tears
+  ar: جِبْتي الباسْبوْر؟ والتّذْكرة؟ والمكْدوس؟
+  tr: jíbti ilpāspōr? w ittázkara? w ilmakdūs?
+  en: Have you got your passport? And the ticket? And the makdūs?
+- who: nada
+  ar: أيْه يا ماما، جِبِت كِلّ شي.
+  tr: ē ya māma, jíbit kill šī.
+  en: Yes, Mum, I've got everything.
+- who: abu_rami
+  ar: تْروحي وتِرْجعي بِالسّلامِة يا بابا.
+  tr: trūɧi w tírja3i bi-ssalēmi ya bāba.
+  en: Go and come back safely, sweetheart.
+  lit: … o daddy
+- who: teta
+  ar: 'الله معِك يا تيْتة. وانْتِبْهي عَحالِك: هونيك برِد كْتير!'
+  tr: 'álla má3ik ya tēta. w ntíbhi 3a-ɧālik: hunīk bárid ktīr!'
+  en: 'God be with you, darling. And look after yourself: it''s very cold there!'
+- who: nada
+  ar: تيْتة، نِحْنا بِتمّوز!
+  tr: tēta, níɧna b-tammūz!
+  en: Grandma, it's July!
+- who: teta
+  ar: وبِالشِّتي؟ ما في تيْتة هونيك تْعطيكي حْرام!
+  tr: w bi-ššíti? ma fī tēta hunīk t3ʈīki ɧrēm!
+  en: And in the winter? There's no grandma over there to give you a blanket!
+- who: rami
+  stage: hugging her
+  ar: ومين رح يْخبِّر تيْتة كِلّ شي هلّق؟
+  tr: w mīn raɧ yxábbir tēta kill šī hállaʔ?
+  en: And who's going to tell Grandma everything now?
+- who: nada
+  ar: إنْتَ يا رامي. وما تِنْسى الرّكْوِة.
+  tr: ínta ya rāmi. w ma tínsi -rrákwi.
+  en: You, Rāmi. And don't forget the coffee pot.
+- who: adam
+  stage: handing her an envelope
+  ar: وهَيْدي لَبابا، بِباريس.
+  tr: w háydi la-bāba, bi-bārīs.
+  en: And this is for Dad, in Paris.
+- who: nada
+  ar: شو فيها؟
+  tr: šū fīha?
+  en: What's in it?
+- who: adam
+  ar: صورة… أنا وريم. ما بدّي يَعْرف مِن حدا تاني.
+  tr: ʂūra… ána w rīm. ma báddi yá3rif min ɧáda tēni.
+  en: A photo… of Rīm and me. I don't want him to hear it from anyone else.
+- who: nada
+  ar: شاطِر، تْعلّمِت! يَلّا… بْطمِّن بالْكُن أوّل ما أوصل.
+  tr: šāʈir, t3allámit! yálla… bʈámmin bēlkun áwwal ma ūʂal.
+  en: Good boy, you've learnt! Right… I'll let you know as soon as I land.
+- who: rami
+  stage: once she has gone through passport control, waving hard at a girl in a red dress
+  ar: باي ندى! باي!
+  tr: ^Ebye náda! ^Ebye!
+  en: Bye, Náda! Bye!
+- who: adam
+  ar: رامي… هَيْدي مِش ندى. مِتِل يوْم وْصِلِت أنا عالمطار!
+  tr: rāmi… háydi miš náda. mítil yōm wʂílit ána 3a-lmaʈār!
+  en: Rāmi… that's not Náda. Just like the day I arrived at the airport!
+- who: rami
+  ar: مرّة تانْية؟!
+  tr: márra tēnyi?!
+  en: Again?!
+notes:
+- line: 3
+  at: 3
+  text: >-
+    {بِالسّلامِة|bi-ssalēmi} safely, "with safety": trūɧ w tírja3 bi-ssalēmi, have a good trip and come back safe,
+    the classic farewell. To welcome someone back: {حمْدِالله عالسّلامِة|ɧamdílla 3a-ssalēmi}.
+- line: 3
+  at: 4
+  text: >-
+    {يا بابا|ya bāba} "o daddy", said by a father to his daughter: parents and grandparents call a child by their
+    own title. Tēta does the same: {يا تيْتة|ya tēta}, "o grandma", to her granddaughter.
+- line: 4
+  at: 5
+  text: >-
+    {انْتِبْهي عَحالِك|ntíbhi 3a-ɧālik} look after yourself (f): {انْتِبِه|ntíbih} he paid attention, {حالِك|ɧālik}
+    yourself.
+- line: 6
+  at: 1
+  text: >-
+    {الشِّتي|iššíti} the winter, also the rain (lesson 51).
+- line: 12
+  at: 4
+  text: >-
+    {بْطمِّن بالْكُن|bʈámmin bēlkun} I'll put your minds at rest, I'll let you know I'm safe: {طمّن|ʈámman} he
+    reassured, {بال|bēl} mind.
+- line: 12
+  at: 6
+  text: >-
+    {أوّل ما|áwwal ma} as soon as, "the first (moment) that", + the plain form: áwwal ma ūʂal, as soon as I arrive.
+- line: 14
+  at: 5
+  text: >-
+    {مِتِل يوْم|mítil yōm} like the day (when): back to lesson 1, when Rāmi greeted the wrong man at the airport.
+culture: >-
+  Beirut airport sees more tears than most: in the departures hall whole families come to see one person off, with
+  last-minute parcels, phone calls to aunts who couldn't come, and the same blessings again and again. A few weeks
+  later, the arrivals hall fills for the summer, when the emigrants come home.
+words:
+- {ar: "بِالسّلامِة", tr: "bi-ssalēmi", en: "safely (goodbye)"}
+- {ar: "حمْدِالله عالسّلامِة", tr: "ɧamdílla 3a-ssalēmi", en: "welcome back, glad you arrived safely"}
+- {ar: "انْتِبِه", tr: "ntíbih", en: "he paid attention, took care"}
+- {ar: "طمّن", tr: "ʈámman", en: "he reassured"}
+- {ar: "بال", tr: "bēl", en: "mind"}
+- {ar: "أوّل ما", tr: "áwwal ma", en: "as soon as"}
+exercise1:
+- {ar: "روح وارْجع بِالسّلامِة!", tr: "rūɧ w írja3 bi-ssalēmi!", en: "Have a good trip and come back safe!"}
+- {ar: "حمْدِالله عالسّلامِة يا بابا!", tr: "ɧamdílla 3a-ssalēmi ya bāba!", en: "Welcome back, Dad!"}
+- {ar: "انْتِبْهي عالطّريق.", tr: "ntíbhi 3a-ʈʈarīʔ.", en: "Mind the road."}
+- {ar: "أوّل ما أوصل، بْتلْفِنْلك.", tr: "áwwal ma ūʂal, btalfínlak.", en: "As soon as I arrive, I'll phone you."}
+- {ar: "طمِّنّي عنّك.", tr: "ʈammínni 3ánnak.", en: "Let me know how you are."}
+- {ar: "بِالشِّتي في تلِج عالجبل.", tr: "bi-ššíti fī tálij 3a-ljábal.", en: "In winter there's snow on the mountain."}
+exercise2:
+- {en: "Go and come back safely.", ar: "تْروحي وتِرْجعي بِالسّلامِة.", tr: "trūɧi w tírja3i bi-ssalēmi.", gaps: [3]}
+- {en: "Look after yourself.", ar: "انْتِبْهي عَحالِك.", tr: "ntíbhi 3a-ɧālik.", gaps: [1]}
+- {en: "As soon as I arrive.", ar: "أوّل ما أوصل.", tr: "áwwal ma ūʂal.", gaps: [1, 2]}
+- {en: "From anyone else.", ar: "مِن حدا تاني.", tr: "min ɧáda tēni.", gaps: [3]}

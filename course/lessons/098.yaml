@@ -1,0 +1,89 @@
+n: 98
+review: true
+title: {en: "Revision 14", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  The last revision of the course. Polite talk, a quarrel and the words to make up, a last class, a goodbye at the
+  airport and a message from the other side of the world: you have read all of it in Lebanese.
+setting: >-
+  Monday 27 July, late at night. Adam writes in his diary. His father lands on Thursday.
+dialogue:
+- who: adam
+  ar: بِنيْسان، صاحِب المدْرسِة قلّي "حضِرْتك"… لَحدّ ما عِرِف مين بَيّي.
+  tr: b-nīsēn, ʂāɧib ilmádrasi ʔálli "ɧáɖirtak"… la-ɧádd ma 3írif mīn báyyi.
+  en: In April, the owner of the school called me "ɧáɖirtak"… until he found out who my father was.
+- who: adam
+  ar: بِأيّار، ريم وأنا تْخانقْنا بِنُصّ الشّارِع. وتاني يوْم، قِلْنا "سامِحْني"… مع منْقوشِة محْروقة.
+  tr: b-ayyār, rīm w ána txēnaʔna b-nuʂʂ iššēri3. w tēni yōm, ʔílna "sēmíɧni"… ma3 manʔūši maɧrūʔa.
+  en: In May, Rīm and I quarrelled in the middle of the street. And the next day we said "forgive me"… with a burnt manʔūshe.
+- who: adam
+  ar: 'بِحْزيْران، آخِر صفّ: أبو علي قال تْلات كلِمات فْرِنْساوي، وتيْتة سجّلِت لَأيْلول.'
+  tr: 'b-ɧzērān, ēxir ʂaff: ábu 3áli ʔāl tlēt kalimēt frinsēwi, w tēta sajjálit la-aylūl.'
+  en: 'In June, the last class: Abu Ali said three words of French, and Grandma has signed up for September.'
+- who: adam
+  ar: ندى سافرِت بِخمْسْتاعِش تمّوز. قِلْنالا "روحي وارْجعي بِالسّلامِة"، ورامي ودّع وِحْدِة تانْية.
+  tr: náda sēfarit b-xamstā3iš tammūz. ʔilnēla "rūɧi w írja3i bi-ssalēmi", w rāmi wádda3 wíɧdi tēnyi.
+  en: Náda left on the 15th of July. We told her "go and come back safely", and Rāmi waved goodbye to another girl.
+- who: adam
+  ar: والخميس، بابا جايي، ورح يْنام عِنْدي شهِر كامِل. بِيْشخِّر… بسّ أنا مبْسوط.
+  tr: w ilxamīs, bāba jēyi, w raɧ ynēm 3índi šáhir kēmil. bišáxxir… bass ána mabsūʈ.
+  en: And on Thursday Dad's coming, and he's sleeping at my place for a whole month. He snores… but I'm happy.
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {لَحدّ ما|la-ɧádd ma} until, + a verb: la-ɧádd ma 3írif, until he found out.
+- line: 4
+  at: 10
+  text: >-
+    {ودّع|wádda3} he said goodbye to, saw off: Rāmi waved goodbye… to the wrong girl.
+review_sections:
+- title: "1 Polite talk"
+  rows:
+  - ["حضِرْتك، حضِرْتِك", "ɧáɖirtak, ɧáɖirtik", "you (polite, m, f) (lesson 92)"]
+  - ["إذا مسْموح", "íza masmūɧ", "if I may"]
+  - ["شُكْراً عَلُطْفك", "šúkran 3a-lúʈfak", "thank you, that's kind of you"]
+- title: "2 Quarrelling"
+  rows:
+  - ["يِمْكِن، مِش أكيد", "yímkin, miš akīd", "maybe, not definitely (lesson 93)"]
+  - ["لِأنّو ما فكّرِت فيه", "li-ánnu ma fakkárit fī", "because I didn't think about it"]
+  - ["تِصْبح عَلى خيْر", "tíʂbaɧ 3ála xēr", "good night"]
+- title: "3 Making up"
+  rows:
+  - ["سامِحْني", "sēmíɧni", "forgive me (lesson 94)"]
+  - ["ما بدّي قرِّر لَحالي", "ma báddi ʔárrir la-ɧāli", "I don't want to decide on my own"]
+  - ["كِلّ شي، سوا", "kill šī, sáwa", "everything, together"]
+- title: "4 Last and so that"
+  rows:
+  - ["آخِر صفّ، آخِر يوْم", "ēxir ʂaff, ēxir yōm", "the last class, the last day (lesson 95)"]
+  - ["تَتِحْكي مِتْلْنا", "ta-tíɧki mítlna", "so that you talk like us"]
+  - ["كِنِت مْفكِّر إنّو…", "kínit mfákkir ínnu…", "I thought that…"]
+- title: "5 Goodbye and welcome back"
+  rows:
+  - ["روح وارْجع بِالسّلامِة", "rūɧ w írja3 bi-ssalēmi", "have a good trip and come back safe (lesson 96)"]
+  - ["انْتِبْهي عَحالِك", "ntíbhi 3a-ɧālik", "look after yourself (f)"]
+  - ["أوّل ما أوصل", "áwwal ma ūʂal", "as soon as I arrive"]
+  - ["حمْدِالله عالسّلامِة", "ɧamdílla 3a-ssalēmi", "welcome back"]
+- title: "6 A voice message"
+  rows:
+  - ["أنا مْنيحة، الحمْدِلله", "ána mnīɧa, ilɧámdilla", "I'm fine, thank God (lesson 97)"]
+  - ["قبِل ما تِسْألي", "ʔábil ma tísʔali", "before you ask"]
+  - ["كِلّ الدِّنْيِا بْتَعْرِفْني", "kill iddínyi bta3rífni", "the whole world knows me"]
+closing: >-
+  Ninety-eight lessons. Two more, and the first part of Adam's year is complete. Whatever you do, don't stop now:
+  the second wave goes on, and every lesson you say again from the English is one more step towards speaking.
+words:
+- {ar: "لَحدّ ما", tr: "la-ɧádd ma", en: "until (+ verb)"}
+- {ar: "ودّع", tr: "wádda3", en: "he said goodbye to"}
+- {ar: "شخّر", tr: "šáxxar", en: "he snored"}
+exercise1:
+- {ar: "اِسْتنّيت لَحدّ ما وِصْلِت.", tr: "stannēt la-ɧádd ma wúʂlit.", en: "I waited until she arrived."}
+- {ar: "رِحْنا عالمطار نْوَدِّع ندى.", tr: "ríɧna 3a-lmaʈār nwáddi3 náda.", en: "We went to the airport to see Náda off."}
+- {ar: "سامِحْني، تأخّرِت.", tr: "sēmíɧni, tʔaxxárit.", en: "Forgive me, I'm late."}
+- {ar: "تْخانقوا بسّ تْصالْحوا.", tr: "txēnaʔu bass tʂālaɧu.", en: "They quarrelled but they made up."}
+- {ar: "تِصْبحوا عَلى خيْر.", tr: "tíʂbaɧu 3ála xēr.", en: "Good night, everyone."}
+- {ar: "حمْدِالله عالسّلامِة يا ندى!", tr: "ɧamdílla 3a-ssalēmi ya náda!", en: "Welcome back, Náda!"}
+exercise2:
+- {en: "Until he found out.", ar: "لَحدّ ما عِرِف.", tr: "la-ɧádd ma 3írif.", gaps: [1, 2]}
+- {en: "Forgive me.", ar: "سامِحْني.", tr: "sēmíɧni.", gaps: [1]}
+- {en: "Come back safely.", ar: "ارْجعي بِالسّلامِة.", tr: "írja3i bi-ssalēmi.", gaps: [2]}
+- {en: "Welcome back.", ar: "حمْدِالله عالسّلامِة.", tr: "ɧamdílla 3a-ssalēmi.", gaps: [1]}
