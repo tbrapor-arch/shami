@@ -74,10 +74,10 @@ lessons:
 - {n: 162, en: "Tēta's kibbeh on video", grammar: "instructions: plural imperative and verbal nouns", theme: "the kitchen"}
 - {n: 163, en: "Revision 9", review: true}
 # Week 10 · The wedding (summer 2028) · everything together
-- {n: 164, en: "Preparations"}
-- {n: 165, en: "Who sits where"}
-- {n: 166, en: "Everyone arrives"}
-- {n: 167, en: "The zaffe"}
-- {n: 168, en: "Speeches"}
-- {n: 169, en: "The morning after"}
+- {n: 164, en: "Preparations", grammar: "dates, times and plans", theme: "time"}
+- {n: 165, en: "Who sits where", grammar: "places: next to, opposite, behind", theme: "prepositions"}
+- {n: 166, en: "Everyone arrives", grammar: "welcoming guests", theme: "everyday verbs"}
+- {n: 167, en: "The zaffe", grammar: "describing: adjectives and the elative", theme: "adjectives"}
+- {n: 168, en: "Speeches", grammar: "speaking in public; past habits with kēn", theme: "books and paper"}
+- {n: 169, en: "The morning after", grammar: "still and already: bá3d + pronoun", theme: "adverbs"}
 - {n: 170, en: "Conclusion", review: true}

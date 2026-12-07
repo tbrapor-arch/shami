@@ -1,0 +1,155 @@
+n: 168
+title: {en: "Speeches", ar: "كِلْمِة وقصيدِة", tr: "kílmi w ʔaʂīdi"}
+setting: >-
+  Saturday 26 August, near midnight, Tēta's street. Dinner is over, the dabke has paused, the generator hums behind
+  Abu Nabīl's table. Karīm stands up with a glass and a folded sheet of paper. Rāmi has kept the extra chair empty all
+  evening; Zēna has only just arrived, off her shift at Samīr's bakery.
+dialogue:
+- who: father
+  ar: مسا الخيْر. كتبِت كِلْمِة… بسّ نْسيت عْويْناتي.
+  tr: mása -lxēr. katábit kílmi… bass nsīt 3wēnēti.
+  en: Good evening. I've written a speech… but I've forgotten my glasses.
+- who: driver
+  ar: إقْرا مِن قلْبك، يا كريم. القلْب ما بدّو عْويْنات.
+  tr: íʔra min ʔálbak, ya karīm. ilʔálb ma báddu 3wēnēt.
+  en: Read from your heart, Karīm. The heart doesn't need glasses.
+- who: father
+  stage: folding the paper away
+  ar: قبِل تْلاتين سِنِة سافرِت مِن بيْروت. هلّق رْجِعِت، وإبْني صار إبْن الحيّ.
+  tr: ʔábil tlētīn síni sēfarit min bērūt. hállaʔ rjí3it, w íbni ʂār íbn ilɧayy.
+  en: Thirty years ago I left Beirut. Now I've come back, and my son has become a son of the neighbourhood.
+- who: father
+  ar: ريم، أهْلا فيكي بِالعَيْلِة. وإنْتَ يا آدم… إنْتَ أحْلى قِصّة كتبْتا بْحَياتي.
+  tr: rīm, áhla fīki bi-l3áyli. w ínta ya ādam… ínta áɧla ʔíʂʂa katábta b-ɧayāti.
+  en: Rīm, welcome to the family. And you, Adam… you're the most beautiful story I've written in my life.
+- who: driver
+  ar: وهلّق، قصيدِة! كتبِت أرْبعين بيْت لَلعريس والعروس.
+  tr: w hállaʔ, ʔaʂīdi! katábit arb3īn bēt la-l3arīs w il3arūs.
+  en: And now, a poem! I've written forty verses for the groom and the bride.
+- who: teta
+  ar: أرْبعين؟! يا أبو علي، خلّيهُن أرْبْعة.
+  tr: arb3īn?! ya ábu 3áli, xallīhun árb3a.
+  en: Forty?! Abu Ali, make it four.
+- who: driver
+  ar: طيِّب… أرْبْعة. بسّ طْوال كْتير.
+  tr: ʈáyyib… árb3a. bass ʈwāl ktīr.
+  en: All right… four. But very long ones.
+- who: rami
+  stage: after the applause
+  ar: وهلّق، تيْتة! تيْتة رح تْغنّي.
+  tr: w hállaʔ, tēta! tēta raɧ tɣánni.
+  en: And now, Tēta! Tēta is going to sing.
+- who: teta
+  stage: standing; the street falls silent
+  ar: هَيْدي الأُغْنِيِّة كان جِدّك يْغنّيلي ياها تحْت الشِّبّاك.
+  tr: háydi -lʔuɣníyyi kēn jíddak yɣannīli yēha taɧt iššibbēk.
+  en: Your grandfather used to sing me this song under the window.
+- who: adam
+  stage: when she has finished, very quietly
+  ar: تيْتة… ما في كْلام.
+  tr: tēta… ma fī klēm.
+  en: Tēta… there are no words.
+- who: rami
+  stage: standing up, a little pale
+  ar: يا جماعة، عِنْدي كِلْمِة زْغيرة. الكِرْسي الزْيادِة… كان لَزينة.
+  tr: ya jamē3a, 3índi kílmi zɣīri. ilkírsi -zzyēdi… kēn la-zēna.
+  en: Everyone, I have a few words to say. The extra chair… was for Zēna.
+- who: driver
+  ar: زينة؟! حفيدْتي؟!
+  tr: zēna?! ɧafīdti?!
+  en: Zēna?! My granddaughter?!
+- who: zeina
+  ar: إيْه يا جِدّو. مِن الاِفْتِتاحِيِّة.
+  tr: ē ya jíddu. min ilʔiftitāɧíyyi.
+  en: Yes, Grandpa. Since the opening.
+- who: teta
+  ar: 'هلّق فْهِمِت ليْش الفيدْيو فيه عشِرْتلاف مُشاهدِة: خمْسْتلاف مِنُّن رامي.'
+  tr: 'hállaʔ fhímit lēš ilvīdyo fī 3aširtalēf mušēhadi: xamstalēf mínnun rāmi.'
+  en: 'Now I understand why the video has ten thousand views: five thousand of them are Rāmi.'
+- who: samir
+  ar: بِفُرْني؟! قِدّام عْيوني؟! وأنا ما عْرِفِت شي؟
+  tr: bi-fúrni?! ʔiddēm 3yūni?! w ána ma 3rífit šī?
+  en: In my bakery?! Right in front of my eyes?! And I didn't know a thing?
+- who: imm_hala
+  ar: يا سمير، هوْن ما في أسْرار… إلّا عِنْدك.
+  tr: ya samīr, hōn ma fī asrār… ílla 3índak.
+  en: Samīr, here there are no secrets… except at your place.
+- who: driver
+  ar: يا رامي، إذا بدّك زينة، بْتِجي عالقهْوِة. وأنا بْقِلّك "مْنِحْكي".
+  tr: ya rāmi, íza báddak zēna, btíji 3a-lʔáhwi. w ána bʔíllak "mníɧki".
+  en: Rāmi, if you want Zēna, you'll come for coffee. And I'll tell you "we'll talk".
+- who: teta
+  ar: وهيْك… بيبلِّش كْتاب جْديد.
+  tr: w hēk… bibálliš ktēb jdīd.
+  en: And so… a new book begins.
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {كِلْمِة|kílmi} a word; a speech: ʔāl kílmi, to give a speech. {عْويْناتي|3wēnēti} my glasses: 3wēnēt, glasses.
+- line: 2
+  at: 1
+  text: >-
+    {إقْرا مِن قلْبك|íʔra min ʔálbak} read from your heart: a joke on the glasses; the usual phrase is íɧki min ʔálbak, speak from your heart.
+- line: 3
+  at: 4
+  text: >-
+    {سافرِت|sēfarit} I left, I went abroad: sēfar, he travelled (P10, "if I hadn't left").
+    {إبْن الحيّ|íbn ilɧayy} a son of the neighbourhood: one of us.
+- line: 4
+  at: 10
+  text: >-
+    {قِصّة|ʔíʂʂa} story. {كتبْتا|katábta} I wrote it: katábit + -a, the helping vowel drops.
+- line: 5
+  at: 5
+  text: >-
+    {بيْت|bēt} verse, line of a poem: the same word as house (lesson 7).
+- line: 9
+  at: 3
+  text: >-
+    {كان… يْغنّيلي ياها|kēn… yɣannīli yēha} he used to sing it to me: kēn + present, a past habit. The song itself
+    stays Tēta's: listen to the old moon songs yourself.
+- line: 10
+  at: 2
+  text: >-
+    {ما في كْلام|ma fī klēm} there are no words: klēm, speech, words, talk.
+- line: 11
+  at: 1
+  text: >-
+    {يا جماعة|ya jamē3a} everyone, folks: how a speech or a remark to a group begins.
+- line: 17
+  at: 9
+  text: >-
+    {بْقِلّك "مْنِحْكي"|bʔíllak "mníɧki"} I'll tell you "we'll talk": Abu Rīm's word (P11), now in Abu Ali's mouth.
+boxes:
+- title: "Words of the theme: books and paper"
+  text: >-
+    {كْتاب، كُتُب|ktēb, kútub} book, books · {مكْتبِة|máktabi} library, bookshop · {صفْحة|ʂáfɧa} page ·
+    {رِواية|riwēyi} novel · {قِصّة، قِصص|ʔíʂʂa, ʔíʂaʂ} story, stories · {كاتِب|kētib} writer · {شِعِر|ší3ir} poetry ·
+    {قصيدِة، قصايِد|ʔaʂīdi, ʔaʂāyid} poem, poems · {شاعِر|šē3ir} poet · {جريدِة|jarīdi} newspaper · {مقال|maʔāl}
+    article · {عِنْوان|3inwān} headline; address · {نشر|nášar} he published · {طبع|ʈába3} he printed · {قلم|ʔálam}
+    pen · {قلم رْصاص|ʔálam rʂāʂ} pencil · {محّايِة|maɧɧāyi} eraser · {حِبِر|ɧíbir} ink · {ورق|wáraʔ} paper · {ورْقة|wárʔa}
+    a sheet of paper · {مْقصّ|mʔaʂʂ} scissors · {دبّوس|dabbūs} pin; staple · {نِسْخة|nísxa} copy · {مرْجِع|márji3}
+    reference book.
+culture: >-
+  Speeches at a Lebanese wedding are short, or are meant to be. The fathers speak, sometimes a grandparent, and very
+  often a poet of the family or the village improvises verses for the couple, in zajal or in classical style. A
+  wedding is also where many future weddings begin: half the street is watching who dances with whom.
+words:
+- {ar: "عْويْنات", tr: "3wēnēt", en: "glasses"}
+- {ar: "إبْن الحيّ", tr: "íbn ilɧayy", en: "a son of the neighbourhood, a local"}
+- {ar: "كْلام", tr: "klēm", en: "words, speech, talk"}
+- {ar: "يا جماعة", tr: "ya jamē3a", en: "everyone, folks"}
+- {ar: "طْوال", tr: "ʈwāl", en: "long (pl)"}
+exercise1:
+- {ar: "نْسيت عْويْناتي بِالبيْت.", tr: "nsīt 3wēnēti bi-lbēt.", en: "I've forgotten my glasses at home."}
+- {ar: "إقْرا مِن قلْبك.", tr: "íʔra min ʔálbak.", en: "Read from your heart."}
+- {ar: "أهْلا فيكي بِالعَيْلِة.", tr: "áhla fīki bi-l3áyli.", en: "Welcome to the family (f)."}
+- {ar: "يا جماعة، عِنْدي كِلْمِة زْغيرة.", tr: "ya jamē3a, 3índi kílmi zɣīri.", en: "Everyone, I have a few words to say."}
+- {ar: "ما في كْلام.", tr: "ma fī klēm.", en: "There are no words."}
+exercise2:
+- {en: "I've forgotten my glasses.", ar: "نْسيت عْويْناتي.", tr: "nsīt 3wēnēti.", gaps: [2]}
+- {en: "A son of the neighbourhood.", ar: "إبْن الحيّ.", tr: "íbn ilɧayy.", gaps: [1]}
+- {en: "Forty verses.", ar: "أرْبعين بيْت.", tr: "arb3īn bēt.", gaps: [2]}
+- {en: "There are no words.", ar: "ما في كْلام.", tr: "ma fī klēm.", gaps: [3]}
+- {en: "A new book.", ar: "كْتاب جْديد.", tr: "ktēb jdīd.", gaps: [1]}

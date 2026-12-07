@@ -5,6 +5,8 @@ day, a story told in dialogues, notes that explain only what is needed, and a re
 lessons are longer, the language is richer, and the learner meets the registers of real life: formal visits, the
 news, messages, stories, songs and work.
 
+**Status: complete.** All 70 lessons (P1–P70) are written, checked and in the app (December 2026).
+
 ## Shape
 
 | | First course (71–100) | Perfectionnement P1–P14 | P15–P42 | P43–P70 |

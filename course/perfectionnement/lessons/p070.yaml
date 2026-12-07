@@ -1,0 +1,103 @@
+n: 170
+review: true
+title: {en: "Conclusion", ar: "الخِتام", tr: "ilxitēm"}
+intro: >-
+  The last lesson of the Perfectionnement. Nothing new today: read Adam's last diary entry, then the recap of the
+  wedding week, then go back to the six theme boxes: time, prepositions, everyday verbs, adjectives, books and paper,
+  adverbs. After that, go back to the beginning and read the whole story again: you will understand much more than
+  the first time.
+setting: >-
+  Monday 28 August, evening, a hotel balcony in Cyprus. Adam writes the last page of his diary. Rīm is asleep.
+dialogue:
+- who: adam
+  ar: ندى وُصْلِت مع غسّان، وتيْتة كتبِت كِلّ شي عالرِّزْنامة. إمّ رامي ما قالِت ولا كِلْمِة… وهَيْدا كان مْنيح.
+  tr: náda wúʂlit ma3 ɣassān, w tēta kátabit kill šī 3a-rriznēma. imm rāmi ma ʔālit wála kílmi… w háyda kēn mnīɧ.
+  en: Náda arrived with Ghassān, and Tēta wrote everything on the calendar. Imm Rāmi didn't say a word… and that was a good sign.
+- who: adam
+  ar: تيْتة حطِّت أبو نبيل وَرا الموْتوْر، ورامي طلب كِرْسي زْيادِة لَحدا.
+  tr: tēta ɧáʈʈit ábu nabīl wára -lmōtōr, w rāmi ʈálab kírsi zyēdi la-ɧáda.
+  en: Tēta put Abu Nabīl behind the generator, and Rāmi asked for an extra chair for someone.
+- who: adam
+  ar: هالة وإمّا وُصْلوا مِن الشّام، وإبِن عمّ أبو علي مِن أُسْتْرالْيا. والكِبِّة كانِت طيبة… بسّ كان بدّا شْوَيّ بْهار.
+  tr: hāla w ímma wúʂlu min iššēm, w íbin 3amm ábu 3áli min ustrālya. w ilkíbbi kēnit ʈībi… bass kēn bádda šwayy bhār.
+  en: Hāla and her mother came from Damascus, and Abu Ali's cousin from Australia. And the kibbeh was good… but it needed a bit of spice.
+- who: adam
+  ar: التّكْسي مِشي ع مهِل، ووِقِف حدّ العِرِس. بيّي حِكي مِن قلْبو، وتيْتة غنِّت، وما حدا حِكي.
+  tr: ittáksi míši 3a máhil, w wíʔif ɧadd il3íris. báyyi ɧíki min ʔálbu, w tēta ɣánnit, w ma ɧáda ɧíki.
+  en: The taxi went slowly, and stopped next to the wedding. My father spoke from his heart, Tēta sang, and nobody said a word.
+- who: adam
+  ar: الكِرْسي الزْيادِة كان لَزينة. وسمير وهالة… عالقهْوِة بِالشّام.
+  tr: ilkírsi -zzyēdi kēn la-zēna. w samīr w hāla… 3a-lʔáhwi bi-ššēm.
+  en: The extra chair was for Zēna. And Samīr and Hāla… coffee in Damascus.
+- who: adam
+  ar: إجيت عَلِبْنان لَشوف بيْت بيّي. هلّق، بِبيْروت، في زيْتونِة زْغيرة… وعَيْلِة كْبيرة.
+  tr: íjit 3a-libnēn la-šūf bēt báyyi. hállaʔ, b-bērūt, fī zētūni zɣīri… w 3áyli kbīri.
+  en: I came to Lebanon to see my father's house. Now, in Beirut, there's a small olive tree… and a big family.
+notes:
+- line: 4
+  at: 2
+  text: >-
+    {مِشي ع مهِل|míši 3a máhil} it went slowly: míši, to walk; of a car, to go, to run.
+- line: 5
+  at: 7
+  text: >-
+    {عالقهْوِة بِالشّام|3a-lʔáhwi bi-ššēm} to coffee in Damascus: in Adam's diary, "coffee" now means an engagement.
+- line: 6
+  at: 3
+  text: >-
+    {لَشوف|la-šūf} to see: la- + present without b-, "in order to".
+review_sections:
+- title: "1 Time"
+  rows:
+  - ["السّاعة عشْرة بِالظّبْط", "issē3a 3ášra bi-ʐʐábʈ", "at ten sharp (P64)"]
+  - ["عالوَقِت – مِتْأخِّر – بكّير", "3a-lwáʔit – mitʔáxxir – bakkīr", "on time – late – early"]
+  - ["بعْد جِمِعْتيْن وشْوَيّ", "ba3d jimi3tēn w šwayy", "in a little over two weeks"]
+  - ["قبِل نُصّ اللّيْل بِدقيقة", "ʔábil nuʂʂ illēl b-daʔīʔa", "one minute before midnight (P69)"]
+- title: "2 Who sits where"
+  rows:
+  - ["حدّ – قِدّام – وَرا", "ɧadd – ʔiddēm – wára", "next to – opposite – behind (P65)"]
+  - ["بْعاد عن بعِض", "b3ād 3an bá3iɖ", "far from each other"]
+  - ["بِآخِر الشّارِع", "b-ēxir iššēri3", "at the end of the street"]
+  - ["مِش رسْمي… بعْد", "miš rásmi… ba3d", "not official… yet"]
+- title: "3 Welcoming guests"
+  rows:
+  - ["أهْلا وسهْلا خالْتي", "áhla w sáhla xālti", "welcome, auntie (P66)"]
+  - ["تْفضّلوا – أكيد تِعْبانين", "tfáɖɖalu – akīd ti3bēnīn", "come in – you must be tired"]
+  - ["سْمِعِت عنِّك كْتير", "smí3it 3ánnik ktīr", "I've heard a lot about you (f)"]
+  - ["أهْلا فيكي بِالعَيْلِة", "áhla fīki bi-l3áyli", "welcome to the family (f) (P68)"]
+- title: "4 The wedding"
+  rows:
+  - ["الزّفِّة – الطّبُل – الدّبْكِة", "izzáffi – iʈʈábul – iddábki", "the procession – the drum – the dabke (P67)"]
+  - ["العريس والعروس", "il3arīs w il3arūs", "the groom and the bride"]
+  - ["ع مهِل – مِش سِباق", "3a máhil – miš sibēʔ", "slowly – not a race"]
+  - ["رِزّ ووَرِد", "rizz w wárid", "rice and flowers (P69)"]
+- title: "5 Speeches"
+  rows:
+  - ["يا جماعة، عِنْدي كِلْمِة زْغيرة", "ya jamē3a, 3índi kílmi zɣīri", "everyone, I have a few words to say (P68)"]
+  - ["إقْرا مِن قلْبك", "íʔra min ʔálbak", "read from your heart"]
+  - ["ما في كْلام", "ma fī klēm", "there are no words"]
+- title: "6 The family's formulas"
+  rows:
+  - ["مْنِحْكي", "mníɧki", "we'll talk: maybe, or yes (P11–P68)"]
+  - ["تعوا عالقهْوِة", "tá3u 3a-lʔáhwi", "come for coffee: come and ask for her hand (P69)"]
+  - ["العِرِس بْيِجيب عِرِس", "il3íris byjīb 3íris", "one wedding brings another"]
+  - ["مبْروك، ألْف مبْروك", "mabrūk, alf mabrūk", "congratulations, a thousand congratulations"]
+closing: >-
+  Seventy lessons ago, Adam and Rīm came back from Paris, Adam had proposed, and the family had a year to prepare a wedding. You
+  have followed them through the passive, relative clauses, fuṣḥa in daily life, messages and registers, work and
+  money, idioms, irony and modern life, and every vocabulary theme of Lebanese. The Perfectionnement ends here. The
+  best next step is the one Tēta would give: go and listen. Lebanese radio, songs, films, a bakery queue, a taxi.
+  You now understand most of what you hear, and the rest you can ask: šū yá3ni?
+words: []
+exercise1:
+- {ar: "لازِم تْكون عالوَقِت.", tr: "lēzim tkūn 3a-lwáʔit.", en: "You have to be on time."}
+- {ar: "حُطّوه حدّ الفِرْقة.", tr: "ɧuʈʈū ɧadd ilfírʔa.", en: "Put him next to the band."}
+- {ar: "تْفضّلوا، أكيد تِعْبانين.", tr: "tfáɖɖalu, akīd ti3bēnīn.", en: "Come in, you must be tired."}
+- {ar: "مْشي ع مهِل.", tr: "mšī 3a máhil.", en: "Walk slowly."}
+- {ar: "يا جماعة، ما في كْلام.", tr: "ya jamē3a, ma fī klēm.", en: "Everyone, there are no words."}
+exercise2:
+- {en: "On time.", ar: "عالوَقِت.", tr: "3a-lwáʔit.", gaps: [1]}
+- {en: "Opposite the family table.", ar: "قِدّام طاوْلِة العَيْلِة.", tr: "ʔiddēm ʈāwlit il3áyli.", gaps: [1]}
+- {en: "Welcome to the family (f).", ar: "أهْلا فيكي بِالعَيْلِة.", tr: "áhla fīki bi-l3áyli.", gaps: [3]}
+- {en: "The groom and the bride.", ar: "العريس والعروس.", tr: "il3arīs w il3arūs.", gaps: [2]}
+- {en: "One wedding brings another.", ar: "العِرِس بْيِجيب عِرِس.", tr: "il3íris byjīb 3íris.", gaps: [2]}

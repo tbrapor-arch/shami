@@ -41,3 +41,6 @@ policeman: {en: "A policeman"}
 repairman: {en: "The phone repairman"}
 mechanic: {en: "The mechanic"}
 generator: {ar: أبو جوْزيْف, tr: ábu jōzēf, en: "Abu Joseph, who runs the neighbourhood generator"}
+ghassan: {ar: غسّان, tr: ɣassān, en: "Ghassān, Náda's friend in Montreal, son of the Lebanese baker there"}
+hala: {ar: هالة, tr: hāla, en: "Hāla, the girl Samīr's mother chose in Damascus"}
+imm_hala: {ar: إمّ هالة, tr: imm hāla, en: "Imm Hāla, Hāla's mother"}

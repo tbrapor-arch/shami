@@ -1,0 +1,161 @@
+n: 164
+title: {en: "Preparations", ar: "التّحْضيرات", tr: "ittaɧɖīrāt"}
+intro: >-
+  Week 10, the last: the wedding. Everything comes together, and so does everything you have learnt: the passive,
+  relative clauses, the registers, the idioms, the irony. Each lesson still sweeps one more vocabulary theme. Today:
+  time, days and dates, with a grandmother who runs the calendar.
+setting: >-
+  Tuesday 8 August, nine in the morning, Tēta's kitchen. Náda landed last night from Canada, and Ghassān came with
+  her; he is sleeping next door, at Abu Ali's. Adam and Rīm have come for breakfast. On the wall, Tēta's calendar,
+  covered in her handwriting.
+dialogue:
+- who: teta
+  ar: صباح الخيْر! نِمْتوا مْنيح؟
+  tr: ʂabāɧ ilxēr! nímtu mnīɧ?
+  en: Good morning! Did you sleep well?
+- who: nada
+  ar: نِمِت ساعْتيْن. بِكندا هلّق السّاعة تْنيْن بِاللّيْل.
+  tr: nímit sē3tēn. bi-kánada hállaʔ issē3a tnēn bi-llēl.
+  en: I slept two hours. In Canada it's two in the morning now.
+- who: ghassan
+  ar: وأنا ما نِمِت أبداً. أبو علي ضلّ يِحْكيلي عن البْرازيل لَنُصّ اللّيْل.
+  tr: w ána ma nímit ábadan. ábu 3áli ɖall yiɧkīli 3an ilbrazīl la-nuʂʂ illēl.
+  en: And I didn't sleep at all. Abu Ali kept telling me about Brazil until midnight.
+- who: teta
+  ar: 'أبو علي هيْك. يلّا، شوفوا الرِّزْنامة: العِرِس السّبِت سِتّة وعِشْرين، يَعْني بعْد جِمِعْتيْن وشْوَيّ.'
+  tr: 'ábu 3áli hēk. yálla, šūfu -rriznēma: il3íris issábit sítta w 3išrīn, yá3ni ba3d jimi3tēn w šwayy.'
+  en: 'That''s Abu Ali. Come on, look at the calendar: the wedding is on Saturday the twenty-sixth, so in a little over two weeks.'
+- who: rim
+  ar: وكِلّ يوْم إلو شِغْلو. تيْتة كاتْبِة كِلّ شي.
+  tr: w kill yōm ílu šíɣlu. tēta kētbi kill šī.
+  en: And every day has its job. Tēta has written everything down.
+- who: teta
+  ar: التّنيْن الجّايي الفُسْتان. لازِم تْكوني بِالمحلّ السّاعة عشْرة بِالظّبْط، مِش عشْرة ونُصّ.
+  tr: ittanēn ijjēy ilfustān. lēzim tkūni bi-lmaɧáll issē3a 3ášra bi-ʐʐábʈ, miš 3ášra w nuʂʂ.
+  en: Next Monday, the dress. You have to be at the shop at ten sharp, not half past ten.
+- who: rim
+  ar: يا تيْتة، أنا دايْماً عالوَقِت!
+  tr: ya tēta, ána dēyman 3a-lwáʔit!
+  en: Tēta, I'm always on time!
+- who: adam
+  ar: دايْماً؟ مْبارِح وْصُلْتي عالمطار بعْد ما ندى طِلْعِت.
+  tr: dēyman? mbēriɧ wʂúlti 3a-lmaʈār ba3d ma náda ʈíl3it.
+  en: Always? Yesterday you got to the airport after Náda had come out.
+- who: teta
+  ar: والخميس الفِرْقة بْتِجي تْجرِّب الصّوْت بِالشّارِع، بعْد الضُّهُر.
+  tr: w ilxamīs ilfírʔa btíji tjárrib iʂʂōt bi-ššēri3, ba3d iɖɖúhur.
+  en: And on Thursday the band comes to try out the sound in the street, in the afternoon.
+- who: ghassan
+  ar: وأنا شو فيي ساعِد؟ أنا إبِن فرّان، بعْرِف إشْتِغِل بِاللّيْل.
+  tr: w ána šū fíyi sē3id? ána íbin farrān, bá3rif íštiɣil bi-llēl.
+  en: And what can I do to help? I'm a baker's son, I know how to work at night.
+- who: teta
+  ar: عظيم. أبو ريم بدّو حدا بِالفُرُن جِمْعِة العِرِس، مِن نُصّ اللّيْل لَلصُّبُح.
+  tr: 3aʐīm. ábu rīm báddu ɧáda bi-lfúrun jím3it il3íris, min nuʂʂ illēl la-ʂʂúbuɧ.
+  en: Great. Abu Rīm needs someone at the bakery in the week of the wedding, from midnight until morning.
+- who: nada
+  ar: أوّل مرّة بْيِجي عَلِبْنان، وبدّو يِشْتِغِل بِاللّيْل؟
+  tr: áwwal márra byíji 3a-libnēn, w báddu yištíɣil bi-llēl?
+  en: It's his first time in Lebanon, and he's going to work nights?
+- who: teta
+  ar: إمّ رامي بْتِشْتْري خِبِزْها مِن عِنْد أبو ريم. هيْك بْتِسْمع عنّو كِلّ صُبُح.
+  tr: imm rāmi btíštri xibízha min 3ind ábu rīm. hēk btísma3 3ánnu kill ʂúbuɧ.
+  en: Imm Rāmi buys her bread from Abu Rīm. That way she'll hear about him every morning.
+- who: ghassan
+  ar: وإمّ رامي؟ بعْدا ما حكِت معي ولا كِلْمِة.
+  tr: w imm rāmi? bá3da ma ɧákit má3i wála kílmi.
+  en: And Imm Rāmi? She still hasn't said a single word to me.
+- who: ghassan
+  ar: بِالمطار سلّمِت عليّ وتْطلّعِت فيي عشْر دقايِق، بلا ولا كِلْمِة.
+  tr: bi-lmaʈār sállamit 3láyi w ʈʈálla3it fíyi 3ašr dʔāyiʔ, bála wála kílmi.
+  en: At the airport she shook my hand and looked at me for ten minutes, without a word.
+- who: teta
+  ar: هَيْدا مْنيح. إمّ رامي لمّا بْتِزْعل، بْتِحْكي كْتير.
+  tr: háyda mnīɧ. imm rāmi lámma btíz3al, btíɧki ktīr.
+  en: That's a good sign. When Imm Rāmi is upset, she talks a lot.
+- who: teta
+  ar: بُكْرا الصُّبُح السّاعة تِسْعة جايِة عالقهْوِة. وإنْتَ بْتْكون هوْن، عالوَقِت.
+  tr: búkra -ʂʂúbuɧ issē3a tís3a jēyi 3a-lʔáhwi. w ínta btkūn hōn, 3a-lwáʔit.
+  en: Tomorrow morning at nine she's coming for coffee. And you'll be here, on time.
+- who: ghassan
+  ar: والقهْوِة… بْيِشْربوها إذا…؟
+  tr: w ilʔáhwi… byišrabūha íza…?
+  en: And the coffee… do they drink it only if…?
+- who: teta
+  ar: لأ، هَيْدي قهْوِة عادِيِّة. قهْوِة الخُطْبِة بعْدا بكّير.
+  tr: laʔ, háydi ʔáhwi 3ādíyyi. ʔáhwit ilxúʈbi bá3da bakkīr.
+  en: No, this is ordinary coffee. The engagement coffee, it's still too early for that.
+- who: nada
+  ar: تيْتة!
+  tr: tēta!
+  en: Tēta!
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {نِمْتوا|nímtu} you (pl) slept: nām, he slept; nímit, I slept.
+- line: 3
+  at: 7
+  text: >-
+    {ضلّ يِحْكيلي|ɖall yiɧkīli} he kept telling me: ɖall (lesson 32) + present, to keep doing. {لَنُصّ اللّيْل|la-nuʂʂ illēl}
+    until midnight, "until the half of the night".
+- line: 4
+  at: 13
+  text: >-
+    {جِمِعْتيْن وشْوَيّ|jimi3tēn w šwayy} a little over two weeks, "two weeks and a bit".
+- line: 6
+  at: 9
+  text: >-
+    {بِالظّبْط|bi-ʐʐábʈ} exactly, sharp: issē3a 3ášra bi-ʐʐábʈ, at ten sharp.
+- line: 7
+  at: 5
+  text: >-
+    {عالوَقِت|3a-lwáʔit} on time. Its opposite: {مِتْأخِّر|mitʔáxxir} late.
+- line: 10
+  at: 6
+  text: >-
+    {إبِن فرّان|íbin farrān} a baker's son: Ghassān's father bakes in Montreal (P4).
+- line: 15
+  at: 4
+  text: >-
+    {تْطلّعِت فيي|ʈʈálla3it fíyi} she looked at me: ʈʈálla3 b-, to look at; b- becomes fī- before pronouns (fíyi).
+- line: 19
+  at: 5
+  text: >-
+    {قهْوِة الخُطْبِة|ʔáhwit ilxúʈbi} the engagement coffee (P9): the family won't drink the coffee until the girl's hand is
+    given. {بكّير|bakkīr} early, too early.
+boxes:
+- title: "Words of the theme: time"
+  text: >-
+    {وَقِت، أوْقات|wáʔit, awʔāt} time, times · {أوِّلْتِ مْبارِح|awwílti mbēriɧ} the day before yesterday · {بعْد
+    بُكْرا|ba3d búkra} the day after tomorrow · {إسْبوع|usbū3} week · {يوْم دوام|yōm dawēm} working day · {آخِر
+    الإسْبوع|ēxir ilʔusbū3} the weekend · {رِزْنامة|riznēma} calendar · {فصِل|fáʂil} season · {الرّبيع|irrabī3}
+    spring · {الصّيْف|iʂʂēf} summer · {الخريف|ilxarīf} autumn · {الشِّتي|iššíti} winter · {راس السِّنِة|rās
+    issíni} New Year · {سِنِة، سْنين|síni, snīn} year, years · {عقِد|3áʔid} decade · {قرِن|qárin} century · {مِن
+    زمان|min zamēn} a long time ago · {بِالمُسْتقْبل|bi-lmustáʔbal} in the future · {بعديْن|ba3dēn} later · {بْيوْم
+    مِن الإيّام|b-yōm min ilʔiyyām} one day, some day · {دقيقة، دْقايِق|daʔīʔa, dʔāyiʔ} minute, minutes ·
+    {ثانْية|sēnyi} second · {الفجِر|ilfájir} dawn · {المغْرِب|ilmáɣrib} sunset, early evening · {حَوالي
+    السّاعة…|ɧawāli -ssē3a…} at about… o'clock · {بكّير|bakkīr} early · {مِتْأخِّر|mitʔáxxir} late.
+culture: >-
+  A Lebanese wedding is prepared by the whole family, and usually by one person in particular who holds the calendar:
+  the dress fittings, the band, the caterers, the hairdresser, the cars. Relatives from abroad fly in for it, often
+  in summer, and a guest from abroad is put up by whoever has a free room, family or neighbour.
+words:
+- {ar: "فرّان", tr: "farrān", en: "baker"}
+- {ar: "بِالظّبْط", tr: "bi-ʐʐábʈ", en: "exactly; sharp (of time)"}
+- {ar: "عالوَقِت", tr: "3a-lwáʔit", en: "on time"}
+- {ar: "تْطلّع بْـ", tr: "ʈʈálla3 b-", en: "he looked at"}
+- {ar: "سلّم على", tr: "sállam 3ála", en: "he greeted, shook hands with"}
+- {ar: "عادي", tr: "3ādi", en: "ordinary, normal"}
+exercise1:
+- {ar: "نِمْتوا مْنيح؟", tr: "nímtu mnīɧ?", en: "Did you (pl) sleep well?"}
+- {ar: "لازِم تْكون هوْن السّاعة تِسْعة بِالظّبْط.", tr: "lēzim tkūn hōn issē3a tís3a bi-ʐʐábʈ.", en: "You have to be here at nine sharp."}
+- {ar: "أنا دايْماً عالوَقِت.", tr: "ána dēyman 3a-lwáʔit.", en: "I'm always on time."}
+- {ar: "ضلّ يِحْكيلي لَنُصّ اللّيْل.", tr: "ɖall yiɧkīli la-nuʂʂ illēl.", en: "He kept talking to me until midnight."}
+- {ar: "بعْدا بكّير.", tr: "bá3da bakkīr.", en: "It's still early."}
+exercise2:
+- {en: "I didn't sleep at all.", ar: "ما نِمِت أبداً.", tr: "ma nímit ábadan.", gaps: [3]}
+- {en: "In a little over two weeks.", ar: "بعْد جِمِعْتيْن وشْوَيّ.", tr: "ba3d jimi3tēn w šwayy.", gaps: [2]}
+- {en: "Ten sharp.", ar: "عشْرة بِالظّبْط.", tr: "3ášra bi-ʐʐábʈ.", gaps: [2]}
+- {en: "She looked at me.", ar: "تْطلّعِت فيي.", tr: "ʈʈálla3it fíyi.", gaps: [1]}
+- {en: "An ordinary coffee.", ar: "قهْوِة عادِيِّة.", tr: "ʔáhwi 3ādíyyi.", gaps: [2]}

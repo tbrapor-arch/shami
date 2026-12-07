@@ -1,0 +1,158 @@
+n: 166
+title: {en: "Everyone arrives", ar: "الكِلّ وِصِل", tr: "ilkill wíʂil"}
+setting: >-
+  Friday 25 August, seven in the evening, the street in front of the yellow house. The tables are being set up for
+  tomorrow. A car with Syrian plates stops: Hāla and her mother have arrived from Damascus. Samīr, in a new shirt,
+  runs to the door. Tēta comes down; Abu Ali is already there.
+dialogue:
+- who: driver
+  ar: وُصْلوا! وُصْلوا الضْيوف مِن الشّام!
+  tr: wúʂlu! wúʂlu -ɖɖyūf min iššēm!
+  en: They're here! The guests from Damascus are here!
+- who: samir
+  ar: أهْلا وسهْلا خالْتي، أهْلا هالة. كيف كان الطّريق؟
+  tr: áhla w sáhla xālti, áhla hāla. kīf kēn iʈʈarīʔ?
+  en: Welcome, auntie, welcome, Hāla. How was the road?
+- who: imm_hala
+  ar: الطّريق طَويل، والحْدود أطْوَل. بسّ وْصُلْنا.
+  tr: iʈʈarīʔ ʈawīl, w ilɧdūd áʈwal. bass wʂúlna.
+  en: The road is long, and the border is longer. But we made it.
+- who: teta
+  ar: تْفضّلوا، تْفضّلوا! أكيد تِعْبانين. بِتْحِبّوا تِشْربوا شي؟
+  tr: tfáɖɖalu, tfáɖɖalu! akīd ti3bēnīn. bitɧíbbu tíšrabu šī?
+  en: Come in, come in! You must be tired. Would you like something to drink?
+- who: hala
+  ar: شُكْراً كْتير. سمير خبّرْنا عنِّك كْتير، يا تيْتة، وعن كِبِّتِك.
+  tr: šúkran ktīr. samīr xabbárna 3ánnik ktīr, ya tēta, w 3an kibbítik.
+  en: Thank you very much. Samīr has told us a lot about you, Tēta, and about your kibbeh.
+- who: teta
+  ar: وأنا سْمِعِت عنِّك… مِن كِلّ الحيّ.
+  tr: w ána smí3it 3ánnik… min kill ilɧayy.
+  en: And I've heard about you… from the whole neighbourhood.
+- who: imm_hala
+  stage: to Samīr
+  ar: مِن كِلّ الحيّ؟ قِلْتِلي ما حدا بْيَعْرِف!
+  tr: min kill ilɧayy? ʔiltíli ma ɧáda byá3rif!
+  en: From the whole neighbourhood? You told me nobody knew!
+- who: samir
+  ar: هَيْدي بيْروت، يا خالْتي. هوْن ما في أسْرار.
+  tr: háydi bērūt, ya xālti. hōn ma fī asrār.
+  en: This is Beirut, auntie. Here there are no secrets.
+- who: restaurant
+  stage: arriving with a large covered tray
+  ar: 'مسا الخيْر! الكِبِّة يَلّي وعدْناكُن فيها: هَيْدي صيْنية تا تْدوقوا، والباقي بُكْرا.'
+  tr: 'mása -lxēr! ilkíbbi yálli w3adnēkun fīha: háydi ʂayníyyi ta tdūʔu, w ilbēʔi búkra.'
+  en: 'Good evening! The kibbeh we promised you: here''s a tray for you to taste, and the rest tomorrow.'
+- who: teta
+  stage: tastes; a long silence
+  ar: طيبة… بسّ بدّا شْوَيّ بْهار.
+  tr: ʈībi… bass bádda šwayy bhār.
+  en: Good… but it needs a bit of spice.
+- who: restaurant
+  ar: يا تيْتة، هَيْدي وَصْفِتِك! شِفْناها عالفيدْيو، وعِمِلْناها متِل ما هِيِّ.
+  tr: ya tēta, háydi wáʂfitik! šifnēha 3a-lvīdyo, w 3milnēha mítil ma híyyi.
+  en: Tēta, it's your recipe! We saw it on the video, and we made it exactly as it is.
+- who: teta
+  ar: إيْه… بسّ أنا بْحُطّ بْهار زْيادِة، وما بْقول.
+  tr: ē… bass ána bɧuʈʈ bhār zyēdi, w ma bʔūl.
+  en: Yes… but I put in extra spice, and I don't say so.
+- who: driver
+  ar: وهلّق، أهمّ ضيْف! إبِن عمّي، مِن أُسْتْرالْيا.
+  tr: w hállaʔ, ahámm ɖēf! íbin 3ámmi, min ustrālya.
+  en: And now, the most important guest! My cousin, from Australia.
+- who: teta
+  ar: إبِن عمّك؟ ومين عزمو؟
+  tr: íbin 3ámmak? w mīn 3ázamu?
+  en: Your cousin? And who invited him?
+- who: driver
+  ar: أنا. وإنْتي قِلْتي "العِرِس لَكِلّ الحيّ".
+  tr: ána. w ínti ʔílti "il3íris la-kill ilɧayy".
+  en: Me. And you said "the wedding is for the whole neighbourhood".
+- who: teta
+  ar: وهوِّ مِن الحيّ؟
+  tr: w húwwi min ilɧayy?
+  en: And is he from the neighbourhood?
+- who: driver
+  ar: كان… مِن خمْسين سِنِة. وبعْدو بْيِحْكي عن الحيّ كِلّ يوْم.
+  tr: kēn… min xamsīn síni. w bá3du byíɧki 3an ilɧayy kill yōm.
+  en: He was… fifty years ago. And he still talks about the neighbourhood every day.
+- who: imm_hala
+  stage: to Hāla, laughing
+  ar: هلّق فْهِمِت ليْش ما في أسْرار. الكِلّ مِن الحيّ.
+  tr: hállaʔ fhímit lēš ma fī asrār. ilkill min ilɧayy.
+  en: Now I understand why there are no secrets. Everyone's from the neighbourhood.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {الضْيوف|iɖɖyūf} the guests: ɖēf, guest, plural ɖyūf. The verb comes first and agrees in the plural.
+- line: 2
+  at: 3
+  text: >-
+    {خالْتي|xālti} auntie, "my maternal aunt": a polite way to address an older woman.
+- line: 3
+  at: 3
+  text: >-
+    {الحْدود|ilɧdūd} the border: ɧadd, limit, border, plural ɧdūd. {أطْوَل|áʈwal} longer: ʈawīl, long.
+- line: 5
+  at: 4
+  text: >-
+    {خبّرْنا عنِّك|xabbárna 3ánnik} he told us about you (f): xábbar 3an, to tell about.
+- line: 9
+  at: 5
+  text: >-
+    {وعدْناكُن فيها|w3adnēkun fīha} we promised you (pl) it: wá3ad b-, to promise; the promise of P41.
+    {صيْنية|ʂayníyyi} tray (P6: ʂīníyyi). {تا تْدوقوا|ta tdūʔu} for you to taste: dāʔ, he tasted.
+- line: 10
+  at: 5
+  text: >-
+    {بْهار|bhār} spice (P62), the Lebanese spice mix. Her secret is not the spice but how much.
+- line: 11
+  at: 4
+  text: >-
+    {وَصْفِتِك|wáʂfitik} your (f) recipe: wáʂfi. {متِل ما هِيِّ|mítil ma híyyi} exactly as it is.
+- line: 13
+  at: 2
+  text: >-
+    {أهمّ ضيْف|ahámm ɖēf} the most important guest: the elative before a noun means "the most".
+- line: 14
+  at: 4
+  text: >-
+    {عزمو|3ázamu} invited him: 3ázam, he invited (P36).
+boxes:
+- title: "Words of the theme: everyday verbs"
+  text: >-
+    {قِبِل، يِقْبل|ʔíbil, yíʔbal} to accept · {رفض، يِرْفُض|ráfaɖ, yírfuɖ} to refuse · {رافق؛ إجا مع|rēfaʔ; íja ma3}
+    to accompany · {نظّم، يْنظِّم|náʐʐam, ynáʐʐim} to organize · {حضّر، يْحضِّر|ɧáɖɖar, yɧáɖɖir} to prepare ·
+    {سْتقْبل، يِسْتقْبِل|stáʔbal, yistáʔbil} to welcome, receive · {سْتنّى، يِسْتنّى|stánna, yistánna} to wait ·
+    {جاب، يْجيب|jāb, yjīb} to bring · {حِمِل، يِحْمُل|ɧímil, yíɧmul} to carry · {حطّ، يْحُطّ|ɧaʈʈ, yɧuʈʈ} to put ·
+    {قعد، يِقْعُد|ʔá3ad, yíʔ3ud} to sit · {بِقِي، يِبْقى|bíʔi, yíbʔa} to stay · {رِجِع، يِرْجع|ríji3, yírja3} to
+    come back · {ساعد، يْساعِد|sē3ad, ysē3id} to help · {حاوَل، يْحاوِل|ɧāwal, yɧāwil} to try · {خْتار،
+    يِخْتار|xtār, yixtār} to choose · {قارن، يْقارِن|ʔāran, yʔārin} to compare · {نَوى، يِنْوي|náwa, yínwi} to
+    intend · {عْتذر، يِعْتِذِر|3tázar, yi3tízir} to apologize · {شكر، يِشْكُر|šákar, yíškur} to thank · {قدّر،
+    يْقدِّر|ʔáddar, yʔáddir} to appreciate · {تْخيّل، يِتْخيّل|txáyyal, yitxáyyal} to imagine · {خْتفى،
+    يِخْتِفي|xtáfa, yixtífi} to disappear.
+culture: >-
+  Lebanese and Syrian families are closely linked by marriage, and the road from Damascus to Beirut takes two or three
+  hours, sometimes many more at the border. A guest from far away is received at the door by the whole house and offered
+  something to drink before anything else. Inviting one person to a wedding often means inviting whoever arrives
+  with him: in Lebanon, the guest list is a starting point.
+words:
+- {ar: "ضيْف، ضْيوف", tr: "ɖēf, ɖyūf", en: "guest, guests"}
+- {ar: "خالْتي", tr: "xālti", en: "auntie (polite address)"}
+- {ar: "حْدود", tr: "ɧdūd", en: "border, borders"}
+- {ar: "طَويل، أطْوَل", tr: "ʈawīl, áʈwal", en: "long, longer"}
+- {ar: "سِرّ، أسْرار", tr: "sirr, asrār", en: "secret, secrets"}
+- {ar: "داق، يْدوق", tr: "dāʔ, ydūʔ", en: "to taste"}
+exercise1:
+- {ar: "أهْلا وسهْلا، كيف كان الطّريق؟", tr: "áhla w sáhla, kīf kēn iʈʈarīʔ?", en: "Welcome, how was the road?"}
+- {ar: "أكيد تِعْبانين.", tr: "akīd ti3bēnīn.", en: "You (pl) must be tired."}
+- {ar: "سْمِعِت عنّك كْتير.", tr: "smí3it 3ánnak ktīr.", en: "I've heard a lot about you."}
+- {ar: "دوق وقِلّي.", tr: "dūʔ w ʔílli.", en: "Taste it and tell me."}
+- {ar: "مين عزمك؟", tr: "mīn 3ázamak?", en: "Who invited you?"}
+exercise2:
+- {en: "The guests are here.", ar: "وُصْلوا الضْيوف.", tr: "wúʂlu -ɖɖyūf.", gaps: [2]}
+- {en: "The border is longer.", ar: "الحْدود أطْوَل.", tr: "ilɧdūd áʈwal.", gaps: [2]}
+- {en: "Here there are no secrets.", ar: "هوْن ما في أسْرار.", tr: "hōn ma fī asrār.", gaps: [4]}
+- {en: "It needs a bit of spice.", ar: "بدّا شْوَيّ بْهار.", tr: "bádda šwayy bhār.", gaps: [3]}
+- {en: "The most important guest.", ar: "أهمّ ضيْف.", tr: "ahámm ɖēf.", gaps: [1]}

@@ -1,0 +1,166 @@
+n: 167
+title: {en: "The zaffe", ar: "الزّفِّة", tr: "izzáffi"}
+setting: >-
+  Saturday 26 August, seven in the evening, outside Abu Rīm's house. The zaffe, the wedding procession, will take Rīm
+  and Adam with drums and dancers through the streets to the party in Tēta's street. Rāmi has lent Abu Ali the old
+  taxi Abu Ali sold him, fixed for this one last trip. Karīm, Rāmi and Tēta are waiting by the car; Abu Rīm stands at the
+  door with his daughter and Adam.
+dialogue:
+- who: driver
+  ar: 'التّكْسي جاهِز: نْضيف، مْنوّر، وعليْه وَرِد أبْيَض.'
+  tr: 'ittáksi jēhiz: nɖīf, mnáwwar, w 3alē wárid ábyaɖ.'
+  en: 'The taxi is ready: clean, shining, with white flowers on it.'
+- who: father
+  ar: وشو هَيْدا فوْق التّكْسي؟
+  tr: w šū háyda fōʔ ittáksi?
+  en: And what's that on top of the taxi?
+- who: adam
+  ar: هَيْدي زيْتونِة مِن أرُض تيْتة بِالضّيْعة.
+  tr: háydi zētūni min áruɖ tēta bi-ɖɖē3a.
+  en: It's an olive tree from Tēta's land in the village.
+- who: rim
+  ar: مْنِزْرعا اللّيْلِة، يوْم العِرِس. بسّ قبِل، بْتِمْشي معْنا بِالزّفِّة.
+  tr: mnízra3a -llēli, yōm il3íris. bass ʔábil, btímši má3na bi-zzáffi.
+  en: We'll plant it tonight, on the wedding day. But first, it walks with us in the procession.
+- who: driver
+  ar: زيْتونِة بِالزّفِّة؟ أوّل مرّة بْشوف هيْك… بسّ ماشي.
+  tr: zētūni bi-zzáffi? áwwal márra bšūf hēk… bass mēši.
+  en: An olive tree in a zaffe? First time I've seen that… but fine.
+- who: rami
+  stage: drums in the distance
+  ar: سْمَعوا! الطّبُل! الزّفِّة بلّشِت!
+  tr: smá3u! iʈʈábul! izzáffi ballášit!
+  en: Listen! The drum! The zaffe has started!
+- who: abu_rim
+  ar: يا بِنْتي… إنْتي أحْلى عروس بِبيْروت.
+  tr: ya bínti… ínti áɧla 3arūs bi-bērūt.
+  en: My daughter… you're the most beautiful bride in Beirut.
+- who: rim
+  ar: وإنْتَ يا بيِّي؟ ما في "مْنِحْكي" اليوْم؟
+  tr: w ínta ya báyyi? ma fī "mníɧki" ilyōm?
+  en: And you, Dad? No "we'll talk" today?
+- who: abu_rim
+  ar: اليوْم ما في حكي. اليوْم في دبْكِة.
+  tr: ilyōm ma fī ɧáki. ilyōm fī dábki.
+  en: Today there's no talking. Today there's dabke.
+- who: driver
+  stage: turning the key; the engine coughs
+  ar: يلّا يا حبيبي… مْشي، مرّة أخيرة.
+  tr: yálla ya ɧabībi… mšī, márra axīri.
+  en: Come on, my dear… go, one last time.
+- who: adam
+  ar: أبو علي، التّكْسي ما عم يِمْشي!
+  tr: ábu 3áli, ittáksi ma 3am yímši!
+  en: Abu Ali, the taxi isn't moving!
+- who: driver
+  ar: عم يِمْشي… ع مهِل. هَيْدي زفِّة، مِش سِباق.
+  tr: 3am yímši… 3a máhil. háydi záffi, miš sibēʔ.
+  en: It is moving… slowly. This is a procession, not a race.
+- who: teta
+  stage: walking beside the car
+  ar: أنا ماشْيِة أسْرع مِنّو!
+  tr: ána mēšyi ásra3 mínnu!
+  en: I'm walking faster than it!
+- who: driver
+  ar: يا تيْتة، إذا بدِّك، في محلّ فوْق، حدّ الزّيْتونِة.
+  tr: ya tēta, íza báddik, fī maɧáll fōʔ, ɧadd izzētūni.
+  en: Tēta, if you like, there's room on top, next to the olive tree.
+- who: teta
+  ar: لأ، بْحِبّ إمْشي. هيْك كِلّ النّاس بْيْشوفوني.
+  tr: laʔ, bɧibb ímši. hēk kill innēs byšūfūni.
+  en: No, I like walking. That way everyone sees me.
+- who: father
+  ar: 'يا إمّي، هيْك أحْلى: كِلّ الحيّ ماشي وَرانا.'
+  tr: 'ya ímmi, hēk áɧla: kill ilɧayy mēši warāna.'
+  en: 'Mum, it''s nicer like this: the whole neighbourhood is walking behind us.'
+- who: rami
+  ar: وهلّق الدّبْكِة! يلّا آدم، ورّينا شو علّمك بيّك.
+  tr: w hállaʔ iddábki! yálla ādam, warrīna šū 3allámak báyyak.
+  en: And now the dabke! Come on, Adam, show us what your father taught you.
+- who: adam
+  stage: dancing, very stiffly
+  ar: مْنيح هيْك؟
+  tr: mnīɧ hēk?
+  en: Is this all right?
+- who: rami
+  ar: إجْرك تْقيلة شْوَيّ… بسّ قلْبك خفيف.
+  tr: íjrak tʔīli šwayy… bass ʔálbak xafīf.
+  en: Your feet are a bit heavy… but your heart is light.
+- who: teta
+  ar: أبو علي! التّكْسي وِقِف!
+  tr: ábu 3áli! ittáksi wíʔif!
+  en: Abu Ali! The taxi has stopped!
+- who: driver
+  stage: getting out, very calm, in front of the first tables
+  ar: ما وِقِف… وُصِل. وْصُلْنا عالعِرِس.
+  tr: ma wíʔif… wúʂil. wʂúlna 3a-l3íris.
+  en: It hasn't stopped… it has arrived. We're at the wedding.
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {جاهِز|jēhiz} ready. {مْنوّر|mnáwwar} bright, shining: nūr, light. {وَرِد|wárid} flowers, roses (lesson 57).
+- line: 4
+  at: 1
+  text: >-
+    {مْنِزْرعا|mnízra3a} we'll plant it: zára3, he planted. {زيْتونِة|zētūni} an olive tree (P34), planted on the wedding day.
+- line: 6
+  at: 3
+  text: >-
+    {الزّفِّة|izzáffi} the zaffe (P58): the procession that takes the bride and groom to the party, with drums,
+    {الطّبُل|iʈʈábul} (P50), and dancers. {بلّشِت|ballášit} it has started: bállaš, he started.
+- line: 7
+  at: 4
+  text: >-
+    {أحْلى عروس|áɧla 3arūs} the most beautiful bride: {عروس|3arūs} bride; {عريس|3arīs} groom.
+- line: 10
+  at: 4
+  text: >-
+    {مْشي|mšī} go!, walk!: the imperative of míši. Abu Ali talks to his taxi as to a horse.
+- line: 12
+  at: 3
+  text: >-
+    {ع مهِل|3a máhil} slowly, gently. {سِباق|sibēʔ} race.
+- line: 16
+  at: 7
+  text: >-
+    {ماشي وَرانا|mēši warāna} walking behind us: wára, behind, + -na. {يا إمّي|ya ímmi} Mum: Karīm is Tēta's son.
+- line: 17
+  at: 5
+  text: >-
+    {ورّينا|warrīna} show us: wárra, he showed. {علّمك|3allámak} he taught you: 3állam, he taught (lesson 36).
+- line: 19
+  at: 2
+  text: >-
+    {تْقيلة|tʔīli} heavy (f): íjir, leg, foot, is feminine. {قلْبك خفيف|ʔálbak xafīf} your heart is light:, cheerful.
+boxes:
+- title: "Words of the theme: adjectives"
+  text: >-
+    {جاهِز|jēhiz} ready · {نْضيف|nɖīf} clean · {وِسِخ|wísix} dirty · {تْقيل|tʔīl} heavy · {خفيف|xafīf} light ·
+    {بطيء|baʈīʔ} slow · {سريع|sarī3} fast · {صعِب|ʂá3ib} difficult · {سهِل|sáhil} easy · {مْهِمّ|mhimm} important ·
+    {ضروري|ɖarūri} necessary · {قَوي|ʔáwi} strong · {ضْعيف|ɖ3īf} weak · {قديم|ʔadīm} old · {جْديد|jdīd} new ·
+    {واضِح|wāɖiɧ} clear · {مشْهور|mašhūr} famous · {مشْغول|mašɣūl} busy · {فاضي|fāɖi} empty; free · {مِلْيان|milyēn}
+    full · {مفْتوح|maftūɧ} open · {مقْفول|maʔfūl} closed · {رايِق|rēyiʔ} quiet, relaxed · {ضيِّق|ɖáyyiʔ} narrow,
+    tight · {واسِع|wēsi3} wide, loose · {مْنوّر|mnáwwar} bright · {مِعْتِم|mí3tim} dark · {معْقول|ma3ʔūl} possible,
+    likely.
+culture: >-
+  The zaffe is the noisiest moment of a Lebanese wedding. Drummers and dancers, sometimes with swords and torches,
+  lead the bride and groom from the bride's family house to the party, while the guests ululate and throw rice and
+  flowers. Then the dabke begins: a line dance, arms linked, led by whoever has the lightest feet.
+words:
+- {ar: "عروس، عريس", tr: "3arūs, 3arīs", en: "bride, groom"}
+- {ar: "ع مهِل", tr: "3a máhil", en: "slowly, gently"}
+- {ar: "سِباق", tr: "sibēʔ", en: "race"}
+- {ar: "ورّى", tr: "wárra", en: "he showed"}
+exercise1:
+- {ar: "أنا جاهِز، يلّا!", tr: "ána jēhiz, yálla!", en: "I'm ready, let's go!"}
+- {ar: "مْشي ع مهِل.", tr: "mšī 3a máhil.", en: "Walk slowly."}
+- {ar: "ورّيني شو علّموك.", tr: "warrīni šū 3allamūk.", en: "Show me what they taught you."}
+- {ar: "إنْتي أحْلى عروس.", tr: "ínti áɧla 3arūs.", en: "You're the most beautiful bride."}
+- {ar: "كِلّ الحيّ ماشي وَرانا.", tr: "kill ilɧayy mēši warāna.", en: "The whole neighbourhood is walking behind us."}
+exercise2:
+- {en: "The zaffe has started.", ar: "الزّفِّة بلّشِت.", tr: "izzáffi ballášit.", gaps: [2]}
+- {en: "Slowly.", ar: "ع مهِل.", tr: "3a máhil.", gaps: [2]}
+- {en: "Not a race.", ar: "مِش سِباق.", tr: "miš sibēʔ.", gaps: [2]}
+- {en: "Your heart is light.", ar: "قلْبك خفيف.", tr: "ʔálbak xafīf.", gaps: [2]}
+- {en: "We're at the wedding.", ar: "وْصُلْنا عالعِرِس.", tr: "wʂúlna 3a-l3íris.", gaps: [1]}

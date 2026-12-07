@@ -185,4 +185,13 @@ photos are "on the clouds"; the old taxi breaks down on the motorway and is fixe
 procession, paid by Karīm; Abu Rīm burns his hand (Thu 20 Jul), a week's rest, Lēli at the till; the internet fails,
 the honeymoon in Cyprus is booked through the travel agent; the generator man raises the price, Abu Ali exposes the
 meter, and the wedding party will be in our street with free power; Zēna films Tēta's kibbeh, ten thousand views.
-Náda lands on Mon 7 Aug. Next: week 10 (P64–P70), the wedding.
+Náda lands on Mon 7 Aug.
+P64–P70 (8–28 Aug 2028, the wedding): Náda arrives with Ghassān, who sleeps at Abu Ali's and takes the bakery night
+shift; Tēta runs the calendar; the seating plan puts Abu Nabīl behind the generator, Samīr adds two chairs for Hāla
+and her mother, Rāmi one "for someone"; Fri 25 Aug the guests arrive (Hāla and Imm Hāla from Damascus, Abu Ali's
+cousin from Australia) and the Cedar brings a tray of kibbeh made from Tēta's video; Sat 26 Aug the zaffe, Abu Ali
+driving the old taxi one last time with an olive tree from Tēta's land on the roof, until it stops at the party;
+speeches: Karīm without his glasses, Abu Ali's four long verses, Tēta's song, and Rāmi's chair was for Zēna (Abu Ali
+answers "we'll talk"); the olive tree planted a minute before midnight; Sun 27 Aug Imm Hāla invites Samīr's family
+"for coffee", Imm Rāmi approves of Ghassān (his father comes next summer); Adam and Rīm fly to Cyprus. The
+Perfectionnement is complete (P70, Conclusion).

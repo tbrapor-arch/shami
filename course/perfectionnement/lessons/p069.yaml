@@ -1,0 +1,166 @@
+n: 169
+title: {en: "The morning after", ar: "تاني يوْم", tr: "tēni yōm"}
+setting: >-
+  Sunday 27 August, ten in the morning, Tēta's street. The tables are gone; rice and petals cover the ground. Karīm is
+  sweeping. Imm Rīm comes out of the yellow house with a tray. By the door, a small olive tree, planted last night.
+  Adam and Rīm fly to Cyprus this afternoon.
+dialogue:
+- who: father
+  ar: الشّارِع بعْدو مِلْيان رِزّ ووَرِد وكراسي.
+  tr: iššēri3 bá3du milyēn rizz w wárid w karāsi.
+  en: The street is still full of rice, flowers and chairs.
+- who: imm_rim
+  ar: تْفضّل، كعْك وشاي. متِل أيّام الملْجأ.
+  tr: tfáɖɖal, ka3k w šāy. mítil iyyām ilmáljaʔ.
+  en: Here you are, ka3k and tea. Like in the days of the shelter.
+- who: father
+  ar: إيْه… بسّ بلا حرِب هالمرّة.
+  tr: ē… bass bála ɧárib ha-lmárra.
+  en: Yes… but without a war this time.
+- who: imm_rim
+  ar: وبلا ما تِبْكي بِاللّيْل.
+  tr: w bála ma tíbki bi-llēl.
+  en: And without you crying at night.
+- who: father
+  ar: مين قال؟ مْبارِح بْكيت شْوَيّ… لمّا غنِّت إمّي.
+  tr: mīn ʔāl? mbēriɧ bkīt šwayy… lámma ɣánnit ímmi.
+  en: Who says? Last night I cried a little… when my mother sang.
+- who: teta
+  stage: from the window
+  ar: كريم! ليْلي! الزّيْتونِة بدّا مَيّ!
+  tr: karīm! lēli! izzētūni bádda mayy!
+  en: Karīm! Lēli! The olive tree needs water!
+- who: imm_rim
+  ar: 'زرعوها مْبارِح قبِل نُصّ اللّيْل بِدقيقة: يوْم العِرِس، بِالظّبْط.'
+  tr: 'zara3ūha mbēriɧ ʔábil nuʂʂ illēl b-daʔīʔa: yōm il3íris, bi-ʐʐábʈ.'
+  en: 'They planted it last night, one minute before midnight: on the wedding day, exactly.'
+- who: adam
+  stage: coming down with two suitcases
+  ar: تيْتة، الطّيّارة السّاعة أرْبْعة بعْد الضُّهُر. رامي رح ياخِدْنا عالمطار بِسيّارِة بيّو.
+  tr: tēta, iʈʈayyāra -ssē3a árb3a ba3d iɖɖúhur. rāmi raɧ yēxidna 3a-lmaʈār b-sayyārit báyyu.
+  en: Tēta, the plane is at four in the afternoon. Rāmi is taking us to the airport in his father's car.
+- who: teta
+  ar: مْنيح، مِش أبو علي. التّكْسي تْقاعد.
+  tr: mnīɧ, miš ábu 3áli. ittáksi tʔā3ad.
+  en: Good, not Abu Ali. The taxi has retired.
+- who: rim
+  ar: تيْتة، شو كان أحْلى شي مْبارِح؟
+  tr: tēta, šū kēn áɧla šī mbēriɧ?
+  en: Tēta, what was the best thing yesterday?
+- who: teta
+  ar: أحْلى شي؟ إنّو كِلّ النّاس كانوا هوْن… حتّى يَلّي مِش مِن الحيّ… ومِن أُسْتْرالْيا.
+  tr: áɧla šī? ínnu kill innēs kēnu hōn… ɧátta yálli miš min ilɧayy… w min ustrālya.
+  en: The best thing? That everyone was here… even the ones who aren't from the neighbourhood… and from Australia.
+- who: samir
+  stage: arriving at a run, his phone in his hand
+  ar: 'تيْتة! إمّ هالة قالِت لإمّي عالتِّلِفوْن: "تعوا لَعِنّا… عالقهْوِة".'
+  tr: 'tēta! imm hāla ʔālit la-ímmi 3a-ttelefōn: "tá3u la-3índna… 3a-lʔáhwi".'
+  en: 'Tēta! Hāla''s mother told my mother on the phone: "Come to our place… for coffee".'
+- who: imm_rim
+  ar: عالقهْوِة؟ يَعْني إيْه! مبْروك يا سمير، ألْف مبْروك!
+  tr: 3a-lʔáhwi? yá3ni ē! mabrūk ya samīr, alf mabrūk!
+  en: For coffee? That means yes! Congratulations, Samīr, a thousand congratulations!
+- who: teta
+  ar: شِفْتوا؟ العِرِس بْيِجيب عِرِس.
+  tr: šíftu? il3íris byjīb 3íris.
+  en: You see? One wedding brings another.
+- who: imm_rami
+  stage: arriving with Ghassān, who carries a pile of trays
+  ar: غسّان، حُطّ الصّواني هوْن.
+  tr: ɣassān, ɧuʈʈ iʂʂawāni hōn.
+  en: Ghassān, put the trays here.
+- who: ghassan
+  ar: حاضِر، خالْتي.
+  tr: ɧāɖir, xālti.
+  en: Right away, auntie.
+- who: teta
+  stage: quietly, to Imm Rāmi
+  ar: وغسّان؟ شو رأْيِك؟
+  tr: w ɣassān? šū ráʔyik?
+  en: And Ghassān? What do you think?
+- who: imm_rami
+  ar: بْيِحْمُل الصّواني، وما بْيِحْكي كْتير، وبْيِرْقُص دبْكِة أحْسن مِن آدم.
+  tr: byíɧmul iʂʂawāni, w ma byíɧki ktīr, w byírʔuʂ dábki áɧsan min ādam.
+  en: He carries the trays, he doesn't talk much, and he dances dabke better than Adam.
+- who: adam
+  ar: هَيْدا صحيح.
+  tr: háyda ʂaɧīɧ.
+  en: That's true.
+- who: teta
+  ar: يَعْني؟
+  tr: yá3ni?
+  en: Meaning?
+- who: imm_rami
+  ar: يَعْني… الصّيْف الجّايي، بيّو بْيِجي معو… عالقهْوِة.
+  tr: yá3ni… iʂʂēf ijjēy, báyyu byíji má3u… 3a-lʔáhwi.
+  en: Meaning… next summer, his father comes with him… for coffee.
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {بعْدو مِلْيان|bá3du milyēn} still full: bá3d + pronoun, still. {رِزّ|rizz} rice (lesson 10), thrown at the bride and groom.
+- line: 2
+  at: 5
+  text: >-
+    {أيّام الملْجأ|iyyām ilmáljaʔ} the days of the shelter (P31): little Lēli brought Karīm ka3k there.
+- line: 7
+  at: 3
+  text: >-
+    {قبِل نُصّ اللّيْل بِدقيقة|ʔábil nuʂʂ illēl b-daʔīʔa} one minute before midnight: ʔábil X b-, X minus.
+- line: 9
+  at: 6
+  text: >-
+    {تْقاعد|tʔā3ad} he retired (P15), like Karīm.
+- line: 12
+  at: 7
+  text: >-
+    {"تعوا لَعِنّا… عالقهْوِة"|"tá3u la-3índna… 3a-lʔáhwi"} "come to our place… for coffee": an invitation for Samīr's
+    family to come and ask for Hāla's hand.
+- line: 14
+  at: 2
+  text: >-
+    {العِرِس بْيِجيب عِرِس|il3íris byjīb 3íris} a wedding brings a wedding: said at every wedding.
+- line: 16
+  at: 1
+  text: >-
+    {حاضِر|ɧāɖir} right away, at your service: "present".
+- line: 17
+  at: 2
+  text: >-
+    {شو رأْيِك؟|šū ráʔyik?} what do you (f) think?: ráʔi, opinion (lesson 48).
+- line: 21
+  at: 4
+  text: >-
+    {بيّو بْيِجي معو|báyyu byíji má3u} his father comes with him: to drink the coffee, like Abu Rāmi at Abu Rīm's
+    (P11).
+boxes:
+- title: "Words of the theme: adverbs"
+  text: >-
+    {ع مهِل|3a máhil} slowly · {بْسِرْعة|b-sír3a} quickly · {على الأقلّ|3ála lʔaʔáll} at least · {تقْريباً|taʔrīban}
+    almost, about · {مرّة تانْية|márra tēnyi} again · {لحالو|la-ɧālu} alone · {كمان|kamēn} also · {هونيك|hōnīk}
+    there · {كِلّ محلّ|kill maɧáll} everywhere · {شي محلّ|šī maɧáll} somewhere · {ولا محلّ|wála maɧáll} nowhere ·
+    {دايْماً|dēyman} always · {أحْياناً|aɧyēnan} sometimes · {أيّ وَقِت|ayy wáʔit} any time · {أبداً|ábadan}
+    never · {بِالعادِة|bi-l3ādi} usually · {أكْتر الوَقِت|áktar ilwáʔit} most of the time · {زْيادِة عن
+    اللُّزوم|zyēdi 3an illuzūm} too much · {بعْد|ba3d} still; (not) yet · {مِن قبِل|min ʔábil} already, before ·
+    {جُوّا|júwwa} inside · {برّا|bárra} outside · {برّا البلد|bárra lbálad} abroad.
+culture: >-
+  The morning after a wedding belongs to the neighbours: they sweep the street, return the chairs and trays, and
+  share what was left of the food. The envelopes of money given to the couple are counted by the parents. And a
+  wedding is never just one wedding: the next engagements are often settled before the street is clean.
+words:
+- {ar: "بعْدو", tr: "bá3du", en: "he/it is still"}
+- {ar: "صَواني", tr: "ʂawāni", en: "trays (sing. ʂayníyyi)"}
+- {ar: "مِلْيان", tr: "milyēn", en: "full"}
+- {ar: "حاضِر", tr: "ɧāɖir", en: "right away; present"}
+exercise1:
+- {ar: "الشّارِع بعْدو مِلْيان.", tr: "iššēri3 bá3du milyēn.", en: "The street is still full."}
+- {ar: "رح ياخِدْنا عالمطار.", tr: "raɧ yēxidna 3a-lmaʈār.", en: "He'll take us to the airport."}
+- {ar: "شو كان أحْلى شي؟", tr: "šū kēn áɧla šī?", en: "What was the best thing?"}
+- {ar: "شو رأْيك؟", tr: "šū ráʔyak?", en: "What do you think?"}
+- {ar: "هَيْدا صحيح.", tr: "háyda ʂaɧīɧ.", en: "That's true."}
+exercise2:
+- {en: "Still full of rice.", ar: "بعْدو مِلْيان رِزّ.", tr: "bá3du milyēn rizz.", gaps: [3]}
+- {en: "Without a war.", ar: "بلا حرِب.", tr: "bála ɧárib.", gaps: [2]}
+- {en: "A minute before midnight.", ar: "قبِل نُصّ اللّيْل بِدقيقة.", tr: "ʔábil nuʂʂ illēl b-daʔīʔa.", gaps: [4]}
+- {en: "Right away.", ar: "حاضِر.", tr: "ɧāɖir.", gaps: [1]}
+- {en: "A wedding brings a wedding.", ar: "العِرِس بْيِجيب عِرِس.", tr: "il3íris byjīb 3íris.", gaps: [2]}

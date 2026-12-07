@@ -1,0 +1,154 @@
+n: 165
+title: {en: "Who sits where", ar: "مين بْيِقْعُد وَيْن", tr: "mīn byíʔ3ud wēn"}
+setting: >-
+  Wednesday 16 August, evening, Tēta's living room. On the table, a large sheet of paper: Tēta has drawn the street
+  and the tables of the wedding party. Imm Rīm, Karīm, Samīr and Rāmi are bent over the plan, with pencils.
+dialogue:
+- who: teta
+  ar: هَيْدا الشّارِع. تْلاتين طاوْلِة، وعَكِلّ طاوْلِة عشْرة.
+  tr: háyda -ššēri3. tlētīn ʈāwli, w 3a-kill ʈāwli 3ášra.
+  en: This is the street. Thirty tables, and ten at each table.
+- who: imm_rim
+  ar: تْلِتْمية واحد؟ ونِحْنا قِلْنا عِرِس زْغير!
+  tr: tlitmíyyi wāɧad? w níɧna ʔílna 3íris zɣīr!
+  en: Three hundred people? And we said a small wedding!
+- who: father
+  ar: بِلِبْنان، العِرِس الزْغير تْلِتْمية. والكْبير… ما حدا بْيِعْرِف.
+  tr: bi-libnēn, il3íris izzɣīr tlitmíyyi. w ilkbīr… ma ɧáda byá3rif.
+  en: In Lebanon, a small wedding is three hundred. And a big one… nobody knows.
+- who: teta
+  ar: 'أوّل شي: أبو علي وأبو نبيل. لازِم يْكونوا بْعاد عن بعِض.'
+  tr: 'áwwal šī: ábu 3áli w ábu nabīl. lēzim ykūnu b3ād 3an bá3iɖ.'
+  en: 'First thing: Abu Ali and Abu Nabīl. They have to be far from each other.'
+- who: rami
+  ar: إذا قعدوا حدّ بعِض، الزّجل بْيِخْلص الصُّبُح.
+  tr: íza ʔá3adu ɧadd bá3iɖ, izzájal byíxlaʂ iʂʂúbuɧ.
+  en: If they sit next to each other, the zajal will end in the morning.
+- who: teta
+  ar: أبو علي حدّ الفِرْقة، وأبو نبيل بِآخِر الشّارِع، وَرا الموْتوْر.
+  tr: ábu 3áli ɧadd ilfírʔa, w ábu nabīl b-ēxir iššēri3, wára -lmōtōr.
+  en: Abu Ali next to the band, and Abu Nabīl at the end of the street, behind the generator.
+- who: father
+  ar: وَرا الموْتوْر؟ ما رح يِسْمع شي.
+  tr: wára -lmōtōr? ma raɧ yísma3 šī.
+  en: Behind the generator? He won't hear a thing.
+- who: teta
+  ar: وحدا ما رح يِسْمعو. هيْك الكِلّ مبْسوط.
+  tr: w ɧáda ma raɧ yísma3u. hēk ilkill mabsūʈ.
+  en: And nobody will hear him. That way everyone's happy.
+- who: samir
+  ar: يا تيْتة، فيي زيد كِرْسيتيْن؟
+  tr: ya tēta, fíyi zīd kirsitēn?
+  en: Tēta, can I add two chairs?
+- who: teta
+  ar: لمين؟
+  tr: la-mīn?
+  en: For whom?
+- who: samir
+  ar: لَهالة وإمّا. جايين مِن الشّام الجُّمْعة قبِل العِرِس.
+  tr: la-hāla w ímma. jēyīn min iššēm ijjúm3a ʔábil il3íris.
+  en: For Hāla and her mother. They're coming from Damascus the Friday before the wedding.
+- who: imm_rim
+  ar: هالة؟! يَعْني صار في شي رسْمي؟
+  tr: hāla?! yá3ni ʂār fī šī rásmi?
+  en: Hāla?! So there's something official?
+- who: samir
+  ar: مِش رسْمي… بعْد. بسّ إمّ هالة بدّا تْشوف كيف بْيِعْمْلوا اللِّبْنانِيِّة عِرِس.
+  tr: miš rásmi… ba3d. bass imm hāla bádda tšūf kīf byá3mlu -llibnēníyyi 3íris.
+  en: Not official… yet. But Hāla's mother wants to see how the Lebanese do a wedding.
+- who: teta
+  ar: وَيْن بدّك ياهُن؟
+  tr: wēn báddak yēhun?
+  en: Where do you want them?
+- who: samir
+  ar: قِدّام طاوْلِة العَيْلِة… بسّ مِش حدّ رامي.
+  tr: ʔiddēm ʈāwlit il3áyli… bass miš ɧadd rāmi.
+  en: Opposite the family table… but not next to Rāmi.
+- who: rami
+  ar: ليْش مِش حدّي؟
+  tr: lēš miš ɧáddi?
+  en: Why not next to me?
+- who: samir
+  ar: لِأنّك بْتِحْكي كْتير، وإمّ هالة بْتْخبِّر إمّي كِلّ شي.
+  tr: li-ánnak btíɧki ktīr, w imm hāla btxábbir ímmi kill šī.
+  en: Because you talk too much, and Hāla's mother tells my mother everything.
+- who: rami
+  ar: ما في مِشْكْلِة. وأنا كمان بدّي كِرْسي زْيادِة.
+  tr: ma fī míškli. w ána kamēn báddi kírsi zyēdi.
+  en: No problem. And I want an extra chair too.
+- who: imm_rim
+  ar: لمين يا رامي؟
+  tr: la-mīn ya rāmi?
+  en: For whom, Rāmi?
+- who: rami
+  stage: suddenly very busy with his pencil
+  ar: لَحدا. بْتْشوفوا يوْم العِرِس.
+  tr: la-ɧáda. btšūfu yōm il3íris.
+  en: For someone. You'll see on the wedding day.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {تْلاتين طاوْلِة|tlētīn ʈāwli} thirty tables: after ten, the noun stays singular. {عَكِلّ طاوْلِة|3a-kill ʈāwli}
+    at each table.
+- line: 4
+  at: 9
+  text: >-
+    {بْعاد عن بعِض|b3ād 3an bá3iɖ} far from each other: b3īd 3an, far from; plural b3ād. {بعِض|bá3iɖ} each other (lesson 72).
+- line: 5
+  at: 3
+  text: >-
+    {حدّ|ɧadd} next to: ɧadd bá3iɖ, next to each other; ɧáddi, next to me.
+- line: 6
+  at: 9
+  text: >-
+    {وَرا|wára} behind. {بِآخِر الشّارِع|b-ēxir iššēri3} at the end of the street.
+- line: 8
+  at: 4
+  text: >-
+    {يِسْمعو|yísma3u} hear him: Abu Nabīl's zajal is Tēta's real target.
+- line: 9
+  at: 5
+  text: >-
+    {كِرْسيتيْن|kirsitēn} two chairs: kírsi, chair (Lingualism's dual, with -t-).
+- line: 13
+  at: 1
+  text: >-
+    {مِش رسْمي… بعْد|miš rásmi… ba3d} not official… yet: ba3d, still, (not) yet.
+- line: 15
+  at: 1
+  text: >-
+    {قِدّام|ʔiddēm} in front of; opposite.
+- line: 17
+  at: 6
+  text: >-
+    {بْتْخبِّر|btxábbir} she tells: xábbar, he told (lesson 38).
+boxes:
+- title: "Words of the theme: prepositions"
+  text: >-
+    {جُوّا|júwwa} inside · {برّا|bárra} outside · {عَ، على|3a, 3ála} on; to · {مِن|min} from · {فوْق|fōʔ} above,
+    over · {تحِت|táɧit} under · {بيْن|bēn} between · {قريب مِن|ʔarīb min} near · {بْعيد عن|b3īd 3an} far from ·
+    {حدّ، جنب|ɧadd, jánab} next to · {قِدّام|ʔiddēm} in front of, opposite · {وَرا|wára} behind · {دايِر
+    منْدار|dēyir mandār} around · {مع|ma3} with · {بلا، بدون|bála, bdūn} without · {مِن قِدّام|min ʔiddēm} past.
+culture: >-
+  The seating plan is the hardest part of a Lebanese wedding. Families are large, feuds are remembered, and every
+  uncle expects a good table. Guests from far away and older relatives sit near the bride's and groom's families;
+  people who don't speak to each other are put at opposite ends. Street weddings, with tables set up between the
+  houses, are a village tradition, and were once common in Beirut's old neighbourhoods too.
+words:
+- {ar: "زْيادِة", tr: "zyēdi", en: "extra, more"}
+- {ar: "كِرْسي، كراسي", tr: "kírsi, karāsi", en: "chair, chairs"}
+- {ar: "ياهُن", tr: "yēhun", en: "them (object, after báddak etc.)"}
+- {ar: "زْغير", tr: "zɣīr", en: "small"}
+exercise1:
+- {ar: "مين بْيِقْعُد حدّي؟", tr: "mīn byíʔ3ud ɧáddi?", en: "Who's sitting next to me?"}
+- {ar: "خلّيهُن بْعاد عن بعِض.", tr: "xallīhun b3ād 3an bá3iɖ.", en: "Keep them far from each other."}
+- {ar: "الفُرُن قِدّام البيْت.", tr: "ilfúrun ʔiddēm ilbēt.", en: "The bakery is opposite the house."}
+- {ar: "بدّي كِرْسي زْيادِة.", tr: "báddi kírsi zyēdi.", en: "I want an extra chair."}
+- {ar: "هيْك الكِلّ مبْسوط.", tr: "hēk ilkill mabsūʈ.", en: "That way everyone's happy."}
+exercise2:
+- {en: "Far from each other.", ar: "بْعاد عن بعِض.", tr: "b3ād 3an bá3iɖ.", gaps: [1]}
+- {en: "Behind the generator.", ar: "وَرا الموْتوْر.", tr: "wára -lmōtōr.", gaps: [1]}
+- {en: "Next to the band.", ar: "حدّ الفِرْقة.", tr: "ɧadd ilfírʔa.", gaps: [1]}
+- {en: "Not official… yet.", ar: "مِش رسْمي… بعْد.", tr: "miš rásmi… ba3d.", gaps: [3]}
+- {en: "Opposite the family table.", ar: "قِدّام طاوْلِة العَيْلِة.", tr: "ʔiddēm ʈāwlit il3áyli.", gaps: [1]}
