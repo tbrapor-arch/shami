@@ -1,0 +1,167 @@
+n: 116
+title: {en: "At the bank", ar: "بِالبنْك", tr: "bi-lbank"}
+setting: >-
+  Monday 6 December, Rāmi's bank in Hamra. Karīm has come to open an account. Rāmi serves him at the counter,
+  very formally: his manager is standing right behind him.
+dialogue:
+- who: rami
+  ar: أهْلا وسهْلا. كيف فيي ساعِد حضِرْتك؟
+  tr: áhla w sáhla. kīf fíyi sē3id ɧáɖirtak?
+  en: Welcome. How may I help you, sir?
+- who: father
+  ar: رامي؟ حضِرْتك؟ أنا عمّك!
+  tr: rāmi? ɧáɖirtak? ána 3ámmak!
+  en: Rāmi? Sir? I'm your uncle!
+- who: rami
+  stage: very quietly
+  ar: المُدير عم يِتْطلّع…
+  tr: ilmudīr 3am yiʈʈálla3…
+  en: The manager is watching…
+- who: father
+  ar: طيِّب… بدّي إفْتح حْساب.
+  tr: ʈáyyib… báddi íftaɧ ɧsēb.
+  en: All right… I'd like to open an account.
+- who: rami
+  ar: جاري، أو تَوْفير؟ وبِالدّوْلار أو بِالليرة؟
+  tr: jēri, aw tawfīr? w bi-ddólar aw bi-llīra?
+  en: Current, or savings? And in dollars or in lira?
+- who: father
+  ar: تَوْفير، بِالدّوْلار. شو الأوْراق المطْلوبِة؟
+  tr: tawfīr, bi-ddólar. šū -lʔawrāʔ ilmaʈlūbi?
+  en: Savings, in dollars. What papers are required?
+- who: rami
+  ar: الهَوية، وعقِد الأجار، وإمْضاء حضِرْتك هوْن… وهوْن… وهوْن.
+  tr: ilhawíyyi, w 3áʔd ilʔajār, w imɖāʔ ɧáɖirtak hōn… w hōn… w hōn.
+  en: Your ID card, the lease, and your signature here… and here… and here.
+- who: father
+  stage: signing
+  ar: وفي فَوايِد عالحْساب؟
+  tr: w fī fawēyid 3a-lɧsēb?
+  en: And is there any interest on the account?
+- who: rami
+  ar: شْوَيّ… كْتير شْوَيّ.
+  tr: šwayy… ktīr šwayy.
+  en: A little… a very little.
+- who: father
+  ar: وإذا بدّي قرُض… لَشي سيّارة؟
+  tr: w íza báddi qáruɖ… la-šī sayyāra?
+  en: And if I want a loan… for a car, say?
+- who: rami
+  ar: بْتِدْفع قُسُط كِلّ شهِر، مع فايْدِة… كْتير، مِش شْوَيّ.
+  tr: btídfa3 ʔúsuʈ kill šáhir, ma3 fēdi… ktīr, miš šwayy.
+  en: You pay an instalment every month, with interest… a lot of it, not a little.
+- who: father
+  ar: يَعْني الفَوايِد شْوَيّ لَإلي، وكْتير لَإلْكُن!
+  tr: yá3ni -lfawēyid šwayy la-ēli, w ktīr la-ílkun!
+  en: So the interest is small for me, and big for you!
+- who: rami
+  ar: هيك البْنوك… يا حضِرْتك.
+  tr: hēk ilbnūk… ya ɧáɖirtak.
+  en: That's banks for you… sir.
+- who: father
+  ar: وإذا بدّي إسْحب مصاري؟
+  tr: w íza báddi ísɧab maʂāri?
+  en: And if I want to withdraw money?
+- who: rami
+  ar: في ماكِنِة الصّرّاف الآلي برّا… إذا كانِت عم تِشْتِغِل.
+  tr: fī mákinit iʂʂarrāf ilʔēli bárra… íza kēnit 3am tíštiɣil.
+  en: There's the cash machine outside… if it's working.
+- who: father
+  ar: ويَعْني هيك، الحْساب مفْتوح؟
+  tr: w yá3ni hēk, ilɧsēb maftūɧ?
+  en: And that's it, the account is open?
+- who: rami
+  ar: مفْتوح، وكِلّ شي مسجّل ومْوَقّع. مبْروك يا عمّي… قصْدي، يا حضِرْتك.
+  tr: maftūɧ, w kill šī msájjal w mwáʔʔa3. mabrūk ya 3ámmi… ʔáʂdi, ya ɧáɖirtak.
+  en: Open, and everything is registered and signed. Congratulations, uncle… I mean, sir.
+- who: lady
+  stage: 'from the queue: the woman who knew everything two years ago'
+  ar: مِش إنْتَ كريم، إبِن إمّ كريم؟ رْجِعِت لَتِبْقى؟
+  tr: miš ínta karīm, íbn imm karīm? rjí3it la-tíbʔa?
+  en: Aren't you Karīm, Imm Karīm's son? You've come back to stay?
+- who: father
+  ar: أيْه… وإنْتي مين؟
+  tr: ē… w ínti mīn?
+  en: Yes… and who are you?
+- who: lady
+  ar: 'أنا عارْفِة كِلّ شي: شِقّتك فوْق إمّك، وإبْنك خاطِب بِنْت الفُرُن، وحْسابك… تَوْفير، بِالدّوْلار!'
+  tr: 'ána 3ērfi kill šī: šíʔʔtak fōʔ ímmak, w íbnak xāʈib bint ilfúrun, w ɧsēbak… tawfīr, bi-ddólar!'
+  en: 'I know everything: your flat is above your mother''s, your son is engaged to the baker''s daughter, and your account… savings, in dollars!'
+notes:
+- line: 3
+  at: 3
+  text: >-
+    {يِتْطلّع|yiʈʈálla3} look, watch: {تْطلّع|ʈʈálla3} he looked (at, b- or fī).
+- line: 5
+  at: 1
+  text: >-
+    {جاري|jēri} current: ɧsēb jēri, a current account; ɧsēb {تَوْفير|tawfīr}, a savings account. ɧsēb is also
+    the bill of lesson 34.
+- line: 6
+  at: 5
+  text: >-
+    {المطْلوبِة|ilmaʈlūbi} required, "asked for": the passive participle of ʈálab. With a plural of things, it is
+    feminine: ilʔawrāʔ ilmaʈlūbi.
+- line: 7
+  at: 1
+  text: >-
+    {الهَوية|ilhawíyyi} the identity card. {إمْضاء|imɖāʔ} a signature.
+- line: 8
+  at: 2
+  text: >-
+    {فَوايِد|fawēyid} interest (on money): plural of {فايْدِة|fēdi} benefit, interest.
+- line: 14
+  at: 3
+  text: >-
+    {إسْحب|ísɧab} (to) withdraw: {سحب|sáɧab} he withdrew. Its opposite: {ودع|wáda3} he deposited.
+- line: 17
+  at: 5
+  text: >-
+    {مْوَقّع|mwáʔʔa3} signed: the passive participle of wáʔʔa3 (lesson 92). msájjal, registered (P7).
+- line: 20
+  at: 9
+  text: >-
+    {خاطِب|xāʈib} engaged (of a man), "having asked for a hand": the participle of xáʈab.
+boxes:
+- title: "Words of the theme: the bank and money"
+  text: >-
+    {بنْك، بْنوك|bank, bnūk} bank, banks · {حْساب|ɧsēb} account · {فتح حْساب|fátaɧ ɧsēb} to open an account ·
+    {ودع|wáda3} to deposit · {سحب|sáɧab} to withdraw · {صرّاف آلي|ʂarrāf ʔēli} cash machine · {مصاري|maʂāri} money ·
+    {ليرة لِبْنانِيِّة|līra libnēníyyi} Lebanese pound · {دوْلار|dólar} dollar · {عِمْلِة|3ímli} currency ·
+    {وَرْقة|wárʔa} banknote · {صْرافِة|ʂrāfi} change, small money · {صرّف|ʂárraf} to change money ·
+    {قرُض|qáruɖ} loan · {قُسُط، أقْساط|ʔúsuʈ, aʔsāʈ} instalment, instalments · {ديْن|dēn} debt · {فايْدِة|fēdi}
+    interest · {شيْك|tšek} cheque · {إمْضاء|imɖāʔ} signature · {ضريبِة، ضرايِب|ɖarībi, ɖarāyib} tax, taxes ·
+    {دخِل|dáxil} income · {مْصاريف|maʂārīf} expenses · {غني|ɣáni} rich · {فقير|faʔīr} poor · {صمّد|ʂámmad} to save
+    up.
+culture: >-
+  Lebanon's banks were for decades the pride of the country, until the crisis that began in 2019 froze deposits
+  and sent the lira tumbling. Many Lebanese now live in a two-currency world: prices in dollars, small change in
+  lira, and a healthy suspicion of anything called "savings". Opening an account is, for many families, an act of
+  hope.
+words:
+- {ar: "تْطلّع", tr: "ʈʈálla3", en: "he looked, watched"}
+- {ar: "جاري", tr: "jēri", en: "current (account)"}
+- {ar: "تَوْفير", tr: "tawfīr", en: "saving"}
+- {ar: "أوْراق", tr: "awrāʔ", en: "papers, documents"}
+- {ar: "مطْلوب", tr: "maʈlūb", en: "required, wanted"}
+- {ar: "هَوية", tr: "hawíyyi", en: "identity card"}
+- {ar: "إمْضاء", tr: "imɖāʔ", en: "signature"}
+- {ar: "فايْدِة", tr: "fēdi", en: "interest, benefit (pl fawēyid)"}
+- {ar: "سحب", tr: "sáɧab", en: "he withdrew"}
+- {ar: "صرّاف آلي", tr: "ʂarrāf ʔēli", en: "cash machine"}
+- {ar: "قرُض", tr: "qáruɖ", en: "loan"}
+- {ar: "قُسُط", tr: "ʔúsuʈ", en: "instalment"}
+- {ar: "مْوَقّع", tr: "mwáʔʔa3", en: "signed"}
+- {ar: "خاطِب", tr: "xāʈib", en: "engaged (man)"}
+exercise1:
+- {ar: "بدّي إفْتح حْساب تَوْفير.", tr: "báddi íftaɧ ɧsēb tawfīr.", en: "I'd like to open a savings account."}
+- {ar: "شو الأوْراق المطْلوبِة؟", tr: "šū -lʔawrāʔ ilmaʈlūbi?", en: "What documents are required?"}
+- {ar: "نِسيت الهَوية بِالبيْت.", tr: "nsīt ilhawíyyi bi-lbēt.", en: "I left my ID card at home."}
+- {ar: "سحبِت مِيت دوْلار مِن الصّرّاف الآلي.", tr: "saɧábit mīt dólar min iʂʂarrāf ilʔēli.", en: "I took out a hundred dollars from the cash machine."}
+- {ar: "العقِد مْوَقّع؟", tr: "il3áʔid mwáʔʔa3?", en: "Is the contract signed?"}
+exercise2:
+- {en: "I'd like to open an account.", ar: "بدّي إفْتح حْساب.", tr: "báddi íftaɧ ɧsēb.", gaps: [2, 3]}
+- {en: "A savings account, in dollars.", ar: "حْساب تَوْفير، بِالدّوْلار.", tr: "ɧsēb tawfīr, bi-ddólar.", gaps: [2]}
+- {en: "Your signature here.", ar: "إمْضاء حضِرْتك هوْن.", tr: "imɖāʔ ɧáɖirtak hōn.", gaps: [1]}
+- {en: "If I want to withdraw money?", ar: "إذا بدّي إسْحب مصاري؟", tr: "íza báddi ísɧab maʂāri?", gaps: [3]}
+- {en: "Everything is registered.", ar: "كِلّ شي مسجّل.", tr: "kill šī msájjal.", gaps: [3]}

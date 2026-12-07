@@ -1,0 +1,145 @@
+n: 117
+title: {en: "Furnishing the flat", ar: "عفْش البيْت", tr: "3afš ilbēt"}
+setting: >-
+  Wednesday 8 December, evening, in Karīm's new flat above Tēta's. Adam is helping him set up the furniture he has bought in Beirut this week (his things from Paris are still on the way); Abu Ali has come up
+  with a screwdriver, a ladder and a lot of confidence.
+dialogue:
+- who: father
+  ar: هوْن الكنبايِة، وهوْن التِّلِفِزْيوْن، وهوْن رفّ لَلكْتُب.
+  tr: hōn ilkanabēyi, w hōn ittilfizyōn, w hōn raff la-liktub.
+  en: The sofa goes here, the television here, and a shelf for the books here.
+- who: adam
+  ar: وتيْتة قالِت إنّا بدّا تِبْعتْلك برادي.
+  tr: w tēta ʔālit ínna bádda tib3átlak barādi.
+  en: And Grandma said she wants to send you some curtains.
+- who: father
+  ar: برادي مِن إمّي؟ أكيد هِيِّ البرادي يَلّي كانِت بِغُرْفْتي مِن أرْبعين سِنِة!
+  tr: barādi min ímmi? akīd híyyi -lbarādi yálli kēnit b-ɣúrfti min arb3īn síni!
+  en: Curtains from my mother? They're bound to be the curtains that were in my room forty years ago!
+- who: driver
+  stage: up the ladder
+  ar: وأنا عم ركِّب الضَّوّ. ما في شي صعْب عَأبو علي!
+  tr: w ána 3am rákkib iɖɖaww. ma fī šī ʂa3b 3a-ábu 3áli!
+  en: And I'm putting up the light. Nothing's too hard for Abu Ali!
+- who: father
+  ar: أبو علي، إنْتَ مِتْأكِّد؟ إنْتَ كِنْت عالتّكْسي، مِش كهْربْجي…
+  tr: ábu 3áli, ínta mitʔákkid? ínta kint 3a-ttáksi, miš kahrábji…
+  en: Abu Ali, are you sure? You drove a taxi, you're not an electrician…
+- who: driver
+  ar: وقبِل التّكْسي؟ كِنْت كهْربْجي عشْر سْنين! يَلّا آدم، حُطّ الفيش.
+  tr: w ʔábil ittáksi? kint kahrábji 3ašr snīn! yálla ādam, ɧuʈʈ ilfīš.
+  en: And before the taxi? I was an electrician for ten years! Go on, Adam, put the plug in.
+- who: adam
+  stage: a bang, then darkness
+  ar: … نْقطعِت الكهْربا.
+  tr: … nʔáʈa3it ilkáhraba.
+  en: … The power's gone.
+- who: driver
+  ar: لأ، بسّ الفْيوز حْترق. هيك بْيِصير بِالبْيوت القْديمة.
+  tr: laʔ, bass ilfyūz ɧtáraʔ. hēk byʂīr bi-lbyūt ilʔadīmi.
+  en: No, just the fuse has blown. That happens in old houses.
+- who: father
+  ar: وَيْن تابْلوْه الكهْربا؟
+  tr: wēn tāblō ilkáhraba?
+  en: Where's the fuse box?
+- who: driver
+  ar: ما بعْرِف… بِالعتْمِة ما فيي شوف شي!
+  tr: ma bá3rif… bi-l3átmi ma fíyi šūf šī!
+  en: I don't know… I can't see a thing in the dark!
+- who: teta
+  stage: on the stairs, holding a candle
+  ar: شو صار؟ كِلّ البِنايِة صارِت عتْمِة!
+  tr: šū ʂār? kill ilbinēyi ʂārit 3átmi!
+  en: What's happened? The whole building has gone dark!
+- who: father
+  ar: ولا شي يا إمّي. أبو علي عم يْصلِّح الضَّوّ.
+  tr: wála šī ya ímmi. ábu 3áli 3am yʂálliɧ iɖɖaww.
+  en: Nothing, Mum. Abu Ali is fixing the light.
+- who: teta
+  ar: أبو علي؟! لَوْ ما أبو علي، كان الضَّوّ عم يِشْتِغِل!
+  tr: ábu 3áli?! law ma ábu 3áli, kēn iɖɖaww 3am yíštiɣil!
+  en: Abu Ali?! If it weren't for Abu Ali, the light would be working!
+- who: driver
+  ar: يا إمّ كريم، الكهْربا بِلِبْنان دايْماً بْتِنْقطع… أنا بسّ ساعدْتا!
+  tr: ya imm karīm, ilkáhraba b-libnēn dēyman btinʔáʈa3… ána bass sē3ádta!
+  en: Imm Karīm, the electricity in Lebanon always cuts out… I just gave it a hand!
+- who: father
+  stage: lighting the candle from Tēta's
+  ar: 'طيِّب… أوّل شي بِالبيْت الجْديد: شمْعة.'
+  tr: 'ʈáyyib… áwwal šī bi-lbēt ijjdīd: šám3a.'
+  en: 'All right… the first thing in the new flat: a candle.'
+- who: adam
+  ar: أهْلا وسهْلا بِلِبْنان، بابا.
+  tr: áhla w sáhla b-libnēn, bāba.
+  en: Welcome to Lebanon, Dad.
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {التِّلِفِزْيوْن|ittilfizyōn} the television. {رفّ|raff} a shelf.
+- line: 2
+  at: 6
+  text: >-
+    {برادي|barādi} curtains: plural of {بِرْدايِة|birdēyi}.
+- line: 4
+  at: 3
+  text: >-
+    {ركِّب|rákkib} (I'm) putting up, fitting: {ركّب|rákkab} he fitted, installed, assembled.
+- line: 5
+  at: 9
+  text: >-
+    {كهْربْجي|kahrábji} an electrician: káhraba electricity + -ji, the ending of trades (like ʔahwaji, the coffee
+    man).
+- line: 7
+  at: 1
+  text: >-
+    {نْقطعِت|nʔáʈa3it} it (f) was cut: n- + ʔáʈa3 he cut (lesson 60). ilkáhraba nʔáʈa3it, the power is off; its present
+    btinʔáʈa3, it gets cut.
+- line: 8
+  at: 4
+  text: >-
+    {حْترق|ɧtáraʔ} it burnt, blew: ilfyūz ɧtáraʔ, the fuse has blown (lesson 37).
+- line: 10
+  at: 3
+  text: >-
+    {بِالعتْمِة|bi-l3átmi} in the dark: {عتْمِة|3átmi} darkness.
+- line: 14
+  at: 10
+  text: >-
+    {ساعدْتا|sē3ádta} I helped it (f): sē3adit + -a.
+boxes:
+- title: "Words of the theme: furniture and electricity"
+  text: >-
+    {عفِش|3áfiš} furniture · {كنبايِة|kanabēyi} sofa · {كِرْسي، كراسي|kírsi, karāsi} chair, chairs · {طاوْلِة|ʈāwli}
+    table · {طاوْلِة سُفْرة|ʈāwlit súfra} dining table · {تخِت|táxit} bed · {مْرتْبِة|mrátbi} mattress · {مْخدِّة|mxáddi}
+    pillow · {شرْشف|šáršaf} sheet · {حْرام|ɧrēm} blanket · {خْزانِة|xzēni} cupboard · {رفّ|raff} shelf · {سِجّادِة|sijjēdi}
+    carpet · {بِرْدايِة، برادي|birdēyi, barādi} curtain, curtains · {فازِة|vāzi} vase · {ساعِة حيْط|sē3it ɧēʈ} wall
+    clock · {لَوْحة|láwɧa} painting · {ضَوّ|ɖaww} light · {لمْبة|lámba} lamp · {ضوّى|ɖáwwa} to switch on · {طفّى|ʈáffa}
+    to switch off · {بْريز|brīz} socket · {فيش|fīš} plug · {فْيوز|fyūz} fuse · {تابْلوْه|tāblō} fuse box ·
+    {شمْعة|šám3a} candle · {دفّايِة|daffēyi} heater · {مُكيِّف|mukáyyif} air conditioner.
+culture: >-
+  Old Beirut houses were wired and rewired over a century, and every family has an uncle or a neighbour who
+  "knows electricity". Between state power, the neighbourhood generator, batteries and solar panels, a Lebanese
+  home can have three or four sources of electricity, and a candle in every drawer for when they all fail together.
+words:
+- {ar: "عفِش", tr: "3áfiš", en: "furniture"}
+- {ar: "رفّ", tr: "raff", en: "shelf"}
+- {ar: "بِرْدايِة", tr: "birdēyi", en: "curtain (pl barādi)"}
+- {ar: "ركّب", tr: "rákkab", en: "he fitted, installed"}
+- {ar: "كهْربْجي", tr: "kahrábji", en: "electrician"}
+- {ar: "فيش", tr: "fīš", en: "plug"}
+- {ar: "فْيوز", tr: "fyūz", en: "fuse"}
+- {ar: "تابْلوْه", tr: "tāblō", en: "fuse box"}
+- {ar: "بِنايِة", tr: "binēyi", en: "building"}
+exercise1:
+- {ar: "نْقطعِت الكهْربا، جيب شمْعة!", tr: "nʔáʈa3it ilkáhraba, jīb šám3a!", en: "The power's gone, bring a candle!"}
+- {ar: "مين ركّب الضَّوّ بِالمطْبخ؟", tr: "mīn rákkab iɖɖaww bi-lmáʈbax?", en: "Who put up the light in the kitchen?"}
+- {ar: "حُطّ الكْتُب عالرّفّ.", tr: "ɧuʈʈ liktub 3a-rraff.", en: "Put the books on the shelf."}
+- {ar: "بدّي إشْتري كنبايِة جْديدِة.", tr: "báddi íštri kanabēyi jdīdi.", en: "I want to buy a new sofa."}
+- {ar: "بِالعتْمِة ما فيي إقْرا.", tr: "bi-l3átmi ma fíyi íʔra.", en: "I can't read in the dark."}
+exercise2:
+- {en: "The power's gone.", ar: "نْقطعِت الكهْربا.", tr: "nʔáʈa3it ilkáhraba.", gaps: [1]}
+- {en: "The fuse has blown.", ar: "الفْيوز حْترق.", tr: "ilfyūz ɧtáraʔ.", gaps: [1]}
+- {en: "Put the plug in.", ar: "حُطّ الفيش.", tr: "ɧuʈʈ ilfīš.", gaps: [2]}
+- {en: "The whole building has gone dark.", ar: "كِلّ البِنايِة صارِت عتْمِة.", tr: "kill ilbinēyi ʂārit 3átmi.", gaps: [2]}
+- {en: "Nothing's too hard for Abu Ali.", ar: "ما في شي صعْب عَأبو علي.", tr: "ma fī šī ʂa3b 3a-ábu 3áli.", gaps: [4]}

@@ -1,0 +1,145 @@
+n: 120
+title: {en: "Welcome home", ar: "أهْلا بِرْجْعتك", tr: "áhla b-raj3tak"}
+setting: >-
+  Saturday 18 December, dinner at Tēta's to welcome Karīm home for good. Imm Rīm has cooked with Tēta all day; Abu
+  Rīm, Rāmi, Adam, Rīm and Abu Ali are at the table.
+dialogue:
+- who: teta
+  ar: يَلّا، تْفضّلوا عالطّاوْلِة! السُّفْرة جاهْزِة.
+  tr: yálla, tfáɖɖalu 3a-ʈʈāwli! issúfra jēhzi.
+  en: Come on, come to the table! Dinner is served.
+- who: father
+  ar: إمّي! شو هالأكِل كِلّو؟ حُمُّص، تبّولِة، فتّوش، كِبِّة، وَرق عِنب…
+  tr: ímmi! šū ha-lʔákil kíllu? ɧúmmuʂ, tabbūli, fattūš, kíbbi, wáraʔ 3ínab…
+  en: Mum! What's all this food? Hummus, tabbouleh, fattoush, kibbeh, stuffed vine leaves…
+- who: imm_rim
+  ar: أنا عْمِلِت الكِبِّة… والكْنافِة لَبعْدين.
+  tr: ána 3mílit ilkíbbi… w ilknēfi la-ba3dēn.
+  en: I made the kibbeh… and the knefeh for later.
+- who: teta
+  ar: صِرْنا طابْخين مِن الصُّبُح، أنا وليْلي. سَوا.
+  tr: ʂírna ʈābxīn min iʂʂúbuɧ, ána w lēli. sáwa.
+  en: We've been cooking since the morning, Lēli and I. Together.
+- who: abu_rim
+  ar: وأنا جِبِت الخِبِز… طبْعاً.
+  tr: w ána jíbit ilxíbiz… ʈáb3an.
+  en: And I brought the bread… of course.
+- who: rami
+  ar: وأنا جِبِت العرق!
+  tr: w ána jíbit il3áraʔ!
+  en: And I brought the arak!
+- who: driver
+  ar: 'وأنا جِبِت صوْتي: بعْد العرق، بْغنّيلْكُن!'
+  tr: 'w ána jíbit ʂōti: ba3d il3áraʔ, bɣannīlkun!'
+  en: 'And I brought my voice: after the arak, I''ll sing for you!'
+- who: rim
+  ar: إذا غنّى أبو علي، كِلّ الحيّ بيفيق!
+  tr: íza ɣánna ábu 3áli, kill ilɧayy bifīʔ!
+  en: If Abu Ali sings, the whole neighbourhood will wake up!
+- who: father
+  ar: بِباريس، آخِر سْنين، كِنِت آكُل لَحالي… جِبْنِة وباغات.
+  tr: bi-bārīs, ēxir snīn, kínit ēkul la-ɧāli… jíbni w bāgēt.
+  en: In Paris, these last few years, I used to eat alone… cheese and baguette.
+- who: adam
+  ar: وهلّق؟
+  tr: w hállaʔ?
+  en: And now?
+- who: father
+  ar: هلّق صِرِت ساكِن فوْق إمّي… يَعْني صِرِت آكُل كْتير!
+  tr: hállaʔ ʂírit sēkin fōʔ ímmi… yá3ni ʂírit ēkul ktīr!
+  en: Now I live above my mother… which means I've started eating a lot!
+- who: teta
+  ar: كول يا إبْني، كول. صايِر ضْعيف.
+  tr: kūl ya íbni, kūl. ʂāyir ɖ3īf.
+  en: Eat, my son, eat. You've got thin.
+- who: father
+  ar: ضْعيف؟ يا إمّي، أنا مِتْقاعِد، مِش ولد!
+  tr: ɖ3īf? ya ímmi, ána mitʔā3id, miš wálad!
+  en: Thin? Mum, I'm retired, not a child!
+- who: teta
+  ar: مِتْقاعِد أو لأ، بِبيْتي الكِلّ بْياكُل صحْنيْن.
+  tr: mitʔā3id aw laʔ, b-bēti ilkill byēkul ʂaɧnēn.
+  en: Retired or not, in my house everybody eats two plates.
+- who: driver
+  stage: raising his glass of arak
+  ar: صُحّْتك يا كريم! صِرِت لِبْناني مِن جْديد!
+  tr: ʂúɧɧtak ya karīm! ʂírit libnēni min jdīd!
+  en: Cheers, Karīm! You've become Lebanese again!
+- who: rim
+  ar: عمّو كريم، هلّق صار عِنْدك عيْلِة كْبيرة… وصحْنيْن كِلّ يوْم!
+  tr: 3ámmu karīm, hállaʔ ʂār 3índak 3áyli kbīri… w ʂaɧnēn kill yōm!
+  en: Uncle Karīm, now you've got a big family… and two plates a day!
+- who: father
+  stage: moved
+  ar: هَيْدي أطْيب سُفْرة بِحَياتي… وأكْتر سُفْرة فيها ناس.
+  tr: háydi áʈyab súfra b-ɧayēti… w áktar súfra fīha nēs.
+  en: This is the best meal of my life… and the fullest table I've ever sat at.
+- who: teta
+  ar: وبُكْرا… مُجدّرة.
+  tr: w búkra… mujáddara.
+  en: And tomorrow… mujaddara.
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {السُّفْرة|issúfra} the meal, the spread on the table; also the dining table itself.
+- line: 2
+  at: 9
+  text: >-
+    {وَرق عِنب|wáraʔ 3ínab} stuffed vine leaves, "vine leaves": {وَرق|wáraʔ} leaves, paper; {عِنب|3ínab} grapes.
+- line: 4
+  at: 1
+  text: >-
+    {صِرْنا طابْخين|ʂírna ʈābxīn} we've been cooking, "we have become cooking": ʂār + a participle, for something
+    that has been going on for a while.
+- line: 9
+  at: 4
+  text: >-
+    {كِنِت آكُل|kínit ēkul} I used to eat: kēn + the plain form (lesson 39).
+- line: 11
+  at: 7
+  text: >-
+    {صِرِت آكُل|ʂírit ēkul} I've started eating: ʂār + the plain form, "become doing", for a new habit (lesson 45).
+- line: 12
+  at: 5
+  text: >-
+    {صايِر ضْعيف|ʂāyir ɖ3īf} you've got thin: the participle ʂāyir + an adjective. {ضْعيف|ɖ3īf} thin, weak.
+- line: 15
+  at: 1
+  text: >-
+    {صُحّْتك|ʂúɧɧtak} cheers, "your health" (lesson 100). {العرق|il3áraʔ} arak, the aniseed spirit drunk with mezze.
+- line: 16
+  at: 4
+  text: >-
+    {صار عِنْدك|ʂār 3índak} now you have: ʂār + 3ind, "there has come to be at you".
+boxes:
+- title: "Words of the theme: the Lebanese table"
+  text: >-
+    {مازة|mēza} mezze · {حُمُّص|ɧúmmuʂ} hummus · {تبّولِة|tabbūli} tabbouleh · {فتّوش|fattūš} fattoush · {كِبِّة|kíbbi}
+    kibbeh · {وَرق عِنب|wáraʔ 3ínab} vine leaves · {لبْنِة|lábni} labneh · {جِبْنِة|jíbni} cheese · {زيْتون|zētūn}
+    olives · {خِبِز|xíbiz} bread · {رِزّ|rizz} rice · {لحِم|láɧim} meat · {دْجاج|djēj} chicken · {سمك|sámak} fish ·
+    {بطاطا|baʈāʈa} potatoes · {بندورة|banadūra} tomatoes · {خْيار|xyār} cucumber · {بتِنْجان|batinjēn} aubergine ·
+    {بقْدونِس|baʔdūnis} parsley · {نعْنع|ná3na3} mint · {توم|tūm} garlic · {بصل|báʂal} onion · {زيْت|zēt} oil ·
+    {مِلِح|míliɧ} salt · {فاكْهة|fēkha} fruit · {حِلو|ɧílu} dessert · {كْنافِة|knēfi} knefeh · {بقْلاوَة|baʔlēwa}
+    baklava · {عرق|3áraʔ} arak · {نْبيد|nbīd} wine · {قهْوِة مُرّة|ʔáhwi múrra} coffee without sugar.
+culture: >-
+  A Lebanese family dinner starts with mezze, a table covered with small dishes shared by everyone, and can go on for
+  hours, with arak diluted with water and ice. Feeding guests is a matter of honour: the host keeps filling plates,
+  and the guest is expected to protest… and to eat anyway.
+words:
+- {ar: "فتّوش", tr: "fattūš", en: "fattoush (bread salad)"}
+- {ar: "وَرق عِنب", tr: "wáraʔ 3ínab", en: "stuffed vine leaves"}
+- {ar: "ضْعيف", tr: "ɖ3īf", en: "thin, weak"}
+- {ar: "صحْنيْن", tr: "ʂaɧnēn", en: "two plates"}
+exercise1:
+- {ar: "صِرِت آكُل تبّولِة كِلّ يوْم.", tr: "ʂírit ēkul tabbūli kill yōm.", en: "I've started eating tabbouleh every day."}
+- {ar: "صِرْنا ساكْنين حدّ بعْض.", tr: "ʂírna sēknīn ɧadd ba3ɖ.", en: "We now live next to each other."}
+- {ar: "صايِر ضْعيف كْتير، كول!", tr: "ʂāyir ɖ3īf ktīr, kūl!", en: "You've got very thin, eat!"}
+- {ar: "بدّي صحِن حُمُّص وشْوَيّ خِبِز.", tr: "báddi ʂáɧin ɧúmmuʂ w šwayy xíbiz.", en: "I'd like a plate of hummus and some bread."}
+- {ar: "السُّفْرة جاهْزِة، تْفضّلوا!", tr: "issúfra jēhzi, tfáɖɖalu!", en: "Dinner is served, come and eat!"}
+exercise2:
+- {en: "Dinner is served.", ar: "السُّفْرة جاهْزِة.", tr: "issúfra jēhzi.", gaps: [1]}
+- {en: "We've been cooking since the morning.", ar: "صِرْنا طابْخين مِن الصُّبُح.", tr: "ʂírna ʈābxīn min iʂʂúbuɧ.", gaps: [1, 2]}
+- {en: "I've started eating a lot.", ar: "صِرِت آكُل كْتير.", tr: "ʂírit ēkul ktīr.", gaps: [1]}
+- {en: "Eat, my son!", ar: "كول يا إبْني!", tr: "kūl ya íbni!", gaps: [1]}
+- {en: "Cheers!", ar: "صُحّْتك!", tr: "ʂúɧɧtak!", gaps: [1]}

@@ -18,20 +18,20 @@ lessons:
 - {n: 113, en: "The rings", grammar: "conditions in bargaining: íza bitnázzil…"}
 - {n: 114, en: "Revision 2", review: true}
 # Week 3 · Karīm moves back · the passive
-- {n: 115, en: "A flat for Karīm", grammar: "the passive with n- (Measure VII): nbāʕ, ntáʔal"}
-- {n: 116, en: "Papers, papers", grammar: "passive participles in official life"}
-- {n: 117, en: "It's done!", grammar: "impersonal passive: byinʔāl, byin3ámal"}
-- {n: 118, en: "The removal men", grammar: "t- passives of Measures II and III"}
-- {n: 119, en: "Who broke it?", grammar: "agent and no agent"}
-- {n: 120, en: "Welcome home", grammar: "ʂār + participle"}
+- {n: 115, en: "A flat for Karīm", grammar: "the passive with n-: nkásar, byinʔāl", theme: "the house: flats, floors, rooms, rent"}
+- {n: 116, en: "At the bank", grammar: "passive participles in official life", theme: "the bank and money"}
+- {n: 117, en: "Furnishing the flat", grammar: "impersonal passive: byinʔāl, byinšāf", theme: "furniture, lights, electricity"}
+- {n: 118, en: "The removal men", grammar: "t- passives: tsákkar, tʔájjal, tɣáyyar", theme: "buildings: stairs, lift, floors, materials"}
+- {n: 119, en: "Who broke it?", grammar: "with an agent and without: kásar / nkásar", theme: "the kitchen: utensils and appliances"}
+- {n: 120, en: "Welcome home", grammar: "ʂār + participle", theme: "food and drink: the Lebanese table"}
 - {n: 121, en: "Revision 3", review: true}
 # Week 4 · News and the street · fuṣḥa in daily life
-- {n: 122, en: "The evening news", grammar: "MSA phrases in the news"}
-- {n: 123, en: "The building committee", grammar: "formal meeting language"}
-- {n: 124, en: "Signs and notices", grammar: "reading MSA signs, saying them in Lebanese"}
-- {n: 125, en: "A speech at school", grammar: "speech register: fuṣḥa words in Lebanese mouths"}
-- {n: 126, en: "On the radio", grammar: "reporting: ʔālu ínnu, byiʔūlu ínnu"}
-- {n: 127, en: "A strike", grammar: "verbal nouns as subjects"}
+- {n: 122, en: "The evening news", grammar: "MSA phrases in the news", theme: "government and politics"}
+- {n: 123, en: "The building committee", grammar: "formal meeting language", theme: "opinions, agreement, voting; building costs"}
+- {n: 124, en: "Signs and notices", grammar: "reading MSA signs, saying them in Lebanese", theme: "around town and getting around"}
+- {n: 125, en: "A speech at school", grammar: "fuṣḥa words in Lebanese mouths", theme: "school and education"}
+- {n: 126, en: "On the radio", grammar: "reporting: ʔālu ínnu, byiʔūlu ínnu", theme: "weather"}
+- {n: 127, en: "A strike", grammar: "verbal nouns as subjects", theme: "work and jobs"}
 - {n: 128, en: "Revision 4", review: true}
 # Week 5 · Tales and memories · relative clauses
 - {n: 129, en: "Abu Ali's stories", grammar: "yálli with a pronoun pointing back"}

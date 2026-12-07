@@ -10,13 +10,18 @@ news, messages, stories, songs and work.
 | | First course (71–100) | Perfectionnement P1–P14 | P15–P42 | P43–P70 |
 |---|---|---|---|---|
 | Dialogue lines | 12–17 | 14–18 | 15–20 | 16–22 |
-| Arabic words | 70–110 | 90–120 | 110–150 | 130–180 |
+| Arabic words | 70–110 | 110–140 | 130–170 | 150–200 |
 | Notes | 5–7 | 6–8 | 6–9 | 6–9 |
 | Exercises (translate / fill in) | 6 / 4 | 5 / 5 | 5 / 5 | 5 / 5 |
 | Culture note | most lessons | most lessons | most lessons | most lessons |
 
 - **70 lessons, 10 weeks**, numbered P1–P70 in the app (101–170 in the files, `course/perfectionnement/lessons/pNNN.yaml`
   with `n: 101…`). Every 7th lesson is a revision; P70 is the conclusion.
+- **Thematic vocabulary** (from P15): every ordinary lesson sweeps one theme of everyday vocabulary (the house,
+  the kitchen, the bank, buildings, food, politics, the town, school, weather, work…). The dialogue uses a dozen or
+  more words of the theme, and a "Words of the theme" box lists 20–30 more, so that after the course the learner
+  has met the core of each theme. The box words are not in the lesson's new-word list (they are for reading and
+  looking up); the words used in the dialogue are.
 - **Second wave**: it simply goes on. With P1 the learner goes back to lesson 52, with P49 to lesson 100, and from
   P50 to P1. The app shows the pointer by itself.
 - **Boxes**: about one lesson in two has a "Proverb" or "Say it formally" box. Proverbs use only words found in the

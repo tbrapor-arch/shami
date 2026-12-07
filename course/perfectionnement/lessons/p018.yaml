@@ -1,0 +1,166 @@
+n: 118
+title: {en: "The removal men", ar: "الشّحِن", tr: "iššáɧin"}
+setting: >-
+  Saturday 11 December, eight in the morning. A lorry with Karīm's things from Paris has stopped in front of
+  Tēta's house, blocking the whole street. Two removal men get out.
+dialogue:
+- who: mover
+  ar: صباح الخيْر! الشّحِن وُصِل مِن باريس. وَيْن البيْت؟
+  tr: ʂabāɧ ilxēr! iššáɧin wúʂil min bārīs. wēn ilbēt?
+  en: Good morning! The shipment has arrived from Paris. Where's the flat?
+- who: father
+  ar: هوْن، بِالطّابِق التّاني. بسّ ما في أسانْسيْر.
+  tr: hōn, bi-ʈʈābiʔ ittēni. bass ma fī asānsēr.
+  en: Here, on the second floor. But there's no lift.
+- who: mover
+  ar: ما في أسانْسيْر؟ والدّرج ضيِّق كْتير!
+  tr: ma fī asānsēr? w iddáraj ɖáyyiʔ ktīr!
+  en: No lift? And the stairs are very narrow!
+- who: adam
+  ar: قدّيْ عرِض الدّرج؟
+  tr: ʔaddē 3áriɖ iddáraj?
+  en: How wide are the stairs?
+- who: mover
+  stage: measuring
+  ar: مِتِر وعِشْرين… والخْزانِة مِتِر ونُصّ.
+  tr: mítir w 3išrīn… w ilxzēni mítir w nuʂʂ.
+  en: One metre twenty… and the wardrobe is one and a half metres.
+- who: father
+  ar: يَعْني الخْزانِة ما بِتْفوت؟
+  tr: yá3ni -lxzēni ma bitfūt?
+  en: So the wardrobe won't go in?
+- who: mover
+  ar: لا مِن الباب، ولا مِن الدّرج… بسّ مِن الشِّبّاك، بِالحبِل.
+  tr: la min ilbēb, w la min iddáraj… bass min iššibbēk, bi-lɧábil.
+  en: Not through the door, not up the stairs… only through the window, with a rope.
+- who: teta
+  stage: from her balcony on the first floor
+  ar: وإذا وِقْعِت عَبلْكوْني؟
+  tr: w íza wíʔ3it 3a-balkōni?
+  en: And what if it falls onto my balcony?
+- who: mover
+  ar: ما بْتوقع، يا حجِّة. نِحْنا شاطْرين.
+  tr: ma btūʔa3, ya ɧájji. níɧna šāʈrīn.
+  en: It won't fall, madam. We know what we're doing.
+- who: adam
+  ar: والشّارِع؟ السّيّارات عم تِسْتنّى…
+  tr: w iššēri3? issayyārāt 3am tistánna…
+  en: And the street? The cars are waiting…
+- who: mover
+  ar: الشّارِع تْسكّر ساعة. حْكينا مع البلدية.
+  tr: iššēri3 tsákkar sē3a. ɧkīna ma3 ilbaladíyyi.
+  en: The street has been closed for an hour. We've spoken to the council.
+- who: father
+  stage: an hour later
+  ar: والخْزانِة؟
+  tr: w ilxzēni?
+  en: And the wardrobe?
+- who: mover
+  ar: تْأجّلِت لَبُكْرا. الحبِل قصير.
+  tr: tʔajjálit la-búkra. ilɧábil ʔaʂīr.
+  en: It's been put off till tomorrow. The rope's too short.
+- who: abu_rim
+  stage: arriving with Samīr, still floury from the bakery
+  ar: الحبِل قصير؟ أنا عِنْدي حبِل أطْوَل بِالفُرُن. بُكْرا الصُّبُح، أنا وسمير مِنْكون هوْن.
+  tr: ilɧábil ʔaʂīr? ána 3índi ɧábil áʈwal bi-lfúrun. búkra iʂʂúbuɧ, ána w samīr minkūn hōn.
+  en: The rope's too short? I've got a longer rope at the bakery. Tomorrow morning, Samīr and I will be here.
+- who: samir
+  ar: وبعْد الخْزانِة، منْقوشِة لَكِلّ الشّباب!
+  tr: w ba3d ilxzēni, manʔūši la-kill iššabēb!
+  en: And after the wardrobe, manʔūshe for everybody!
+- who: father
+  ar: يَعْطيكُن العافْيِة يا شباب!
+  tr: ya3ʈīkun il3āfyi ya šabēb!
+  en: Thank you so much, guys!
+- who: adam
+  ar: وهالكرْتونِة الكْبيرة؟ شو فيها؟ تْقيلِة كْتير!
+  tr: w ha-lkartōni ilkbīri? šū fīha? tʔīli ktīr!
+  en: And this big box? What's in it? It's really heavy!
+- who: father
+  stage: smiling
+  ar: فْتحا.
+  tr: ftáɧa.
+  en: Open it.
+- who: adam
+  ar: تْيابي! بعْد سِنْتيْن… تْيابي وُصْلوا!
+  tr: tyēbi! ba3d sintēn… tyēbi wúʂlu!
+  en: My clothes! After two years… my clothes have arrived!
+- who: father
+  ar: بسّ صاروا صْغار عليْك. أكلِت كْتير منْقوشِة هوْن.
+  tr: bass ʂāru ʂɣār 3alēk. akálit ktīr manʔūši hōn.
+  en: But they've got too small for you. You've eaten a lot of manʔūshe here.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {الشّحِن|iššáɧin} the shipment, the freight; also the lorry that carries it.
+- line: 3
+  at: 5
+  text: >-
+    {ضيِّق|ɖáyyiʔ} narrow, tight. The opposite: {عريض|3arīɖ} wide; {عرِض|3áriɖ} width.
+- line: 5
+  at: 1
+  text: >-
+    {مِتِر|mítir} a metre. mítir w 3išrīn, one metre twenty (centimetres): the smaller unit is left out.
+- line: 6
+  at: 4
+  text: >-
+    {بِتْفوت|bitfūt} it goes in: fēt he went in (lesson 93).
+- line: 11
+  at: 2
+  text: >-
+    {تْسكّر|tsákkar} it was closed, it closed: t- + sákkar he closed. A Measure II verb with t- in front often works
+    as its passive.
+- line: 13
+  at: 1
+  text: >-
+    {تْأجّلِت|tʔajjálit} it (f) was postponed: tʔájjal, the t- partner of ʔájjal he put off.
+- line: 17
+  at: 5
+  text: >-
+    {تْقيلِة|tʔīli} heavy (f): tʔīl. Its opposite: xafīf, light (lesson 86).
+- line: 20
+  at: 2
+  text: >-
+    {صاروا صْغار|ʂāru ʂɣār} they've become small: ʂār + an adjective. ʂɣār is the plural of ʂɣīr.
+boxes:
+- title: "Words of the theme: buildings and sizes"
+  text: >-
+    {بِنايِة|binēyi} building · {بُرُج|búruj} tower · {طابِق أرْضي|ʈābiʔ árɖi} ground floor · {طابِق أخير|ʈābiʔ axīr}
+    top floor · {ملْجأ|máljaʔ} basement, shelter · {درج|dáraj} stairs · {طِلِع درج|ʈíli3 dáraj} to go upstairs ·
+    {نِزِل عالدّرج|nízil 3a-ddáraj} to go downstairs · {أسانْسيْر|asānsēr} lift · {بنى|bána} to build ·
+    {هدّ|hadd} to knock down · {إسْمِنْت|ismínt} concrete · {حجر|ɧájar} stone · {خشب|xášab} wood · {قْزاز|ʔzēz}
+    glass · {حديد|ɧadīd} iron · {كْبير، صْغير|kbīr, ʂɣīr} big, small · {طَويل، قصير|ʈawīl, ʔaʂīr} long, short ·
+    {عريض، ضيِّق|3arīɖ, ɖáyyiʔ} wide, narrow · {تْقيل، خفيف|tʔīl, xafīf} heavy, light · {طول|ʈūl} length ·
+    {عرِض|3áriɖ} width · {مِتِر|mítir} metre · {سنْتِمِتِر|sántimitir} centimetre · {قاس|ʔās} to measure ·
+    {حجِم|ɧájim} size · {مِتِر مْربّع|mítir mrábba3} square metre.
+culture: >-
+  Moving house in Beirut means narrow stairs, no lift in older buildings, and furniture hauled up the façade on
+  ropes while the neighbours watch and give advice from their balconies. In Gemmayzeh's tight streets, a removal
+  lorry can block traffic for hours, and the drivers stuck behind it often end up helping.
+words:
+- {ar: "شحِن", tr: "šáɧin", en: "shipment; lorry"}
+- {ar: "ضيِّق", tr: "ɖáyyiʔ", en: "narrow, tight"}
+- {ar: "عريض", tr: "3arīɖ", en: "wide"}
+- {ar: "عرِض", tr: "3áriɖ", en: "width"}
+- {ar: "مِتِر", tr: "mítir", en: "metre"}
+- {ar: "خْزانِة", tr: "xzēni", en: "wardrobe, cupboard"}
+- {ar: "حبِل", tr: "ɧábil", en: "rope"}
+- {ar: "وِقِع", tr: "wíʔi3", en: "he fell"}
+- {ar: "بلدية", tr: "baladíyyi", en: "town council, municipality"}
+- {ar: "تْسكّر", tr: "tsákkar", en: "it was closed"}
+- {ar: "تْأجّل", tr: "tʔájjal", en: "it was postponed"}
+- {ar: "أطْوَل", tr: "áʈwal", en: "longer"}
+- {ar: "كرْتونِة", tr: "kartōni", en: "cardboard box"}
+exercise1:
+- {ar: "قدّيْ طول الطّاوْلِة؟", tr: "ʔaddē ʈūl iʈʈāwli?", en: "How long is the table?"}
+- {ar: "الشّارِع ضيِّق كْتير، ما بِتْفوت السّيّارة.", tr: "iššēri3 ɖáyyiʔ ktīr, ma bitfūt issayyāra.", en: "The street is very narrow, the car won't get through."}
+- {ar: "الاِجْتِماع تْأجّل لَلاِثْنيْن.", tr: "ilʔijtimē3 tʔájjal la-ttnēn.", en: "The meeting has been postponed to Monday."}
+- {ar: "المحلّ تْسكّر بِكير اليوْم.", tr: "ilmaɧáll tsákkar bakkīr ilyōm.", en: "The shop closed early today."}
+- {ar: "الشّنْطة تْقيلِة، ساعِدْني!", tr: "iššánʈa tʔīli, sē3ídni!", en: "The suitcase is heavy, help me!"}
+exercise2:
+- {en: "The stairs are very narrow.", ar: "الدّرج ضيِّق كْتير.", tr: "iddáraj ɖáyyiʔ ktīr.", gaps: [2]}
+- {en: "How wide are the stairs?", ar: "قدّيْ عرِض الدّرج؟", tr: "ʔaddē 3áriɖ iddáraj?", gaps: [2]}
+- {en: "The street has been closed.", ar: "الشّارِع تْسكّر.", tr: "iššēri3 tsákkar.", gaps: [2]}
+- {en: "It's been put off till tomorrow.", ar: "تْأجّلِت لَبُكْرا.", tr: "tʔajjálit la-búkra.", gaps: [1]}
+- {en: "They've got too small.", ar: "صاروا صْغار.", tr: "ʂāru ʂɣār.", gaps: [2]}

@@ -1,0 +1,159 @@
+n: 115
+title: {en: "A flat for Karīm", ar: "بيْت لَكريم", tr: "bēt la-karīm"}
+intro: >-
+  Week 3: Karīm comes home for good. From this week every lesson also sweeps a theme of everyday vocabulary: the
+  dialogue uses part of it, and the "Words of the theme" box gives you the rest, to read and come back to. Today:
+  the house.
+setting: >-
+  Saturday 4 December 2027. Karīm retired on Tuesday and landed on Thursday. With Adam and Rīm he visits flats in
+  Gemmayzeh with a landlady who owns half the street.
+dialogue:
+- who: landlady
+  ar: هَيْدي الشِّقّة بِالطّابِق السّادِس. الأسانْسيْر… نْكسر مْبارِح.
+  tr: háydi -ššíʔʔa bi-ʈʈābiʔ issēdis. ilʔasānsēr… nkásar mbēriɧ.
+  en: This flat is on the sixth floor. The lift… broke down yesterday.
+- who: father
+  ar: سِتّ طَوابِق عالدّرج؟ أنا مِتْقاعِد، مِش رِياضي!
+  tr: sitt ʈawābiʔ 3a-ddáraj? ána mitʔā3id, miš riyāɖi!
+  en: Six floors on the stairs? I'm retired, not an athlete!
+- who: adam
+  ar: بسّ في بلْكوْن كْبير، ومِن البلْكوْن بْتْشوف البحِر.
+  tr: bass fī balkōn kbīr, w min ilbalkōn btšūf ilbáɧir.
+  en: But there's a big balcony, and from the balcony you can see the sea.
+- who: landlady
+  ar: والشِّقّة مفْروشِة كِلّا. صالوْن، غُرْفْتيْن نوْم، مطْبخ جْديد، وحمّاميْن.
+  tr: w iššíʔʔa mafrūši kílla. ʂālōn, ɣurftēn nōm, máʈbax jdīd, w ɧammēmēn.
+  en: And the flat is fully furnished. A sitting room, two bedrooms, a new kitchen and two bathrooms.
+- who: rim
+  ar: والمطْبخ؟ في تلاجِة وفُرُن؟
+  tr: w ilmáʈbax? fī talēji w fúrun?
+  en: And the kitchen? Is there a fridge and an oven?
+- who: landlady
+  ar: في كِلّ شي، حتّى مايْكْرووايْف. وفي غِسّالِة بِالحمّام.
+  tr: fī kill šī, ɧátta māykrōwēv. w fī ɣissēli bi-lɧammēm.
+  en: There's everything, even a microwave. And there's a washing machine in the bathroom.
+- who: father
+  ar: وقدّيْ الأجار؟
+  tr: w ʔaddē -lʔajār?
+  en: And how much is the rent?
+- who: landlady
+  ar: سبِعْمِيت دوْلار بِالشّهِر، بلا الكهْربا والاِشْتِراك.
+  tr: sabi3mīt dólar bi-ššáhir, bála -lkáhraba w ilʔištirāk.
+  en: Seven hundred dollars a month, not counting the electricity and the generator subscription.
+- who: father
+  ar: سبِعْمِيت؟! بْيِنْقال إنّو الأجارات نِزْلِت… بسّ مِش بِهالشّارِع!
+  tr: sabi3mīt?! byinʔāl ínnu -lʔajārāt nízlit… bass miš b-ha-ššēri3!
+  en: Seven hundred?! They say rents have come down… but not in this street!
+- who: rim
+  ar: ما في شي أرْخص؟ شي صْغير، بِطابِق واطي؟
+  tr: ma fī šī árxaʂ? šī ʂɣīr, b-ʈābiʔ wāʈi?
+  en: Isn't there anything cheaper? Something small, on a low floor?
+- who: landlady
+  ar: في شِقّة بِالطّابِق التّاني، أرْخص بِكْتير. بسّ غُرْفِة نوْم وِحْدِة، ومْعلّق بِالسّقِف ضَوّ واحد.
+  tr: fī šíʔʔa bi-ʈʈābiʔ ittēni, árxaʂ b-iktīr. bass ɣúrfit nōm wíɧdi, w m3állaʔ bi-ssáʔif ɖaww wāɧad.
+  en: There's a flat on the second floor, much cheaper. But one bedroom only, and one light hanging from the ceiling.
+- who: father
+  ar: وَيْن؟
+  tr: wēn?
+  en: Where?
+- who: landlady
+  ar: هوْن قريب، بِبيْت قْديم أصْفر. الطّابِق التّاني إلي… وتحِتْها ساكْنِة خِتْيارة بْتِعْمِل أطْيب قهْوِة بِالحيّ.
+  tr: hōn ʔarīb, b-bēt ʔadīm áʂfar. iʈʈābiʔ ittēni ēli… w taɧíta sēkni xityāra btá3mil áʈyab ʔáhwi bi-lɧayy.
+  en: Close by, in an old yellow house. The second floor is mine… and below it lives an old lady who makes the best coffee in the neighbourhood.
+- who: adam
+  stage: laughing
+  ar: بابا… هَيْدا بيْت تيْتة!
+  tr: bāba… háyda bēt tēta!
+  en: Dad… that's Grandma's house!
+- who: father
+  ar: فوْق إمّي؟ كِلّ يوْم قهْوِة… وكِلّ يوْم أسْئِلة!
+  tr: fōʔ ímmi? kill yōm ʔáhwi… w kill yōm ásʔila!
+  en: Above my mother? Coffee every day… and questions every day!
+- who: landlady
+  ar: يَعْني ما بدّك ياها؟
+  tr: yá3ni ma báddak yēha?
+  en: So you don't want it?
+- who: father
+  ar: بِالعكْس، باخُدا! بسّ ما تْقولوا لإمّي قبِل ما وَقِّع.
+  tr: b-il3áks, bēxuda! bass ma tʔūlu la-ímmi ʔábil ma wáʔʔi3.
+  en: On the contrary, I'll take it! But don't tell my mother before I sign.
+- who: adam
+  stage: his phone beeps
+  ar: رِسالِة مِن تيْتة… "مبْروك عالبيْت. القهْوِة بُكْرا، السّاعة عشرة."
+  tr: risēli min tēta… "mabrūk 3a-lbēt. ilʔáhwi búkra, issē3a 3ášra."
+  en: A message from Grandma… "Congratulations on the flat. Coffee tomorrow, at ten."
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {نْكسر|nkásar} it broke, got broken: n- + kásar he broke (lesson 60). Measure VII often works as a passive: the
+    thing just "gets broken", without saying who did it.
+- line: 2
+  at: 5
+  text: >-
+    {مِتْقاعِد|mitʔā3id} retired: the participle of {تْقاعد|tʔā3ad} he retired.
+- line: 4
+  at: 2
+  text: >-
+    {مفْروشِة|mafrūši} furnished (f): the passive participle of fáraš he furnished, spread out.
+- line: 8
+  at: 6
+  text: >-
+    {الاِشْتِراك|ilʔištirāk} the subscription: the monthly bill for the neighbourhood generator (lesson 5).
+- line: 9
+  at: 2
+  text: >-
+    {بْيِنْقال|byinʔāl} it is said: n- + ʔāl. byinʔāl ínnu…, people say that…, they say that…
+- line: 11
+  at: 11
+  text: >-
+    {مْعلّق|m3állaʔ} hanging: the passive participle of 3állaʔ he hung. {السّقِف|issáʔif} the ceiling.
+- line: 13
+  at: 9
+  text: >-
+    {تحِتْها|taɧíta} below it (f): táɧit (lesson 90) + -a. {خِتْيارة|xityāra} an old woman.
+- line: 17
+  at: 1
+  text: >-
+    {بِالعكْس|b-il3áks} on the contrary: {عكْس|3aks} the opposite.
+boxes:
+- title: "Words of the theme: the house"
+  text: >-
+    {بيْت|bēt} house, home · {شِقّة|šíʔʔa} flat · {طابِق، طَوابِق|ʈābiʔ, ʈawābiʔ} floor, floors · {طابِق أرْضي|ʈābiʔ
+    árɖi} ground floor · {سطِح|sáʈiɧ} roof · {بلْكوْن|balkōn} balcony · {درج|dáraj} stairs · {أسانْسيْر|asānsēr} lift ·
+    {أجار|ajār} rent · {صاحِب الأرُض|ʂāɧib ilʔáruɖ} landlord · {ناطور|naʈūr} caretaker, doorman · {بُوّابِة|buwwēbi}
+    gate · {غُرْفِة، غُرف|ɣúrfi, ɣúraf} room, rooms · {صالوْن|ʂālōn} sitting room (for guests) · {غُرْفِة قعدِة|ɣúrfit
+    ʔá3di} living room · {غُرْفِة نوْم|ɣúrfit nōm} bedroom · {مطْبخ|máʈbax} kitchen · {حمّام|ɧammēm} bathroom ·
+    {أوْضِة سُفْرة|ōɖit súfra} dining room · {مفْروش|mafrūš} furnished · {باب|bēb} door · {شِبّاك|šibbēk} window ·
+    {حيْط، حيْطان|ɧēʈ, ɧēʈān} wall, walls · {سقِف|sáʔif} ceiling · {أرُض|áruɖ} floor, ground · {بلْأط|blāʈ} tiles ·
+    {مِفْتاح، مفاتيح|miftēɧ, mafatīɧ} key, keys · {اِشْتِراك|ištirāk} generator subscription.
+culture: >-
+  Beirut's old neighbourhoods mix three-storey Ottoman and French-era houses, with their arched triple windows and
+  red-tiled roofs, and newer concrete blocks. Rents were long paid in dollars and still often are, and the bill for
+  the private generator that covers the hours of state power cuts is a fixed item of every household budget.
+words:
+- {ar: "طابِق", tr: "ʈābiʔ", en: "floor, storey (pl ʈawābiʔ)"}
+- {ar: "أسانْسيْر", tr: "asānsēr", en: "lift"}
+- {ar: "مِتْقاعِد", tr: "mitʔā3id", en: "retired"}
+- {ar: "بلْكوْن", tr: "balkōn", en: "balcony"}
+- {ar: "مفْروش", tr: "mafrūš", en: "furnished"}
+- {ar: "بْيِنْقال", tr: "byinʔāl", en: "it is said"}
+- {ar: "واطي", tr: "wāʈi", en: "low"}
+- {ar: "تلاجِة", tr: "talēji", en: "fridge"}
+- {ar: "غِسّالِة", tr: "ɣissēli", en: "washing machine"}
+- {ar: "سقِف", tr: "sáʔif", en: "ceiling"}
+- {ar: "ضَوّ", tr: "ɖaww", en: "light"}
+- {ar: "خِتْيارة", tr: "xityāra", en: "old woman (m xityār)"}
+- {ar: "بِالعكْس", tr: "b-il3áks", en: "on the contrary"}
+exercise1:
+- {ar: "ساكِن بِالطّابِق الرّابِع، والأسانْسيْر دايْماً مكْسور.", tr: "sēkin bi-ʈʈābiʔ irrābi3, w ilʔasānsēr dēyman maksūr.", en: "I live on the fourth floor, and the lift is always broken."}
+- {ar: "بْيِنْقال إنّو الأجارات طِلْعِت كْتير.", tr: "byinʔāl ínnu -lʔajārāt ʈíl3it ktīr.", en: "They say rents have gone up a lot."}
+- {ar: "بدّي شِقّة مفْروشِة، بِطابِق واطي.", tr: "báddi šíʔʔa mafrūši, b-ʈābiʔ wāʈi.", en: "I want a furnished flat, on a low floor."}
+- {ar: "الكاسِة نْكسرِت.", tr: "ilkēsi nkásarit.", en: "The glass got broken."}
+- {ar: "بِالعكْس، الشِّقّة كْتير حِلْوِة!", tr: "b-il3áks, iššíʔʔa ktīr ɧílwi!", en: "On the contrary, the flat is lovely!"}
+exercise2:
+- {en: "The lift broke down yesterday.", ar: "الأسانْسيْر نْكسر مْبارِح.", tr: "ilʔasānsēr nkásar mbēriɧ.", gaps: [2]}
+- {en: "I'm retired.", ar: "أنا مِتْقاعِد.", tr: "ána mitʔā3id.", gaps: [2]}
+- {en: "How much is the rent?", ar: "قدّيْ الأجار؟", tr: "ʔaddē -lʔajār?", gaps: [2]}
+- {en: "They say that…", ar: "بْيِنْقال إنّو…", tr: "byinʔāl ínnu…", gaps: [1]}
+- {en: "A fully furnished flat.", ar: "شِقّة مفْروشِة كِلّا.", tr: "šíʔʔa mafrūši kílla.", gaps: [2]}

@@ -1,0 +1,151 @@
+n: 119
+title: {en: "Who broke it?", ar: "مين كسرو؟", tr: "mīn kásaru?"}
+setting: >-
+  Monday 13 December, a bank holiday for Rāmi, after lunch at Tēta's. Karīm, Adam, Rāmi and Abu Ali have eaten at
+  the dining table, and the washing-up is done. Then Tēta opens the cupboard.
+dialogue:
+- who: teta
+  ar: مين كسر الصّحِن الأزْرق؟ هَيْدا صحِن إمّي، عُمْرو سبْعين سِنِة!
+  tr: mīn kásar iʂʂáɧin ilʔázraʔ? háyda ʂáɧin ímmi, 3úmru sab3īn síni!
+  en: Who broke the blue plate? That's my mother's plate, it's seventy years old!
+- who: rami
+  ar: مِش أنا! أنا بسّ غسّلِت الصّْحون والمْعالِق.
+  tr: miš ána! ána bass ɣassálit iʂʂɧūn w ilm3āliʔ.
+  en: Not me! I only washed the plates and the spoons.
+- who: father
+  ar: وأنا بسّ حطّيْت الطّنْجْرة عالمَوْقد.
+  tr: w ána bass ɧaʈʈēt iʈʈánjra 3a-lmáwʔad.
+  en: And I only put the pot on the stove.
+- who: driver
+  ar: وأنا ما فِتِت عالمطْبخ أصْلاً.
+  tr: w ána ma fítit 3a-lmáʈbax áʂlan.
+  en: And I didn't even go into the kitchen.
+- who: teta
+  ar: يَعْني الصّحِن نْكسر لَحالو؟
+  tr: yá3ni -ʂʂáɧin nkásar la-ɧālu?
+  en: So the plate broke all by itself?
+- who: rami
+  ar: بْيِصير! الصّْحون القْديمِة بْتِنْكسر لَحالا.
+  tr: byʂīr! iʂʂɧūn ilʔadīmi btinkásar la-ɧāla.
+  en: It happens! Old plates break by themselves.
+- who: teta
+  ar: ومْبارِح؟ الكاسِة نْكسرِت لَحالا؟ والسِّكّينِة راحِت لَحالا؟
+  tr: w mbēriɧ? ilkēsi nkásarit la-ɧāla? w issikkīni rāɧit la-ɧāla?
+  en: And yesterday? The glass broke by itself? And the knife walked off by itself?
+- who: father
+  ar: بِهالمطْبخ، كِلّ شي بْيِصير لَحالو…
+  tr: b-ha-lmáʈbax, kill šī byʂīr la-ɧālu…
+  en: In this kitchen, everything happens by itself…
+- who: driver
+  ar: مِتِل الكهْربا الجِّمْعة الماضْيِة… نْقطعِت لَحالا!
+  tr: mítil ilkáhraba -ljím3a -lmāɖyi… nʔáʈa3it la-ɧāla!
+  en: Like the electricity last week… it went off by itself!
+- who: father
+  ar: لأ يا أبو علي. الكهْربا، إنْتَ قطعْتا!
+  tr: laʔ ya ábu 3áli. ilkáhraba, ínta ʔaʈá3ta!
+  en: No, Abu Ali. The electricity, you're the one who cut it off!
+- who: adam
+  stage: coming back from taking out the rubbish
+  ar: تيْتة، لقيْت الصّحِن بِالزّْبالِة… مكْسور، ومعو وَرْقة.
+  tr: tēta, lʔīt iʂʂáɧin bi-zzbēli… maksūr, w má3u wárʔa.
+  en: Grandma, I found the plate in the rubbish… broken, with a note.
+- who: teta
+  ar: وَرْقة؟ شو مكْتوب؟
+  tr: wárʔa? šū maktūb?
+  en: A note? What does it say?
+- who: adam
+  stage: reading
+  ar: '"ما تِنْسي: إشْتري صحِن جْديد. حدا ما لازِم يَعْرِف."'
+  tr: '"ma tínsi: íštri ʂáɧin jdīd. ɧáda ma lēzim yá3rif."'
+  en: '"Don''t forget: buy a new plate. Nobody must know."'
+- who: rami
+  ar: هَيْدا خطّ مين؟
+  tr: háyda xaʈʈ mīn?
+  en: Whose handwriting is that?
+- who: father
+  stage: laughing
+  ar: هَيْدا خطّ إمّي!
+  tr: háyda xaʈʈ ímmi!
+  en: That's my mother's handwriting!
+- who: teta
+  stage: after a silence
+  ar: آه… أيْه… أنا كسرْتو مْبارِح، ونْسيت.
+  tr: ah… ē… ána kasártu mbēriɧ, w nsīt.
+  en: Ah… yes… I broke it yesterday, and I forgot.
+- who: rami
+  ar: يَعْني الصّحِن ما نْكسر لَحالو!
+  tr: yá3ni -ʂʂáɧin ma nkásar la-ɧālu!
+  en: So the plate didn't break by itself!
+- who: teta
+  ar: لأ، نْكسر بِإيدي. ويَلّا… مين بدّو يْغسِّل الطّنْجْرة؟
+  tr: laʔ, nkásar b-īdi. w yálla… mīn báddu yɣássil iʈʈánjra?
+  en: No, it broke in my hand. Now then… who wants to wash the pot?
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {كسر|kásar} he broke (something): someone did it. nkásar (P15) is what happens to the thing: mīn kásar iʂʂáɧin?
+    who broke the plate?; iʂʂáɧin nkásar, the plate broke.
+- line: 1
+  at: 8
+  text: >-
+    {عُمْرو|3úmru} its age, "its life": 3úmur (lesson 56) + -u. 3úmru sab3īn síni, it's seventy years old.
+- line: 3
+  at: 5
+  text: >-
+    {عالمَوْقد|3a-lmáwʔad} on the stove: {مَوْقد|máwʔad} stove, cooker; {طنْجْرة|ʈánjra} a cooking pot.
+- line: 5
+  at: 4
+  text: >-
+    {لَحالو|la-ɧālu} by itself, on its own (P10): la-ɧāla for a feminine thing.
+- line: 6
+  at: 4
+  text: >-
+    {بْتِنْكسر|btinkásar} they break, get broken: the present of nkásar.
+- line: 11
+  at: 5
+  text: >-
+    {مكْسور|maksūr} broken: the passive participle of kásar. Three ways: kásar, nkásar, maksūr.
+- line: 14
+  at: 2
+  text: >-
+    {خطّ|xaʈʈ} handwriting; also a line (lesson 6) and a phone line.
+- line: 16
+  at: 4
+  text: >-
+    {كسرْتو|kasártu} I broke it: kasárit + -u, the i drops.
+boxes:
+- title: "Words of the theme: the kitchen"
+  text: >-
+    {مطْبخ|máʈbax} kitchen · {صحِن، صْحون|ʂáɧin, ʂɧūn} plate, plates · {كاسِة|kēsi} glass · {فِنْجان|finjēn} cup ·
+    {معْلْقة، مْعالِق|má3lʔa, m3āliʔ} spoon, spoons · {شوْكِة|šáwki} fork · {سِكّينِة|sikkīni} knife · {جاط|jāʈ} bowl ·
+    {منْديل|mandīl} napkin · {طنْجْرة|ʈánjra} pot · {مقْلِة|máʔli} frying pan · {صينِيِّة|ʂīníyyi} tray · {ركْوِة|rákwi}
+    coffee pot · {تلاجِة|talēji} fridge · {فْريزِر|frīzir} freezer · {مَوْقد|máwʔad} stove · {فُرُن|fúrun} oven ·
+    {خلّاط|xallāʈ} blender · {مغْسلِة|máɣsali} sink · {حنفية|ɧanafíyyi} tap · {جلى|jála} to wash up · {زْبالِة|zbēli}
+    rubbish · {سطُل زْبالِة|sáʈul zbēli} bin · {زتّ|zatt} to throw away · {سخّن|sáxxan} to heat up · {قطّع|ʔáʈʈa3}
+    to cut · {قلى|ʔála} to fry · {سلق|sálaʔ} to boil · {وَصْفِة|wáʂfi} recipe.
+culture: >-
+  In many Lebanese homes the "good" plates live in a glass cabinet in the sitting room, brought out only for
+  guests and feasts. A grandmother's dishes, often wedding presents from fifty or seventy years ago, are family
+  history: breaking one is a small tragedy, and hiding the pieces a very human reflex.
+words:
+- {ar: "كسر", tr: "kásar", en: "he broke (something)"}
+- {ar: "معْلْقة", tr: "má3lʔa", en: "spoon (pl m3āliʔ)"}
+- {ar: "طنْجْرة", tr: "ʈánjra", en: "cooking pot"}
+- {ar: "مَوْقد", tr: "máwʔad", en: "stove, cooker"}
+- {ar: "كاسِة", tr: "kēsi", en: "glass"}
+- {ar: "سِكّينِة", tr: "sikkīni", en: "knife"}
+- {ar: "زْبالِة", tr: "zbēli", en: "rubbish"}
+- {ar: "مكْسور", tr: "maksūr", en: "broken"}
+exercise1:
+- {ar: "مين كسر الشِّبّاك؟", tr: "mīn kásar iššibbēk?", en: "Who broke the window?"}
+- {ar: "الكاسِة نْكسرِت.", tr: "ilkēsi nkásarit.", en: "The glass broke."}
+- {ar: "التّلِفوْن مكْسور مِن جِمْعة.", tr: "ittelefōn maksūr min jím3a.", en: "The phone has been broken for a week."}
+- {ar: "حُطّ الطّنْجْرة عالمَوْقد، بْليز.", tr: "ɧuʈʈ iʈʈánjra 3a-lmáwʔad, plīz.", en: "Put the pot on the stove, please."}
+- {ar: "خطّو ما بْيِنْقرا.", tr: "xáʈʈu ma byinʔára.", en: "His handwriting is illegible."}
+exercise2:
+- {en: "Who broke the plate?", ar: "مين كسر الصّحِن؟", tr: "mīn kásar iʂʂáɧin?", gaps: [2]}
+- {en: "It broke by itself.", ar: "نْكسر لَحالو.", tr: "nkásar la-ɧālu.", gaps: [1]}
+- {en: "I found it broken.", ar: "لقيْتو مكْسور.", tr: "lʔītu maksūr.", gaps: [2]}
+- {en: "Whose handwriting is that?", ar: "هَيْدا خطّ مين؟", tr: "háyda xaʈʈ mīn?", gaps: [2]}
+- {en: "I broke it and forgot.", ar: "كسرْتو ونْسيت.", tr: "kasártu w nsīt.", gaps: [1]}

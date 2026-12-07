@@ -139,3 +139,9 @@ the 19th: Abu Rīm says "we'll talk…", asks Adam whether the manʔūshe was bu
 coffee is drunk; Náda, in Montreal, hears the news from the Lebanese baker there (Abu Ali phoned him) before the
 family's message; the rings at the Bourj Hammoud gold souk, Tēta bargains them down with a plate of mujaddara.
 Adam and Rīm are engaged. Next: week 3 (P15–P21), Karīm moves back, the passive.
+P15–P21 (4–19 Dec 2027, the passive; from here each lesson sweeps a vocabulary theme with a "Words of the theme"
+box): Karīm, retired, rents the second-floor flat above Tēta's in her yellow house (the landlady owns that floor);
+Rāmi serves him at the bank in Hamra, formally, and the old lady of the bank queue knows everything again; Abu
+Ali, once an electrician, blows the fuse; the removal men haul the wardrobe up the façade and Adam's clothes from
+Paris finally arrive, too small; Tēta's broken plate (she broke it herself); the welcome dinner cooked by Tēta and
+Lēli together. Next: week 4 (P22–P28), news and the street, fuṣḥa in daily life.

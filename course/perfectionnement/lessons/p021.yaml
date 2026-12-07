@@ -1,0 +1,93 @@
+n: 121
+review: true
+title: {en: "Revision 3", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of moving house, and the passive in all its Lebanese forms: n- verbs, t- verbs and passive participles.
+  The recap also gathers the themes of the week; the words of the theme boxes are there to be read again, not
+  learnt by heart.
+setting: >-
+  Sunday 19 December, late. Adam writes in his diary, in a jumper that has got too small for him.
+dialogue:
+- who: adam
+  ar: قبِل جِمِعْتيْن، شِفْنا شِقّة بِالطّابِق السّادِس… والأسانْسيْر مكْسور. بابا قال إنّو مِتْقاعِد، مِش رِياضي.
+  tr: ʔábil jimi3tēn, šífna šíʔʔa bi-ʈʈābiʔ issēdis… w ilʔasānsēr maksūr. bāba ʔāl ínnu mitʔā3id, miš riyāɖi.
+  en: Two weeks ago we saw a flat on the sixth floor… and the lift was broken. Dad said he was retired, not an athlete.
+- who: adam
+  ar: بِالآخِر، أخد الشِّقّة يَلّي فوْق تيْتة، وفتح حْساب بِالبنْك… وكِلّ الحيّ عِرِف شو نوْعو.
+  tr: bi-lʔēxir, áxad iššíʔʔa yálli fōʔ tēta, w fátaɧ ɧsēb bi-lbank… w kill ilɧayy 3írif šū nō3u.
+  en: In the end he took the flat above Grandma's, and opened a bank account… and the whole neighbourhood found out what kind of account it is.
+- who: adam
+  ar: أبو علي ركّب الضَّوّ، والفْيوز حْترق، والكهْربا نْقطعِت بِكِلّ البِنايِة.
+  tr: ábu 3áli rákkab iɖɖaww, w ilfyūz ɧtáraʔ, w ilkáhraba nʔáʈa3it b-kill ilbinēyi.
+  en: Abu Ali put up the light, the fuse blew, and the power went off in the whole building.
+- who: adam
+  ar: الخْزانِة طِلْعِت مِن الشِّبّاك، والشّارِع تْسكّر، وصحِن تيْتة نْكسر… بِإيدا.
+  tr: ilxzēni ʈíl3it min iššibbēk, w iššēri3 tsákkar, w ʂáɧin tēta nkásar… b-īda.
+  en: The wardrobe went up through the window, the street was closed, and Grandma's plate got broken… in her own hands.
+- who: adam
+  ar: ومْبارِح، تْعشّيْنا كِلّنا سَوا. بابا صار ساكِن هوْن، وأنا صار عِنْدي تْيابي… بسّ صاروا صْغار.
+  tr: w mbēriɧ, t3aššēna kíllna sáwa. bāba ʂār sēkin hōn, w ána ʂār 3índi tyēbi… bass ʂāru ʂɣār.
+  en: And yesterday we all had dinner together. Dad lives here now, and I've got my clothes… but they've got too small.
+notes:
+- line: 2
+  at: 1
+  text: >-
+    {بِالآخِر|bi-lʔēxir} in the end, finally.
+- line: 5
+  at: 2
+  text: >-
+    {تْعشّيْنا|t3aššēna} we had dinner: {تْعشّى|t3ášša} he had dinner, from 3áša dinner. Lunch: tɣádda.
+review_sections:
+- title: "1 n- verbs: it got broken, it is said"
+  text: >-
+    n- + a verb: the thing undergoes the action, with no one named.
+  rows:
+  - ["الأسانْسيْر نْكسر", "ilʔasānsēr nkásar", "the lift broke down (P15)"]
+  - ["الكهْربا نْقطعِت – بْتِنْقطع", "ilkáhraba nʔáʈa3it – btinʔáʈa3", "the power went off – it goes off (P17)"]
+  - ["بْيِنْقال إنّو…", "byinʔāl ínnu…", "they say that… (P15)"]
+  - ["الصّْحون بْتِنْكسر", "iʂʂɧūn btinkásar", "plates break (P19)"]
+- title: "2 t- verbs"
+  text: >-
+    t- + a Measure II verb often works as its passive.
+  rows:
+  - ["الشّارِع تْسكّر", "iššēri3 tsákkar", "the street was closed (P18)"]
+  - ["تْأجّلِت لَبُكْرا", "tʔajjálit la-búkra", "it was put off till tomorrow"]
+- title: "3 Who did it: kásar, nkásar, maksūr"
+  rows:
+  - ["مين كسر الصّحِن؟", "mīn kásar iʂʂáɧin?", "who broke the plate? (P19)"]
+  - ["الصّحِن نْكسر لَحالو", "iʂʂáɧin nkásar la-ɧālu", "the plate broke by itself"]
+  - ["الصّحِن مكْسور", "iʂʂáɧin maksūr", "the plate is broken"]
+- title: "4 Passive participles"
+  rows:
+  - ["مفْروش، مْعلّق", "mafrūš, m3állaʔ", "furnished, hanging (P15)"]
+  - ["مطْلوب، مْوَقّع", "maʈlūb, mwáʔʔa3", "required, signed (P16)"]
+- title: "5 ʂār: become, start"
+  rows:
+  - ["صِرْنا طابْخين مِن الصُّبُح", "ʂírna ʈābxīn min iʂʂúbuɧ", "we've been cooking since the morning (P20)"]
+  - ["صِرِت آكُل كْتير", "ʂírit ēkul ktīr", "I've started eating a lot"]
+  - ["صايِر ضْعيف", "ʂāyir ɖ3īf", "you've got thin"]
+  - ["صاروا صْغار", "ʂāru ʂɣār", "they've got too small (P18)"]
+- title: "6 The themes of the week"
+  text: >-
+    The house (P15), the bank and money (P16), furniture and electricity (P17), buildings and sizes (P18), the
+    kitchen (P19), the Lebanese table (P20). Go back to their boxes and read them aloud: how many words do you
+    recognise now?
+closing: >-
+  Three weeks of the Perfectionnement. Karīm has a flat, a bank account, a candle and two plates of food a day. Next
+  week Lebanon comes in through the television and the street: the news, a building meeting, signs, a speech, the
+  radio and a strike.
+words:
+- {ar: "بِالآخِر", tr: "bi-lʔēxir", en: "in the end, finally"}
+- {ar: "تْعشّى", tr: "t3ášša", en: "he had dinner"}
+exercise1:
+- {ar: "التِّلِفوْن نْكسر بِالطّريق.", tr: "ittelefōn nkásar bi-ʈʈarīʔ.", en: "The phone got broken on the way."}
+- {ar: "بْيِنْقال إنّو الأجارات رح تِطْلع.", tr: "byinʔāl ínnu -lʔajārāt raɧ tíʈla3.", en: "They say rents are going to go up."}
+- {ar: "الاِمْتِحان تْأجّل.", tr: "ilʔimtiɧān tʔájjal.", en: "The exam has been postponed."}
+- {ar: "صِرِت ساكِن حدّ البحِر.", tr: "ʂírit sēkin ɧadd ilbáɧir.", en: "I live by the sea now."}
+- {ar: "بِالآخِر، تْعشّيْنا بِالمطْبخ.", tr: "bi-lʔēxir, t3aššēna bi-lmáʈbax.", en: "In the end, we had dinner in the kitchen."}
+exercise2:
+- {en: "The lift broke down.", ar: "الأسانْسيْر نْكسر.", tr: "ilʔasānsēr nkásar.", gaps: [2]}
+- {en: "They say that…", ar: "بْيِنْقال إنّو…", tr: "byinʔāl ínnu…", gaps: [1]}
+- {en: "The street was closed.", ar: "الشّارِع تْسكّر.", tr: "iššēri3 tsákkar.", gaps: [2]}
+- {en: "The plate is broken.", ar: "الصّحِن مكْسور.", tr: "iʂʂáɧin maksūr.", gaps: [2]}
+- {en: "We had dinner together.", ar: "تْعشّيْنا سَوا.", tr: "t3aššēna sáwa.", gaps: [1]}
