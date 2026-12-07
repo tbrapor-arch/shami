@@ -179,6 +179,9 @@ bdi.ca{unicode-bidi:isolate}
 const DATA=/*DATA*/null;
 const L={};DATA.lessons.forEach(l=>L[l.n]=l);
 const PLAN=DATA.plan, CAST=DATA.cast;
+/* two courses: 1–100 the course, 101–170 the Perfectionnement, shown as P1…P70 */
+const lab=n=>n>100?"P"+(n-100):String(n), crs=n=>n>100?2:1;
+const COURSES={1:{name:"Lebanese Arabic",short:"Course",of:100},2:{name:"Perfectionnement",short:"Perfectionnement",of:70}};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const MARKS=/[ً-ْٰ]/g;
@@ -227,7 +230,7 @@ $("#veil").onclick=closeSheet;
   sh.addEventListener("touchend",e=>{if(y0===null)return;const d=(e.changedTouches[0].clientY-y0);sh.style.transform="";if(d>90)closeSheet();y0=null});})();
 function noteSheet(l,k){
   const n=l.notes[k];sheetNav={l,k};
-  openSheet(`<div class="hd"><span class="nm">${k+1}</span><span class="muted">Lesson ${l.n} · line ${n.line}</span><span class="sp"></span>
+  openSheet(`<div class="hd"><span class="nm">${k+1}</span><span class="muted">Lesson ${lab(l.n)} · line ${n.line}</span><span class="sp"></span>
     <button class="ib" id="np" ${k?"":"disabled"} aria-label="Previous note">‹</button><button class="ib" id="nn" ${k<l.notes.length-1?"":"disabled"} aria-label="Next note">›</button>
     <button class="ib" data-close aria-label="Close">✕</button></div><div class="body">${rich(n.text)}</div>`);
   $("#np").onclick=()=>noteSheet(l,k-1);$("#nn").onclick=()=>noteSheet(l,k+1);
@@ -236,7 +239,7 @@ function wordSheet(a,t){
   const g=gloss(a);
   openSheet(`<div class="hd"><span class="sp"></span><button class="ib" data-close aria-label="Close">✕</button></div>
    <div class="big">${esc(arTxt(a.replace(/[،؛؟.!]/g,"")))}</div><div class="bigt">${trHtml(t.replace(/[,;?.!]+$/,""))}</div>
-   ${g?`<div class="gl"><span class="ca">${esc(arTxt(g.ar))}</span> <span class="ct">${trHtml(g.tr)}</span> — ${esc(g.en)}</div><div class="src">New word of lesson ${g.lesson}</div>`
+   ${g?`<div class="gl"><span class="ca">${esc(arTxt(g.ar))}</span> <span class="ct">${trHtml(g.tr)}</span> — ${esc(g.en)}</div><div class="src">New word of lesson ${lab(g.lesson)}</div>`
       :`<div class="src">Explained in the notes of the lesson.</div>`}`);
 }
 /* ---------- views ---------- */
@@ -245,16 +248,19 @@ function tabsOn(t){document.querySelectorAll("nav.tabs a").forEach(a=>a.classLis
 function nextLesson(){const ns=DATA.lessons.map(l=>l.n).sort((a,b)=>a-b);return ns.find(n=>!S.done[n])||ns[ns.length-1]}
 function home(){
   tabsOn("home");const nx=nextLesson(),l=L[nx];
-  let g="";PLAN.forEach(p=>{
-    if((p.n-1)%7===0)g+=`<div class="week">Week ${(p.n-1)/7+1}</div>`;
+  const c=S.course||crs(nx),base=c===2?100:0,cp=PLAN.filter(p=>crs(p.n)===c),cw=DATA.lessons.filter(x=>crs(x.n)===c).length;
+  let g="";cp.forEach(p=>{
+    if((p.n-base-1)%7===0)g+=`<div class="week">Week ${(p.n-base-1)/7+1}</div>`;
     const w=!!L[p.n];
     g+=`<button class="tile ${p.review?"rev":""} ${w?"":"off"} ${S.done[p.n]?"done":""}" ${w?`data-href="#lesson-${p.n}"`:"disabled"}>
-      <span class="n">${p.n}</span><span class="tt">${esc(w?L[p.n].title.en:p.en)}</span></button>`});
+      <span class="n">${lab(p.n)}</span><span class="tt">${esc(w?L[p.n].title.en:p.en)}</span></button>`});
   view.innerHTML=`<div class="wrap"><header class="top"><div class="brand"><h1>Shami<span class="ar">شامي</span></h1></div>
-    <p>Lebanese Arabic, one lesson a day · ${DATA.lessons.length} of 100 lessons written</p></header>
-    <div class="next"><div><div class="k">${S.done[nx]?"Last lesson":"Next lesson"} · ${nx}</div><div class="t">${esc(l.title.en)}</div><div class="a">${esc(arTxt(l.title.ar))}</div></div>
+    <p>Lebanese Arabic, one lesson a day</p></header>
+    <div class="next"><div><div class="k">${S.done[nx]?"Last lesson":"Next lesson"} · ${lab(nx)}</div><div class="t">${esc(l.title.en)}</div><div class="a">${esc(arTxt(l.title.ar))}</div></div>
     <button data-href="#lesson-${nx}">${S.last===nx&&!S.done[nx]?"Resume":"Start"}</button></div>
-    <h2 class="sec">The 100 lessons</h2><div class="grid">${g}</div><p class="muted" style="margin:24px 0">Every 7th lesson is a revision. Greyed lessons are planned, not written yet.</p></div>`;
+    <div class="tools" id="crs">${[1,2].map(k=>`<button class="tg ${k===c?"on":""}" data-c="${k}">${COURSES[k].name}</button>`).join("")}</div>
+    <h2 class="sec">${c===2?"The Perfectionnement · P1–P70":"The 100 lessons"}</h2><p class="muted">${cw} of ${COURSES[c].of} lessons written${c===2?" · B1 → B2, one year later in Beirut":""}</p><div class="grid">${g}</div><p class="muted" style="margin:24px 0">Every 7th lesson is a revision. Greyed lessons are planned, not written yet.</p></div>`;
+  $("#crs").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;S.course=+b.dataset.c;save();S.homeY=0;home();window.scrollTo(0,0)};
   if(S.homeY)window.scrollTo(0,S.homeY);
 }
 function sentHtml(ln,l,li){
@@ -282,14 +288,14 @@ function lesson(n){
   const done=S.done[n];
   view.innerHTML=`<div class="bar"><div class="wrap"><div class="in">
       <button class="ib" data-href="#home" aria-label="All lessons">←</button>
-      <div class="ttl">Lesson ${n} · ${esc(l.title.en)}</div>
+      <div class="ttl">Lesson ${lab(n)} · ${esc(l.title.en)}</div>
       <button class="ib" ${prev?"":"disabled"} data-href="#lesson-${prev}" aria-label="Previous lesson">‹</button>
       <button class="ib" ${next?"":"disabled"} data-href="#lesson-${next}" aria-label="Next lesson">›</button></div>
     <div class="chips"><button data-go="s-dlg">${l.review?"Text":"Dialogue"}</button>${tables?'<button data-go="s-tab">Recap</button>':""}<button data-go="s-not">Notes</button><button data-go="s-wds">New words</button><button data-go="s-pr">Exercises</button></div></div></div>
     <div class="wrap ${P.tr?"":"hide-tr"} ${P.en?"":"hide-en"}" id="lw">
-    <div class="lhead"><div class="num">${l.review?"Revision · ":""}Lesson ${n}</div><div class="a">${esc(arTxt(l.title.ar))}</div><div class="t">${trHtml(l.title.tr)}</div><div class="e">${esc(l.title.en)}</div></div>
+    <div class="lhead"><div class="num">${l.review?"Revision · ":""}${crs(n)===2?"Perfectionnement · ":""}Lesson ${lab(n)}</div><div class="a">${esc(arTxt(l.title.ar))}</div><div class="t">${trHtml(l.title.tr)}</div><div class="e">${esc(l.title.en)}</div></div>
     ${l.intro?`<div class="intro">${rich(l.intro)}</div>`:""}
-    ${n>=50&&n-49<=DATA.lessons.length?`<div class="intro wave">Second wave: after this lesson, go back to <a href="#lesson-${n-49}">lesson ${n-49}</a>, cover the Arabic and say it from the English.</div>`:""}
+    ${n>=50&&L[n-49]?`<div class="intro wave">Second wave: after this lesson, go back to <a href="#lesson-${n-49}">lesson ${lab(n-49)}</a>, cover the Arabic and say it from the English.</div>`:""}
     ${l.setting?`<div class="setting">${esc(l.setting)}</div>`:""}
     <div class="tools"><button class="tg ${P.tr?"on":""}" data-p="tr">Transcription</button><button class="tg ${P.vowels?"on":""}" data-p="vowels">Vowel marks</button><button class="tg ${P.en?"on":""}" data-p="en">English</button></div>
     <div id="s-dlg">${dlg}</div>
@@ -330,7 +336,7 @@ function review(){
     $("#again").onclick=()=>{RV={q:all.sort(()=>Math.random()-.5),i:0,ok:0,miss:[],first:new Set(),extra:true};review()};return}
   const c=RV.q[RV.i];
   view.innerHTML=`<div class="wrap"><header class="top"><h1>Review</h1><p>${RV.i+1} / ${RV.q.length} · say it in Arabic, then check</p></header>
-   <div class="card" id="cd"><div class="e">${esc(c.en)}</div><div id="bk" hidden><div class="a">${esc(arTxt(c.ar))}</div><div class="t">${trHtml(c.tr)}</div><div class="muted">Lesson ${c.lesson}</div></div>
+   <div class="card" id="cd"><div class="e">${esc(c.en)}</div><div id="bk" hidden><div class="a">${esc(arTxt(c.ar))}</div><div class="t">${trHtml(c.tr)}</div><div class="muted">Lesson ${lab(c.lesson)}</div></div>
    <div class="row" id="r1"><button class="btn" id="sh">Show</button></div>
    <div class="row" id="r2" hidden><button class="btn light" id="no">Again</button><button class="btn" id="yes">I knew it</button></div></div></div>`;
   const show=()=>{$("#bk").hidden=false;$("#r1").hidden=true;$("#r2").hidden=false};
@@ -347,7 +353,7 @@ function words(){
   const plain=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
   const draw=()=>{const q=$("#q").value.trim(),qa=bare(q),ql=plain(q);
     const f=rows.filter(w=>!q||plain(w.en).includes(ql)||plain(w.tr).includes(ql)||(qa&&bare(w.ar).includes(qa)));
-    $("#wl").innerHTML=f.map(w=>`<div class="wl"><div class="a">${esc(arTxt(w.ar))}</div><div class="t">${trHtml(w.tr)}</div><div class="e">${esc(w.en)}</div><div class="l">L${w.lesson}</div></div>`).join("")||`<div class="empty">No word found.</div>`};
+    $("#wl").innerHTML=f.map(w=>`<div class="wl"><div class="a">${esc(arTxt(w.ar))}</div><div class="t">${trHtml(w.tr)}</div><div class="e">${esc(w.en)}</div><div class="l">L${lab(w.lesson)}</div></div>`).join("")||`<div class="empty">No word found.</div>`};
   $("#q").oninput=draw;draw();
 }
 function settings(){
@@ -360,7 +366,7 @@ function settings(){
    <div class="set"><div class="it"><span style="flex:1">${Object.keys(S.done).length} lessons done · ${Object.keys(S.deck).length} words in review</span></div>
    <div class="it"><button class="btn light sm" id="ex">Save progress to a file</button><label class="btn light sm" style="padding:5px 12px;border:0">Load a file<input type="file" id="im" accept=".json" hidden></label></div>
    <div class="it"><button class="btn light sm" id="rs" style="color:var(--clay)">Erase all progress</button></div></div>
-   ${S.journal.length?`<h2 class="sec">Journal</h2><div class="set">${S.journal.slice(0,30).map(j=>`<div class="it"><span style="flex:1">Lesson ${j[1]} · ${esc(L[j[1]]?L[j[1]].title.en:"")}</span><span class="muted">${j[0]}</span></div>`).join("")}</div>`:""}
+   ${S.journal.length?`<h2 class="sec">Journal</h2><div class="set">${S.journal.slice(0,30).map(j=>`<div class="it"><span style="flex:1">Lesson ${lab(j[1])} · ${esc(L[j[1]]?L[j[1]].title.en:"")}</span><span class="muted">${j[0]}</span></div>`).join("")}</div>`:""}
    ${HOSTED?`<h2 class="sec">Sync between devices</h2><div class="set">${Sync.on?`<div class="it"><span style="flex:1">Synced with your GitHub account${ls.get("syncAt",0)?" · last "+new Date(ls.get("syncAt",0)).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):""}${ls.get("syncErr","")?` · <b style="color:var(--clay)">${esc(ls.get("syncErr",""))}</b>`:""}</span></div>
       <div class="it"><span style="flex:1" class="muted">Private library: ${Priv.on?"open on this device":"not available with this token"}</span></div>
       <div class="it"><button class="btn light sm" id="syn">Sync now</button><button class="btn light sm" id="sof">Stop syncing on this device</button></div>`

@@ -1,0 +1,136 @@
+n: 103
+title: {en: "Karīm's plan", ar: "خِطّة كريم", tr: "xíʈʈit karīm"}
+setting: >-
+  Wednesday 1 September, evening, at Tēta's. Karīm calls from Paris; Tēta holds the phone at arm's length so that
+  Adam is in the picture too.
+dialogue:
+- who: father
+  ar: مرْحبا يا إمّي، مرْحبا آدم! عِنْدي خبر كْبير.
+  tr: márɧaba ya ímmi, márɧaba ādam! 3índi xábar kbīr.
+  en: Hello Mum, hello Adam! I've got big news.
+- who: teta
+  ar: خيْر نْشالله؟
+  tr: xēr nšálla?
+  en: Good news, I hope?
+  lit: good, God willing?
+- who: father
+  ar: بْتِتْذكّري شو قِلِت السِّنِة الماضْيِة؟ هلّق في تاريخ. بِآخِر السِّنِة بْوَقِّف شِغِل… وناوي إرْجع عَبيْروت، وما إرْجع عَباريس.
+  tr: btitzakkári šū ʔílit issíni -lmāɖyi? hállaʔ fī tārīx. b-ēxir issíni bwáʔʔif šíɣil… w nēwi írja3 3a-bērūt, w ma írja3 3a-bārīs.
+  en: Remember what I said last year? Now there's a date. At the end of the year I stop working… and I intend to come back to Beirut, and not go back to Paris.
+- who: teta
+  ar: مِتْأكِّد؟ هالمرّة مِتْأكِّد؟
+  tr: mitʔákkid? ha-lmárra mitʔákkid?
+  en: Are you sure? This time, are you sure?
+- who: father
+  ar: مِتْأكِّد يا إمّي. مْقرِّر مِن زمان.
+  tr: mitʔákkid ya ímmi. mʔárrir min zamēn.
+  en: I'm sure, Mum. I made up my mind a long time ago.
+- who: adam
+  ar: ووَيْن ناوي تِسْكُن؟
+  tr: w wēn nēwi tískun?
+  en: And where do you intend to live?
+- who: father
+  ar: عم دوِّر على بيْت بِالجمّيْزِة… مِش بْعيد عن الفُرُن.
+  tr: 3am dáwwir 3ála bēt bi-ljimmēzi… miš b3īd 3an ilfúrun.
+  en: I'm looking for a flat in Gemmayzeh… not far from the bakery.
+- who: teta
+  stage: raising an eyebrow
+  ar: مِش بْعيد عن الفُرُن، أو مِش بْعيد عن إمّك؟
+  tr: miš b3īd 3an ilfúrun, aw miš b3īd 3an ímmak?
+  en: Not far from the bakery, or not far from your mother?
+- who: father
+  ar: الاتْنين! لِأنّو إبْني ناوي يِتْجوّز بِنْت الفُرُن… مِش هيك يا آدم؟
+  tr: litnīn! li-ánnu íbni nēwi yitjáwwaz bint ilfúrun… miš hēk ya ādam?
+  en: Both! Because my son intends to marry the baker's daughter… isn't that right, Adam?
+- who: adam
+  ar: بابا! مين خبّرك؟!
+  tr: bāba! mīn xabbárak?!
+  en: Dad! Who told you?!
+- who: father
+  ar: ريم نامِت عِنْدي شهِر… وإمّي بْتلْفِنْلي كِلّ يوْم.
+  tr: rīm nēmit 3índi šáhir… w ímmi btalfínli kill yōm.
+  en: Rīm stayed at my place for a month… and your grandmother phones me every day.
+- who: adam
+  ar: بسّ بعْد ما حْكينا مع أبو ريم!
+  tr: bass ba3d ma ɧkīna ma3 ábu rīm!
+  en: But we haven't even spoken to Abu Rīm yet!
+- who: father
+  ar: 'لهيك عم تلْفِنْلك: لازِم العيْلِة تِطْلُب إيدا، مِش إنْتَ لَحالك. بسّ أنا ما فيي إجي قبِل كانون.'
+  tr: 'la-hēk 3am talfínlak: lēzim il3áyli tíʈlub īda, miš ínta la-ɧālak. bass ána ma fíyi íji ʔábil kēnūn.'
+  en: 'That''s why I''m calling you: the family has to ask for her hand, not you alone. But I can''t come before December.'
+- who: teta
+  ar: كانون؟! وريم بْتِسْتنّى لَكانون؟ لأ. خيّك أبو رامي بْيِحْكي عنّك.
+  tr: kēnūn?! w rīm btistánna la-kēnūn? laʔ. xáyyak ábu rāmi byíɧki 3ánnak.
+  en: December?! And Rīm waits till December? No. Your brother Abu Rāmi will speak for you.
+- who: father
+  stage: after a silence
+  ar: ماشي… بسّ أنا بْكون معْكُن عالتِّلِفوْن!
+  tr: mēši… bass ána bkūn má3kun 3a-ttelefōn!
+  en: All right… but I'll be with you on the phone!
+- who: adam
+  ar: عالتِّلِفوْن؟ بِزْيارة رسْمِيِّة؟
+  tr: 3a-ttelefōn? b-zyāra rasmíyyi?
+  en: On the phone? At a formal visit?
+- who: teta
+  ar: لَيْش لأ؟ هَيْدا الجّيل الجْديد.
+  tr: lēš laʔ? háyda -jjīl ijjdīd.
+  en: Why not? That's the new generation.
+notes:
+- line: 3
+  at: 13
+  text: >-
+    {ناوي|nēwi} intending to: the participle of náwa he intended. nēwi írja3, I intend to come back; to a woman
+    nēwyi.
+- line: 4
+  at: 1
+  text: >-
+    {مِتْأكِّد|mitʔákkid} sure: the participle of {تْأكّد|tʔákkad} he made sure. A t- verb gives a participle in
+    mit-.
+- line: 5
+  at: 4
+  text: >-
+    {مْقرِّر|mʔárrir} having decided: the participle of ʔárrar (lesson 82). A Measure II verb gives a participle in
+    m-: mʔárrir, mfákkir (lesson 95).
+- line: 7
+  at: 2
+  text: >-
+    {دوِّر على|dáwwir 3ála} look for: {دوّر|dáwwar} he looked for.
+- line: 13
+  at: 6
+  text: >-
+    {تِطْلُب إيدا|tíʈlub īda} ask for her hand: ʈálab he asked for, ordered; {إيد|īd} hand + -a.
+- line: 14
+  at: 9
+  text: >-
+    {بْيِحْكي عنّك|byíɧki 3ánnak} he'll speak for you, on your behalf; also "about you".
+- line: 17
+  at: 4
+  text: >-
+    {الجّيل|ijjīl} the generation: {جيل|jīl}.
+culture: >-
+  Many Lebanese who spent their working lives abroad come home to retire, often to the street or village they left.
+  A "formal visit" to ask for a bride's hand is led by the most senior man of the family; when a father is far
+  away, an uncle takes his place. Today, the far-away father often joins by phone, sometimes from three time zones
+  away.
+words:
+- {ar: "خِطّة", tr: "xíʈʈa", en: "plan"}
+- {ar: "خيْر نْشالله", tr: "xēr nšálla", en: "good news, I hope"}
+- {ar: "ناوي", tr: "nēwi", en: "intending to"}
+- {ar: "مِتْأكِّد", tr: "mitʔákkid", en: "sure"}
+- {ar: "مْقرِّر", tr: "mʔárrir", en: "having decided"}
+- {ar: "دوّر على", tr: "dáwwar 3ála", en: "he looked for"}
+- {ar: "إيد", tr: "īd", en: "hand"}
+- {ar: "زْيارة", tr: "zyāra", en: "visit"}
+- {ar: "جيل", tr: "jīl", en: "generation"}
+exercise1:
+- {ar: "ناوي سافِر بِالصّيْف.", tr: "nēwi sēfir bi-ʂʂēf.", en: "I intend to travel in the summer."}
+- {ar: "إنْتي مِتْأكّْدِة؟", tr: "ínti mitʔákkdi?", en: "Are you sure? (f)"}
+- {ar: "عم دوِّر على شِغِل.", tr: "3am dáwwir 3ála šíɣil.", en: "I'm looking for work."}
+- {ar: "المدْرسِة مِش بْعيدِة عن البيْت.", tr: "ilmádrasi miš b3īdi 3an ilbēt.", en: "The school isn't far from home."}
+- {ar: "خيْر نْشالله؟ شو صار؟", tr: "xēr nšálla? šū ʂār?", en: "Good news, I hope? What's happened?"}
+exercise2:
+- {en: "I intend to come back.", ar: "ناوي إرْجع.", tr: "nēwi írja3.", gaps: [1]}
+- {en: "Are you sure?", ar: "مِتْأكِّد؟", tr: "mitʔákkid?", gaps: [1]}
+- {en: "I made up my mind long ago.", ar: "مْقرِّر مِن زمان.", tr: "mʔárrir min zamēn.", gaps: [1]}
+- {en: "Not far from the bakery.", ar: "مِش بْعيد عن الفُرُن.", tr: "miš b3īd 3an ilfúrun.", gaps: [2]}
+- {en: "The new generation.", ar: "الجّيل الجْديد.", tr: "ijjīl ijjdīd.", gaps: [1]}

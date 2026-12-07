@@ -1,0 +1,126 @@
+n: 104
+title: {en: "Náda's three languages", ar: "تْلات لُغات", tr: "tlēt luɣāt"}
+setting: >-
+  Friday 3 September, the café in Mar Mikhael where Adam had his first coffee in Beirut. Adam and Rāmi are waiting
+  for Náda, who flies back to Canada next week.
+dialogue:
+- who: nada
+  ar: هاي! سوْري، تْأخّرِت شْوَيّ… كان في عجْقة.
+  tr: ^Ehi! ^Esorry, tʔaxxárit šwayy… kēn fī 3ájʔa.
+  en: Hi! Sorry, I'm a bit late… there was traffic.
+- who: rami
+  ar: هاي؟ سوْري؟ صِرْتي كنَدِيِّة؟
+  tr: ^Ehi? ^Esorry? ʂírti kanadíyyi?
+  en: Hi? Sorry? Have you turned Canadian?
+- who: nada
+  ar: هونيك كِلّ النّاس بْيِحْكوا فْرِنْساوي وإنْكْليزي… وأنا بْزيد عربي.
+  tr: hunīk kill innēs byíɧku frinsēwi w inglīzi… w ána bzīd 3árabi.
+  en: Over there everybody speaks French and English… and I add Arabic.
+- who: adam
+  ar: يَعْني تْلات لُغات بِجِمْلِة وِحْدِة؟
+  tr: yá3ni tlēt luɣāt b-jímli wíɧdi?
+  en: So three languages in a single sentence?
+- who: nada
+  ar: أكيد! "هاي، كيفك، سا ڤا؟" هَيْدي لِبْنانِيِّة مِيِّة بِالمِيِّة!
+  tr: akīd! "^Ehi, kīfak, ^Fça va?" háydi libnēníyyi míyyi bi-lmíyyi!
+  en: Of course! "Hi, kīfak, ça va?" That's one hundred per cent Lebanese!
+- who: rami
+  ar: وشو كمان جايْبِة مِن كندا؟
+  tr: w šū kamēn jēybi min kánada?
+  en: And what else have you brought back from Canada?
+- who: nada
+  ar: ولا شي.
+  tr: wála šī.
+  en: Nothing.
+- who: adam
+  ar: ندى… وِجِّك صار أحْمر.
+  tr: náda… wíjjik ʂār áɧmar.
+  en: Náda… your face has gone red.
+- who: nada
+  ar: طيِّب… في شبّ. اِسْمو غسّان.
+  tr: ʈáyyib… fī šabb. ísmu ɣassān.
+  en: All right… there's a boy. His name's Ghassān.
+- who: rami
+  ar: غسّان؟ كنَدي؟
+  tr: ɣassān? kanádi?
+  en: Ghassān? A Canadian?
+- who: nada
+  ar: لأ، لِبْناني! إبِن صاحِب الفُرُن يَلّي حدّ الجامْعة.
+  tr: laʔ, libnēni! íbn ʂāɧib ilfúrun yálli ɧadd ijjēm3a.
+  en: No, Lebanese! The son of the owner of the bakery next to the university.
+- who: rami
+  ar: أوّل آدم وبِنْت الفُرُن، وهلّق إنْتي وإبِن الفُرُن؟!
+  tr: áwwal ādam w bint ilfúrun, w hállaʔ ínti w íbn ilfúrun?!
+  en: First Adam and the baker's daughter, and now you and the baker's son?!
+- who: adam
+  ar: هالعيْلِة ما بْتَعْرِف تْحِبّ إلّا بِالأفْران!
+  tr: ha-l3áyli ma btá3rif tɧíbb ílla bi-lʔafrān!
+  en: This family can only fall in love in bakeries!
+- who: nada
+  ar: ما تْقولوا لَتيْتة! خاصّةً إنْتَ يا رامي!
+  tr: ma tʔūlu la-tēta! xāʂʂatan ínta ya rāmi!
+  en: Don't tell Grandma! Especially you, Rāmi!
+- who: rami
+  ar: أنا؟ أنا ما بْخبِّر حدا شي!
+  tr: ána? ána ma bxábbir ɧáda šī!
+  en: Me? I never tell anyone anything!
+- who: adam
+  stage: his phone beeps
+  ar: رِسالِة مِن تيْتة… "مين غسّان؟"
+  tr: risēli min tēta… "mīn ɣassān?"
+  en: A message from Grandma… "Who's Ghassān?"
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {تْأخّرِت|tʔaxxárit} I'm late, "I got delayed": {تْأخّر|tʔáxxar} he was late. Its participle: {مِتْأخِّر|mitʔáxxir}
+    late. {عجْقة|3ájʔa} a traffic jam, a crowd.
+- line: 2
+  at: 3
+  text: >-
+    {صِرْتي|ʂírti} you've become (f): ʂār he became, + -ti. ʂírti kanadíyyi? have you turned Canadian?
+- line: 3
+  at: 8
+  text: >-
+    {بْزيد|bzīd} I add: {زاد|zēd} he added, increased.
+- line: 4
+  at: 4
+  text: >-
+    {بِجِمْلِة|b-jímli} in a sentence: {جِمْلِة|jímli} sentence. {لُغات|luɣāt} languages: plural of lúɣa.
+- line: 8
+  at: 2
+  text: >-
+    {وِجِّك|wíjjik} your face (f): {وِجّ|wijj} face.
+- line: 13
+  at: 6
+  text: >-
+    {بِالأفْران|bi-lʔafrān} in bakeries: {أفْران|afrān}, plural of fúrun.
+- line: 14
+  at: 4
+  text: >-
+    {خاصّةً|xāʂʂatan} especially: a word from fuṣḥa, with its -an ending, as in akīd… ʈáb3an (lesson 97).
+culture: >-
+  "Hi, kīfak, ça va?" is the famous Lebanese greeting in three languages, and it is no joke: many Beirutis switch
+  between Arabic, French and English inside a single sentence, depending on the subject, the school they went to
+  and the person in front of them. Emigrants come home with a fourth layer: the English of Canada or Australia,
+  the Portuguese of Brazil, the Spanish of Argentina.
+words:
+- {ar: "تْأخّر", tr: "tʔáxxar", en: "he was late, delayed"}
+- {ar: "عجْقة", tr: "3ájʔa", en: "traffic jam, crowd"}
+- {ar: "زاد", tr: "zēd", en: "he added, increased"}
+- {ar: "جِمْلِة", tr: "jímli", en: "sentence"}
+- {ar: "وِجّ", tr: "wijj", en: "face"}
+- {ar: "أفْران", tr: "afrān", en: "bakeries, ovens"}
+- {ar: "خاصّةً", tr: "xāʂʂatan", en: "especially"}
+exercise1:
+- {ar: "سوْري، تْأخّرِت!", tr: "^Esorry, tʔaxxárit!", en: "Sorry, I'm late!"}
+- {ar: "في عجْقة كْبيرِة عالكوْرْنيش.", tr: "fī 3ájʔa kbīri 3a-lkōrnīš.", en: "There's a big traffic jam on the Corniche."}
+- {ar: "زيد شْوَيّ سِكّر.", tr: "zīd šwayy síkkar.", en: "Add a little sugar."}
+- {ar: "بْحِبّ القهْوِة، خاصّةً الصُّبُح.", tr: "bɧíbb ilʔáhwi, xāʂʂatan iʂʂúbuɧ.", en: "I love coffee, especially in the morning."}
+- {ar: "إنْتَ مِتْأخِّر كِلّ يوْم!", tr: "ínta mitʔáxxir kill yōm!", en: "You're late every day!"}
+exercise2:
+- {en: "I'm a bit late.", ar: "تْأخّرِت شْوَيّ.", tr: "tʔaxxárit šwayy.", gaps: [1]}
+- {en: "Three languages in one sentence.", ar: "تْلات لُغات بِجِمْلِة وِحْدِة.", tr: "tlēt luɣāt b-jímli wíɧdi.", gaps: [2, 3]}
+- {en: "Your face has gone red.", ar: "وِجِّك صار أحْمر.", tr: "wíjjik ʂār áɧmar.", gaps: [1]}
+- {en: "Especially you.", ar: "خاصّةً إنْتَ.", tr: "xāʂʂatan ínta.", gaps: [1]}
+- {en: "I never tell anyone anything.", ar: "ما بْخبِّر حدا شي.", tr: "ma bxábbir ɧáda šī.", gaps: [2]}

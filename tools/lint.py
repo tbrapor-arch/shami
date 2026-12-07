@@ -20,11 +20,22 @@ def words(ar, tr):
             t.append(x)
     return a, t
 
+def load_plan(root):
+    """Both courses: course/syllabus.yaml (lessons 1–100) and course/perfectionnement/syllabus.yaml (101–170, shown
+    as P1–P70)."""
+    plan = yaml.safe_load(open(os.path.join(root, "course", "syllabus.yaml")))["lessons"]
+    pf = os.path.join(root, "course", "perfectionnement", "syllabus.yaml")
+    if os.path.exists(pf):
+        plan += yaml.safe_load(open(pf))["lessons"]
+    return plan
+
 def check(root):
     errors, lessons = [], []
     cast = yaml.safe_load(open(os.path.join(root, "course", "cast.yaml")))
-    plan = {p["n"]: p for p in yaml.safe_load(open(os.path.join(root, "course", "syllabus.yaml")))["lessons"]}
-    for f in sorted(glob.glob(os.path.join(root, "course", "lessons", "*.yaml"))):
+    plan = {p["n"]: p for p in load_plan(root)}
+    files = sorted(glob.glob(os.path.join(root, "course", "lessons", "*.yaml")))
+    files += sorted(glob.glob(os.path.join(root, "course", "perfectionnement", "lessons", "*.yaml")))
+    for f in files:
         name = os.path.basename(f)
         try:
             d = yaml.safe_load(open(f))
@@ -37,7 +48,9 @@ def check(root):
             if k not in d:
                 err(f"missing '{k}'")
         if d.get("n") not in plan:
-            err("lesson number not in course/syllabus.yaml")
+            err("lesson number not in the syllabus")
+        elif "perfectionnement" in f and not 101 <= d["n"] <= 170:
+            err("a Perfectionnement lesson is numbered 101–170 (P1–P70)")
         for i, ln in enumerate(d.get("dialogue", []), 1):
             if ln.get("who") not in cast:
                 err(f"line {i}: unknown speaker {ln.get('who')!r}")

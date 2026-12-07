@@ -15,8 +15,9 @@ with sync_playwright() as p:
     pg.on("console", lambda m: m.type == "error" and errors.append(m.text))
     pg.goto(page_url); pg.wait_for_timeout(400)
     pg.screenshot(path=f"{shots}/01-home.png")
-    n = pg.evaluate("DATA.lessons.length")
-    for k in range(1, n + 1):
+    nums = pg.evaluate("DATA.lessons.map(l=>l.n).sort((a,b)=>a-b)")
+    n = len(nums)
+    for k in nums:
         pg.goto(page_url + f"#lesson-{k}"); pg.wait_for_timeout(150)
         words = pg.locator(".wd").count()
         assert words > 0, f"lesson {k}: no words shown"
@@ -38,6 +39,8 @@ with sync_playwright() as p:
     pg.goto(page_url + "#words"); pg.wait_for_timeout(200); pg.screenshot(path=f"{shots}/03-words.png")
     pg.goto(page_url + "#settings"); pg.wait_for_timeout(200); pg.screenshot(path=f"{shots}/04-settings.png")
     pg.goto(page_url + "#home"); pg.wait_for_timeout(200); pg.screenshot(path=f"{shots}/05-home-done.png")
+    pg.locator('#crs [data-c="2"]').click(); pg.wait_for_timeout(200); pg.screenshot(path=f"{shots}/06-home-perf.png")
+    pg.locator('#crs [data-c="1"]').click(); pg.wait_for_timeout(200)
     b.close()
 print("\n".join(errors) or f"{n} lessons clicked through, no error; screenshots in app/dist/shots/")
 sys.exit(1 if errors else 0)

@@ -1,5 +1,6 @@
 """Build the reader app: one self-contained page, app/dist/index.html (works offline, progress kept in the browser).
-Reads course/syllabus.yaml, course/cast.yaml and course/lessons/*.yaml, checks them (tools/lint.py), embeds the
+Reads course/syllabus.yaml, course/cast.yaml, course/lessons/*.yaml and the Perfectionnement
+(course/perfectionnement/syllabus.yaml and lessons/*.yaml, numbered 101–170, shown as P1–P70), checks them (tools/lint.py), embeds the
 fonts of app/fonts/ and writes the page from app/index.template.html.
 Usage: python3 tools/build_app.py"""
 import base64, glob, json, os, sys
@@ -37,7 +38,7 @@ def main():
     if errors:
         print("\n".join(errors))
         sys.exit("lint failed: fix the lessons first")
-    plan = yaml.safe_load(open(os.path.join(ROOT, "course", "syllabus.yaml")))["lessons"]
+    plan = lint.load_plan(ROOT)
     cast = yaml.safe_load(open(os.path.join(ROOT, "course", "cast.yaml")))
     data = {"plan": plan, "cast": cast, "lessons": lessons}
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

@@ -123,3 +123,12 @@ for the Perfectionnement: Paris with Rīm, Karīm's return, Náda in Canada, Ada
 Before a week is committed, have its story read cold by a reviewer who sees only the settings and the dialogues:
 every surprise must be understandable without the notes, days and places must follow from one lesson to the next,
 and nothing may contradict an earlier lesson.
+
+## The Perfectionnement (second course)
+
+Plan and lengths in `perfectionnement/PLAN.md`. Same fields; files `perfectionnement/lessons/pNNN.yaml` with
+`n: 100 + NNN`. Story so far: P1–P7 (Sat 28 Aug – Sat 11 Sep 2027): Adam and Rīm back from a month in Paris, where
+Adam proposed and Rīm said "ask my father first"; Náda home from Montreal for the summer, in love with Ghassān, the
+son of the Lebanese baker there, and back to Canada on 12 Sep; Karīm will stop working at the end of 2027 and move
+back to Gemmayzeh; Adam heads the French department, Abu Rīm joins the beginners' class; Tēta has fixed the formal
+visit to ask for Rīm's hand for Sunday 19 Sep at six, Abu Rāmi leading the family and Karīm on the phone.

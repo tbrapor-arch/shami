@@ -1,0 +1,133 @@
+n: 105
+title: {en: "The new school year", ar: "السِّنِة الجْديدِة", tr: "issíni -ljdīdi"}
+setting: >-
+  Monday 6 September, the language school in Ashrafieh. The owner, Karīm's old classmate, has asked to see Adam
+  before the first class of the year.
+dialogue:
+- who: owner
+  ar: تْفضّل يا آدم، الباب مفْتوح.
+  tr: tfáɖɖal ya ādam, ilbēb maftūɧ.
+  en: Come in, Adam, the door's open.
+- who: adam
+  ar: صباح الخيْر. إنْتَ طالِبْني؟
+  tr: ʂabāɧ ilxēr. ínta ʈālíbni?
+  en: Good morning. You asked for me?
+- who: owner
+  ar: أيْه. مِن هالسِّنِة، إنْتَ المسْؤول عن قِسْم الفْرِنْساوي.
+  tr: ē. min ha-ssíni, ínta -lmasʔūl 3an ʔism ilfrinsēwi.
+  en: Yes. From this year, you're in charge of the French department.
+- who: adam
+  ar: أنا؟ مسْؤول؟
+  tr: ána? masʔūl?
+  en: Me? In charge?
+- who: owner
+  ar: كِلّ شي مكْتوب بِالعقِد الجْديد… والمعاش كمان، أعْلى شْوَيّ.
+  tr: kill šī maktūb bi-l3áʔid ijjdīd… w ilma3āš kamēn, á3la šwayy.
+  en: It's all written in the new contract… and the salary too, a bit higher.
+- who: adam
+  ar: شُكْراً كْتير. ومين بِالصّفّ التّاني هالسِّنِة؟
+  tr: šúkran ktīr. w mīn bi-ʂʂaff ittēni ha-ssíni?
+  en: Thank you very much. And who's in the second-year class this year?
+- who: owner
+  stage: reading a list
+  ar: الأسامي مكْتوبِة هوْن… إمّ كريم، أبو علي…
+  tr: ilʔasēmi maktūbi hōn… imm karīm, ábu 3áli…
+  en: The names are written here… Imm Karīm, Abu Ali…
+- who: adam
+  ar: معْروف! تيْتة وأبو علي ما بْيِتْرْكوا الصّفّ.
+  tr: ma3rūf! tēta w ábu 3áli ma byítrku -ʂʂaff.
+  en: Of course! Grandma and Abu Ali never leave the class.
+- who: owner
+  ar: وبِصفّ المْبلّشين في اِسِم جْديد… أبو ريم.
+  tr: w b-ʂaff ilmballšīn fī ísim jdīd… ábu rīm.
+  en: And in the beginners' class there's a new name… Abu Rīm.
+- who: adam
+  ar: أبو ريم؟! تبع الفُرُن؟!
+  tr: ábu rīm?! tába3 ilfúrun?!
+  en: Abu Rīm?! From the bakery?!
+- who: owner
+  ar: هُوِّ. وكاتِب حدّ اِسْمو سبب التِّسْجيل.
+  tr: húwwi. w kētib ɧadd ísmu sábab ittisjīl.
+  en: That's him. And next to his name he's written his reason for signing up.
+- who: adam
+  ar: شو كاتِب؟
+  tr: šū kētib?
+  en: What has he written?
+- who: owner
+  ar: إذا بِنْتي رح تِحْكي فْرِنْساوي مع جوْزا، لازِم إفْهم شو عم يْقولوا عنّي.
+  tr: íza bínti raɧ tíɧki frinsēwi ma3 jōza, lēzim ífham šū 3am yʔūlu 3ánni.
+  en: If my daughter is going to speak French with her husband, I need to understand what they're saying about me.
+- who: adam
+  ar: 'هَيْدا نفْس سبب تيْتة السِّنِة الماضْيِة: تَما يِحْكوا عنّا بِالفْرِنْساوي!'
+  tr: 'háyda nafs sábab tēta issíni -lmāɖyi: ta-ma yíɧku 3ánna bi-lfrinsēwi!'
+  en: 'That''s exactly Grandma''s reason last year: so that they can''t talk about her in French!'
+- who: owner
+  ar: معْروف. بِالجمّيْزِة، الكِلّ خايِف مِن نفْس الشّي.
+  tr: ma3rūf. bi-ljimmēzi, ilkill xāyif min nafs iššī.
+  en: Naturally. In Gemmayzeh everybody is afraid of the same thing.
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {مفْتوح|maftūɧ} open, "opened": the passive participle of fátaɧ he opened. Measure I verbs make it with
+    ma-CCūC: maftūɧ, maktūb written, ma3rūf known.
+- line: 2
+  at: 4
+  text: >-
+    {طالِبْني|ʈālíbni} you've asked for me: {طالِب|ʈālib} the active participle of ʈálab (P3), + -ni. Compare: ʈālib
+    (active) asking, maʈlūb (passive) asked for, wanted.
+- line: 3
+  at: 5
+  text: >-
+    {المسْؤول عن|ilmasʔūl 3an} in charge of, responsible for: {مسْؤول|masʔūl} the passive participle of sáʔal he
+    asked, "the one who is asked". {قِسْم|ʔism} department, section.
+- line: 5
+  at: 3
+  text: >-
+    {مكْتوب|maktūb} written; with a feminine or plural noun, {مكْتوبِة|maktūbi}: ilʔasēmi maktūbi, the names are
+    written. {المعاش|ilma3āš} the salary.
+- line: 8
+  at: 1
+  text: >-
+    {معْروف|ma3rūf} known, "of course": the passive participle of 3írif. Also "a kindness": 3míltli ma3rūf, you did
+    me a favour.
+- line: 11
+  at: 2
+  text: >-
+    {كاتِب|kētib} having written, "writing": the active participle of kátab. húwwi kētib, he has written. The noun
+    kētib also means a writer.
+- line: 15
+  at: 4
+  text: >-
+    {خايِف|xāyif} afraid: the participle of xāf he was afraid.
+culture: >-
+  Language schools are everywhere in Beirut, and their students are not only children: retired people take French
+  or English to keep up with grandchildren abroad, and parents-in-law sometimes have the most practical of reasons.
+  French is still the language of many Lebanese schools, universities and families, and of a good part of the
+  country's jokes.
+words:
+- {ar: "مفْتوح", tr: "maftūɧ", en: "open"}
+- {ar: "طالِب", tr: "ʈālib", en: "asking for (also: student)"}
+- {ar: "مسْؤول", tr: "masʔūl", en: "responsible, in charge"}
+- {ar: "قِسْم", tr: "ʔism", en: "department, section"}
+- {ar: "مكْتوب", tr: "maktūb", en: "written"}
+- {ar: "معاش", tr: "ma3āš", en: "salary"}
+- {ar: "أعْلى", tr: "á3la", en: "higher"}
+- {ar: "أسامي", tr: "asēmi", en: "names"}
+- {ar: "معْروف", tr: "ma3rūf", en: "known; of course"}
+- {ar: "سبب", tr: "sábab", en: "reason"}
+- {ar: "تِسْجيل", tr: "tisjīl", en: "registration, signing up"}
+- {ar: "جوْز", tr: "jōz", en: "husband"}
+- {ar: "خايِف", tr: "xāyif", en: "afraid"}
+exercise1:
+- {ar: "الفُرُن مفْتوح مِن السّاعة خمْسِة.", tr: "ilfúrun maftūɧ min issē3a xámsi.", en: "The bakery is open from five o'clock."}
+- {ar: "مين المسْؤول هوْن؟", tr: "mīn ilmasʔūl hōn?", en: "Who's in charge here?"}
+- {ar: "شو مكْتوب عالورقة؟", tr: "šū maktūb 3a-lwáraʔa?", en: "What's written on the paper?"}
+- {ar: "ما في سبب.", tr: "ma fī sábab.", en: "There's no reason."}
+- {ar: "ليْش خايِف؟", tr: "lēš xāyif?", en: "Why are you afraid?"}
+exercise2:
+- {en: "The door is open.", ar: "الباب مفْتوح.", tr: "ilbēb maftūɧ.", gaps: [2]}
+- {en: "You asked for me?", ar: "إنْتَ طالِبْني؟", tr: "ínta ʈālíbni?", gaps: [2]}
+- {en: "It's all written in the contract.", ar: "كِلّ شي مكْتوب بِالعقِد.", tr: "kill šī maktūb bi-l3áʔid.", gaps: [3]}
+- {en: "What has he written?", ar: "شو كاتِب؟", tr: "šū kētib?", gaps: [2]}
+- {en: "Everybody is afraid.", ar: "الكِلّ خايِف.", tr: "ilkill xāyif.", gaps: [2]}

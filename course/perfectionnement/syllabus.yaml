@@ -1,0 +1,83 @@
+# The Perfectionnement (second course, B1 → B2): 70 lessons, numbered 101–170 in the files and shown as P1–P70 in the
+# app. Every 7th lesson is a revision. Titles of lessons not yet written are provisional. Plan: PLAN.md.
+lessons:
+# Week 1 · Back in Beirut, one year later (September 2027) · participles in depth
+- {n: 101, en: "Back from Paris", grammar: "active participle as a perfect: wāʂil, jēyib"}
+- {n: 102, en: "A year of news", grammar: "participles of motion and state: rāyiɧ, ʔē3id, nēyim"}
+- {n: 103, en: "Karīm's plan", grammar: "participles of intention: nēwi, mʔárrir, msēfir"}
+- {n: 104, en: "Náda's three languages", grammar: "code-switching; English and French loans"}
+- {n: 105, en: "The new school year", grammar: "passive participles: maktūb, maftūɧ, mʂállaɧ"}
+- {n: 106, en: "Dawn at the bakery", grammar: "participles of Measures II–X"}
+- {n: 107, en: "Revision 1", review: true}
+# Week 2 · Asking for Rīm's hand · conditionals
+- {n: 108, en: "If he says no", grammar: "íza + perfect, íza + b-imperfect"}
+- {n: 109, en: "How it's done", grammar: "conditional customs: íza… bi-…"}
+- {n: 110, en: "If it weren't for…", grammar: "law ma, law kēn"}
+- {n: 111, en: "The visit", grammar: "formal register in a family visit"}
+- {n: 112, en: "The answer", grammar: "kēn lēzim, kēn fī (should have, could have)"}
+- {n: 113, en: "The rings", grammar: "conditions in bargaining: íza bitnázzil…"}
+- {n: 114, en: "Revision 2", review: true}
+# Week 3 · Karīm moves back · the passive
+- {n: 115, en: "A flat for Karīm", grammar: "the passive with n- (Measure VII): nbāʕ, ntáʔal"}
+- {n: 116, en: "Papers, papers", grammar: "passive participles in official life"}
+- {n: 117, en: "It's done!", grammar: "impersonal passive: byinʔāl, byin3ámal"}
+- {n: 118, en: "The removal men", grammar: "t- passives of Measures II and III"}
+- {n: 119, en: "Who broke it?", grammar: "agent and no agent"}
+- {n: 120, en: "Welcome home", grammar: "ʂār + participle"}
+- {n: 121, en: "Revision 3", review: true}
+# Week 4 · News and the street · fuṣḥa in daily life
+- {n: 122, en: "The evening news", grammar: "MSA phrases in the news"}
+- {n: 123, en: "The building committee", grammar: "formal meeting language"}
+- {n: 124, en: "Signs and notices", grammar: "reading MSA signs, saying them in Lebanese"}
+- {n: 125, en: "A speech at school", grammar: "speech register: fuṣḥa words in Lebanese mouths"}
+- {n: 126, en: "On the radio", grammar: "reporting: ʔālu ínnu, byiʔūlu ínnu"}
+- {n: 127, en: "A strike", grammar: "verbal nouns as subjects"}
+- {n: 128, en: "Revision 4", review: true}
+# Week 5 · Tales and memories · relative clauses
+- {n: 129, en: "Abu Ali's stories", grammar: "yálli with a pronoun pointing back"}
+- {n: 130, en: "Juḥa and the donkey", grammar: "relative clause without yálli after an indefinite noun"}
+- {n: 131, en: "The war years", grammar: "kēn + participle in narration"}
+- {n: 132, en: "Tēta's eightieth birthday", grammar: "mīn ma, šū ma, wēn ma, kīf ma"}
+- {n: 133, en: "A proverb a day", grammar: "proverbs and their grammar"}
+- {n: 134, en: "The old house", grammar: "relative clauses with prepositions: yálli fī, yálli ma3u"}
+- {n: 135, en: "Revision 5", review: true}
+# Week 6 · Messages and letters · discourse markers
+- {n: 136, en: "An invitation", grammar: "written Lebanese: messages and invitations"}
+- {n: 137, en: "Condolences", grammar: "set phrases for sad news"}
+- {n: 138, en: "Congratulations", grammar: "set phrases for good news"}
+- {n: 139, en: "A formal e-mail", grammar: "register switching"}
+- {n: 140, en: "Voice notes", grammar: "discourse markers: ya3ni, ʔa3dan, ba3dēn, bi-lʔāxir"}
+- {n: 141, en: "A complaint", grammar: "contrast and concession: bass, ma3 ínnu, bi-lʕaks"}
+- {n: 142, en: "Revision 6", review: true}
+# Week 7 · Work and money · numbers in depth
+- {n: 143, en: "Samīr's project", grammar: "large numbers, percentages"}
+- {n: 144, en: "At Rāmi's bank", grammar: "loans and interest: formal vocabulary"}
+- {n: 145, en: "A job interview", grammar: "talking about oneself formally"}
+- {n: 146, en: "Negotiating", grammar: "polite insistence and refusal"}
+- {n: 147, en: "The opening", grammar: "wishes and blessings for a new business"}
+- {n: 148, en: "Accounts", grammar: "fractions, dates, prices"}
+- {n: 149, en: "Revision 7", review: true}
+# Week 8 · Songs, stage and poets · idioms
+- {n: 150, en: "Fairuz in the morning", grammar: "idioms with ʔalb and 3ēn"}
+- {n: 151, en: "A night of zajal", grammar: "idioms with rās and īd"}
+- {n: 152, en: "At the theatre", grammar: "irony and understatement"}
+- {n: 153, en: "Tēta's records", grammar: "nostalgia: kēn + yálli…"}
+- {n: 154, en: "Rāmi sings", grammar: "exaggeration: mítil, aktar min"}
+- {n: 155, en: "The festival", grammar: "comparisons in idioms"}
+- {n: 156, en: "Revision 8", review: true}
+# Week 9 · Modern life · technical words and loans
+- {n: 157, en: "The phone is broken", grammar: "repairs: English and French loans"}
+- {n: 158, en: "The car", grammar: "cars and garages"}
+- {n: 159, en: "The hospital", grammar: "health: formal and informal words"}
+- {n: 160, en: "Online", grammar: "the internet in Lebanese"}
+- {n: 161, en: "The generator again", grammar: "electricity and subscriptions"}
+- {n: 162, en: "A cooking video", grammar: "instructions: imperative and verbal nouns"}
+- {n: 163, en: "Revision 9", review: true}
+# Week 10 · The wedding (summer 2028) · everything together
+- {n: 164, en: "Preparations"}
+- {n: 165, en: "Who sits where"}
+- {n: 166, en: "Everyone arrives"}
+- {n: 167, en: "The zaffe"}
+- {n: 168, en: "Speeches"}
+- {n: 169, en: "The morning after"}
+- {n: 170, en: "Conclusion", review: true}

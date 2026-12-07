@@ -1,0 +1,124 @@
+n: 102
+title: {en: "A year of news", ar: "أخْبار سِنِة", tr: "axbār síni"}
+setting: >-
+  Sunday 29 August, lunch at Tēta's in Gemmayzeh. Adam has come straight from his flat, still half asleep. Tēta
+  has cooked for ten.
+dialogue:
+- who: teta
+  ar: أهْلا بِالمْسافْرين! كيفك يا تيْتة؟
+  tr: áhla bi-lmsēfrīn! kīfak ya tēta?
+  en: Welcome back to the traveller! How are you, darling?
+  lit: welcome with-the-travellers
+- who: adam
+  ar: مْنيح… بسّ نايِم أرْبع ساعات بسّ.
+  tr: mnīɧ… bass nēyim árba3 sē3āt bass.
+  en: Fine… but I've only slept four hours.
+- who: teta
+  ar: معْلوم. رامي خبّرْني عن الشِّنط، وعن باريس، وعن الأكِل…
+  tr: ma3lūm. rāmi xabbárni 3an iššínaʈ, w 3an bārīs, w 3an ilʔákil…
+  en: Of course. Rāmi told me about the suitcases, about Paris, about the food…
+- who: adam
+  ar: مِن هلّق؟ هُوِّ شايِفْنا مْبارِح بسّ!
+  tr: min hállaʔ? húwwi šēyífna mbēriɧ bass!
+  en: Already? He only saw us yesterday!
+- who: teta
+  ar: ساعة بعْد المطار، كان قاعِد هوْن عم يِشْرب قهْوِة ويِحْكي.
+  tr: sē3a ba3d ilmaʈār, kēn ʔē3id hōn 3am yíšrab ʔáhwi w yíɧki.
+  en: An hour after the airport, he was sitting here drinking coffee and talking.
+- who: adam
+  ar: طيِّب… وإنْتي يا تيْتة؟ شو صايِر عِنْدِك؟
+  tr: ʈáyyib… w ínti ya tēta? šū ʂāyir 3índik?
+  en: Right… and you, Grandma? What's been happening with you?
+- who: teta
+  ar: أبو علي رايِح جايي عالضّيْعة، وسمير ساكِن هلّق فوْق الفُرُن.
+  tr: ábu 3áli rāyiɧ jēyi 3a-ɖɖē3a, w samīr sēkin hállaʔ fōʔ ilfúrun.
+  en: Abu Ali is always back and forth to the village, and Samīr lives above the bakery now.
+- who: teta
+  ar: وأنا قاعْدِة عم إدْرُس فْرِنْساوي كِلّ ليْلِة!
+  tr: w ána ʔē3di 3am ídrus frinsēwi kill lēli!
+  en: And I sit studying French every night!
+- who: adam
+  ar: بعْدِك؟ الصّفّ خِلِص بِحْزيْران!
+  tr: bá3dik? iʂʂaff xíliʂ b-ɧzērān!
+  en: Still? The class finished in June!
+- who: teta
+  ar: الصّفّ خِلِص، بسّ أنا لأ. بوْنْجور، مِسْيو آدم!
+  tr: iʂʂaff xíliʂ, bass ána laʔ. ^Fbonjour, ^Fmonsieur ādam!
+  en: The class finished, but I haven't. Bonjour, monsieur Adam!
+- who: teta
+  ar: وبِالنِّسْبة لَلسُّؤال…
+  tr: w bi-nnísbi la-ssuʔāl…
+  en: And as for the question…
+- who: adam
+  ar: تيْتة! رامي خبّرِك هَيْدا كمان؟!
+  tr: tēta! rāmi xabbárik háyda kamēn?!
+  en: Grandma! Rāmi told you that too?!
+- who: teta
+  ar: رامي؟ لأ. إمّ ريم خبّرِتْني… قبْلو بْساعة!
+  tr: rāmi? laʔ. imm rīm xabbarítni… ʔáblu b-sē3a!
+  en: Rāmi? No. Imm Rīm told me… an hour before him!
+- who: adam
+  ar: ما في ولا سِرّ بِهالحيّ!
+  tr: ma fī wála sirr b-ha-lɧayy!
+  en: There isn't a single secret in this neighbourhood!
+- who: teta
+  ar: 'في سِرّ واحد: وَصْفِة المُجدّرة تبعي.'
+  tr: 'fī sirr wāɧad: wáʂfit ilmujáddara tába3i.'
+  en: 'There''s one: my mujaddara recipe.'
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {بِالمْسافْرين|bi-lmsēfrīn} the travellers: {مْسافِر|msēfir} travelling, a traveller, the participle of sēfar
+    (lesson 87). áhla bi-… welcome to…
+- line: 2
+  at: 3
+  text: >-
+    {نايِم|nēyim} sleeping, asleep (lesson 91); with a length of time, "having slept": nēyim árba3 sē3āt, I've slept
+    four hours.
+- line: 4
+  at: 4
+  text: >-
+    {شايِفْنا|šēyífna} he has seen us: {شايِف|šēyif} having seen, + -na. The participle takes object endings like a
+    verb.
+- line: 6
+  at: 6
+  text: >-
+    {صايِر|ʂāyir} happening, "having become": šū ʂāyir? what's going on?, what's new? (lesson 74).
+- line: 7
+  at: 3
+  text: >-
+    {رايِح جايي|rāyiɧ jēyi} going and coming, back and forth: two participles side by side.
+- line: 11
+  at: 1
+  text: >-
+    {وبِالنِّسْبة لَـ|w bi-nnísbi la-} and as for, as regards: {نِسْبِة|nísbi} proportion, relation.
+- line: 13
+  at: 6
+  text: >-
+    {قبْلو بْساعة|ʔáblu b-sē3a} an hour before him: ʔábil + -u, and b- for the gap: ba3du b-yōmēn, two days after
+    him.
+culture: >-
+  Gemmayzeh, like every Beirut neighbourhood, runs on news: the grocer, the bakery, the hairdresser and the
+  grandmothers' balconies pass it on faster than any phone. The neighbourhood's attention can feel heavy, but it is
+  also a net: when something goes wrong, everybody knows, and somebody comes.
+words:
+- {ar: "مْسافِر", tr: "msēfir", en: "travelling; traveller"}
+- {ar: "معْلوم", tr: "ma3lūm", en: "of course, naturally"}
+- {ar: "شايِف", tr: "šēyif", en: "having seen; seeing"}
+- {ar: "رايِح جايي", tr: "rāyiɧ jēyi", en: "back and forth"}
+- {ar: "بِالنِّسْبة لَـ", tr: "bi-nnísbi la-", en: "as for, as regards"}
+- {ar: "سِرّ", tr: "sirr", en: "secret"}
+- {ar: "وَصْفِة", tr: "wáʂfi", en: "recipe"}
+exercise1:
+- {ar: "أنا نايِم مِن السّاعة تِسْعة.", tr: "ána nēyim min issē3a tís3a.", en: "I've been asleep since nine o'clock."}
+- {ar: "شو صايِر بِالشّارِع؟", tr: "šū ʂāyir bi-ššēri3?", en: "What's going on in the street?"}
+- {ar: "إنْتَ شايِفو اليوْم؟", tr: "ínta šēyfu -lyōm?", en: "Have you seen him today?"}
+- {ar: "بِالنِّسْبة لإلي، الصّيْف أحْلى فصِل.", tr: "bi-nnísbi la-ēli, iʂʂēf áɧla fáʂil.", en: "As far as I'm concerned, summer is the best season."}
+- {ar: "عطيني الوَصْفِة، بْليز!", tr: "3ʈīni -lwáʂfi, plīz!", en: "Give me the recipe, please!"}
+exercise2:
+- {en: "I've only slept four hours.", ar: "نايِم أرْبع ساعات بسّ.", tr: "nēyim árba3 sē3āt bass.", gaps: [1]}
+- {en: "What's new with you (f)?", ar: "شو صايِر عِنْدِك؟", tr: "šū ʂāyir 3índik?", gaps: [2]}
+- {en: "Back and forth.", ar: "رايِح جايي.", tr: "rāyiɧ jēyi.", gaps: [1, 2]}
+- {en: "As for the question.", ar: "بِالنِّسْبة لَلسُّؤال.", tr: "bi-nnísbi la-ssuʔāl.", gaps: [1]}
+- {en: "There isn't a single secret.", ar: "ما في ولا سِرّ.", tr: "ma fī wála sirr.", gaps: [4]}

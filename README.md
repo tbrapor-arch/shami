@@ -40,6 +40,7 @@ scripts; network only to GitHub's API), so neither the page nor a module may use
 | `course/syllabus.yaml` | the plan of the 100 lessons |
 | `course/cast.yaml` | the characters |
 | `course/lessons/NNN.yaml` | one lesson: dialogue (Arabic, transcription, English), notes, new words, practice |
+| `course/perfectionnement/` | the second course (B1 → B2): `PLAN.md`, `syllabus.yaml`, `lessons/pNNN.yaml` (numbered 101–170 inside, shown as P1–P70) |
 | `app/index.template.html` | the app; `tools/build_app.py` fills it with the lessons and fonts |
 | `tools/lint.py` | checks the lessons (every Arabic word has its transcription word, notes point at a real word) |
 | `tools/smoke.py` | clicks through every lesson in a phone-sized browser |

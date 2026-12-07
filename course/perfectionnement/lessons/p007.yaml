@@ -1,0 +1,90 @@
+n: 107
+review: true
+title: {en: "Revision 1", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  The first week of the Perfectionnement, and the first big point of B1–B2: the participle, which Lebanese uses
+  everywhere, for "has done", "is doing", "intends to" and "has been done". Read the recap slowly; you have met all
+  of it already.
+setting: >-
+  Saturday 11 September, late. Adam writes in his diary. Through the window, the bakery's light is still on.
+dialogue:
+- who: adam
+  ar: قبِل جِمِعْتيْن كِنِت بِباريس. هلّق أنا راجِع، ورامي بعْدو مِش مْصدِّق إنّو عْرِفْني مِن أوّل نظْرة.
+  tr: ʔábil jimi3tēn kínit bi-bārīs. hállaʔ ána rēji3, w rāmi bá3du miš mʂáddiʔ ínnu 3ráfni min áwwal náʐra.
+  en: Two weeks ago I was in Paris. Now I'm back, and Rāmi still can't believe he recognised me at first sight.
+- who: adam
+  ar: تيْتة صارِت بِتْقول "بوْنْجور"، وبابا ناوي يِرْجع عَبيْروت بِآخِر السِّنِة.
+  tr: tēta ʂārit bitʔūl "^Fbonjour", w bāba nēwi yírja3 3a-bērūt b-ēxir issíni.
+  en: Grandma now says "bonjour", and Dad intends to come back to Beirut at the end of the year.
+- who: adam
+  ar: ندى رايْحة عَكندا بُكْرا، ومعا سِرّ… يَلّي كِلّ العيْلِة صارِت عارْفِتو. وزعْلانِة لِأنّا ما رح تْكون هوْن بِتِستاعِش.
+  tr: náda rāyɧa 3a-kánada búkra, w má3a sirr… yálli kill il3áyli ʂārit 3ārfítu. w za3lēni li-ánna ma raɧ tkūn hōn b-tisatā3iš.
+  en: Náda flies back to Canada tomorrow, with a secret… that the whole family now knows. And she's upset because she won't be here on the 19th.
+- who: adam
+  ar: بِالمدْرسِة أنا المسْؤول عن قِسْم الفْرِنْساوي، وأبو ريم مْسجّل بِالصّفّ.
+  tr: bi-lmádrasi ána -lmasʔūl 3an ʔism ilfrinsēwi, w ábu rīm msájjal bi-ʂʂaff.
+  en: At school I'm in charge of the French department, and Abu Rīm is signed up for the class.
+- who: adam
+  ar: والأحد بِتِستاعِش، السّاعة سِتّة، العيْلِة رايْحة تِطْلُب إيد ريم، وبابا عالتِّلِفوْن. وأنا… خايِف.
+  tr: w ilʔáɧad b-tisatā3iš, issē3a sítti, il3áyli rāyɧa tíʈlub īd rīm, w bāba 3a-ttelefōn. w ána… xāyif.
+  en: And on Sunday the 19th, at six, the family is going to ask for Rīm's hand, with Dad on the phone. And me… I'm scared.
+notes:
+- line: 1
+  at: 11
+  text: >-
+    {مْصدِّق|mʂáddiʔ} believing: the participle of ʂáddaʔ (P5). bá3du miš mʂáddiʔ, he still can't believe it.
+- line: 4
+  at: 9
+  text: >-
+    {مْسجّل|msájjal} registered: the passive participle of sájjal (lesson 95).
+review_sections:
+- title: "1 Arrived, brought, seen: the participle as a perfect"
+  text: >-
+    With many verbs the active participle says what has happened and is still true now.
+  rows:
+  - ["هِنِّي واصْلين", "hínni wāʂlīn", "they've arrived (P1)"]
+  - ["شو جايِب؟ شو جايْبِة؟", "šū jēyib? šū jēybi?", "what have you brought? (m, f)"]
+  - ["هُوِّ شايِفْنا", "húwwi šēyífna", "he has seen us (P2)"]
+  - ["نايِم أرْبع ساعات", "nēyim árba3 sē3āt", "I've slept four hours"]
+  - ["واصْلِة مِن جِمْعة", "wāʂli min jím3a", "I (f) arrived a week ago"]
+- title: "2 Going, sitting, intending"
+  rows:
+  - ["رايِح جايي", "rāyiɧ jēyi", "back and forth (P2)"]
+  - ["قاعِد عم يِشْرب", "ʔē3id 3am yíšrab", "sitting drinking"]
+  - ["ناوي إرْجع", "nēwi írja3", "I intend to come back (P3)"]
+  - ["مِتْأكِّد؟ مْقرِّر", "mitʔákkid? mʔárrir", "sure? having decided"]
+- title: "3 Open, written, known: the passive participle"
+  text: >-
+    Measure I: ma-CCūC. Measure II: m-CaCCaC.
+  rows:
+  - ["الباب مفْتوح", "ilbēb maftūɧ", "the door is open (P5)"]
+  - ["مكْتوب، مكْتوبِة", "maktūb, maktūbi", "written (m, f)"]
+  - ["معْروف، مسْؤول", "ma3rūf, masʔūl", "known, in charge"]
+  - ["البيْت مْرتّب", "ilbēt mráttab", "the house is tidy (P6)"]
+- title: "4 Measures II–X"
+  rows:
+  - ["مْحضِّر، مْرتّْبِة", "mɧáɖɖir, mrattbi", "having prepared, having arranged (f) (P6)"]
+  - ["مِتْأخِّر", "mitʔáxxir", "late (P4)"]
+  - ["مِسْتعْجِل", "mistá3jil", "in a hurry (P6)"]
+- title: "5 Three languages"
+  rows:
+  - ["هاي، كيفك، سا ڤا؟", "^Ehi, kīfak, ^Fça va?", "hi, how are you, all right? (P4)"]
+  - ["سوْري، تْأخّرِت", "^Esorry, tʔaxxárit", "sorry, I'm late"]
+  - ["خاصّةً", "xāʂʂatan", "especially"]
+closing: >-
+  One week of the Perfectionnement. The participle is the secret of natural Lebanese: listen for it in every
+  conversation and you'll hear it everywhere. Next week: conditions, and a very important visit.
+words:
+- {ar: "مْسجّل", tr: "msájjal", en: "registered"}
+exercise1:
+- {ar: "إنْتَ واصِل مِن زمان؟", tr: "ínta wāʂil min zamēn?", en: "Have you been here long?"}
+- {ar: "شو جايْبين معْكُن؟", tr: "šū jēybīn má3kun?", en: "What have you brought with you (pl)?"}
+- {ar: "أنا مْسجّل بِالنّادي.", tr: "ána msájjal bi-nnēdi.", en: "I'm signed up at the gym."}
+- {ar: "إمّي ناوْيِة تِبْقى جِمْعة.", tr: "ímmi nēwyi tíbʔa jím3a.", en: "My mum intends to stay a week."}
+- {ar: "البيْت مِش مْرتّب، سوْري!", tr: "ilbēt miš mráttab, ^Esorry!", en: "The house isn't tidy, sorry!"}
+exercise2:
+- {en: "They've arrived.", ar: "هِنِّي واصْلين.", tr: "hínni wāʂlīn.", gaps: [2]}
+- {en: "I intend to come back.", ar: "ناوي إرْجع.", tr: "nēwi írja3.", gaps: [1]}
+- {en: "The door is open.", ar: "الباب مفْتوح.", tr: "ilbēb maftūɧ.", gaps: [2]}
+- {en: "Who's in charge?", ar: "مين المسْؤول؟", tr: "mīn ilmasʔūl?", gaps: [2]}
+- {en: "I'm in a hurry.", ar: "أنا مِسْتعْجِل.", tr: "ána mistá3jil.", gaps: [2]}

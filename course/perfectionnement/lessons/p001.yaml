@@ -1,0 +1,131 @@
+n: 101
+title: {en: "Back from Paris", ar: "راجْعين مِن باريس", tr: "rēj3īn min bārīs"}
+intro: >-
+  Welcome to the Perfectionnement. A year has gone by in Beirut. The dialogues are longer now and the language
+  richer, but the method has not changed: one lesson a day, read aloud, understand, and let the rest come by itself.
+  The second wave goes on too: after each lesson, go back to the one the app shows you.
+setting: >-
+  Saturday 28 August 2027, Beirut airport, the arrivals hall, a year after Karīm's visit. Adam and Rīm are coming
+  back from a month in Paris. Rāmi and Náda, home from Canada for the summer, are waiting for them.
+dialogue:
+- who: nada
+  ar: شوف رامي! هِنِّي واصْلين!
+  tr: šūf rāmi! hínni wāʂlīn!
+  en: Look, Rāmi! They've arrived!
+  lit: they arriving
+- who: rami
+  ar: هالمرّة عْرِفِت مين آدم… مِن أوّل نظْرة!
+  tr: ha-lmárra 3rífit mīn ādam… min áwwal náʐra!
+  en: This time I knew which one was Adam… at first sight!
+- who: adam
+  stage: hugging them
+  ar: رامي! ندى! إنْتي هوْن؟ مِش إنْتي بِكندا؟
+  tr: rāmi! náda! ínti hōn? miš ínti b-kánada?
+  en: Rāmi! Náda! You're here? Aren't you in Canada?
+- who: nada
+  ar: أنا واصْلِة مِن جِمْعة. تيْتة عِرْفِت، والحيّ كِلّو عِرِف… إلّا إنْتَ!
+  tr: ána wāʂli min jím3a. tēta 3írfit, w ilɧayy kíllu 3írif… ílla ínta!
+  en: I got here a week ago. Grandma knew, the whole neighbourhood knew… except you!
+- who: rami
+  ar: وإنْتو؟ كيف كانِت باريس؟
+  tr: w íntu? kīf kēnit bārīs?
+  en: And you two? How was Paris?
+- who: rim
+  ar: حِلْوِة كْتير… بسّ ما في منْقوشِة مِتِل عِنّا.
+  tr: ɧílwi ktīr… bass ma fī manʔūši mítil 3ínna.
+  en: Very beautiful… but there's no manʔūshe like ours.
+- who: rami
+  ar: وشو جايْبين مِن هونيك؟
+  tr: w šū jēybīn min hunīk?
+  en: And what have you brought back from there?
+- who: adam
+  ar: جايِب لَتيْتة كْتاب فْرِنْساوي، ولَأبو علي قاموس تاني.
+  tr: jēyib la-tēta ktēb frinsēwi, w la-ábu 3áli ʔāmūs tēni.
+  en: I've brought Grandma a French book, and Abu Ali another dictionary.
+- who: nada
+  ar: وإنْتي يا ريم؟ شو جايْبِة؟
+  tr: w ínti ya rīm? šū jēybi?
+  en: And you, Rīm? What have you brought?
+- who: rim
+  stage: looking at Adam
+  ar: أنا… جايْبِة سُؤال.
+  tr: ána… jēybi suʔāl.
+  en: Me… I've brought back a question.
+- who: nada
+  ar: سُؤال؟ شو هُوِّ؟
+  tr: suʔāl? šū húwwi?
+  en: A question? What is it?
+- who: rim
+  ar: 'بِباريس، حدّ النّهِر، آدم سألْني: "بْتِتْجوّزيني؟"'
+  tr: 'bi-bārīs, ɧadd innáhir, ādam saʔálni: "btitjawwazīni?"'
+  en: 'In Paris, by the river, Adam asked me: "Will you marry me?"'
+- who: nada
+  stage: with a little scream
+  ar: وشو قِلْتيلو؟!
+  tr: w šū ʔiltīlu?!
+  en: And what did you tell him?!
+- who: rim
+  ar: 'قِلْتِلّو: "إسْأَل بَيّي أوّل."'
+  tr: 'ʔiltíllu: "ísʔal báyyi áwwal."'
+  en: 'I told him: "Ask my father first."'
+- who: rami
+  ar: يَعْني… بعْدْكُن ما نْخطبْتو؟
+  tr: yá3ni… bá3dkun ma nxaʈábtu?
+  en: So… you're not engaged yet?
+- who: adam
+  ar: بعْد. وبْتَعْرِف شو رح يْقول أبو ريم… "مْنِحْكي"!
+  tr: ba3d. w btá3rif šū raɧ yʔūl ábu rīm… "mníɧki"!
+  en: Not yet. And you know what Abu Rīm will say… "we'll talk"!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {واصْلين|wāʂlīn} arrived, "arriving": the participle of {وُصِل|wúʂil} he arrived. With verbs of coming and going,
+    the participle often says "has arrived, is here": hínni wāʂlīn, they've arrived.
+- line: 2
+  at: 5
+  text: >-
+    {مِن أوّل نظْرة|min áwwal náʐra} at first sight: {نظْرة|náʐra} a look, a glance. Rāmi remembers lesson 1.
+- line: 4
+  at: 2
+  text: >-
+    {واصْلِة مِن جِمْعة|wāʂli min jím3a} I arrived a week ago, "arriving since a week": wāʂli is the feminine. With a
+    participle, min means "ago, for".
+- line: 7
+  at: 2
+  text: >-
+    {جايْبين|jēybīn} (you've) brought, plural: the participle of {جاب|jēb} he brought. jēyib (m), jēybi (f), jēybīn
+    (pl): it says "having brought", so "what have you brought?".
+- line: 12
+  at: 6
+  text: >-
+    {بْتِتْجوّزيني|btitjawwazīni} will you marry me? (to a woman): tjáwwaz he married (lesson 93) + -i + -ni.
+- line: 15
+  at: 4
+  text: >-
+    {نْخطبْتو|nxaʈábtu} you got engaged (pl): {نْخطب|nxáʈab} he got engaged. The engagement: {خُطْبِة|xúʈbi}.
+    bá3dkun ma nxaʈábtu: you still haven't got engaged.
+culture: >-
+  In Lebanon, a marriage proposal between two people is only the beginning: the real request is made by the young
+  man's family to the young woman's, at a formal visit, over coffee. Many couples today decide together first and
+  then follow the custom, half out of tradition, half out of love for their parents. Rīm's answer is a very
+  Lebanese "yes, but".
+words:
+- {ar: "نظْرة", tr: "náʐra", en: "a look, a glance"}
+- {ar: "واصِل", tr: "wāʂil", en: "arrived, here (wāʂli f, wāʂlīn pl)"}
+- {ar: "جايِب", tr: "jēyib", en: "having brought (jēybi f, jēybīn pl)"}
+- {ar: "نهِر", tr: "náhir", en: "river"}
+- {ar: "نْخطب", tr: "nxáʈab", en: "he got engaged"}
+- {ar: "خُطْبِة", tr: "xúʈbi", en: "engagement"}
+exercise1:
+- {ar: "إمّي واصْلِة مِن ساعة.", tr: "ímmi wāʂli min sē3a.", en: "My mum arrived an hour ago."}
+- {ar: "شو جايِب معك؟", tr: "šū jēyib má3ak?", en: "What have you brought with you?"}
+- {ar: "حبّيْتا مِن أوّل نظْرة.", tr: "ɧabbēta min áwwal náʐra.", en: "I loved her at first sight."}
+- {ar: "أخويي نْخطب الصّيْف الماضي.", tr: "xáyyi nxáʈab iʂʂēf ilmāɖi.", en: "My brother got engaged last summer."}
+- {ar: "قاعْدين حدّ النّهِر.", tr: "ʔā3dīn ɧadd innáhir.", en: "They're sitting by the river."}
+exercise2:
+- {en: "They've arrived!", ar: "هِنِّي واصْلين!", tr: "hínni wāʂlīn!", gaps: [2]}
+- {en: "What have you brought (pl)?", ar: "شو جايْبين؟", tr: "šū jēybīn?", gaps: [2]}
+- {en: "At first sight.", ar: "مِن أوّل نظْرة.", tr: "min áwwal náʐra.", gaps: [3]}
+- {en: "I arrived a week ago (f).", ar: "أنا واصْلِة مِن جِمْعة.", tr: "ána wāʂli min jím3a.", gaps: [2, 4]}
+- {en: "Ask my father first.", ar: "إسْأَل بَيّي أوّل.", tr: "ísʔal báyyi áwwal.", gaps: [1, 3]}

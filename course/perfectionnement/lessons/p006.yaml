@@ -1,0 +1,124 @@
+n: 106
+title: {en: "Dawn at the bakery", ar: "الفُرُن عالفجِر", tr: "ilfúrun 3a-lfájir"}
+setting: >-
+  Thursday 9 September, five in the morning. Adam can't sleep. Light is coming from the bakery across the
+  street, where Abu Rīm and Samīr are already at work. He goes down.
+dialogue:
+- who: abu_rim
+  ar: آدم؟ السّاعة خمْسِة! شو عم تِعْمِل فايِق؟
+  tr: ādam? issē3a xámsi! šū 3am tá3mil fēyiʔ?
+  en: Adam? It's five o'clock! What are you doing awake?
+- who: adam
+  ar: ما عم بِقْدر نام. فيي ساعْدْكُن؟
+  tr: ma 3am bíʔdar nēm. fíyi sē3idkun?
+  en: I can't sleep. Can I help you?
+- who: abu_rim
+  ar: العجين جاهِز. خُد هالصّينِيِّة.
+  tr: il3ajīn jēhiz. xud ha-ʂʂīníyyi.
+  en: The dough's ready. Take this tray.
+- who: samir
+  ar: انْتِبِه، الصّينِيِّة سِخْنِة كْتير!
+  tr: ntíbih, iʂʂīníyyi síxni ktīr!
+  en: Careful, the tray's very hot!
+- who: adam
+  ar: لَيْش سمير مِسْتعْجِل اليوْم؟
+  tr: lēš samīr mistá3jil ilyōm?
+  en: Why is Samīr in such a hurry today?
+- who: samir
+  ar: إمّي جايِة مِن الشّام السّبِت، وأنا لهلّق مِش مْحضِّر شي.
+  tr: ímmi jēyi min iššām issábit, w ána la-hállaʔ miš mɧáɖɖir šī.
+  en: My mother's coming from Damascus on Saturday, and I haven't got anything ready yet.
+- who: abu_rim
+  stage: without looking up from the dough
+  ar: سْمِعِت إنّو عِنْدك سُؤال إلي.
+  tr: smí3it ínnu 3índak suʔāl ēli.
+  en: I hear you have a question for me.
+- who: adam
+  ar: أيْه… بسّ مِش عارِف كيف…
+  tr: ē… bass miš 3ērif kīf…
+  en: Yes… but I don't know how…
+- who: abu_rim
+  ar: مِش هوْن، ومِش هيك. هيك سُؤال بْيِنْسأل بِالبيْت، مع العيْلِة.
+  tr: miš hōn, w miš hēk. hēk suʔāl byinsáʔal bi-lbēt, ma3 il3áyli.
+  en: Not here, and not like this. A question like that is asked at home, with the family.
+- who: adam
+  ar: أكيد… عمّي أبو رامي…
+  tr: akīd… 3ámmi ábu rāmi…
+  en: Of course… my uncle, Abu Rāmi…
+- who: abu_rim
+  ar: معْلوم. الأحد بِتِستاعِش، السّاعة سِتّة. تيْتك مْرتّْبِة كِلّ شي.
+  tr: ma3lūm. ilʔáɧad b-tisatā3iš, issē3a sítti. tētak mrattbi kill šī.
+  en: Naturally. Sunday the 19th, at six. Your grandmother has arranged everything.
+- who: adam
+  ar: تيْتة؟! ما قالِتْلي شي!
+  tr: tēta?! ma ʔālítli šī!
+  en: Grandma?! She didn't say anything to me!
+- who: abu_rim
+  ar: إجِت مْبارِح، شِرْبِت قهوتا، وقالِت "الأحد، السّاعة سِتّة"، وراحِت.
+  tr: íjit mbēriɧ, šírbit ʔáhūta, w ʔālit "ilʔáɧad, issē3a sítti", w rāɧit.
+  en: She came yesterday, drank her coffee, said "Sunday, six o'clock", and left.
+- who: adam
+  ar: يَعْني الكِلّ بْيَعْرِف قبْلي؟
+  tr: yá3ni ilkill byá3rif ʔábli?
+  en: So everybody knows before me?
+- who: samir
+  ar: وبِالشّام كمان! إمّي سألِتْني عن العِرِس.
+  tr: w bi-ššām kamān! ímmi saʔalítni 3an il3íris.
+  en: And in Damascus too! My mother has asked me about the wedding.
+notes:
+- line: 1
+  at: 7
+  text: >-
+    {فايِق|fēyiʔ} awake: the participle of {فاق|fēʔ} he woke up.
+- line: 5
+  at: 3
+  text: >-
+    {مِسْتعْجِل|mistá3jil} in a hurry: the participle of {سْتعْجل|stá3jal} he hurried. Measure X participles start
+    with mist-.
+- line: 6
+  at: 9
+  text: >-
+    {مْحضِّر|mɧáɖɖir} having prepared: the participle of {حضّر|ɧáɖɖar} he prepared (lesson 77). miš mɧáɖɖir šī, I
+    haven't got anything ready.
+- line: 9
+  at: 7
+  text: >-
+    {بْيِنْسأل|byinsáʔal} is asked: n- + sáʔal makes the passive, as in nkásar it broke (lesson 60). More in week 3.
+- line: 11
+  at: 7
+  text: >-
+    {مْرتّْبِة|mrattbi} having arranged (f): the participle of {رتّب|ráttab} he arranged, tidied. The passive
+    participle is mráttab, tidy: ilbēt mráttab, the house is tidy.
+- line: 13
+  at: 4
+  text: >-
+    {قهوتا|ʔáhūta} her coffee: ʔáhwi + -a, like ʔáhūti, my coffee.
+- line: 15
+  at: 2
+  text: >-
+    {كمان|kamān} also: Samīr's Damascene form of kamēn (lesson 81).
+culture: >-
+  The day of a Beirut bakery starts in the dark. By six, workers and students queue for a za3tar manʔūshe on the
+  way to work, and by ten the ovens have done most of their job. For a neighbourhood, the bakery is also a place of
+  news and advice, and a baker who knows his customers often knows their families' plans before the families
+  themselves.
+words:
+- {ar: "فجِر", tr: "fájir", en: "dawn"}
+- {ar: "فايِق", tr: "fēyiʔ", en: "awake"}
+- {ar: "صينِيِّة", tr: "ʂīníyyi", en: "tray"}
+- {ar: "سِخِن", tr: "síxin", en: "hot (síxni f)"}
+- {ar: "مِسْتعْجِل", tr: "mistá3jil", en: "in a hurry"}
+- {ar: "مْحضِّر", tr: "mɧáɖɖir", en: "having prepared"}
+- {ar: "رتّب", tr: "ráttab", en: "he arranged, tidied"}
+exercise1:
+- {ar: "إنْتَ فايِق؟ السّاعة أرْبعة!", tr: "ínta fēyiʔ? issē3a árb3a!", en: "You're awake? It's four o'clock!"}
+- {ar: "ما فيي إحْكي هلّق، أنا مِسْتعْجِل.", tr: "ma fíyi íɧki hállaʔ, ána mistá3jil.", en: "I can't talk now, I'm in a hurry."}
+- {ar: "إمّي مْحضّْرِة العشا.", tr: "ímmi mɧaɖɖri -l3áša.", en: "My mum has made dinner."}
+- {ar: "البيْت مْرتّب كْتير اليوْم.", tr: "ilbēt mráttab ktīr ilyōm.", en: "The house is very tidy today."}
+- {ar: "خُد قهوتك، سِخْنِة.", tr: "xud ʔáhūtak, síxni.", en: "Take your coffee, it's hot."}
+exercise2:
+- {en: "What are you doing awake?", ar: "شو عم تِعْمِل فايِق؟", tr: "šū 3am tá3mil fēyiʔ?", gaps: [4]}
+- {en: "Careful, it's hot!", ar: "انْتِبِه، سِخْنِة!", tr: "ntíbih, síxni!", gaps: [1]}
+- {en: "I'm in a hurry.", ar: "أنا مِسْتعْجِل.", tr: "ána mistá3jil.", gaps: [2]}
+- {en: "I haven't got anything ready.", ar: "مِش مْحضِّر شي.", tr: "miš mɧáɖɖir šī.", gaps: [2]}
+- {en: "Grandma has arranged everything.", ar: "تيْتة مْرتّْبِة كِلّ شي.", tr: "tēta mrattbi kill šī.", gaps: [2]}
