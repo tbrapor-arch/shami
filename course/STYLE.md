@@ -27,6 +27,9 @@ Read this, then two or three written lessons, before writing a new one.
 - **Lebanese Arabic of Beirut**, with Lingualism's books as the standard for word choice, spelling and
   transcription: ɧ ʂ ɖ ʈ ʐ, 3 = ع, ʔ, ē ō, stress accent where the rule doesn't give it, the article written il
   after a consonant and -l otherwise, `^F` for a French word said the French way (shown as a small F).
+  At the very start of a sentence the course writes il- (ilyōm, iššámis), as it is said from silence; the
+  Lingualism readers write l-/CC- there (lyōm, ššámis) and the Hiky dialogues -l: one word, one pronunciation, so
+  the course keeps il- for learners and the checker accepts both.
 - **Arabic script** with partial vowel marks, as Lingualism prints it; ق kept where Beirut says ʔ.
 - **Explanations in English.** Notes cite every Arabic word as `{Arabic|transcription}`, are specific to one word or
   pair (never one note for several numbers), and refer back to the lesson where something was met.

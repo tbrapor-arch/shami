@@ -6,10 +6,10 @@ setting: >-
 dialogue:
 - who: father
   stage: sitting down heavily
-  ar: يا إمّي، أنا تعْبان. في ناس بِالبِنايِة ما بْيَعْرْفوا شو بدُّن!
-  tr: ya ímmi, ána ta3bēn. fī nēs bi-lbinēyi ma byá3rfu šū báddun!
-  en: Mum, I'm tired. There are people in this building who don't know what they want!
-  lit: … there-are people in-the-building not they-know what they-want
+  ar: يا إمّي، أنا تعْبان. عِنْدي جيران ما بْيَعْرْفوا شو بدُّن!
+  tr: ya ímmi, ána ta3bēn. 3índi jīrān ma byá3rfu šū báddun!
+  en: Mum, I'm tired. I've got neighbours who don't know what they want!
+  lit: … I-have neighbours not they-know what they-want
 - who: father
   ar: في جارة بدّا نْضوّي الدّرج كِلّ اللّيْل، وفي جار بْيِقول إنّو الكهْربا غالْيِة كْتير.
   tr: fī jāra bádda nɖáwwi -ddáraj kill illēl, w fī jār biʔūl ínnu -lkáhraba ɣālyi ktīr.
@@ -94,9 +94,9 @@ notes:
 - line: 1
   at: 6
   text: >-
-    {ناس ما بْيَعْرْفوا|nēs ma byá3rfu} people who don't know: after a noun without the article, Lebanese leaves out
-    yálli. fī nēs ma byá3rfu šū báddun, there are people who don't know what they want. With the article, yálli is
-    needed: innēs yálli…
+    {جيران ما بْيَعْرْفوا|jīrān ma byá3rfu} neighbours who don't know: after a noun without the article, Lebanese
+    leaves out yálli. 3índi jīrān ma byá3rfu šū báddun, I have neighbours who don't know what they want. With the
+    article, yálli is needed: iljīrān yálli…
 - line: 2
   at: 2
   text: >-
@@ -148,7 +148,7 @@ culture: >-
   differently in every family. The donkey of this one, too, has as many endings as tellers.
 words:
 - {ar: "حْمار", tr: "ɧmār", en: "donkey"}
-- {ar: "جار، جارة", tr: "jār, jāra", en: "neighbour (m, f)"}
+- {ar: "جار، جارة، جيران", tr: "jār, jāra, jīrān", en: "neighbour (m, f), neighbours"}
 - {ar: "ضوّى", tr: "ɖáwwa", en: "he lit, switched on the light"}
 - {ar: "درج", tr: "dáraj", en: "stairs"}
 - {ar: "فاتورة", tr: "fētūra", en: "bill, invoice"}
@@ -166,7 +166,7 @@ exercise1:
 - {ar: "مرقْت حدّ بيْتك مْبارِح.", tr: "maráʔit ɧadd bētak mbēriɧ.", en: "I passed by your house yesterday."}
 - {ar: "ضوّي، ما عم شوف شي.", tr: "ɖáwwi, ma 3am šūf šī.", en: "Turn the light on, I can't see a thing."}
 exercise2:
-- {en: "People who don't know what they want.", ar: "ناس ما بْيَعْرْفوا شو بدُّن.", tr: "nēs ma byá3rfu šū báddun.", gaps: [3]}
+- {en: "Neighbours who don't know what they want.", ar: "جيران ما بْيَعْرْفوا شو بدُّن.", tr: "jīrān ma byá3rfu šū báddun.", gaps: [3]}
 - {en: "There was a man called Juḥa.", ar: "كان في رِجّال إسْمو جِحا.", tr: "kēn fī rijjēl ísmu jíɧa.", gaps: [4]}
 - {en: "They passed some people sitting by the road.", ar: "مرقوا حدّ ناس قاعْدين عالطّريق.", tr: "máraʔu ɧadd nēs ʔā3dīn 3a-ʈʈarīʔ.", gaps: [1]}
 - {en: "Nobody can please everybody.", ar: "ما في حدا بْيِقْدر يِعْجِب كِلّ النّاس.", tr: "ma fī ɧáda byíʔdar yí3jib kill innēs.", gaps: [5]}
