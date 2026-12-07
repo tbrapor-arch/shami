@@ -1,0 +1,162 @@
+n: 158
+title: {en: "The old taxi", ar: "التّكْسي القديم", tr: "ittáksi ilʔadīm"}
+setting: >-
+  Tuesday 18 July, four in the afternoon, the coastal motorway north of Beirut. Rāmi is driving Karīm and Adam back from
+  the tailor's in Jounieh in his taxi, the one he bought from Abu Ali. Suddenly, steam comes out of the bonnet.
+dialogue:
+- who: rami
+  ar: يا الله! الموْتوْر عم يِطْلع مِنّو دِخّان!
+  tr: ya álla! ilmōtōr 3am yíʈla3 mínnu dixxān!
+  en: Oh no! There's smoke coming out of the engine!
+- who: father
+  ar: صُفّ عالجنْب، وطفّي الموْتوْر. فوراً.
+  tr: ʂuff 3a-ljánib, w ʈáffi -lmōtōr. fáwran.
+  en: Pull over to the side, and switch off the engine. Right now.
+- who: adam
+  stage: on the hard shoulder, the cars rushing past
+  ar: شو صايِر معا؟
+  tr: šū ʂāyir má3a?
+  en: What's wrong with it?
+- who: father
+  stage: lifting the bonnet
+  ar: الموْتوْر سُخُن كْتير، والمَيّ خِلْصِت. لازِم نْجيب ميكانيكي.
+  tr: ilmōtōr súxun ktīr, w ilmayy xílʂit. lēzim njīb mīkānīki.
+  en: The engine is very hot, and the water's run out. We need to get a mechanic.
+- who: mechanic
+  stage: an hour later, at a garage in Dbayeh, wiping his hands
+  ar: شو قِصِّة هالتّكْسي؟ عُمْرا أكْتر مِن عُمْري.
+  tr: šū ʔíʂʂit ha-ttáksi? 3úmra áktar min 3úmri.
+  en: What's the story of this taxi? It's older than I am.
+- who: rami
+  ar: كانِت لَأبو علي عِشْرين سِنِة، وأنا اِشْتريْتا مِنّو مِن قريب تْلات سْنين.
+  tr: kēnit la-ábu 3áli 3išrīn síni, w ána štarēta mínnu min ʔarīb tlēt snīn.
+  en: It was Abu Ali's for twenty years, and I bought it from him almost three years ago.
+- who: mechanic
+  ar: الموْتوْر تعْبان، الفْرام داب، الدْواليب مِمْلِسِة، والدِّرْكِسْيوْن تْقيل.
+  tr: ilmōtōr ta3bēn, ilfrēm dēb, iddwēlīb mimlísi, w iddirkisyōn tʔīl.
+  en: The engine's worn out, the brakes are worn, the tyres are bald, and the steering is heavy.
+- who: father
+  ar: وقدّيْ بْيِكلِّف تِصْليح كِلّ شي؟
+  tr: w ʔaddē bikállif tiʂlīɧ kill šī?
+  en: And how much would it cost to repair everything?
+- who: mechanic
+  ar: أكْتر مِن حقّ السّيّارة. بِصراحة، هَيْدي صار بدّا تِتْقاعد… متِلك، يا عمّو.
+  tr: áktar min ɧaʔʔ issayyāra. b-ʂarāɧa, háydi ʂār bádda titʔā3ad… mítlak, ya 3ámmu.
+  en: More than the car's worth. Frankly, this one's due to retire… like you, sir.
+- who: father
+  stage: laughing
+  ar: أنا مِتْقاعِد، بسّ بعْدْني ماشي!
+  tr: ána mitʔā3id, bass bá3dni mēši!
+  en: I'm retired, but I'm still running!
+- who: rami
+  ar: بسّ هَيْدا التّكْسي فيه قِصَص كْتير. فيه جابْنا أبو علي أنا وآدم مِن المطار أوّل يوْم، وفيه ساق عمّي كريم مِن المطار يوْم رِجِع.
+  tr: bass háyda -ttáksi fī ʔíʂaʂ ktīr. fī jēbna ábu 3áli ána w ādam min ilmaʈār áwwal yōm, w fī sēʔ 3ámmi karīm min ilmaʈār yōm ríji3.
+  en: But this taxi has a lot of stories in it. In it Abu Ali drove Adam and me from the airport on his first day, and Uncle Karīm drove it from the airport the day he came back.
+- who: adam
+  ar: ما فينا نْبيعو. هَيْدا مِن العَيْلِة.
+  tr: ma fīna nbī3u. háyda min il3áyli.
+  en: We can't sell it. It's part of the family.
+- who: mechanic
+  ar: إذا بدّْكُن ياه لَمِشْوار واحد، بْصلّْحو لَمرّة أخيرة.
+  tr: íza báddkun yēh la-mišwār wāɧad, bʂallíɧu la-márra axīri.
+  en: If you want it for one trip, I'll fix it one last time.
+- who: rami
+  ar: مِشْوار واحد بسّ؟ لَوَيْن؟
+  tr: mišwār wāɧad bass? la-wēn?
+  en: Just one trip? Where to?
+- who: adam
+  ar: عالعِرِس! بْيِصير سيّارِة العريس بِالزّفِّة.
+  tr: 3a-l3íris! biʂīr sayyārit il3arīs bi-zzáffi.
+  en: To the wedding! It'll be the groom's car in the procession.
+- who: rami
+  ar: التّكْسي القديم، سيّارِة العريس! وأنا الشّوفير.
+  tr: ittáksi ilʔadīm, sayyārit il3arīs! w ána iššōfir.
+  en: The old taxi, the groom's car! And I'm the driver.
+- who: mechanic
+  ar: طيِّب. بْصلِّح الفْرام والموْتوْر، بيْكون متِل الجْديد ليوْم واحد. بسّ ما تْطلْعو فيه عالأوْتوْسْتْراد!
+  tr: ʈáyyib. bʂálliɧ ilfrēm w ilmōtōr, bikūn mítil ijjdīd la-yōm wāɧad. bass ma tʈál3u fī 3a-lʔōtōstrād!
+  en: All right. I'll fix the brakes and the engine, it'll be as good as new for one day. But don't take it on the motorway!
+- who: father
+  ar: وأنا بِدْفع. هَيْدي هْدِيِّتي لَآدم وريم.
+  tr: w ána bídfa3. háydi hdíyyti la-ādam w rīm.
+  en: And I'll pay. This is my present for Adam and Rīm.
+notes:
+- line: 1
+  at: 7
+  text: >-
+    {دِخّان|dixxān} smoke. {الموْتوْر|ilmōtōr} the engine (also the generator, P48): from French moteur.
+- line: 2
+  at: 1
+  text: >-
+    {صُفّ عالجنْب|ʂuff 3a-ljánib} pull over to the side: ʂaff, he parked (P24). {فوراً|fáwran} immediately: fuṣḥa
+    -an.
+- line: 4
+  at: 2
+  text: >-
+    {سُخُن|súxun} hot (P6). {ميكانيكي|mīkānīki} mechanic.
+- line: 7
+  at: 3
+  text: >-
+    {الفْرام|ilfrēm} the brakes, French frein; {داب|dēb} it wore out, melted. {مِمْلِسِة|mimlísi} worn smooth.
+    {الدِّرْكِسْيوْن|iddirkisyōn} the steering, French direction.
+- line: 9
+  at: 5
+  text: >-
+    {بِصراحة|b-ʂarāɧa} frankly, honestly. {تِتْقاعد|titʔā3ad} to retire: tʔā3ad, mitʔā3id (P15).
+- line: 11
+  at: 18
+  text: >-
+    {ساق|sēʔ} he drove (lesson 44), imperfect ysūʔ: síʔt, I drove.
+- line: 13
+  at: 4
+  text: >-
+    {مِشْوار|mišwār} a trip, an outing, an errand.
+- line: 15
+  at: 5
+  text: >-
+    {الزّفِّة|izzáffi} the wedding procession: drums, dancers and a line of hooting cars that bring the bride and
+    groom.
+- line: 16
+  at: 6
+  text: >-
+    {الشّوفير|iššōfir} the driver, French chauffeur.
+boxes:
+- title: "Words of the theme: getting around"
+  text: >-
+    {مُواصلات|muwāʂalēt} transport · {باص|bāʂ} bus · {مِتْروْ|métrō} metro · {تاكْسي|táksi} taxi · {شوفير|šōfir}
+    driver · {مْسافِر|msāfir} passenger · {رِخْصِة سْواقة|ríxʂit swēʔa} driving licence · {ساق|sēʔ} he drove ·
+    {عجْأة|3ájʔa} traffic jam · {يَمين، يَسار|yamīn, yasār} right, left · {إشارِة مُرور|išārit murūr} traffic light ·
+    {أوْتوْسْتْراد|ōtōstrād} motorway · {جِسِر|jísir} bridge · {كراج|karāj} garage · {موْنْتو|mōntō} bonnet ·
+    {طبونيْه|ʈabūnē} boot · {دولاب، دْواليب|dūlēb, dwēlīb} tyre, tyres · {فْرام|frēm} brake ·
+    {دِرْكِسْيوْن|dirkisyōn} steering wheel · {بِنْزين|binzīn} petrol · {كْلتْش|klatš} clutch · {تأْمين|taʔmīn}
+    insurance · {بِسِكْلات|bisiklētt} bicycle · {موْتوْر|mōtōr} motorbike; engine.
+culture: >-
+  Lebanese cars are full of French: frēm, dirkisyōn, mōntō, ʈabūnē, šōfir, all from the years when French was the
+  language of mechanics. Old Mercedes taxis, some forty years old, still run the coast road, mended again and again
+  in garages that can repair anything. At weddings, the zaffi, a procession of cars hooting through the streets,
+  carries the couple to the party.
+words:
+- {ar: "دِخّان", tr: "dixxān", en: "smoke"}
+- {ar: "جنِب", tr: "jánib", en: "side"}
+- {ar: "فوراً", tr: "fáwran", en: "immediately"}
+- {ar: "ميكانيكي", tr: "mīkānīki", en: "mechanic"}
+- {ar: "فْرام", tr: "frēm", en: "brakes (^F)"}
+- {ar: "داب", tr: "dēb", en: "it melted, wore out"}
+- {ar: "دولاب، دْواليب", tr: "dūlēb, dwēlīb", en: "tyre, tyres"}
+- {ar: "دِرْكِسْيوْن", tr: "dirkisyōn", en: "steering (^F)"}
+- {ar: "بِصراحة", tr: "b-ʂarāɧa", en: "frankly"}
+- {ar: "مِشْوار", tr: "mišwār", en: "trip, errand"}
+- {ar: "زفِّة", tr: "záffi", en: "wedding procession"}
+- {ar: "شوفير", tr: "šōfir", en: "driver (^F)"}
+exercise1:
+- {ar: "صُفّ عالجنْب، بدّي إنْزل.", tr: "ʂuff 3a-ljánib, báddi ínzal.", en: "Pull over, I want to get out."}
+- {ar: "السّيّارة بدّا ميكانيكي.", tr: "issayyāra bádda mīkānīki.", en: "The car needs a mechanic."}
+- {ar: "بِصراحة، ما عجبْني الفيلْم.", tr: "b-ʂarāɧa, ma 3ajábni -lfilm.", en: "Frankly, I didn't like the film."}
+- {ar: "عِنْدي مِشْوار صْغير وبرْجع.", tr: "3índi mišwār ʂɣīr w bírja3.", en: "I've got a little errand to do and I'll be back."}
+- {ar: "مين ساق السّيّارة مْبارِح؟", tr: "mīn sēʔ issayyāra mbēriɧ?", en: "Who drove the car yesterday?"}
+exercise2:
+- {en: "Pull over!", ar: "صُفّ عالجنْب!", tr: "ʂuff 3a-ljánib!", gaps: [2]}
+- {en: "The engine is very hot.", ar: "الموْتوْر سُخُن كْتير.", tr: "ilmōtōr súxun ktīr.", gaps: [2]}
+- {en: "Frankly.", ar: "بِصراحة.", tr: "b-ʂarāɧa.", gaps: [1]}
+- {en: "Just one trip.", ar: "مِشْوار واحد بسّ.", tr: "mišwār wāɧad bass.", gaps: [1]}
+- {en: "The groom's car.", ar: "سيّارِة العريس.", tr: "sayyārit il3arīs.", gaps: [1]}

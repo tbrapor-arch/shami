@@ -1,0 +1,153 @@
+n: 160
+title: {en: "Online", ar: "عالنِّت", tr: "3a-nnet"}
+setting: >-
+  Tuesday 25 July, nine in the evening, Adam's flat. Adam and Rīm are trying to book their honeymoon online: a week
+  in Cyprus, by the sea, after the wedding. The internet has other plans.
+dialogue:
+- who: rim
+  ar: 'شوف هَيْدا الفِنْدُق بِقُبْرُص: عالبحِر، وفيه بيسين، والغُرْفِة فيها بلْكوْن… لأ! النِّت قطع!'
+  tr: 'šūf háyda -lfínduʔ b-ʔúbruʂ: 3a-lbáɧir, w fī pīsīn, w ilɣúrfi fīha balkōn… laʔ! innet ʔáʈa3!'
+  en: 'Look at this hotel in Cyprus: on the sea, with a pool, and the room has a balcony… No! The internet''s gone!'
+- who: adam
+  ar: تالْت مرّة اليوْم. الوايْ فاي بِهالبِنايِة بْطيء متِل السّلْحفِة.
+  tr: tēlit márra ilyōm. ilwāy fāy b-ha-lbinēyi baʈīʔ mítil izzílɧafi.
+  en: Third time today. The wifi in this building is as slow as a tortoise.
+- who: rim
+  ar: طفّي الرّاوْتر وضوّيه مرّة تانْيِة.
+  tr: ʈáffi -rrāwtir w ɖawwī márra tēnyi.
+  en: Switch the router off and on again.
+- who: adam
+  stage: after a minute
+  ar: رِجِع! بسّ الصّفْحة عم تِحمِّل… عم تِحمِّل… وخلص، علْقِت.
+  tr: ríji3! bass iʂʂáfɧa 3am tɧámmil… 3am tɧámmil… w xalaʂ, 3ílʔit.
+  en: It's back! But the page is loading… loading… and that's it, it's frozen.
+- who: rim
+  ar: جرّب عالموْبايْل. الإنْتِرْنت عالموْبايْل أسْرع.
+  tr: járrib 3a-lmōbāyl. ilʔinternet 3a-lmōbāyl ásra3.
+  en: Try on the mobile. The internet's faster on the mobile.
+- who: adam
+  stage: typing on his phone
+  ar: 'طيِّب: سبْع ليالي، لَتْنيْن، غُرْفِة عالبحِر، مع الترْويقة… حجزْت! لأ، اِسْتنّي: "خطأ بِالدّفِع".'
+  tr: 'ʈáyyib: sab3 layēli, la-tnēn, ɣúrfi 3a-lbáɧir, ma3 ittirwīʔa… ɧájazit! laʔ, stánni: "xaʈaʔ bi-ddáfi3".'
+  en: 'Right: seven nights, for two, a sea-view room, with breakfast… booked! No, wait: "Payment error".'
+- who: rim
+  ar: خطأ بِالدّفِع؟ يَعْني ما اِنْحجز؟
+  tr: xaʈaʔ bi-ddáfi3? yá3ni ma nɧájaz?
+  en: Payment error? So it wasn't booked?
+- who: adam
+  ar: الكرْت الفْرِنْساوي تبعي خِلِص، والكرْت اللِّبْناني… الفِنْدُق ما بْيِقْبلو.
+  tr: ilkart ilfrinsēwi tába3i xíliʂ, w ilkart illibnēni… ilfínduʔ ma byíʔbalu.
+  en: My French card has expired, and my Lebanese card… the hotel won't take it.
+- who: rim
+  ar: والتّذاكِر؟ الطّيّارة لَقُبْرُص نُصّ ساعة بسّ، بسّ الموْقع بِيِطْلُب الباسْبوْر وصورِة الباسْبوْر وإيميْل ورقِم…
+  tr: w ittazēkir? iʈʈayyāra la-ʔúbruʂ nuʂʂ sē3a bass, bass ilmáwʔi3 byíʈlub ilpāspōr w ʂūrit ilpāspōr w īmēl w ráʔam…
+  en: And the tickets? The flight to Cyprus is only half an hour, but the website asks for the passport and a photo of the passport and an e-mail and a number…
+- who: adam
+  ar: صرْلْنا ساعْتيْن عالنِّت، وبعْدْنا بِبيْروت.
+  tr: ʂárlna sē3tēn 3a-nnet, w bá3dna b-bērūt.
+  en: We've been online for two hours, and we're still in Beirut.
+- who: rim
+  ar: بِتَعْرِف شو؟ بُكْرا مِنْروح عَمكْتب السّفر يَلّي حدّ الفُرُن، وبْنِحْكي مع حدا عايِش.
+  tr: btá3rif šū? búkra minrūɧ 3a-máktab issáfar yálli ɧadd ilfúrun, w mníɧki ma3 ɧáda 3āyiš.
+  en: You know what? Tomorrow we'll go to the travel agency next to the bakery, and talk to a living person.
+- who: agent
+  stage: the next morning, at the travel agency, the phone at her ear
+  ar: قُبْرُص؟ سبْع ليالي؟ فِنْدُق عالبحِر؟ خمِس دقايِق.
+  tr: ʔúbruʂ? sab3 layēli? fínduʔ 3a-lbáɧir? xams dʔāyiʔ.
+  en: Cyprus? Seven nights? A hotel on the sea? Five minutes.
+- who: agent
+  stage: five minutes later
+  ar: 'خلص. الفِنْدُق محْجوز، التّذاكِر محْجوزة، والدّفِع… كاش، عِنْدي. مبْروك، وعُقْبال الوْلاد!'
+  tr: 'xalaʂ. ilfínduʔ maɧjūz, ittazēkir maɧjūzi, w iddáfi3… kāš, 3índi. mabrūk, w 3uʔbēl ilwlēd!'
+  en: 'Done. The hotel''s booked, the tickets are booked, and payment… cash, here with me. Congratulations, and here''s to the children!'
+- who: adam
+  ar: كيف عْمِلْتيها بْخمِس دقايِق؟ نِحْنا قعدْنا ساعْتيْن عالنِّت!
+  tr: kīf 3miltīha b-xams dʔāyiʔ? níɧna ʔa3ádna sē3tēn 3a-nnet!
+  en: How did you do it in five minutes? We spent two hours online!
+- who: agent
+  ar: عِنْدي تِلِفوْن، وعِنْدي صاحْبِة بِالفِنْدُق. بِلِبْنان، النِّت بْيِقْطع… والعلاقات ما بْتِقْطع.
+  tr: 3índi telefōn, w 3índi ʂāɧbi bi-lfínduʔ. b-libnēn, innet byíʔʈa3… w il3alaʔāt ma btíʔʈa3.
+  en: I've got a phone, and I've got a friend at the hotel. In Lebanon, the internet cuts out… but connections never do.
+- who: rim
+  stage: outside, laughing
+  ar: يَعْني هِيِّ أبو علي… بسّ مع مكْتب.
+  tr: yá3ni híyyi ábu 3áli… bass ma3 máktab.
+  en: So she's Abu Ali… with an office.
+notes:
+- line: 1
+  at: 12
+  text: >-
+    {النِّت قطع|innet ʔáʈa3} the internet's gone, "the net cut": {النِّت|innet} the net, the internet (also
+    ilʔinternet).
+- line: 2
+  at: 7
+  text: >-
+    {بْطيء|baʈīʔ} slow. {متِل السّلْحفِة|mítil izzílɧafi} like a tortoise (P30): one more comparison.
+- line: 3
+  at: 2
+  text: >-
+    {الرّاوْتر|irrāwtir} the router: English, with the article.
+- line: 4
+  at: 4
+  text: >-
+    {عم تِحمِّل|3am tɧámmil} it's loading: ɧámmal, he loaded, uploaded. {علْقِت|3ílʔit} it got stuck, froze:
+    3íliʔ, he got stuck.
+- line: 6
+  at: 9
+  text: >-
+    {حجزْت|ɧájazit} I booked: {حجز|ɧájaz} he booked (P7). {خطأ بِالدّفِع|xaʈaʔ bi-ddáfi3} payment error: the fuṣḥa of
+    screens and machines.
+- line: 7
+  at: 4
+  text: >-
+    {ما اِنْحجز|ma nɧájaz} it wasn't booked: the regular n- passive of ɧájaz. {محْجوز|maɧjūz} booked (line 13).
+- line: 8
+  at: 1
+  text: >-
+    {الكرْت|ilkart} the (bank) card, French carte.
+- line: 11
+  at: 5
+  text: >-
+    {مكْتب السّفر|máktab issáfar} the travel agency. {حدا عايِش|ɧáda 3āyiš} "someone alive": a real person.
+- line: 15
+  at: 9
+  text: >-
+    {العلاقات|il3alaʔāt} connections, relations: 3alēʔa, a relationship.
+boxes:
+- title: "Words of the theme: travel"
+  text: >-
+    {سفر|sáfar} travel · {سافر|sēfar} he travelled · {عُطْلِة|3úʈli} holiday · {رِحْلِة|ríɧli} trip · {سِياحة|siyēɧa}
+    tourism · {سايِح، سِيّاح|sēyiɧ, siyyēɧ} tourist, tourists · {مُرْشِد|múršid} guide · {شطّ|šaʈʈ} beach ·
+    {رمِل|rámil} sand · {شمْسِيِّة|šamsíyyi} parasol · {سِبِح|síbiɧ} he swam · {بيسين|pīsīn} swimming pool ·
+    {خيْمِة|xēmi} tent · {ضبّ شنْطْتو|ɖabb šánʈtu} he packed his suitcase · {باسْبوْر|pāspōr} passport ·
+    {فيزا|vīza} visa · {برّا|bárra} abroad · {حْدود|ɧdūd} border · {جمارِك|jamērik} customs · {مكْتب
+    صْرافِة|máktab ʂrāfi} exchange office · {حجز كِرْسي|ɧájaz kírsi} he booked a seat · {بُوّابِة|buwwēbi} gate ·
+    {طيّار|ʈayyār} pilot · {مُضيف|muɖīf} flight attendant · {تْرانْزيت|trānzīt} transit · {تِكِت روحة رجْعة|tíkit
+    rōɧa ráj3a} return ticket.
+culture: >-
+  Lebanese internet is famously slow and unreliable, and since the 2019 crisis many foreign websites refuse Lebanese
+  bank cards. So people still go through travel agents, shops and friends, and pay in cash. Cyprus, half an hour
+  away by plane, is the classic honeymoon and the classic weekend escape.
+words:
+- {ar: "نِت", tr: "net", en: "the internet, the net"}
+- {ar: "قُبْرُص", tr: "ʔúbruʂ", en: "Cyprus"}
+- {ar: "بْطيء", tr: "baʈīʔ", en: "slow"}
+- {ar: "راوْتر", tr: "rāwtir", en: "router (^E)"}
+- {ar: "عِلِق", tr: "3íliʔ", en: "it got stuck"}
+- {ar: "خطأ", tr: "xaʈaʔ", en: "error"}
+- {ar: "كرْت", tr: "kart", en: "card"}
+- {ar: "مكْتب السّفر", tr: "máktab issáfar", en: "travel agency"}
+- {ar: "محْجوز", tr: "maɧjūz", en: "booked, reserved"}
+- {ar: "علاقة، علاقات", tr: "3alēʔa, 3alaʔāt", en: "relationship, connections"}
+exercise1:
+- {ar: "النِّت قطع مرّة تانْيِة.", tr: "innet ʔáʈa3 márra tēnyi.", en: "The internet's gone again."}
+- {ar: "حجزْت طاوْلِة لَأرْبْعة.", tr: "ɧájazit ʈāwli la-árb3a.", en: "I've booked a table for four."}
+- {ar: "الصّفْحة عم تِحمِّل.", tr: "iʂʂáfɧa 3am tɧámmil.", en: "The page is loading."}
+- {ar: "الكرْت ما اِشْتغل، بِدْفع كاش.", tr: "ilkart ma štáɣal, bídfa3 kāš.", en: "The card didn't work, I'll pay cash."}
+- {ar: "الغُرْفِة محْجوزة لَبُكْرا.", tr: "ilɣúrfi maɧjūzi la-búkra.", en: "The room is booked for tomorrow."}
+exercise2:
+- {en: "The internet's gone!", ar: "النِّت قطع!", tr: "innet ʔáʈa3!", gaps: [2]}
+- {en: "As slow as a tortoise.", ar: "بْطيء متِل السّلْحفِة.", tr: "baʈīʔ mítil izzílɧafi.", gaps: [1]}
+- {en: "I booked!", ar: "حجزْت!", tr: "ɧájazit!", gaps: [1]}
+- {en: "It wasn't booked.", ar: "ما اِنْحجز.", tr: "ma nɧájaz.", gaps: [2]}
+- {en: "Someone alive, a real person.", ar: "حدا عايِش.", tr: "ɧáda 3āyiš.", gaps: [2]}

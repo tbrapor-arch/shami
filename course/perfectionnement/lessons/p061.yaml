@@ -1,0 +1,157 @@
+n: 161
+title: {en: "The generator", ar: "الموْتوْر", tr: "ilmōtōr"}
+setting: >-
+  Saturday 29 July, seven in the evening, the entrance of the yellow house. Abu Joseph, who runs the neighbourhood
+  generator, has come with the new monthly bills. Karīm, as chairman of the building committee, receives him; Tēta
+  and Adam are on the stairs. Abu Ali appears from next door, a screwdriver in his pocket.
+dialogue:
+- who: generator
+  ar: مسا الخيْر. مِن أوّل الشّهِر الجّايي، اِشْتِراك الخمْسة أمْبير صار تِسْعين دوْلار.
+  tr: mása -lxēr. min áwwal iššáhir ijjēy, ištirāk ilxámsa ambēr ʂār tis3īn dōlār.
+  en: Good evening. From the start of next month, the five-amp subscription is ninety dollars.
+- who: father
+  ar: تِسْعين؟! الشّهِر الماضي كان سِتّين!
+  tr: tis3īn?! iššáhir ilmāɖi kēn sittīn!
+  en: Ninety?! Last month it was sixty!
+- who: generator
+  ar: المازوت طِلِع. والموْتوْر عم يِشْتِغِل عِشْرين ساعة بِالنّهار، لِأنّو كهْربا الدّوْلِة ما عم تِجي إلّا أرْبع ساعات.
+  tr: ilmāzūt ʈíli3. w ilmōtōr 3am yištíɣil 3išrīn sē3a bi-nnhār, li-ánnu káhraba -ddáwli ma 3am tíji ílla árba3 sē3āt.
+  en: Diesel has gone up. And the generator is running twenty hours a day, because the state electricity only comes for four hours.
+- who: teta
+  ar: أرْبع ساعات؟ مْبارِح ما إجِت ولا ساعة!
+  tr: árba3 sē3āt? mbēriɧ ma íjit wála sē3a!
+  en: Four hours? Yesterday it didn't come for a single hour!
+- who: generator
+  ar: شِفْتي؟ أنا الكهْربا الوَحيدِة بِالحيّ.
+  tr: šífti? ána -lkáhraba ilwaɧīdi bi-lɧayy.
+  en: You see? I'm the only electricity in the neighbourhood.
+- who: driver
+  ar: الكهْربا الوَحيدِة… والعدّاد الوَحيد يَلّي غلط.
+  tr: ilkáhraba ilwaɧīdi… w il3addēd ilwaɧīd yálli ɣálaʈ.
+  en: The only electricity… and the only meter that's wrong.
+- who: generator
+  ar: شو قصْدك؟
+  tr: šū ʔáʂdak?
+  en: What do you mean?
+- who: driver
+  ar: 'عدّاد بيْت تيْتة عم يِقْرا أكْتر مِن المصْروف. أنا اِشْتغلْت كهْربْجي عشْر سْنين: هالعدّاد بْيِرْكُض أسْرع مِن رامي.'
+  tr: '3addēd bēt tēta 3am yíʔra áktar min ilmaʂrūf. ána štaɣált kahrábji 3ašr snīn: ha-l3addēd byírkuɖ ásra3 min rāmi.'
+  en: 'Tēta''s meter reads more than she uses. I was an electrician for ten years: this meter runs faster than Rāmi.'
+- who: adam
+  ar: أسْرع مِن رامي؟ يَعْني بعْد عِشْرين دقيقة بْيِتْعب.
+  tr: ásra3 min rāmi? yá3ni ba3d 3išrīn daʔīʔa byít3ab.
+  en: Faster than Rāmi? Then it's worn out after twenty minutes.
+- who: generator
+  stage: bending over the meter, after a long look
+  ar: طيِّب… مُمْكِن يْكون في مِشْكْلِة زْغيرة.
+  tr: ʈáyyib… múmkin ykūn fī míškli zɣīri.
+  en: All right… there may be a small problem.
+- who: father
+  ar: يَعْني نِكْتُب لَلبلدِيِّة إيميْل رسْمي؟ عِنْدي خِبْرة.
+  tr: yá3ni níktub la-lbaladíyyi īmēl rásmi? 3índi xíbra.
+  en: So shall we write a formal e-mail to the municipality? I've got experience.
+- who: generator
+  ar: 'لأ، لأ… خلص: سبْعين دوْلار، وبْصلِّح العدّاد.'
+  tr: 'laʔ, laʔ… xalaʂ: sab3īn dōlār, w bʂálliɧ il3addēd.'
+  en: 'No, no… fine: seventy dollars, and I''ll fix the meter.'
+- who: teta
+  ar: وبِالعِرِس؟
+  tr: w bi-l3íris?
+  en: And at the wedding?
+- who: generator
+  ar: أيّا عِرِس؟
+  tr: áyya 3íris?
+  en: What wedding?
+- who: teta
+  ar: عِرِس حفيدي، بِسِتّة وعِشْرين آب، هوْن بِشارِعْنا. الحفْلِة لَلصُّبُح، والفِرْقة بدّا كهْربا.
+  tr: 3íris ɧafīdi, b-sítta w 3išrīn ēb, hōn b-šēri3na. ilɧáfli la-ʂʂúbuɧ, w ilfírʔa bádda káhraba.
+  en: My grandson's wedding, on the twenty-sixth of August, here in our street. The party goes on until morning, and the band needs electricity.
+- who: generator
+  ar: 'مبْروك! يوْم العِرِس، الكهْربا عليّ: بِلا عدّاد وبِلا تقْنين.'
+  tr: 'mabrūk! yōm il3íris, ilkáhraba 3láyi: bála 3addēd w bála taʔnīn.'
+  en: 'Congratulations! On the wedding day, the electricity''s on me: no meter and no rationing.'
+- who: driver
+  ar: هيْك الموْتوْر بْيِصير مْنيح… مرّة بِالسِّنِة.
+  tr: hēk ilmōtōr biʂīr mnīɧ… márra bi-ssíni.
+  en: That's how the generator becomes kind… once a year.
+- who: generator
+  ar: وإنْتَ يا أبو علي؟ قدّيْ أمْبير عِنْدك؟
+  tr: w ínta ya ábu 3áli? ʔaddē ambēr 3índak?
+  en: And you, Abu Ali? How many amps have you got?
+- who: driver
+  ar: أنا؟ ما عِنْدي اِشْتِراك. أنا بِقْعُد عِنْد تيْتة.
+  tr: ána? ma 3índi ištirāk. ána bíʔ3ud 3ind tēta.
+  en: Me? I haven't got a subscription. I sit at Tēta's.
+notes:
+- line: 1
+  at: 7
+  text: >-
+    {اِشْتِراك|ištirāk} subscription (P15): to the private generator, paid by the amp, {أمْبير|ambēr}: xámsa ambēr,
+    five amps.
+- line: 3
+  at: 1
+  text: >-
+    {المازوت|ilmāzūt} diesel (fuel oil): its price sets the generator bills. {كهْربا الدّوْلِة|káhraba -ddáwli}
+    state electricity, "the state's electricity".
+- line: 7
+  at: 2
+  text: >-
+    {قصْدك|ʔáʂdak} you mean: šū ʔáʂdak?, what do you mean? ʔáʂad, intention.
+- line: 8
+  at: 1
+  text: >-
+    {عدّاد|3addēd} meter. {المصْروف|ilmaʂrūf} what is used, consumption: ʂáraf, he spent.
+    {كهْربْجي|kahrábji} electrician (P17).
+- line: 10
+  at: 2
+  text: >-
+    {مُمْكِن|múmkin} possibly, maybe: múmkin ykūn…, it may be…
+- line: 16
+  at: 9
+  text: >-
+    {تقْنين|taʔnīn} rationing: the scheduled power cuts.
+- line: 17
+  at: 3
+  text: >-
+    {بْيِصير مْنيح|biʂīr mnīɧ} becomes kind, good: Abu Ali's irony again (P55).
+- line: 19
+  at: 6
+  text: >-
+    {بِقْعُد عِنْد تيْتة|bíʔ3ud 3ind tēta} I sit at Tēta's: he spends his evenings on her electricity.
+boxes:
+- title: "Words of the theme: Lebanon"
+  text: >-
+    {بيْروت|bērūt} Beirut · {طْرابْلُس|ʈrāblus} Tripoli · {صَيْدا|ʂáyda} Sidon · {صور|ʂūr} Tyre · {جْبيْل|jbēl}
+    Byblos · {جونْيِة|jūnyi} Jounieh · {زحْلِة|záɧli} Zahle · {بتْرون|batrūn} Batroun · {إهْدِن|íhdin} Ehden ·
+    {بعْبْدا|bá3bda} Baabda · {عالَيِّة|3āláyyi} Aley · {بْحمْدون|bɧamdūn} Bhamdoun · {عنْجر|3ánjar} Anjar ·
+    {زْغرْتا|zɣárta} Zgharta · {الكورة|ilkūra} Koura · {الأرِز|ilʔáriz} the Cedars · {جبل لِبْنان|jábal libnēn} Mount
+    Lebanon · {وادي البْقاع|wēdi lbʔā3} the Bekaa valley · {الجْبال الشّرْقِيِّة|ijjbēl iššarʔíyyi} the eastern
+    mountains · {القِرْنِة السَّوْدا|ilʔírni -ssōda} the highest peak · {البحِر المُتَوَسِّط|ilbáɧr ilmutawássiʈ} the
+    Mediterranean · {الجنوب|ijjnūb} the South · {الشّمال|iššmēl} the North.
+culture: >-
+  For decades the Lebanese state has supplied only a few hours of electricity a day. The gap is filled by private
+  neighbourhood generators, run by a local man who sets the price, collects the money and switches over when the
+  state power cuts. Every flat pays a monthly subscription by the amp, and the generator owner is one of the most
+  important people in the street.
+words:
+- {ar: "أمْبير", tr: "ambēr", en: "amp, ampere"}
+- {ar: "مازوت", tr: "māzūt", en: "diesel, fuel oil"}
+- {ar: "دَوْلِة", tr: "dáwli", en: "state"}
+- {ar: "الوَحيد", tr: "ilwaɧīd", en: "the only (one)"}
+- {ar: "عدّاد", tr: "3addēd", en: "meter"}
+- {ar: "قصِد", tr: "ʔáʂad", en: "intention, meaning"}
+- {ar: "مصْروف", tr: "maʂrūf", en: "consumption; spending"}
+- {ar: "مُمْكِن", tr: "múmkin", en: "possible; maybe"}
+- {ar: "تقْنين", tr: "taʔnīn", en: "rationing"}
+exercise1:
+- {ar: "قدّيْ الاِشْتِراك هالشّهِر؟", tr: "ʔaddē -lʔištirāk ha-ššáhir?", en: "How much is the subscription this month?"}
+- {ar: "شو قصْدك؟", tr: "šū ʔáʂdak?", en: "What do you mean?"}
+- {ar: "مُمْكِن يْكون عِنْدك حقّ.", tr: "múmkin ykūn 3índak ɧaʔʔ.", en: "You may be right."}
+- {ar: "إنْتَ الوَحيد يَلّي بْيِفْهمْني.", tr: "ínta -lwaɧīd yálli byifhámni.", en: "You're the only one who understands me."}
+- {ar: "كهْربا الدّوْلِة نْقطعِت مِن ساعة.", tr: "káhraba -ddáwli nʔáʈa3it min sē3a.", en: "The state electricity went off an hour ago."}
+exercise2:
+- {en: "The five-amp subscription.", ar: "اِشْتِراك الخمْسة أمْبير.", tr: "ištirāk ilxámsa ambēr.", gaps: [1]}
+- {en: "Diesel has gone up.", ar: "المازوت طِلِع.", tr: "ilmāzūt ʈíli3.", gaps: [1]}
+- {en: "What do you mean?", ar: "شو قصْدك؟", tr: "šū ʔáʂdak?", gaps: [2]}
+- {en: "There may be a small problem.", ar: "مُمْكِن يْكون في مِشْكْلِة زْغيرة.", tr: "múmkin ykūn fī míškli zɣīri.", gaps: [1]}
+- {en: "No rationing.", ar: "بِلا تقْنين.", tr: "bála taʔnīn.", gaps: [2]}

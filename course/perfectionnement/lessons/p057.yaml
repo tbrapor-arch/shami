@@ -1,0 +1,170 @@
+n: 157
+title: {en: "The phone fell in the coffee", ar: "التِّلِفوْن وِقِع بِالقهْوِة", tr: "ittelefōn wíʔi3 bi-lʔáhwi"}
+intro: >-
+  Week 9: modern life and its breakdowns. Lebanese takes its technical words from English and French and gives them
+  Arabic endings: a charger, the battery, the screen, the cloud. Listen for the loans, and for what happens to them.
+setting: >-
+  Saturday 15 July, ten in the morning, a phone repair shop in Bourj Hammoud. Tēta's mobile fell into the coffee pot
+  at breakfast. Adam and Rāmi have brought her, the phone wrapped in a tea towel.
+dialogue:
+- who: teta
+  ar: كِنِت عم صبّ القهْوِة، والتِّلِفوْن بِإيدي التّانْيِة… وِقِع بِالرّكْوِة.
+  tr: kínit 3am ʂibb ilʔáhwi, w ittelefōn b-īdi -ttēnyi… wíʔi3 bi-rrákwi.
+  en: I was pouring the coffee, with the phone in my other hand… and it fell into the pot.
+- who: repairman
+  ar: بِالرّكْوِة؟ والقهْوِة كانِت سُخْنِة؟
+  tr: bi-rrákwi? w ilʔáhwi kēnit súxni?
+  en: Into the pot? And the coffee was hot?
+- who: teta
+  ar: سُخْنِة وطيّْبِة. هلّق الموْبايْل صار قهْوِة.
+  tr: súxni w ʈáyybi. hállaʔ ilmōbāyl ʂār ʔáhwi.
+  en: Hot and good. Now the mobile has turned into coffee.
+- who: rami
+  ar: ما عم يْضَوّي، وما عم يِشْحن، حتّى عالشّارْجِر.
+  tr: ma 3am yɖáwwi, w ma 3am yíšɧan, ɧátta 3a-ššārjir.
+  en: It won't switch on, and it won't charge, not even on the charger.
+- who: repairman
+  stage: opening the phone with a tiny screwdriver
+  ar: البطّارِيِّة تلْفانِة، والشّاشِة كمان. التِّصْليح بْيِكلِّف مِيتيْن دوْلار.
+  tr: ilbaʈʈāríyyi talfēni, w iššēši kamēn. ittiʂlīɧ bikállif mītēn dōlār.
+  en: The battery's ruined, and the screen too. The repair will cost two hundred dollars.
+- who: teta
+  ar: مِيتيْن؟ وقدّيْ حقّ موْبايْل جْديد؟
+  tr: mītēn? w ʔaddē ɧaʔʔ mōbāyl jdīd?
+  en: Two hundred? And how much is a new mobile?
+- who: repairman
+  ar: عِنْدي موْبايْلات مِن مِيِّة وخمْسين لَألْف وخمْسْمِيِّة.
+  tr: 3índi mōbāylēt min míyyi w xamsīn la-alf w xamsmíyyi.
+  en: I've got mobiles from a hundred and fifty to one thousand five hundred.
+- who: teta
+  ar: بدّي واحد صوْتو عالي، وحْروفو كْبار، وما فيه شي ما بْحْتاجو.
+  tr: báddi wāɧad ʂōtu 3āli, w ɧrūfu kbār, w ma fī šī ma bɧtēju.
+  en: I want one with a loud sound and big letters, and nothing in it I don't need.
+- who: repairman
+  ar: هَيْدا. بْيِجي بِالأسْود والأبْيض.
+  tr: háyda. byíji bi-lʔáswad w ilʔábyaɖ.
+  en: This one. It comes in black and white.
+- who: teta
+  ar: الأسْود حزين، والأبْيض بْيِتْوَسّخ. ما عِنْدك لوْن تاني؟
+  tr: ilʔáswad ɧazīn, w ilʔábyaɖ byitwássax. ma 3índak lōn tēni?
+  en: Black is sad, and white gets dirty. Haven't you got another colour?
+- who: repairman
+  ar: عِنْدي أزْرق غامِق، وأخْضر فاتِح، وزهْري… وأصْفر.
+  tr: 3índi ázraʔ ɣāmiʔ, w áxɖar fētiɧ, w záhri… w áʂfar.
+  en: I've got dark blue, light green, pink… and yellow.
+- who: teta
+  ar: أصْفر! متِل بيْتي. هات الأصْفر.
+  tr: áʂfar! mítil bēti. hēt ilʔáʂfar.
+  en: Yellow! Like my house. Give me the yellow one.
+- who: adam
+  ar: بسّ تيْتة، والصُّوَر؟ كِلّ صُوَر الخُطْبِة كانوا عالتِّلِفوْن القديم!
+  tr: bass tēta, w ilʂúwar? kill ʂúwar ilxúʈbi kēnu 3a-ttelefōn ilʔadīm!
+  en: But Grandma, what about the photos? All the engagement photos were on the old phone!
+- who: teta
+  ar: والأرْقام؟ كِلّ أرْقام العَيْلِة كانوا عالتِّلِفوْن القديم.
+  tr: w ilʔarʔām? kill arʔām il3áyli kēnu 3a-ttelefōn ilʔadīm.
+  en: And the numbers? All the family's numbers were on the old phone.
+- who: repairman
+  ar: ما تْخاف. الصُّوَر والأرْقام محْفوظين عالكْلاوْد.
+  tr: ma txāf. ilʂúwar w ilʔarʔām maɧfūʐīn 3a-l^Ecloud.
+  en: Don't worry. The photos and the numbers are saved on the cloud.
+- who: teta
+  ar: عالغيْم؟ يَعْني صُوَري بِالسّما؟
+  tr: 3a-lɣēm? yá3ni ʂúwari bi-ssáma?
+  en: On the clouds? So my photos are up in the sky?
+- who: rami
+  ar: أيْه تيْتة. الصُّوَر بِالسّما… والقهْوِة عالأرِض.
+  tr: ē tēta. ilʂúwar bi-ssáma… w ilʔáhwi 3a-lʔáriɖ.
+  en: Yes, Grandma. The photos are in the sky… and the coffee's on the floor.
+- who: teta
+  ar: ونُمْرِة أبو علي؟ هَيْدي أهمّ نُمْرة.
+  tr: w númrit ábu 3áli? háydi ahámm númra.
+  en: And Abu Ali's number? That's the most important one.
+- who: rami
+  ar: أبو علي ما بْيِحْتاج تِلِفوْن، تيْتة. صوْتو بْيوصل مِن البلْكوْن.
+  tr: ábu 3áli ma byiɧtēj telefōn, tēta. ʂōtu byūʂal min ilbalkōn.
+  en: Abu Ali doesn't need a phone, Grandma. His voice carries from the balcony.
+- who: teta
+  stage: paying, then holding up the new yellow phone
+  ar: طيِّب. بسّ هَيْدا الموْبايْل الجْديد… ما بْيِقْرب عالرّكْوِة.
+  tr: ʈáyyib. bass háyda -lmōbāyl ijjdīd… ma byíʔrab 3a-rrákwi.
+  en: All right. But this new mobile… stays away from the coffee pot.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {صبّ|ʂibb} I pour: ʂabb, he poured. kínit 3am ʂibb, I was pouring: kēn + 3am + imperfect, an action in progress
+    in the past.
+- line: 4
+  at: 6
+  text: >-
+    {يِشْحن|yíšɧan} it charges: šáɧan, he charged (a phone). {الشّارْجِر|iššārjir} the charger, from English, with the
+    Arabic article.
+- line: 5
+  at: 1
+  text: >-
+    {البطّارِيِّة|ilbaʈʈāríyyi} the battery. {تلْفانِة|talfēni} ruined, damaged (f): talfēn.
+    {التِّصْليح|ittiʂlīɧ} the repair: the verbal noun of ʂállaɧ, he repaired.
+- line: 7
+  at: 2
+  text: >-
+    {موْبايْلات|mōbāylēt} mobiles: an English word with the Arabic plural -ēt, like kēmirāt, cameras.
+- line: 8
+  at: 11
+  text: >-
+    {بْحْتاجو|bɧtēju} I need it: {حْتاج|ɧtēj} he needed.
+- line: 10
+  at: 4
+  text: >-
+    {بْيِتْوَسّخ|byitwássax} it gets dirty: twássax, from wísix, dirty.
+- line: 11
+  at: 3
+  text: >-
+    {غامِق|ɣāmiʔ} dark (of a colour), {فاتِح|fētiɧ} light: ázraʔ ɣāmiʔ, dark blue; áxɖar fētiɧ, light green.
+- line: 15
+  at: 5
+  text: >-
+    {محْفوظين|maɧfūʐīn} saved, kept (pl): the passive participle of ɧáfaʐ, he saved, kept.
+- line: 16
+  at: 1
+  text: >-
+    {عالغيْم|3a-lɣēm} on the clouds: Tēta translates "the cloud" literally.
+boxes:
+- title: "Words of the theme: colours"
+  text: >-
+    {لوْن، ألْوان|lōn, alwēn} colour, colours · {أسْود، سوْدا|áswad, sōda} black (m, f) · {أبْيض، بيْضا|ábyaɖ,
+    báyɖa} white · {أزْرق، زرْقا|ázraʔ, zárʔa} blue · {أخْضر، خضْرا|áxɖar, xáɖra} green · {أحْمر، حمْرا|áɧmar,
+    ɧámra} red · {أصْفر، صفْرا|áʂfar, ʂáfra} yellow · {بيْج|bēj} beige · {بِنّي|bínni} brown · {رْمادي|rmēdi} grey ·
+    {كِحْلي|kíɧli} navy blue · {زيْتي|zēti} olive green · {أوْرانْج|ōrãj} orange · {زهْري|záhri} pink ·
+    {موْف|mōv} purple · {فوشْيا|fūšya} fuchsia · {تِرِكْوأز|tirikwāz} turquoise · {درجِة|dáraji} shade ·
+    {فاتِح|fētiɧ} light · {غامِق|ɣāmiʔ} dark · {مْلوّن|mláwwan} colourful.
+culture: >-
+  Bourj Hammoud, the Armenian quarter just across the river from Mar Mikhael, a few minutes from Gemmayzeh, is where Beirut goes to repair anything:
+  phones, watches, shoes, sewing machines, in tiny shops where nothing is ever thrown away. Its craftsmen switch
+  between Armenian, Arabic, French and English, sometimes in a single sentence.
+words:
+- {ar: "صبّ", tr: "ʂabb", en: "he poured"}
+- {ar: "شحن", tr: "šáɧan", en: "he charged (a phone)"}
+- {ar: "شارْجِر", tr: "šārjir", en: "charger (^E)"}
+- {ar: "بطّارِيِّة", tr: "baʈʈāríyyi", en: "battery"}
+- {ar: "تلْفان", tr: "talfēn", en: "ruined, damaged"}
+- {ar: "شاشِة", tr: "šēši", en: "screen"}
+- {ar: "تِصْليح", tr: "tiʂlīɧ", en: "repair"}
+- {ar: "حْتاج", tr: "ɧtēj", en: "he needed"}
+- {ar: "تْوَسّخ", tr: "twássax", en: "it got dirty"}
+- {ar: "غامِق", tr: "ɣāmiʔ", en: "dark (colour)"}
+- {ar: "فاتِح", tr: "fētiɧ", en: "light (colour)"}
+- {ar: "زهْري", tr: "záhri", en: "pink"}
+- {ar: "محْفوظ", tr: "maɧfūʐ", en: "saved, kept"}
+exercise1:
+- {ar: "الموْبايْل ما عم يِشْحن.", tr: "ilmōbāyl ma 3am yíšɧan.", en: "The mobile won't charge."}
+- {ar: "قدّيْ بْيِكلِّف التِّصْليح؟", tr: "ʔaddē bikállif ittiʂlīɧ?", en: "How much does the repair cost?"}
+- {ar: "بدّي هَيْدا بِالأزْرق الغامِق.", tr: "báddi háyda bi-lʔázraʔ ilɣāmiʔ.", en: "I'd like this one in dark blue."}
+- {ar: "كِنِت عم صبّ الشّاي لمّا رنّ التِّلِفوْن.", tr: "kínit 3am ʂibb iššāy lámma rann ittelefōn.", en: "I was pouring the tea when the phone rang."}
+- {ar: "ما بْحْتاج شي، شُكْراً.", tr: "ma bɧtēj šī, šúkran.", en: "I don't need anything, thanks."}
+exercise2:
+- {en: "It won't switch on.", ar: "ما عم يْضَوّي.", tr: "ma 3am yɖáwwi.", gaps: [3]}
+- {en: "The battery's ruined.", ar: "البطّارِيِّة تلْفانِة.", tr: "ilbaʈʈāríyyi talfēni.", gaps: [2]}
+- {en: "Dark blue.", ar: "أزْرق غامِق.", tr: "ázraʔ ɣāmiʔ.", gaps: [2]}
+- {en: "The photos are saved.", ar: "الصُّوَر محْفوظة.", tr: "ilʂúwar maɧfūʐa.", gaps: [2]}
+- {en: "I was pouring the coffee.", ar: "كِنِت عم صبّ القهْوِة.", tr: "kínit 3am ʂibb ilʔáhwi.", gaps: [3]}

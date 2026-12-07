@@ -179,4 +179,10 @@ wedding (Sat 26 Aug 2028) says yes, Tēta will sing one song; a zajal night at A
 neck and neck; at a comedy in Hamra Rāmi lets slip he has his eye on a girl (nobody knows who yet); Tēta's records
 on the roof, the old record player fixed by Abu Ali and broken again, Tēta chooses a moon song her husband sang to
 her; Adam's school team beats Rāmi's bank team 42–41; the "zaatar thief" turns out to be the shop owner keeping it
-safe. Next: week 9 (P57–P63), modern life and its breakdowns.
+safe.
+P57–P63 (15 Jul–6 Aug 2028, modern life): Tēta's phone falls in the coffee pot, a yellow one replaces it, the
+photos are "on the clouds"; the old taxi breaks down on the motorway and is fixed for one last trip, the wedding
+procession, paid by Karīm; Abu Rīm burns his hand (Thu 20 Jul), a week's rest, Lēli at the till; the internet fails,
+the honeymoon in Cyprus is booked through the travel agent; the generator man raises the price, Abu Ali exposes the
+meter, and the wedding party will be in our street with free power; Zēna films Tēta's kibbeh, ten thousand views.
+Náda lands on Mon 7 Aug. Next: week 10 (P64–P70), the wedding.

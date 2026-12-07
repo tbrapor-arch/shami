@@ -1,0 +1,93 @@
+n: 163
+review: true
+title: {en: "Revision 9", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of modern life and its breakdowns: a drowned phone, a dying taxi, a burnt hand, slow internet, the generator
+  and a cooking video. Nothing new today. Read the recap, then go back to the six theme boxes: colours, getting
+  around, the body, travel, Lebanon, the kitchen. Next week, the last: the wedding.
+setting: >-
+  Sunday 6 August, evening. Adam writes in his diary. Náda lands tomorrow; the wedding is in three weeks.
+dialogue:
+- who: adam
+  ar: الموْبايْل تبع تيْتة وِقِع بِالقهْوِة. هلّق عِنْدا واحد أصْفر، متِل البيْت، والصُّوَر محْفوظة عالغيْم.
+  tr: ilmōbāyl tába3 tēta wíʔi3 bi-lʔáhwi. hállaʔ 3índa wāɧad áʂfar, mítil ilbēt, w ilʂúwar maɧfūʐa 3a-lɣēm.
+  en: Grandma's mobile fell in the coffee. Now she has a yellow one, like the house, and the photos are saved on the clouds.
+- who: adam
+  ar: 'التّكْسي القديم وِقِف عالأوْتوْسْتْراد. الميكانيكي صلّحو لَمِشْوار واحد: زفِّة العِرِس.'
+  tr: 'ittáksi ilʔadīm wíʔif 3a-lʔōtōstrād. ilmīkānīki ʂállaɧu la-mišwār wāɧad: záffit il3íris.'
+  en: 'The old taxi broke down on the motorway. The mechanic has fixed it for one trip: the wedding procession.'
+- who: adam
+  ar: أبو ريم حرق إيدو، والحكيم قلّو "مْنِحْكي… بعْد جِمْعة". وسمير خبز كِلّ اللّيالي، وآدم معو السّبِت.
+  tr: ábu rīm ɧáraʔ īdu, w ilɧakīm ʔállu "mníɧki… ba3d jím3a". w samīr xábaz kill illayēli, w ādam má3u issábit.
+  en: Abu Rīm burnt his hand, and the doctor told him "we'll talk… in a week". And Samīr baked every night, with Adam on Saturday.
+- who: adam
+  ar: النِّت قطع ساعْتيْن، وحجزْنا قُبْرُص بْخمِس دقايِق عِنْد مكْتب السّفر. والموْتوْر صار سبْعين دوْلار.
+  tr: innet ʔáʈa3 sē3tēn, w ɧájazna ʔúbruʂ b-xams dʔāyiʔ 3ind máktab issáfar. w ilmōtōr ʂār sab3īn dōlār.
+  en: The internet kept cutting out for two hours, and we booked Cyprus in five minutes at the travel agency. And the generator is now seventy dollars.
+- who: adam
+  ar: وكِبِّة تيْتة صار عِنْدا عشِرْتلاف مُشاهدِة. بسّ النّاس ما سألوا عن الكِبِّة… سألوا عن الحُبّ.
+  tr: w kíbbit tēta ʂār 3índa 3aširtalēf mušēhadi. bass innēs ma sáʔalu 3an ilkíbbi… sáʔalu 3an ilɧubb.
+  en: And Grandma's kibbeh has had ten thousand views. But people didn't ask about the kibbeh… they asked about love.
+notes:
+- line: 2
+  at: 3
+  text: >-
+    {وِقِف|wíʔif} it stopped, broke down: of a car, "it stood".
+- line: 3
+  at: 15
+  text: >-
+    {معو|má3u} with him: Adam helped on Saturday.
+- line: 5
+  at: 1
+  text: >-
+    {كِبِّة تيْتة صار عِنْدا|kíbbit tēta ʂār 3índa} Grandma's kibbeh has had, "has come to have": ʂār 3índu, he now
+    has.
+review_sections:
+- title: "1 Loans from English and French"
+  rows:
+  - ["الشّارْجِر، البطّارِيِّة، الشّاشِة", "iššārjir, ilbaʈʈāríyyi, iššēši", "the charger, the battery, the screen (P57)"]
+  - ["الكْلاوْد – الرّاوْتر – لايْك", "ilklāwd – irrāwtir – lāyk", "the cloud – the router – a like (P57, P60, P62)"]
+  - ["الفْرام، الدِّرْكِسْيوْن، الموْنْتو", "ilfrēm, iddirkisyōn, ilmōntō", "the brakes, the steering, the bonnet (P58)"]
+  - ["الشّوفير – الكرْت – الموْتوْر", "iššōfir – ilkart – ilmōtōr", "the driver – the card – the engine, the generator"]
+- title: "2 Breakdowns"
+  rows:
+  - ["ما عم يْضَوّي، ما عم يِشْحن", "ma 3am yɖáwwi, ma 3am yíšɧan", "it won't switch on, it won't charge (P57)"]
+  - ["تلْفان – خِرْبان – مقْطوع", "talfēn – xirbēn – maʔʈū3", "ruined – broken – cut off"]
+  - ["النِّت قطع – الصّفْحة علْقِت", "innet ʔáʈa3 – iʂʂáfɧa 3ílʔit", "the internet's gone – the page froze (P60)"]
+  - ["صُفّ عالجنْب!", "ʂuff 3a-ljánib!", "pull over! (P58)"]
+- title: "3 At the hospital: two registers"
+  rows:
+  - ["حرِق مِن الدّرجِة التّانْيِة", "ɧiriʔ min iddáraji -ttēnyi", "a second-degree burn (the doctor) (P59)"]
+  - ["قِلّي بِاللِّبْناني!", "ʔílli bi-llibnēni!", "tell me in plain Lebanese! (the patient)"]
+  - ["الرّاحة التّامّة – ما تِقْلقوا", "irrāɧa ittāmmi – ma tíʔlaʔu", "complete rest – don't worry"]
+- title: "4 Booking and paying"
+  rows:
+  - ["حجزْت – محْجوز – ما اِنْحجز", "ɧájazit – maɧjūz – ma nɧájaz", "I booked – booked – it wasn't booked (P60)"]
+  - ["خطأ بِالدّفِع – بِدْفع كاش", "xaʈaʔ bi-ddáfi3 – bídfa3 kāš", "payment error – I'll pay cash"]
+  - ["اِشْتِراك الخمْسة أمْبير", "ištirāk ilxámsa ambēr", "the five-amp subscription (P61)"]
+- title: "5 A recipe: plural imperatives and verbal nouns"
+  rows:
+  - ["نِقْعوا – عْصروه – اِخْلُطوا – اِقْلوا – زيدوا", "níʔ3u – 3ʂurū – xlúʈu – ʔlū – zīdu", "soak – squeeze it – mix – fry – add (P62)"]
+  - ["الخلْط – الحشْوِة – التّرْتيب", "ilxálʈ – ilɧášwi – ittartīb", "the mixing – the stuffing – the order"]
+  - ["لَحتّى تِحْمرّ", "la-ɧátta tiɧmárr", "until it browns"]
+- title: "6 Colours"
+  rows:
+  - ["أزْرق غامِق – أخْضر فاتِح", "ázraʔ ɣāmiʔ – áxɖar fētiɧ", "dark blue – light green (P57)"]
+  - ["أصْفر، زهْري، رْمادي، بِنّي", "áʂfar, záhri, rmēdi, bínni", "yellow, pink, grey, brown"]
+closing: >-
+  Nine weeks of the Perfectionnement: you can now get a phone repaired, deal with a mechanic and a doctor, survive
+  the Lebanese internet, argue with the generator man and follow a grandmother's recipe. Next week: the wedding, and
+  the end of the course.
+words: []
+exercise1:
+- {ar: "الموْبايْل ما عم يْضَوّي.", tr: "ilmōbāyl ma 3am yɖáwwi.", en: "The mobile won't switch on."}
+- {ar: "صُفّ عالجنْب، في شي بِالدّولاب.", tr: "ʂuff 3a-ljánib, fī šī bi-ddūlēb.", en: "Pull over, there's something wrong with the tyre."}
+- {ar: "قِلّي بِاللِّبْناني، شو عِنْدي؟", tr: "ʔílli bi-llibnēni, šū 3índi?", en: "Tell me in plain Lebanese, what have I got?"}
+- {ar: "الفِنْدُق محْجوز لَأرْبع ليالي.", tr: "ilfínduʔ maɧjūz la-árba3 layēli.", en: "The hotel is booked for four nights."}
+- {ar: "اِقْلوا البصل وزيدوا اللّحْمِة.", tr: "ʔlū -lbáʂal w zīdu -lláɧmi.", en: "Fry the onion and add the meat."}
+exercise2:
+- {en: "It won't charge.", ar: "ما عم يِشْحن.", tr: "ma 3am yíšɧan.", gaps: [3]}
+- {en: "The engine is very hot.", ar: "الموْتوْر سُخُن كْتير.", tr: "ilmōtōr súxun ktīr.", gaps: [1]}
+- {en: "Complete rest.", ar: "الرّاحة التّامّة.", tr: "irrāɧa ittāmmi.", gaps: [2]}
+- {en: "The internet's gone.", ar: "النِّت قطع.", tr: "innet ʔáʈa3.", gaps: [1]}
+- {en: "Until it browns.", ar: "لَحتّى تِحْمرّ.", tr: "la-ɧátta tiɧmárr.", gaps: [2]}

@@ -1,0 +1,158 @@
+n: 162
+title: {en: "Tēta's kibbeh on video", ar: "كِبِّة تيْتة عالفيدْيو", tr: "kíbbit tēta 3a-lvīdyo"}
+setting: >-
+  Tuesday 1 August, eleven in the morning, Tēta's kitchen. Zēna is filming Tēta making kibbeh for the page of Samīr's bakery
+  online, her phone on a pile of cookbooks. Rīm is helping; Adam is holding a lamp, because the electricity has just
+  gone.
+dialogue:
+- who: zeina
+  ar: يَلّا تيْتة، عم صوِّر. حْكي متِل كإنِّك عم تْعلّْمي النّاس.
+  tr: yálla tēta, 3am ʂáwwir. ɧkī mítil ka-ínnik 3am t3állami innēs.
+  en: Go on, Grandma, I'm filming. Talk as if you were teaching people.
+- who: teta
+  stage: to the camera, very formal
+  ar: 'مرْحبا. اليوْم مْنِعْمِل كِبِّة بِالصّينِيِّة. أوّل شي: البِرْغُل.'
+  tr: 'márɧaba. ilyōm mná3mil kíbbi bi-ʂʂīníyyi. áwwal šī: ilbírɣul.'
+  en: 'Hello. Today we''re making kibbeh in a tray. First thing: the bulgur.'
+- who: teta
+  ar: نِقْعوا البِرْغُل بِالمَيّ رِبِع ساعة، وبعْديْن عْصروه مْنيح بِإيدْكُن.
+  tr: níʔ3u -lbírɣul bi-lmayy ríbi3 sē3a, w ba3dēn 3ʂurū mnīɧ b-īdkun.
+  en: Soak the bulgur in water for a quarter of an hour, then squeeze it well with your hands.
+- who: rim
+  ar: والعجينِة؟
+  tr: w il3ajīni?
+  en: And the dough?
+- who: teta
+  ar: اِخْلُطوا البِرْغُل مع اللّحْمِة المفْرومِة والبصل والمِلِح والبْهار. والخلْط بِالإيد، مِش بِالماكينة.
+  tr: xlúʈu -lbírɣul ma3 illáɧmi -lmafrūmi w ilbáʂal w ilmíliɧ w ilbhār. w ilxálʈ bi-lʔīd, miš bi-lmakīna.
+  en: Mix the bulgur with the minced meat, the onion, the salt and the spices. And the mixing is done by hand, not with a machine.
+- who: zeina
+  ar: ليْش بِالإيد، تيْتة؟
+  tr: lēš bi-lʔīd, tēta?
+  en: Why by hand, Grandma?
+- who: teta
+  ar: 'لِأنّو الإيد بْتَعْرِف. الماكينة ما بْتَعْرِف شي. المرْحوم كان يْقول: الكِبِّة بِالإيد، والحُبّ بِالقلْب.'
+  tr: 'li-ánnu -lʔīd btá3rif. ilmakīna ma btá3rif šī. ilmarɧūm kēn yʔūl: ilkíbbi bi-lʔīd, w ilɧubb bi-lʔálb.'
+  en: 'Because the hand knows. The machine knows nothing. My late husband used to say: kibbeh by hand, love by heart.'
+- who: zeina
+  ar: تيْتة، هَيْدا فيدْيو طبْخ، مِش فيدْيو حُبّ.
+  tr: tēta, háyda vīdyo ʈábx, miš vīdyo ɧubb.
+  en: Grandma, this is a cooking video, not a love video.
+- who: teta
+  ar: 'كِلّ طبْخ حُبّ، يا بِنْتي. بعْدين: الحشْوِة. اِقْلوا اللّحْمِة مع البصل، وزيدوا الصْنَوْبر والقِرْفِة.'
+  tr: 'kill ʈábx ɧubb, ya bínti. ba3dēn: ilɧášwi. ʔlū -lláɧmi ma3 ilbáʂal, w zīdu iʂʂnáwbar w ilʔírfi.'
+  en: 'All cooking is love, my girl. Next: the stuffing. Fry the meat with the onion, and add the pine nuts and the cinnamon.'
+- who: adam
+  ar: والتّرْتيب؟ شو بِيِجي أوّل؟
+  tr: w ittartīb? šū byíji áwwal?
+  en: And the order? What comes first?
+- who: teta
+  ar: طبْقة كِبِّة، طبْقة حشْوِة، طبْقة كِبِّة. وبعْدين بِالفُرُن، لَحتّى تِحْمرّ.
+  tr: ʈábʔat kíbbi, ʈábʔat ɧášwi, ʈábʔat kíbbi. w ba3dēn bi-lfúrun, la-ɧátta tiɧmárr.
+  en: A layer of kibbeh, a layer of stuffing, a layer of kibbeh. Then into the oven, until it browns.
+- who: rim
+  ar: والفُرُن عالكهْربا، والكهْربا مقْطوعة، والخمْسة أمْبير ما بْيِشْغّْلوا فُرُن.
+  tr: w ilfúrun 3a-lkáhraba, w ilkáhraba maʔʈū3a, w ilxámsa ambēr ma bišaɣɣílu fúrun.
+  en: And the oven's electric, the electricity's off, and five amps of generator won't run an oven.
+- who: teta
+  ar: ولا يْهِمِّك. مِنْبعتا عَفُرُن أبو ريم. هيْك عملْنا خمْسين سِنِة.
+  tr: wála yhímmik. minib3átha 3a-fúrun ábu rīm. hēk 3mílna xamsīn síni.
+  en: Never mind. We'll send it to Abu Rīm's bakery. That's how we did it for fifty years.
+- who: zeina
+  stage: that evening, looking at her phone
+  ar: تيْتة! الفيدْيو صار عِنْدو عشِرْتلاف مُشاهدِة، وألْفيْن لايْك!
+  tr: tēta! ilvīdyo ʂār 3índu 3aširtalēf mušēhadi, w alfēn lāyk!
+  en: Grandma! The video has had ten thousand views, and two thousand likes!
+- who: teta
+  ar: عشِرْتلاف؟ وشو قالوا عن الكِبِّة؟
+  tr: 3aširtalēf? w šū ʔālu 3an ilkíbbi?
+  en: Ten thousand? And what did they say about the kibbeh?
+- who: zeina
+  ar: ولا حدا حِكي عن الكِبِّة. كِلّْهُن بِيِسْألوا عن المرْحوم، وعن "الحُبّ بِالقلْب".
+  tr: wála ɧáda ɧíki 3an ilkíbbi. kíllhun byísʔalu 3an ilmarɧūm, w 3an "ilɧubb bi-lʔálb".
+  en: Nobody talked about the kibbeh. They're all asking about your late husband, and about "love by heart".
+- who: teta
+  ar: 'شِفْتي؟ قِلْتِلِّك: كِلّ طبْخ حُبّ.'
+  tr: 'šífti? ʔiltíllik: kill ʈábx ɧubb.'
+  en: 'You see? I told you: all cooking is love.'
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {متِل كإنِّك|mítil ka-ínnik} as if you (f): ka-ínnu, as if.
+- line: 3
+  at: 1
+  text: >-
+    {نِقْعوا|níʔ3u} soak (pl): náʔa3, he soaked. {عْصروه|3ʂurū} squeeze it (pl): 3áʂar, he squeezed. A recipe is told
+    in the plural imperative, to everyone watching.
+- line: 5
+  at: 1
+  text: >-
+    {اِخْلُطوا|xlúʈu} mix (pl): xálaʈ, he mixed. {الخلْط|ilxálʈ} the mixing: the verbal noun. Recipes alternate the
+    two: do this, and the doing is so.
+- line: 5
+  at: 4
+  text: >-
+    {اللّحْمِة المفْرومِة|illáɧmi -lmafrūmi} minced meat: fáram, he minced.
+- line: 9
+  at: 7
+  text: >-
+    {الحشْوِة|ilɧášwi} the stuffing: ɧáša, he stuffed. {اِقْلوا|ʔlū} fry (pl): ʔála, he fried.
+    {زيدوا|zīdu} add (pl): zēd, he added (P4).
+- line: 10
+  at: 1
+  text: >-
+    {التّرْتيب|ittartīb} the order: verbal noun of ráttab, he arranged.
+- line: 11
+  at: 1
+  text: >-
+    {طبْقة|ʈábʔa} a layer. {تِحْمرّ|tiɧmárr} it browns, turns red: ɧmarr, it reddened (áɧmar, red).
+- line: 12
+  at: 4
+  text: >-
+    {مقْطوعة|maʔʈū3a} cut off (f): the passive participle of ʔáʈa3, he cut.
+- line: 14
+  at: 6
+  text: >-
+    {مُشاهدِة|mušēhadi} a view (of a video): fuṣḥa, from the screens. {لايْك|lāyk} a like.
+boxes:
+- title: "Words of the theme: in the kitchen"
+  text: >-
+    {طبخ|ʈábax} he cooked · {طبْخ|ʈabx} cooking · {قلى|ʔála} he fried · {مِقْلي|míʔli} fried · {سلق|sálaʔ} he
+    boiled · {مسْلوق|maslūʔ} boiled · {مِشْوي|míšwi} grilled · {مْحمّر|mɧámmar} oven-browned · {فرم|fáram} he minced ·
+    {لحْمِة مفْرومِة|láɧmi mafrūmi} minced meat · {حشى|ɧáša} he stuffed · {بِرْغُل|bírɣul} bulgur ·
+    {طْحين|ʈɧīn} flour · {رِزّ|rizz} rice · {بصل|báʂal} onion · {توم|tūm} garlic · {صْنَوْبر|ʂnáwbar} pine nuts ·
+    {مِلِح|míliɧ} salt · {بْهارات|bahārāt} spices · {قِرْفِة|ʔírfi} cinnamon · {كمّون|kammūn} cumin ·
+    {بقْدونِس|baʔdūnis} parsley · {نعْنع|ná3na3} mint · {زيْت|zēt} oil · {خلّ|xall} vinegar · {عسل|3ásal} honey ·
+    {أطْرميز|aʈramīz} jar · {طنْجْرة|ʈánjra} pot.
+culture: >-
+  Kibbeh is Lebanon's national dish in a hundred forms: raw, fried in balls, baked in a tray with a layer of
+  stuffing, in yoghurt, in soup. Grandmothers' cooking now fills social media: short videos of older women making
+  kibbeh, stuffed vine leaves or maʔmūl, with more stories than measurements, are watched by thousands, many of
+  them emigrants far from their own grandmothers.
+words:
+- {ar: "فيدْيو", tr: "vīdyo", en: "video"}
+- {ar: "كإنّو", tr: "ka-ínnu", en: "as if"}
+- {ar: "نقع", tr: "náʔa3", en: "he soaked"}
+- {ar: "عصر", tr: "3áʂar", en: "he squeezed"}
+- {ar: "خلط", tr: "xálaʈ", en: "he mixed"}
+- {ar: "فرم", tr: "fáram", en: "he minced"}
+- {ar: "بْهار", tr: "bhār", en: "spice(s)"}
+- {ar: "حشْوِة", tr: "ɧášwi", en: "stuffing"}
+- {ar: "قلى", tr: "ʔála", en: "he fried"}
+- {ar: "قِرْفِة", tr: "ʔírfi", en: "cinnamon"}
+- {ar: "ترْتيب", tr: "tartīb", en: "order, arrangement"}
+- {ar: "طبْقة", tr: "ʈábʔa", en: "layer"}
+- {ar: "مُشاهدِة", tr: "mušēhadi", en: "view (of a video)"}
+exercise1:
+- {ar: "نِقْعوا الرِّزّ نُصّ ساعة.", tr: "níʔ3u -rrizz nuʂʂ sē3a.", en: "Soak the rice for half an hour."}
+- {ar: "اِخْلُطوا الطْحين مع المَيّ.", tr: "xlúʈu -ʈʈɧīn ma3 ilmayy.", en: "Mix the flour with the water."}
+- {ar: "اِقْلوا البصل لَحتّى يِحْمرّ.", tr: "ʔlū -lbáʂal la-ɧátta yiɧmárr.", en: "Fry the onion until it browns."}
+- {ar: "بْيِحْكي كإنّو بْيَعْرِف كِلّ شي.", tr: "byíɧki ka-ínnu byá3rif kill šī.", en: "He talks as if he knew everything."}
+- {ar: "الفيدْيو عِنْدو مِيت ألْف مُشاهدِة.", tr: "ilvīdyo 3índu mīt alf mušēhadi.", en: "The video has a hundred thousand views."}
+exercise2:
+- {en: "Soak the bulgur.", ar: "نِقْعوا البِرْغُل.", tr: "níʔ3u -lbírɣul.", gaps: [1]}
+- {en: "The mixing is done by hand.", ar: "الخلْط بِالإيد.", tr: "ilxálʈ bi-lʔīd.", gaps: [1]}
+- {en: "A layer of stuffing.", ar: "طبْقة حشْوِة.", tr: "ʈábʔat ɧášwi.", gaps: [1, 2]}
+- {en: "Until it browns.", ar: "لَحتّى تِحْمرّ.", tr: "la-ɧátta tiɧmárr.", gaps: [2]}
+- {en: "All cooking is love.", ar: "كِلّ طبْخ حُبّ.", tr: "kill ʈabx ɧubb.", gaps: [2]}

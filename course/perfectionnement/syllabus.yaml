@@ -66,12 +66,12 @@ lessons:
 - {n: 155, en: "The zaatar thief", grammar: "irony", theme: "crime and justice"}
 - {n: 156, en: "Revision 8", review: true}
 # Week 9 · Modern life · technical words and loans
-- {n: 157, en: "The phone is broken", grammar: "repairs: English and French loans"}
-- {n: 158, en: "The car", grammar: "cars and garages"}
-- {n: 159, en: "The hospital", grammar: "health: formal and informal words"}
-- {n: 160, en: "Online", grammar: "the internet in Lebanese"}
-- {n: 161, en: "The generator again", grammar: "electricity and subscriptions"}
-- {n: 162, en: "A cooking video", grammar: "instructions: imperative and verbal nouns"}
+- {n: 157, en: "The phone fell in the coffee", grammar: "repairs: English and French loans", theme: "colours"}
+- {n: 158, en: "The old taxi", grammar: "cars and garages: French loans", theme: "getting around"}
+- {n: 159, en: "The emergency room", grammar: "health: formal and plain words", theme: "the body"}
+- {n: 160, en: "Online", grammar: "the internet in Lebanese; the regular n- passive", theme: "travel"}
+- {n: 161, en: "The generator", grammar: "electricity and subscriptions", theme: "Lebanon"}
+- {n: 162, en: "Tēta's kibbeh on video", grammar: "instructions: plural imperative and verbal nouns", theme: "the kitchen"}
 - {n: 163, en: "Revision 9", review: true}
 # Week 10 · The wedding (summer 2028) · everything together
 - {n: 164, en: "Preparations"}

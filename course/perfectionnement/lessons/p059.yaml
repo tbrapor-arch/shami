@@ -1,0 +1,160 @@
+n: 159
+title: {en: "The emergency room", ar: "الطّوارِئ", tr: "iʈʈawāriʔ"}
+setting: >-
+  Thursday 20 July, six in the morning, the emergency room of a hospital in Achrafieh. At dawn, Abu Rīm burnt his hand
+  on the oven door; Samīr, on the night shift with him, has driven him here. The doctor on duty is young and very
+  formal.
+dialogue:
+- who: samir
+  ar: يا حكيم، المْعلِّم حرق إيدو بِالفُرُن!
+  tr: ya ɧakīm, ilm3állim ɧáraʔ īdu bi-lfúrun!
+  en: Doctor, my boss has burnt his hand in the oven!
+- who: doctor
+  ar: طيِّب، ما تِقْلقوا. خلّيني شوف… هَيْدا حرِق مِن الدّرجِة التّانْيِة.
+  tr: ʈáyyib, ma tíʔlaʔu. xallīni šūf… háyda ɧiriʔ min iddáraji -ttēnyi.
+  en: All right, don't worry. Let me see… this is a second-degree burn.
+- who: abu_rim
+  ar: الدّرجِة التّانْيِة؟ شو يَعْني؟ قِلّي بِاللِّبْناني، يا حكيم!
+  tr: iddáraji -ttēnyi? šū yá3ni? ʔílli bi-llibnēni, ya ɧakīm!
+  en: Second degree? What does that mean? Tell me in Lebanese, doctor!
+- who: doctor
+  ar: يَعْني مِش خطير، بسّ رح يِوْجعك كم يوْم. الجِلِد محْروق، ولازِم يِرْتاح.
+  tr: yá3ni miš xaʈīr, bass raɧ yíwja3ak kam yōm. ijjílid maɧrūʔ, w lēzim yirtēɧ.
+  en: It means it's not serious, but it'll hurt for a few days. The skin is burnt, and it needs to rest.
+- who: abu_rim
+  ar: يِرْتاح؟ الفُرُن ما بْيِرْتاح!
+  tr: yirtēɧ? ilfúrun ma byirtēɧ!
+  en: Rest? The bakery doesn't rest!
+- who: doctor
+  ar: 'الرّاحة التّامّة جِمْعة: ما بْتْحُطّ إيدك بِالمَيّ، وما بْتِقْرب عالنّار.'
+  tr: 'irrāɧa ittāmmi jím3a: ma btɧuʈʈ īdak bi-lmayy, w ma btíʔrab 3a-nnār.'
+  en: 'Complete rest for a week: you don''t put your hand in water, and you don''t go near the fire.'
+- who: abu_rim
+  ar: جِمْعة؟! ومين بْيِخْبُز؟
+  tr: jím3a?! w mīn byíxbuz?
+  en: A week?! And who's going to bake?
+- who: samir
+  ar: أنا، يا مْعلِّم. وإمّ ريم عالصّنْدوق، وآدم بْيِجي السّبِت، وزينة بْتِنْتِبِه عَمحلّي.
+  tr: ána, ya m3állim. w imm rīm 3a-ʂʂandūʔ, w ādam byíji issábit, w zēna btintíbih 3a-maɧálli.
+  en: Me, boss. Imm Rīm will be at the till, Adam's coming on Saturday, and Zēna will look after my shop.
+- who: imm_rim
+  stage: rushing in, in her dressing gown
+  ar: شو صار؟! قلْبي وِقِع لمّا شِفْت رِسالْتك يا سمير!
+  tr: šū ʂār?! ʔálbi wíʔi3 lámma šíft risēltak ya samīr!
+  en: What happened?! My heart sank when I saw your message, Samīr!
+- who: abu_rim
+  ar: ولا شي يا ليْلي. حرقْت أصابيعي شْوَيّ.
+  tr: wála šī ya lēli. ɧaráʔt aʂābī3i šwayy.
+  en: Nothing, Lēli. I burnt my fingers a bit.
+- who: doctor
+  ar: جَوْزِك قال "شْوَيّ". الحرِق على كفّ الإيد وعلى تْلات أصابيع.
+  tr: jáwzik ʔāl "šwayy". ilɧiriʔ 3ála kaff ilʔīd w 3ála tlēt aʂābī3.
+  en: Your husband said "a bit". The burn is on the palm of his hand and on three fingers.
+- who: imm_rim
+  ar: تْلات أصابيع؟! وبْتْقول شْوَيّ؟
+  tr: tlēt aʂābī3?! w btʔūl šwayy?
+  en: Three fingers?! And you say "a bit"?
+- who: abu_rim
+  ar: تْلاتِة مِن عشْرة. شْوَيّ.
+  tr: tlēti min 3ášra. šwayy.
+  en: Three out of ten. A bit.
+- who: doctor
+  ar: بْحُطِّلّك مرْهم وبْلِفّا. وكِلّ يوْميْن بْتِرْجع لَهوْن تا نْغيِّر الضّمادة.
+  tr: bɧuʈʈíllak márham w blíffa. w kill yawmēn btírja3 la-hōn ta nɣáyyir iɖɖamēdi.
+  en: I'll put some ointment on it and bandage it. And every two days you come back here so we can change the dressing.
+- who: abu_rim
+  ar: وإذا قِلْتِلّك "مْنِحْكي"، متِل ما بقول لَكِلّ النّاس؟
+  tr: w íza ʔiltílak "mníɧki", mítil ma bʔūl la-kill innēs?
+  en: And if I tell you "we'll talk", the way I tell everyone?
+- who: doctor
+  stage: for the first time, smiling
+  ar: 'بْقِلّك أنا كمان: مْنِحْكي… بسّ بعْد جِمْعة.'
+  tr: 'bʔíllak ána kamēn: mníɧki… bass ba3d jím3a.'
+  en: 'I''ll say it too: we''ll talk… but in a week.'
+- who: imm_rim
+  ar: هلّق صار عِنْدك حكيم بْيِحْكي لُغْتك.
+  tr: hállaʔ ʂār 3índak ɧakīm byíɧki lúɣtak.
+  en: Now you've got a doctor who speaks your language.
+- who: abu_rim
+  stage: to Samīr, holding up his bandaged hand
+  ar: وإنْتَ يا سمير، كِلّ منْقوشِة بْتِحْرْقا… عَحْسابك!
+  tr: w ínta ya samīr, kill manʔūši btíɧraʔa… 3a-ɧsēbak!
+  en: 'And you, Samīr: every manʔūshe you burn… is on you!'
+notes:
+- line: 2
+  at: 2
+  text: >-
+    {ما تِقْلقوا|ma tíʔlaʔu} don't worry (pl): ʔíliʔ, he worried. {حرِق مِن الدّرجِة التّانْيِة|ɧiriʔ min iddáraji
+    -ttēnyi} a second-degree burn: the doctor's formal register.
+- line: 3
+  at: 6
+  text: >-
+    {بِاللِّبْناني|bi-llibnēni} in Lebanese: in plain words. Doctors often switch to French or English terms; patients
+    ask them to come back to Lebanese.
+- line: 4
+  at: 6
+  text: >-
+    {يِوْجعك|yíwja3ak} it will hurt you: wíji3, it hurt. {الجِلِد|ijjílid} the skin. {محْروق|maɧrūʔ} burnt.
+- line: 6
+  at: 1
+  text: >-
+    {الرّاحة التّامّة|irrāɧa ittāmmi} complete rest: a fuṣḥa phrase from medical language.
+- line: 7
+  at: 3
+  text: >-
+    {بْيِخْبُز|byíxbuz} he bakes: xábaz, he baked; xíbiz, bread.
+- line: 10
+  at: 6
+  text: >-
+    {أصابيعي|aʂābī3i} my fingers: úʂba3, finger, plural aʂābī3.
+- line: 11
+  at: 6
+  text: >-
+    {كفّ الإيد|kaff ilʔīd} the palm of the hand.
+- line: 14
+  at: 1
+  text: >-
+    {بْحُطِّلّك مرْهم وبْلِفّا|bɧuʈʈíllak márham w blíffa} I'll put ointment on for you and wrap it: {مرْهم|márham}
+    ointment; laff, he wrapped. {الضّمادة|iɖɖamēdi} the dressing.
+- line: 17
+  at: 6
+  text: >-
+    {لُغْتك|lúɣtak} your language: lúɣa. "To speak someone's language", in English too.
+boxes:
+- title: "Words of the theme: the body"
+  text: >-
+    {جِسِم|jísim} body · {راس|rās} head · {وِجّ|wijj} face · {جْبين|jbīn} forehead · {خدّ|xadd} cheek · {دقِن|dáʔin}
+    chin; beard · {حْواجِب|ɧwējib} eyebrows · {رِمِش|rímiš} eyelash · {مِنْخار|minxār} nose · {دِيْنِة|dēni} ear ·
+    {تِمّ|timm} mouth · {شِفِّة|šíffi} lip · {سِنّ، سْنان|sinn, snēn} tooth, teeth · {رقْبِة|ráʔbi} neck ·
+    {حلق|ɧálaʔ} throat · {كِتِف|kítif} shoulder · {إيد|īd} hand, arm · {كوع|kū3} elbow · {أُصْبع، أصابيع|úʂba3,
+    aʂābī3} finger, fingers · {كفّ|kaff} palm · {ضُفِر|ɖúfir} nail · {إجِر|íjir} leg, foot · {رِكْبِة|ríkbi} knee ·
+    {كعِب|ká3ib} heel · {جِلِد|jílid} skin · {شعِر|šá3ir} hair · {تنفّس|tnáffas} he breathed · {بلع|bála3} he
+    swallowed.
+culture: >-
+  In Lebanese hospitals, doctors often speak a mix of Lebanese, French and English, with medical terms in one of the
+  two foreign languages. Patients arrive with the whole family, and the family stays: in the corridor, in the
+  waiting room, in the patient's room, with food. For a burn, every grandmother has her own remedy, usually
+  involving yoghurt.
+words:
+- {ar: "طوارِئ", tr: "ʈawāriʔ", en: "emergency room, emergencies"}
+- {ar: "قِلِق", tr: "ʔíliʔ", en: "he worried"}
+- {ar: "درجِة", tr: "dáraji", en: "degree; level"}
+- {ar: "جِلِد", tr: "jílid", en: "skin"}
+- {ar: "راحة", tr: "rāɧa", en: "rest"}
+- {ar: "أُصْبع، أصابيع", tr: "úʂba3, aʂābī3", en: "finger, fingers"}
+- {ar: "كفّ", tr: "kaff", en: "palm (of the hand)"}
+- {ar: "مرْهم", tr: "márham", en: "ointment"}
+- {ar: "لفّ", tr: "laff", en: "he wrapped"}
+- {ar: "ضمادة", tr: "ɖamēdi", en: "dressing, bandage"}
+exercise1:
+- {ar: "ما تِقْلقي، مِش خطير.", tr: "ma tíʔlaʔi, miš xaʈīr.", en: "Don't worry (f), it's not serious."}
+- {ar: "حرقْت إيدي وأنا عم بِطْبُخ.", tr: "ɧaráʔt īdi w ána 3am búʈbux.", en: "I burnt my hand while I was cooking."}
+- {ar: "وَيْن بْيِوْجعك؟", tr: "wēn byíwja3ak?", en: "Where does it hurt?"}
+- {ar: "لازِم تِرْتاح جِمْعة.", tr: "lēzim tirtēɧ jím3a.", en: "You need to rest for a week."}
+- {ar: "قِلّي بِاللِّبْناني!", tr: "ʔílli bi-llibnēni!", en: "Tell me in plain Lebanese!"}
+exercise2:
+- {en: "Don't worry (pl).", ar: "ما تِقْلقوا.", tr: "ma tíʔlaʔu.", gaps: [2]}
+- {en: "A second-degree burn.", ar: "حرِق مِن الدّرجِة التّانْيِة.", tr: "ɧiriʔ min iddáraji -ttēnyi.", gaps: [1]}
+- {en: "Complete rest.", ar: "الرّاحة التّامّة.", tr: "irrāɧa ittāmmi.", gaps: [1]}
+- {en: "I burnt my fingers.", ar: "حرقْت أصابيعي.", tr: "ɧaráʔt aʂābī3i.", gaps: [2]}
+- {en: "The palm of the hand.", ar: "كفّ الإيد.", tr: "kaff ilʔīd.", gaps: [1]}
