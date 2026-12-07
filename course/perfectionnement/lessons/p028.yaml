@@ -1,0 +1,88 @@
+n: 128
+review: true
+title: {en: "Revision 4", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of the news, meetings, signs, speeches and the radio: Lebanese with a good dose of fuṣḥa. Nothing new
+  today. Read the recap, then go back to the six theme boxes of the week: politics, meetings, town, school, weather
+  and work.
+setting: >-
+  Sunday 23 January, evening. Adam writes in his diary. Outside, it's raining again: Grandma's knee said so this morning.
+dialogue:
+- who: adam
+  ar: الإثْنيْن، بِالنّشْرة، الوَزير قال إنّو الكهْربا جايِة… وتيْتة قالِت إنّا سِمْعِت هالحكي مِن تْلاتين سِنِة.
+  tr: ittnēn, bi-nnášra, ilwazīr ʔāl ínnu ilkáhraba jēyi… w tēta ʔālit ínna sím3it ha-lɧáki min tlētīn síni.
+  en: On Monday, on the news, the minister said the electricity was coming… and Grandma said she'd heard that talk thirty years ago.
+- who: adam
+  ar: الأرْبْعا، بابا رفع إيدو بِالاِجْتِماع لَيِسْأل سُؤال… وصار رئيس اللّجْنِة.
+  tr: ilʔárba3a, bāba ráfa3 īdu bi-lʔijtimē3 la-yísʔal suʔāl… w ʂār raʔīs illájni.
+  en: On Wednesday, Dad raised his hand at the meeting to ask a question… and became chairman of the committee.
+- who: adam
+  ar: السّبِت، كِلّ الشَّوارِع كانِت ممْنوعة، والمتْحف كان مسكّر. الإثْنيْن، أبو علي حِكي عِشْرين دقيقة بِالمدْرسِة.
+  tr: issábit, kill iššawēri3 kēnit mamnū3a, w ilmátɧaf kēn msákkar. ittnēn, ábu 3áli ɧíki 3išrīn daʔīʔa bi-lmádrasi.
+  en: On Saturday all the streets were no-parking and the museum was closed. On Monday, Abu Ali spoke for twenty minutes at the school.
+- who: adam
+  ar: الخميس، الرّادْيو قال "لَبُكْرا بِاللّيْل"، ورِكْبِة تيْتة قالِت "لَلضُّهُر"… ورْبْحِت الرِّكْبِة.
+  tr: ilxamīs, irrādyō ʔāl "la-búkra bi-llēl", w ríkbit tēta ʔālit "la-ɖɖúhur"… w ríbɧit irríkbi.
+  en: On Thursday the radio said "until tomorrow night", and Grandma's knee said "until noon"… and the knee won.
+- who: adam
+  ar: ومْبارِح، سمير أخد زَوْدِة… بعْد ما أبو ريم قال "مْنِحْكي".
+  tr: w mbēriɧ, samīr áxad záwdi… ba3d ma ábu rīm ʔāl "mníɧki".
+  en: And yesterday Samīr got a raise… after Abu Rīm said "we'll talk".
+notes:
+- line: 2
+  at: 6
+  text: >-
+    {لَيِسْأل|la-yísʔal} to ask, in order to ask: la- + the plain form, like ta- (lesson 95).
+- line: 4
+  at: 10
+  text: >-
+    {رْبْحِت|ríbɧit} it (f) won: ríbiɧ he won (lesson 80).
+review_sections:
+- title: "1 The news: fuṣḥa words, Lebanese sentences"
+  rows:
+  - ["الوَزير قال اليوْم إنّو…", "ilwazīr ʔāl ilyōm ínnu…", "the minister said today that… (P22)"]
+  - ["الحُكومِة، الوِزارة، البرْلمان", "ilɧukūmi, ilwizāra, ilbarlamén", "the government, the ministry, parliament"]
+  - ["النّوّاب خْتلفوا", "innuwwāb xtálafu", "the MPs disagreed"]
+  - ["النّشْرة الجَوِيِّة", "innášra -ljawwíyyi", "the weather report"]
+- title: "2 At a meeting"
+  rows:
+  - ["بْنظري، بِعْتِقِد إنّو…", "b-náʐari, bi3tíʔid ínnu…", "in my view, I believe that… (P23)"]
+  - ["أنا مع الاِقْتِراح – أنا ضِدّ", "ána ma3 ilʔiqtirāɧ – ána ɖidd", "I'm for the proposal – I'm against"]
+  - ["مين مع؟ اِرْفعوا إيدْكُن", "mīn ma3? írfa3u īdkun", "who's for? raise your hands"]
+  - ["الأغْلبية مع. تّفقْنا.", "ilʔaɣlabíyyi ma3. ttafáʔna.", "the majority is for. Agreed."]
+- title: "3 Signs"
+  rows:
+  - ["ممْنوع التِّدْخين – ممْنوع تْصُفّ", "mamnū3 ittidxīn – mamnū3 tʂuff", "no smoking – no parking (P24)"]
+  - ["مفْتوح، مسكّر، كامِل", "maftūɧ, msákkar, kēmil", "open, closed, full"]
+  - ["مَوْقِف، إشارة", "máwʔif, išāra", "car park, traffic light"]
+- title: "4 Fuṣḥa adverbs in -an"
+  rows:
+  - ["جميعاً، أوّلاً، أخيراً", "jamī3an, áwwalan, axīran", "everyone, first of all, finally (P25)"]
+  - ["عادةً، مثلاً، طبْعاً", "3ādatan, másalan, ʈáb3an", "usually, for example, of course"]
+  - ["أبداً، أصْلاً، خاصّةً", "ábadan, áʂlan, xāʂʂatan", "never, at all, especially"]
+- title: "5 Reporting"
+  rows:
+  - ["قالوا إنّو…", "ʔālu ínnu…", "they said that… (P26)"]
+  - ["بيقولوا إنّو…", "biʔūlu ínnu…", "they say that…"]
+  - ["حسب التّوقُّعات", "ɧásab ittawaʔʔu3āt", "according to the forecast"]
+- title: "6 Verbal nouns as subjects"
+  rows:
+  - ["الدَّوام بِاللّيْل صعْب", "iddawēm bi-llēl ʂa3b", "the night shift is hard (P27)"]
+  - ["التِّنْضيف بعْد الشِّغِل أصْعب", "ittinɖīf ba3d iššíɣil áʂ3ab", "cleaning up after work is harder"]
+closing: >-
+  Four weeks of the Perfectionnement: you can now follow the news, sit through a building meeting, read the signs
+  and survive a speech. Next week the stories come out: Abu Ali's tales, Juḥa, the war years and Tēta's eightieth
+  birthday.
+words: []
+exercise1:
+- {ar: "بِعْتِقِد إنّو معك حقّ.", tr: "bi3tíʔid ínnu má3ak ɧaʔʔ.", en: "I believe you're right."}
+- {ar: "ممْنوع تْصُفّ قِدّام الباب.", tr: "mamnū3 tʂuff ʔiddēm ilbēb.", en: "No parking in front of the door."}
+- {ar: "عادةً بْسْمع الرّادْيو بِالسّيّارة.", tr: "3ādatan bísma3 irrādyō bi-ssayyāra.", en: "I usually listen to the radio in the car."}
+- {ar: "بيقولوا إنّو المتْحف حِلو كْتير.", tr: "biʔūlu ínnu ilmátɧaf ɧílu ktīr.", en: "They say the museum is very beautiful."}
+- {ar: "الشِّغِل بِالفُرُن مِش سهِل.", tr: "iššíɣil bi-lfúrun miš sáhil.", en: "Working in the bakery isn't easy."}
+exercise2:
+- {en: "In my view…", ar: "بْنظري…", tr: "b-náʐari…", gaps: [1]}
+- {en: "I'm against.", ar: "أنا ضِدّ.", tr: "ána ɖidd.", gaps: [2]}
+- {en: "No parking.", ar: "ممْنوع تْصُفّ.", tr: "mamnū3 tʂuff.", gaps: [1]}
+- {en: "First of all.", ar: "أوّلاً.", tr: "áwwalan.", gaps: [1]}
+- {en: "They say that…", ar: "بيقولوا إنّو…", tr: "biʔūlu ínnu…", gaps: [1]}

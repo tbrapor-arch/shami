@@ -1,0 +1,159 @@
+n: 124
+title: {en: "Signs and notices", ar: "شو مكْتوب؟", tr: "šū maktūb?"}
+setting: >-
+  Saturday 15 January, eleven in the morning. Karīm has bought a second-hand car and drives Tēta and Adam to the
+  National Museum. First they have to park near it.
+dialogue:
+- who: father
+  ar: وَيْن بدّي صُفّ؟ ما في ولا مطْرح هوْن!
+  tr: wēn báddi ʂuff? ma fī wála máʈraɧ hōn!
+  en: Where am I supposed to park? There isn't a single space here!
+- who: adam
+  ar: هوْن في مطْرح، حدّ الرّصيف!
+  tr: hōn fī máʈraɧ, ɧadd irraʂīf!
+  en: There's a space here, by the pavement!
+- who: teta
+  ar: إقْرا شو مكْتوب عالحيْط، يا تيْتة.
+  tr: íʔra šū maktūb 3a-lɧēʈ, ya tēta.
+  en: Read what's written on the wall, darling.
+- who: adam
+  ar: '"ممْنوع…" وما بعْرِف إقْرا الباقي.'
+  tr: '"mamnū3…" w ma bá3rif íʔra -lbēʔi.'
+  en: '"Forbidden…" and I can''t read the rest.'
+- who: teta
+  ar: ممْنوع تْصُفّ هوْن. يَعْني إذا صفّيْت، بْيِجي البوليس.
+  tr: mamnū3 tʂuff hōn. yá3ni íza ʂaffēt, byíji -lbōlīs.
+  en: No parking here. Which means if you park, the police will come.
+- who: father
+  ar: وهوْن؟ مكْتوب "مَوْقِف".
+  tr: w hōn? maktūb "máwʔif".
+  en: And here? It says "car park".
+- who: adam
+  ar: أيْه، بسّ مكْتوب كمان "كامِل".
+  tr: ē, bass maktūb kamēn "kēmil".
+  en: Yes, but it also says "full".
+- who: father
+  stage: half an hour later, after going round and round
+  ar: كِلّ المَواقِف كامْلِة، وكِلّ الشَّوارِع ممْنوعة!
+  tr: kill ilmawēʔif kēmli, w kill iššawēri3 mamnū3a!
+  en: All the car parks are full, and all the streets are no-parking!
+- who: teta
+  ar: لَوْ أخدْنا تكْسي، كِنّا وْصُلْنا مِن نُصّ ساعة.
+  tr: law axádna táksi, kínna wʂúlna min nuʂʂ sē3a.
+  en: If we'd taken a taxi, we'd have got there half an hour ago.
+- who: father
+  ar: صرْلْنا نُصّ ساعة عم نْدوِّر على مطْرح!
+  tr: ʂárlna nuʂʂ sē3a 3am ndáwwir 3ála máʈraɧ!
+  en: We've been looking for a space for half an hour!
+- who: adam
+  ar: وأنا صِرِت عارِف كِلّ شَوارِع بيْروت!
+  tr: w ána ʂírit 3ērif kill šawēri3 bērūt!
+  en: And now I know every street in Beirut!
+- who: father
+  ar: إشارة حمْرا… إشارة حمْرا… كِلّ الإشارات حمْرا اليوْم!
+  tr: išāra ɧámra… išāra ɧámra… kill ilʔišārāt ɧámra ilyōm!
+  en: Red light… red light… all the traffic lights are red today!
+- who: adam
+  stage: pointing
+  ar: بابا، شوف! هَيْدا المتْحف، وفي مطْرح قِدّامو!
+  tr: bāba, šūf! háyda -lmátɧaf, w fī máʈraɧ ʔiddēmu!
+  en: Dad, look! That's the museum, and there's a space in front of it!
+- who: father
+  stage: parking at last
+  ar: الحمْدِلله! يَلّا، فوتوا.
+  tr: ilɧámdilla! yálla, fūtu.
+  en: Thank God! Come on, in you go.
+- who: teta
+  ar: إقْرا الوَرْقة عالباب أوّل.
+  tr: íʔra -lwárʔa 3a-lbēb áwwal.
+  en: Read the notice on the door first.
+- who: adam
+  ar: '"المتْحف مسكّر اليوْم."'
+  tr: '"ilmátɧaf msákkar ilyōm."'
+  en: '"The museum is closed today."'
+- who: father
+  stage: after a silence
+  ar: مسكّر؟ بِاليوْم يَلّي جينا فيه؟
+  tr: msákkar? b-ilyōm yálli jīna fī?
+  en: Closed? On the very day we come?
+- who: teta
+  ar: أهْلا وسهْلا بِلِبْنان، يا إبْني.
+  tr: áhla w sáhla b-libnēn, ya íbni.
+  en: Welcome to Lebanon, my son.
+- who: father
+  ar: يَلّا، عالكوْرْنيش. هونيك في بحِر، وفي منْقوشِة، وما في إشارات.
+  tr: yálla, 3a-lkōrnīš. hunīk fī báɧir, w fī manʔūši, w ma fī išārāt.
+  en: Come on, to the Corniche. There's the sea, there's manʔūshe, and there are no traffic lights.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {صُفّ|ʂuff} (I) park: {صفّ|ʂaff} he parked; past ʂaffēt (I parked). {مطْرح|máʈraɧ} a place, a space.
+- line: 2
+  at: 5
+  text: >-
+    {الرّصيف|irraʂīf} the pavement.
+- line: 4
+  at: 1
+  text: >-
+    {ممْنوع|mamnū3} forbidden, no…: on signs, mamnū3 + a noun; in speech, mamnū3 + a verb: mamnū3 tʂuff, you
+    can't park. The opposite: masmūɧ (lesson 92).
+- line: 4
+  at: 5
+  text: >-
+    {الباقي|ilbēʔi} the rest: from bíʔi, he remained.
+- line: 6
+  at: 3
+  text: >-
+    {مَوْقِف|máwʔif} car park, "a stopping place", from wíʔif he stopped. Plural mawēʔif.
+- line: 7
+  at: 5
+  text: >-
+    {كامِل|kēmil} full (of a place), also complete (lesson 89).
+- line: 12
+  at: 1
+  text: >-
+    {إشارة|išāra} traffic light, "a sign": išāra ɧámra, a red light; plural išārāt.
+- line: 16
+  at: 2
+  text: >-
+    {مسكّر|msákkar} closed: on the sign, the fuṣḥa word is often muɣlaq, and "open" maftūɧ, as in Lebanese.
+boxes:
+- title: "Words of the theme: town and traffic"
+  text: >-
+    {مدينِة|madīni} city · {وسط البلد|wásaʈ ilbálad} downtown · {شارِع، شَوارِع|šēri3, šawēri3} street, streets ·
+    {زاروب|zārūb} lane · {ميْدان|mēdēn} square, roundabout · {حديقة|ɧadīʔa} park · {رصيف|raʂīf} pavement ·
+    {زاوْيِة|zēwyi} corner · {متْحف|mátɧaf} museum · {بلدية|baladíyyi} town hall · {مخْفر|máxfar} police station ·
+    {بوليس|bōlīs} police · {ملْحمِة|málɧami} butcher's · {سوبِر مارْكِت|sūpir mārkit} supermarket · {سيّارة|sayyāra}
+    car · {شوفور|šōfør} driver · {ساق|sāʔ} to drive · {صفّ|ʂaff} to park · {مَوْقِف|máwʔif} car park ·
+    {إشارِة مُرور|išārit murūr} traffic light · {تقاطُع|taʔāʈu3} junction · {جِسِر|jísir} bridge ·
+    {أوْتوْسْتْراد|ōtōstrād} motorway · {يَمين، يَسار|yamīn, yasār} right, left · {عجْقة|3ájʔa} traffic jam ·
+    {وِقِف|wíʔif} to stop · {مُشاة|mušēt} pedestrians · {مْحطِّة بنْزين|mɧáʈʈit benzīn} petrol station.
+culture: >-
+  Signs in Lebanon are written in fuṣḥa, often with French or English underneath, but read aloud in Lebanese, and
+  parking in downtown Beirut is a sport of its own. The National Museum, on the old Green Line between east and
+  west Beirut, keeps treasures from Phoenician, Roman and Byzantine times; it survived the war thanks to its staff,
+  who encased the statues in concrete.
+words:
+- {ar: "صفّ", tr: "ʂaff", en: "he parked"}
+- {ar: "رصيف", tr: "raʂīf", en: "pavement"}
+- {ar: "ممْنوع", tr: "mamnū3", en: "forbidden"}
+- {ar: "الباقي", tr: "ilbēʔi", en: "the rest"}
+- {ar: "بوليس", tr: "bōlīs", en: "police"}
+- {ar: "مَوْقِف", tr: "máwʔif", en: "car park (pl mawēʔif)"}
+- {ar: "إشارة", tr: "išāra", en: "traffic light, sign"}
+- {ar: "حمْرا", tr: "ɧámra", en: "red (f)"}
+- {ar: "متْحف", tr: "mátɧaf", en: "museum"}
+- {ar: "شَوارِع", tr: "šawēri3", en: "streets"}
+exercise1:
+- {ar: "ممْنوع التِّدْخين بِالمتْحف.", tr: "mamnū3 ittidxīn bi-lmátɧaf.", en: "Smoking is forbidden in the museum."}
+- {ar: "ما لقيْت مطْرح لَصُفّ.", tr: "ma lʔīt máʈraɧ la-ʂuff.", en: "I couldn't find a place to park."}
+- {ar: "وِقْفوا عالرّصيف!", tr: "wíʔfu 3a-rraʂīf!", en: "Stand on the pavement!"}
+- {ar: "الإشارة حمْرا، وَقِّف!", tr: "ilʔišāra ɧámra, wáʔʔif!", en: "The light's red, stop!"}
+- {ar: "المتْحف مفْتوح كِلّ يوْم إلّا الإثْنيْن.", tr: "ilmátɧaf maftūɧ kill yōm ílla -ttnēn.", en: "The museum is open every day except Monday."}
+exercise2:
+- {en: "Where am I supposed to park?", ar: "وَيْن بدّي صُفّ؟", tr: "wēn báddi ʂuff?", gaps: [3]}
+- {en: "No parking here.", ar: "ممْنوع تْصُفّ هوْن.", tr: "mamnū3 tʂuff hōn.", gaps: [1]}
+- {en: "Read the rest.", ar: "إقْرا الباقي.", tr: "íʔra -lbēʔi.", gaps: [2]}
+- {en: "All the car parks are full.", ar: "كِلّ المَواقِف كامْلِة.", tr: "kill ilmawēʔif kēmli.", gaps: [2, 3]}
+- {en: "Closed today.", ar: "مسكّر اليوْم.", tr: "msákkar ilyōm.", gaps: [1]}

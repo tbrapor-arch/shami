@@ -1,0 +1,147 @@
+n: 125
+title: {en: "A speech at school", ar: "كِلْمِة بِالمدْرسِة", tr: "kílmi bi-lmádrasi"}
+setting: >-
+  Monday 17 January, evening. The language school celebrates its tenth birthday in its biggest classroom. Teachers,
+  students and families are there, Tēta, Abu Ali and Abu Rīm in the front row. The owner opens with a speech.
+dialogue:
+- who: owner
+  ar: مسا الخيْر جميعاً، وأهْلا وسهْلا.
+  tr: mása -lxēr jamī3an, w áhla w sáhla.
+  en: Good evening, everyone, and welcome.
+- who: owner
+  ar: أوّلاً، شُكْراً إنّو جيتوا. اليوْم مدْرسِتْنا عُمْرا عشْر سْنين.
+  tr: áwwalan, šúkran ínnu jītu. ilyōm madrasítna 3úmra 3ašr snīn.
+  en: First of all, thank you for coming. Today our school is ten years old.
+- who: owner
+  ar: هالسِّنِة عِنّا مِيِّة وعِشْرين تِلْميذ، مِن سبْع سْنين لَتِسْعة وسبْعين سِنِة.
+  tr: ha-ssíni 3ínna míyyi w 3išrīn tilmīz, min sab3 snīn la-tís3a w sab3īn síni.
+  en: This year we have a hundred and twenty students, from seven to seventy-nine years old.
+- who: teta
+  stage: whispering to Abu Ali
+  ar: هَيْدي أنا.
+  tr: háydi ána.
+  en: That's me.
+- who: owner
+  ar: وأخيراً، كِلْمِة لَمسْؤول قِسْم الفْرِنْساوي، الإسْتاذ آدم.
+  tr: w axīran, kílmi la-masʔūl ʔism ilfrinsēwi, ilʔistēz ādam.
+  en: And finally, a few words from the head of the French department, Mr Adam.
+- who: adam
+  stage: standing up, his paper shaking
+  ar: أنا… طبْعاً… ما بعْرِف إحْكي فُصْحى.
+  tr: ána… ʈáb3an… ma bá3rif íɧki fúʂɧa.
+  en: I… of course… I can't speak fuṣḥa.
+- who: teta
+  ar: إحْكي لِبْناني يا تيْتة، مِتِل ما علّمْناك!
+  tr: íɧki libnēni ya tēta, mítil ma 3allamnēk!
+  en: Speak Lebanese, darling, the way we taught you!
+- who: adam
+  ar: طيِّب. مِن سِنْتيْن، كِنِت قول "كيفك" بِلهْجِة فْرِنْساوِيِّة. وهلّق بْعلِّم فْرِنْساوي… بِالعربي.
+  tr: ʈáyyib. min sintēn, kínit ʔūl "kīfak" b-láhji frinsēwíyyi. w hállaʔ b3állim frinsēwi… bi-l3árabi.
+  en: All right. Two years ago I said "kīfak" with a French accent. And now I teach French… in Arabic.
+- who: adam
+  ar: والتّلاميذ عادةً أصْعب مِن الإسْتاذ… مثلاً، تيْتي!
+  tr: w ittalēmīz 3ādatan áʂ3ab min ilʔistēz… másalan, tēti!
+  en: And students are usually harder than the teacher… my grandmother, for example!
+- who: teta
+  ar: أنا؟ صعْبِة؟ أنا بسّ بْصلِّح لَلإسْتاذ لمّا بيغْلط… يَعْني بِكِلّ درِس، طبْعاً.
+  tr: ána? ʂá3bi? ána bass bʂálliɧ la-lʔistēz lámma byíɣlaʈ… yá3ni b-kill dáris, ʈáb3an.
+  en: Me? Hard? I only correct the teacher when he makes a mistake… which means every lesson, of course.
+- who: adam
+  ar: صحّ. وأبداً ما تْأخّرِت عالصّفّ.
+  tr: ʂaɧɧ. w ábadan ma tʔaxxárit 3a-ʂʂaff.
+  en: True. And she has never once been late for class.
+- who: driver
+  stage: standing up, uninvited
+  ar: وأنا كمان بدّي قول كِلْمِة!
+  tr: w ána kamēn báddi ʔūl kílmi!
+  en: And I'd like to say a few words too!
+- who: owner
+  ar: تْفضّل يا أبو علي… بسّ شْوَيّ.
+  tr: tfáɖɖal ya ábu 3áli… bass šwayy.
+  en: Go ahead, Abu Ali… but just briefly.
+- who: owner
+  stage: twenty minutes later
+  ar: شُكْراً يا أبو علي… أخيراً.
+  tr: šúkran ya ábu 3áli… axīran.
+  en: Thank you, Abu Ali… at last.
+- who: driver
+  ar: بعْد ما خلّصِت! في الحلْقة التّانْيِة!
+  tr: ba3d ma xalláʂit! fī -lɧálʔa -ttēnyi!
+  en: I haven't finished yet! There's part two!
+- who: abu_rim
+  ar: أبو علي، بِالفْرِنْساوي في كِلْمِة حِلْوِة كْتير…
+  tr: ábu 3áli, bi-lfrinsēwi fī kílmi ɧílwi ktīr…
+  en: Abu Ali, in French there's a very nice word…
+- who: driver
+  ar: شو هِيِّ؟
+  tr: šū híyyi?
+  en: What is it?
+- who: abu_rim
+  ar: '"مرْسي"… ويَعْني: قْعاد!'
+  tr: '"^Fmerci"… w yá3ni: ʔ3ād!'
+  en: '"Merci"… and it means: sit down!'
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {جميعاً|jamī3an} everyone, all of you: a fuṣḥa word with the -an ending, heard in every speech and on the radio.
+- line: 2
+  at: 1
+  text: >-
+    {أوّلاً|áwwalan} first of all, firstly: áwwal + -an. Many adverbs from fuṣḥa end in -an: axīran finally,
+    ʈáb3an of course, 3ādatan usually, másalan for example, ábadan never, áʂlan at all.
+- line: 2
+  at: 7
+  text: >-
+    {عُمْرا|3úmra} its (f) age: 3úmur + -a (P19). madrasítna 3úmra 3ašr snīn, our school is ten years old.
+- line: 5
+  at: 1
+  text: >-
+    {وأخيراً|w axīran} and finally, at last (P15).
+- line: 6
+  at: 6
+  text: >-
+    {فُصْحى|fúʂɧa} fuṣḥa, standard Arabic, the language of books, news and speeches. Lebanese is the spoken
+    language, {عامّية|3ammíyyi}.
+- line: 9
+  at: 2
+  text: >-
+    {عادةً|3ādatan} usually; {مثلاً|másalan} for example. {أصْعب|áʂ3ab} harder: from ʂa3b (lesson 85).
+- line: 18
+  at: 3
+  text: >-
+    {قْعاد|ʔ3ād} sit down!: the imperative of ʔá3ad; to a woman ʔ3ídi, to several ʔ3ídu.
+boxes:
+- title: "Words of the theme: school and education"
+  text: >-
+    {تعْليم|ta3līm} education · {مدْرسِة، مدارِس|mádrasi, madēris} school, schools · {جامْعة|jēm3a} university ·
+    {صفّ|ʂaff} class, year · {حِصّة|ɧíʂʂa} lesson, period · {درِس، دْروس|dáris, drūs} lesson, lessons ·
+    {تِلْميذ، تلاميذ|tilmīz, talēmīz} pupil, pupils · {طالِب|ʈālib} student · {إسْتاذ|istēz} teacher ·
+    {مُدير|mudīr} head teacher · {علّم|3állam} to teach · {درس|dáras} to study · {راجع|rāja3} to revise ·
+    {وَظيفِة|waʐīfi} homework · {اِمْتِحان|imtiɧān} exam · {علامِة|3alēmi} mark, grade · {صحّ، غلط|ʂaɧɧ, ɣálaʈ}
+    right, wrong · {دفْتر|dáftar} exercise book · {لوْح|lōɧ} board · {خريطة|xarīʈa} map · {مكْتبِة|máktabi}
+    library · {ملْعب|mál3ab} playground · {فُرْصة|fúrʂa} break · {عُطْلِة|3úʈli} holidays · {شْهادِة|šhēdi}
+    diploma · {مِنْحة|mínɧa} scholarship · {سِنِة دِراسِيِّة|síni dirāsíyyi} school year.
+culture: >-
+  Lebanese children learn three languages at school, Arabic, French and English, and fuṣḥa is the Arabic of the
+  classroom, while the playground speaks Lebanese. Formal speeches at school ceremonies, weddings and openings mix
+  the two: a few solemn fuṣḥa phrases at the start, then, very quickly, the speaker's own Lebanese.
+words:
+- {ar: "جميعاً", tr: "jamī3an", en: "everyone, all"}
+- {ar: "أوّلاً", tr: "áwwalan", en: "first of all"}
+- {ar: "عادةً", tr: "3ādatan", en: "usually"}
+- {ar: "أصْعب", tr: "áʂ3ab", en: "harder"}
+- {ar: "فُصْحى", tr: "fúʂɧa", en: "standard Arabic"}
+- {ar: "عامّية", tr: "3ammíyyi", en: "spoken Arabic, dialect"}
+exercise1:
+- {ar: "مسا الخيْر جميعاً!", tr: "mása -lxēr jamī3an!", en: "Good evening, everyone!"}
+- {ar: "أوّلاً بْروح عالبنْك، وبعْدين عالفُرُن.", tr: "áwwalan brūɧ 3a-lbank, w ba3dēn 3a-lfúrun.", en: "First I'm going to the bank, and then to the bakery."}
+- {ar: "عادةً بْشْرب قهْوِة الصُّبُح.", tr: "3ādatan bíšrab ʔáhwi -ʂʂúbuɧ.", en: "I usually drink coffee in the morning."}
+- {ar: "في شي أصْعب مِن الفْرِنْساوي؟", tr: "fī šī áʂ3ab min ilfrinsēwi?", en: "Is there anything harder than French?"}
+- {ar: "قْعاد، القهْوِة جاهْزِة.", tr: "ʔ3ād, ilʔáhwi jēhzi.", en: "Sit down, the coffee is ready."}
+exercise2:
+- {en: "Good evening, everyone.", ar: "مسا الخيْر جميعاً.", tr: "mása -lxēr jamī3an.", gaps: [3]}
+- {en: "First of all, thank you for coming.", ar: "أوّلاً، شُكْراً إنّو جيتوا.", tr: "áwwalan, šúkran ínnu jītu.", gaps: [1]}
+- {en: "And finally…", ar: "وأخيراً…", tr: "w axīran…", gaps: [1]}
+- {en: "Usually.", ar: "عادةً.", tr: "3ādatan.", gaps: [1]}
+- {en: "My grandmother, for example!", ar: "مثلاً، تيْتي!", tr: "másalan, tēti!", gaps: [1]}

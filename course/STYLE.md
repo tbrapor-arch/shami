@@ -145,3 +145,8 @@ Rāmi serves him at the bank in Hamra, formally, and the old lady of the bank qu
 Ali, once an electrician, blows the fuse; the removal men haul the wardrobe up the façade and Adam's clothes from
 Paris finally arrive, too small; Tēta's broken plate (she broke it herself); the welcome dinner cooked by Tēta and
 Lēli together. Next: week 4 (P22–P28), news and the street, fuṣḥa in daily life.
+P22–P28 (10–23 Jan 2028, fuṣḥa in daily life): the evening news at Tēta's (ministers, parliament, a storm announced
+for Thursday, Tēta's knee knew first); the building meeting, where Karīm raises his hand to ask a question and is
+elected chairman; parking hunt and a closed museum; the school's tenth birthday, Adam's speech in Lebanese and
+Abu Ali's endless one; a second storm on the radio, ended at noon as Tēta's knee predicted; Samīr asks for a raise
+and Abu Rīm's "we'll talk" now means yes. Next: week 5 (P29–P35), tales and memories, relative clauses.

@@ -1,0 +1,156 @@
+n: 122
+title: {en: "The evening news", ar: "نشْرِة الأخْبار", tr: "nášrit ilʔaxbār"}
+intro: >-
+  Week 4: Lebanon through the television, the radio and the street. The news, signs and speeches use many words of
+  fuṣḥa, the written Arabic, but Lebanese people say them their own way. You'll learn to recognise them and to
+  use the most common ones in conversation.
+setting: >-
+  Monday 10 January 2028, eight in the evening, at Tēta's. The news is on, as every evening. Karīm has come down
+  from his flat; Adam is on the sofa.
+dialogue:
+- who: tv
+  ar: وَزير الطّاقة قال اليوْم إنّو الكهْربا رح تْكون أرْبعة وعِشْرين ساعة… بِالصّيْف.
+  tr: wazīr iʈʈāʔa ʔāl ilyōm ínnu ilkáhraba raɧ tkūn árb3a w 3išrīn sē3a… bi-ʂʂēf.
+  en: The energy minister said today that electricity will be on twenty-four hours a day… in the summer.
+- who: teta
+  ar: هيك قالوا مِن تْلاتين سِنِة!
+  tr: hēk ʔālu min tlētīn síni!
+  en: That's what they said thirty years ago!
+- who: adam
+  ar: تيْتة، شو يَعْني "وِزارة"؟
+  tr: tēta, šū yá3ni "wizāra"?
+  en: Grandma, what does "wizāra" mean?
+- who: father
+  ar: الوِزارة مِتِل المدْرسِة، والوَزير هُوِّ المُدير. وكِلّ الوُزرا سَوا هِنِّي الحُكومِة.
+  tr: ilwizāra mítil ilmádrasi, w ilwazīr húwwi -lmudīr. w kill ilwúzara sáwa hínni -lɧukūmi.
+  en: A ministry is like a school, and the minister is the headmaster. And all the ministers together are the government.
+- who: adam
+  ar: ورئيس الوُزرا؟
+  tr: w raʔīs ilwúzara?
+  en: And the prime minister?
+- who: teta
+  ar: هُوِّ المُدير الكْبير… والمُدير دايْماً عِنْدو اِجْتِماع.
+  tr: húwwi -lmudīr ilkbīr… w ilmudīr dēyman 3índu ijtimē3.
+  en: He's the big headmaster… and the headmaster always has a meeting.
+- who: tv
+  ar: وبِالبرْلمان، النّوّاب خْتلفوا اليوْم على كِلّ شي.
+  tr: w bi-lbarlamén, innuwwāb xtálafu ilyōm 3ála kill šī.
+  en: And in parliament, the MPs disagreed today on everything.
+- who: father
+  ar: خْتلفوا؟ هَيْدا الخبر الوَحيد يَلّي ما بْيِتْغيّر!
+  tr: xtálafu? háyda -lxábar ilwaɧīd yálli ma byitɣáyyar!
+  en: They disagreed? That's the only news that never changes!
+- who: adam
+  ar: وشو قالوا النّوّاب عن الكهْربا؟
+  tr: w šū ʔālu -nnuwwāb 3an ilkáhraba?
+  en: And what did the MPs say about the electricity?
+- who: teta
+  ar: 'قالوا متِل المْصلِّح: "بُكْرا"!'
+  tr: 'ʔālu mítil ilmʂálliɧ: "búkra"!'
+  en: 'They said what the repairman always says: "tomorrow"!'
+- who: tv
+  ar: والخميس، المْعلّْمين بْيِعْمْلوا مُظاهرة، والمدارِس مْسكّْرة.
+  tr: w ilxamīs, ilm3allmīn byá3mlu muʐāhara, w ilmadēris msákkra.
+  en: And on Thursday the teachers are holding a demonstration, and the schools will be closed.
+- who: teta
+  ar: مْسكّْرة؟ يَعْني ما في صفّ فْرِنْساوي الخميس؟ أنا عامْلِة كِلّ الوَظيفِة!
+  tr: msákkra? yá3ni ma fī ʂaff frinsēwi -lxamīs? ána 3āmli kill ilwaʐīfi!
+  en: Closed? So there's no French class on Thursday? I've done all my homework!
+- who: adam
+  ar: لأ يا تيْتة، مدْرسْتي خاصّة. الصّفّ بْيِبْقى.
+  tr: laʔ ya tēta, madrásti xāʂʂa. iʂʂaff byíbʔa.
+  en: No, Grandma, my school is private. The class is still on.
+- who: tv
+  ar: 'وبِالنّشْرة الجَوِيِّة: عاصْفِة قَوِيِّة جايِة الخميس.'
+  tr: 'w bi-nnášra -ljawwíyyi: 3āʂfi ʔawíyyi jēyi -lxamīs.'
+  en: 'And in the weather report: a strong storm is coming on Thursday.'
+- who: teta
+  ar: هَيْدا ما بدّو تِلِفِزْيوْن. رِكْبْتي قالِتْلي مِن مْبارِح.
+  tr: háyda ma báddu tilfizyōn. ríkbti ʔālítli min mbēriɧ.
+  en: That doesn't need a television. My knee told me yesterday.
+- who: father
+  ar: يا إمّي، إنْتي أحْسن مِن نشْرِة الأخْبار.
+  tr: ya ímmi, ínti áɧsan min nášrit ilʔaxbār.
+  en: Mum, you're better than the news.
+- who: teta
+  ar: معْلوم. وأنا ما بْكزِّب.
+  tr: ma3lūm. w ána ma bkázzib.
+  en: Naturally. And I don't lie.
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {وَزير|wazīr} minister; {الطّاقة|iʈʈāʔa} energy. The words of the news come from fuṣḥa, the written Arabic, but
+    they are said the Lebanese way and fit into Lebanese sentences.
+- line: 4
+  at: 1
+  text: >-
+    {الوِزارة|ilwizāra} the ministry; {الوُزرا|ilwúzara} the ministers; {الحُكومِة|ilɧukūmi} the government.
+- line: 5
+  at: 1
+  text: >-
+    {رئيس الوُزرا|raʔīs ilwúzara} the prime minister, "the head of the ministers": {رئيس|raʔīs} president, head.
+- line: 7
+  at: 1
+  text: >-
+    {البرْلمان|ilbarlamén} parliament; {النّوّاب|innuwwāb} the MPs, "the deputies". {خْتلفوا|xtálafu} they
+    disagreed: {خْتلف مع|xtálaf ma3} he disagreed with.
+- line: 11
+  at: 4
+  text: >-
+    {مُظاهرة|muʐāhara} a demonstration. {مْسكّْرة|msákkra} closed (f): with the plural of things, feminine.
+- line: 12
+  at: 9
+  text: >-
+    {عامْلِة|3āmli} having done (f): the participle of 3ímil. {الوَظيفِة|ilwaʐīfi} the homework; also a job.
+- line: 14
+  at: 1
+  text: >-
+    {النّشْرة الجَوِيِّة|innášra -ljawwíyyi} the weather report: {نشْرة|nášra} bulletin (lesson 74); {جَوِّي|jáwwi}
+    of the air, from jaww, the weather, the air.
+- line: 17
+  at: 4
+  text: >-
+    {بْكزِّب|bkázzib} I lie: {كزّب|kázzab} he lied.
+boxes:
+- title: "Words of the theme: government and politics"
+  text: >-
+    {حُكومِة|ɧukūmi} government · {وِزارة|wizāra} ministry · {وَزير، وُزرا|wazīr, wúzara} minister, ministers ·
+    {رئيس الوُزرا|raʔīs ilwúzara} prime minister · {رئيس|raʔīs} president · {برْلمان|barlamén} parliament ·
+    {عُضو بِالبرْلمان|3úɖu b-ilbarlamén} MP · {جُمْهورية|jumhūríyyi} republic · {دَوْلِة|dáwli} state · {شعِب|šá3ib}
+    people · {مُواطِن|muwāʈin} citizen · {اِنْتِخابات|intixābēt} elections · {نْتخب|ntáxab} to elect · {صوّت|ʂáwwat}
+    to vote · {حِزِب، أحْزاب|ɧízib, áɧzēb} party, parties · {أغْلبية|aɣlabíyyi} majority · {أقلّية|aqallíyyi}
+    minority · {دُسْتور|dustūr} constitution · {إصْلاح|iʂlāɧ} reform · {سِياسِة|siyēsi} politics · {سِياسي|siyēsi}
+    politician · {مُظاهرة|muʐāhara} demonstration · {تْظاهر|dʐāhar} to demonstrate · {حُرّية|ɧurríyyi} freedom ·
+    {مُجْتمع|mújtama3} society · {عاصْمِة|3āʂmi} capital city · {بلدية|baladíyyi} town council.
+culture: >-
+  Lebanese families watch the evening news together, and commenting on it is part of the programme: every speech
+  gets a sarcastic reply from the sofa. The newsreaders speak Modern Standard Arabic, but the talk shows that
+  follow switch freely into Lebanese, and many fuṣḥa words, from wazīr to intixābēt, are everyday Lebanese too.
+words:
+- {ar: "نشْرِة الأخْبار", tr: "nášrit ilʔaxbār", en: "the news (programme)"}
+- {ar: "وَزير", tr: "wazīr", en: "minister (pl wúzara)"}
+- {ar: "طاقة", tr: "ʈāʔa", en: "energy"}
+- {ar: "وِزارة", tr: "wizāra", en: "ministry"}
+- {ar: "حُكومِة", tr: "ɧukūmi", en: "government"}
+- {ar: "رئيس", tr: "raʔīs", en: "president, head"}
+- {ar: "برْلمان", tr: "barlamén", en: "parliament"}
+- {ar: "نوّاب", tr: "nuwwāb", en: "MPs, deputies"}
+- {ar: "خْتلف مع", tr: "xtálaf ma3", en: "he disagreed with"}
+- {ar: "مُظاهرة", tr: "muʐāhara", en: "demonstration"}
+- {ar: "مدارِس", tr: "madēris", en: "schools"}
+- {ar: "وَظيفِة", tr: "waʐīfi", en: "homework; job"}
+- {ar: "خاصّ", tr: "xāʂʂ", en: "private (f xāʂʂa)"}
+- {ar: "كزّب", tr: "kázzab", en: "he lied"}
+exercise1:
+- {ar: "مين وَزير الطّاقة هلّق؟", tr: "mīn wazīr iʈʈāʔa hállaʔ?", en: "Who's the energy minister now?"}
+- {ar: "خْتلفْت مع أخويي على كِلّ شي.", tr: "xtaláfit ma3 xáyyi 3ála kill šī.", en: "I disagreed with my brother about everything."}
+- {ar: "المدارِس مْسكّْرة بُكْرا.", tr: "ilmadēris msákkra búkra.", en: "The schools are closed tomorrow."}
+- {ar: "عْمِلْت الوَظيفِة؟", tr: "3mílit ilwaʐīfi?", en: "Have you done your homework?"}
+- {ar: "في عاصْفِة جايِة، خلّيك بِالبيْت.", tr: "fī 3āʂfi jēyi, xallīk bi-lbēt.", en: "There's a storm coming, stay at home."}
+exercise2:
+- {en: "The minister said today…", ar: "الوَزير قال اليوْم…", tr: "ilwazīr ʔāl ilyōm…", gaps: [1]}
+- {en: "The government.", ar: "الحُكومِة.", tr: "ilɧukūmi.", gaps: [1]}
+- {en: "They disagreed on everything.", ar: "خْتلفوا على كِلّ شي.", tr: "xtálafu 3ála kill šī.", gaps: [1]}
+- {en: "The weather report.", ar: "النّشْرة الجَوِيِّة.", tr: "innášra -ljawwíyyi.", gaps: [2]}
+- {en: "I don't lie.", ar: "ما بْكزِّب.", tr: "ma bkázzib.", gaps: [2]}

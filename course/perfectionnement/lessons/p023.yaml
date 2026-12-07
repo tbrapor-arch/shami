@@ -1,0 +1,168 @@
+n: 123
+title: {en: "The building committee", ar: "لجْنِة البِنايِة", tr: "lájnit ilbinēyi"}
+setting: >-
+  Wednesday 12 January, seven in the evening, on the landing of Tēta's building. The residents meet once a year;
+  tonight the landlady chairs, Karīm attends his first meeting, and Abu Ali has come along although he lives next
+  door.
+dialogue:
+- who: landlady
+  ar: 'يَلّا، الاِجْتِماع بلّش. أوّل شي: السّطِح.'
+  tr: 'yálla, ilʔijtimē3 bállaš. áwwal šī: issáʈiɧ.'
+  en: 'Right, the meeting has started. First item: the roof.'
+- who: neighbour
+  ar: كِلّ ما بِتْشتّي، المَيّ بْتِنْزل عَغُرْفِة نوْمي!
+  tr: kill ma bitšátti, ilmayy btínzal 3a-ɣúrfit nōmi!
+  en: Every time it rains, the water comes down into my bedroom!
+- who: teta
+  ar: بْنظري، لازِم نِدْهن السّطِح قبِل العاصْفِة.
+  tr: b-náʐari, lēzim nídhan issáʈiɧ ʔábil il3āʂfi.
+  en: In my opinion, we have to paint the roof before the storm.
+- who: landlady
+  ar: وقدّيْ بْيِكلِّف؟
+  tr: w ʔaddē bikállif?
+  en: And how much does it cost?
+- who: neighbour
+  ar: خمْسْمِيت دوْلار. يَعْني مِيِّة لَكِلّ بيْت.
+  tr: xamsmīt dólar. yá3ni míyyi la-kill bēt.
+  en: Five hundred dollars. That's a hundred per flat.
+- who: teta
+  ar: وصنْدوق البِنايِة؟ ما فيه شي؟
+  tr: w ʂandūʔ ilbinēyi? ma fī šī?
+  en: And the building fund? Isn't there anything in it?
+- who: landlady
+  ar: ولا ليرة. في حدا ما دفع مِن سِنْتيْن… ما بدّي قول مين، بسّ ساكِن بِالطّابِق التّالِت.
+  tr: wála līra. fī ɧáda ma dáfa3 min sintēn… ma báddi ʔūl mīn, bass sēkin bi-ʈʈābiʔ ittēlit.
+  en: Not a single lira. Somebody hasn't paid for two years… I won't say who, but he lives on the third floor.
+- who: neighbour
+  stage: going red
+  ar: كِنِت مْسافِر!
+  tr: kínit msēfir!
+  en: I was away!
+- who: father
+  ar: بِعْتِقِد إنّو هَيْدا سِعِر مْنيح. أنا مع الاِقْتِراح.
+  tr: bi3tíʔid ínnu háyda sí3ir mnīɧ. ána ma3 ilʔiqtirāɧ.
+  en: I think that's a good price. I'm for the proposal.
+- who: driver
+  stage: from the doorway
+  ar: وأنا ضِدّ!
+  tr: w ána ɖidd!
+  en: And I'm against!
+- who: landlady
+  ar: أبو علي، إنْتَ مِش ساكِن بِهالبِنايِة!
+  tr: ábu 3áli, ínta miš sēkin b-ha-lbinēyi!
+  en: Abu Ali, you don't live in this building!
+- who: driver
+  ar: ما بْيِهِمّ. أنا ضِدّ كِلّ شي بْيِكلِّف مصاري.
+  tr: ma byhímm. ána ɖidd kill šī bikállif maʂāri.
+  en: Doesn't matter. I'm against anything that costs money.
+- who: landlady
+  ar: طيِّب. مين مع؟ اِرْفعوا إيدْكُن.
+  tr: ʈáyyib. mīn ma3? írfa3u īdkun.
+  en: All right. Who's for? Raise your hands.
+- who: landlady
+  stage: three hands go up
+  ar: 'الأغْلبية مع. تّفقْنا. تاني شي: لازِم نِنْتِخِب رئيس لَلّجْنِة.'
+  tr: 'ilʔaɣlabíyyi ma3. ttafáʔna. tēni šī: lēzim nintíxib raʔīs la-llájni.'
+  en: 'The majority is for. Agreed. Second item: we have to elect a chairman for the committee.'
+- who: father
+  stage: raising his hand
+  ar: سُؤال صْغير…
+  tr: suʔāl ʂɣīr…
+  en: A small question…
+- who: landlady
+  ar: مبْروك يا إسْتاذ كريم! إنْتَ الرّئيس الجْديد!
+  tr: mabrūk ya istēz karīm! ínta -rraʔīs ijjdīd!
+  en: Congratulations, Mr Karīm! You're the new chairman!
+- who: father
+  ar: بسّ أنا رفعِت إيدي لَسُؤال!
+  tr: bass ána rafá3it īdi la-suʔāl!
+  en: But I raised my hand to ask a question!
+- who: teta
+  ar: بِهالبِنايِة، يَلّي بْيِرْفع إيدو، بْيِصير رئيس.
+  tr: b-ha-lbinēyi, yálli byírfa3 īdu, byʂīr raʔīs.
+  en: In this building, whoever raises his hand becomes chairman.
+- who: driver
+  ar: وشو أوّل قرار لَلرّئيس؟
+  tr: w šū áwwal ʔarār la-rraʔīs?
+  en: And what's the chairman's first decision?
+- who: father
+  ar: قهْوِة لَكِلّ البِنايِة… عِنْد إمّي!
+  tr: ʔáhwi la-kill ilbinēyi… 3ind ímmi!
+  en: Coffee for the whole building… at my mother's!
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {الاِجْتِماع|ilʔijtimē3} the meeting (lesson 92). A meeting has its set phrases: áwwal šī, tēni šī, first item,
+    second item.
+- line: 2
+  at: 1
+  text: >-
+    {كِلّ ما|kill ma} every time, whenever: kill ma bitšátti, whenever it rains.
+- line: 3
+  at: 1
+  text: >-
+    {بْنظري|b-náʐari} in my view, in my opinion: like bi-ráʔyi (lesson 67), a little more formal. {نِدْهن|nídhan} we
+    paint: {دهن|dáhan} he painted.
+- line: 4
+  at: 2
+  text: >-
+    {بْيِكلِّف|bikállif} it costs: {كلّف|kállaf} it cost.
+- line: 9
+  at: 1
+  text: >-
+    {بِعْتِقِد|bi3tíʔid} I think, I believe: a formal partner of bi-ráʔyi. {الاِقْتِراح|ilʔiqtirāɧ} the proposal.
+- line: 10
+  at: 2
+  text: >-
+    {ضِدّ|ɖidd} against. Its opposite: ma3, for, "with".
+- line: 14
+  at: 3
+  text: >-
+    {تّفقْنا|ttafáʔna} we agreed, agreed!: {تّفق مع|ttáfaʔ ma3} he agreed with. {نِنْتِخِب|nintíxib} we elect:
+    {نْتخب|ntáxab} he elected.
+- line: 16
+  at: 3
+  text: >-
+    {إسْتاذ|istēz} teacher; before a name, a polite "Mr", for an educated man.
+boxes:
+- title: "Words of the theme: opinions, meetings and votes"
+  text: >-
+    {رأي، آراء|ráʔi, ārāʔ} opinion, opinions · {بِرأْيي|bi-ráʔyi} in my opinion · {بْنظري|b-náʐari} in my view ·
+    {بِعْتِقِد|bi3tíʔid} I believe · {بْظِنّ|bʐinn} I suppose · {مِتْأكِّد|mitʔákkid} sure · {تّفق مع|ttáfaʔ ma3}
+    to agree with · {خْتلف مع|xtálaf ma3} to disagree with · {اِتِّفاق|ittifāʔ} agreement · {نِقاش|niʔāš}
+    discussion · {جادل|jēdal} to argue · {مع، ضِدّ|ma3, ɖidd} for, against · {اِجْتِماع|ijtimē3} meeting ·
+    {لجْنِة|lájni} committee · {اِقْتِراح|iqtirāɧ} proposal · {صوّت|ʂáwwat} to vote · {نْتخب|ntáxab} to elect ·
+    {أغْلبية|aɣlabíyyi} majority · {أقلّية|aqallíyyi} minority · {قرار|ʔarār} decision · {رئيس|raʔīs} chairman,
+    president · {رفع إيدو|ráfa3 īdu} to raise one's hand · {سطِح|sáʈiɧ} roof · {دهن|dáhan} to paint ·
+    {كلّف|kállaf} to cost · {صنْدوق|ʂandūʔ} fund, box.
+culture: >-
+  Most Lebanese buildings are run by their residents: a committee collects money for the stairwell lights, the water
+  tank, the generator and the roof, and its yearly meeting can be as lively as a parliament. Neighbours who do not
+  live in the building have no vote… but rarely stay silent.
+words:
+- {ar: "لجْنِة", tr: "lájni", en: "committee"}
+- {ar: "كِلّ ما", tr: "kill ma", en: "every time, whenever"}
+- {ar: "بْنظري", tr: "b-náʐari", en: "in my view"}
+- {ar: "دهن", tr: "dáhan", en: "he painted"}
+- {ar: "كلّف", tr: "kállaf", en: "it cost"}
+- {ar: "بِعْتِقِد", tr: "bi3tíʔid", en: "I think, I believe"}
+- {ar: "اِقْتِراح", tr: "iqtirāɧ", en: "proposal"}
+- {ar: "ضِدّ", tr: "ɖidd", en: "against"}
+- {ar: "رفع", tr: "ráfa3", en: "he raised"}
+- {ar: "أغْلبية", tr: "aɣlabíyyi", en: "majority"}
+- {ar: "تّفق مع", tr: "ttáfaʔ ma3", en: "he agreed with"}
+- {ar: "نْتخب", tr: "ntáxab", en: "he elected"}
+- {ar: "إسْتاذ", tr: "istēz", en: "teacher; Mr (polite)"}
+exercise1:
+- {ar: "كِلّ ما بْشوفو، بْيِحْكيني عن الطّقِس.", tr: "kill ma bšūfu, byiɧkīni 3an iʈʈáʔis.", en: "Every time I see him, he talks to me about the weather."}
+- {ar: "بْنظري، هَيْدا الاِقْتِراح مْنيح.", tr: "b-náʐari, háyda -lʔiqtirāɧ mnīɧ.", en: "In my view, this proposal is good."}
+- {ar: "قدّيْ بْيِكلِّف الأجار؟", tr: "ʔaddē bikállif ilʔajār?", en: "How much does the rent cost?"}
+- {ar: "إنْتَ معي أو ضِدّي؟", tr: "ínta má3i aw ɖíddi?", en: "Are you with me or against me?"}
+- {ar: "تّفقْنا: السّبِت السّاعة عشرة.", tr: "ttafáʔna: issábit issē3a 3ášra.", en: "Agreed: Saturday at ten."}
+exercise2:
+- {en: "In my view, we have to paint the roof.", ar: "بْنظري، لازِم نِدْهن السّطِح.", tr: "b-náʐari, lēzim nídhan issáʈiɧ.", gaps: [1]}
+- {en: "How much does it cost?", ar: "قدّيْ بْيِكلِّف؟", tr: "ʔaddē bikállif?", gaps: [2]}
+- {en: "I'm for the proposal.", ar: "أنا مع الاِقْتِراح.", tr: "ána ma3 ilʔiqtirāɧ.", gaps: [3]}
+- {en: "I'm against!", ar: "أنا ضِدّ!", tr: "ána ɖidd!", gaps: [2]}
+- {en: "Raise your hands.", ar: "اِرْفعوا إيدْكُن.", tr: "írfa3u īdkun.", gaps: [1]}

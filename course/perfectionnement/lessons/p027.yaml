@@ -1,0 +1,143 @@
+n: 127
+title: {en: "A raise", ar: "زَوْدِة", tr: "záwdi"}
+setting: >-
+  Saturday 22 January, six in the morning, at the bakery. The ovens are hot, the queue is forming outside… and
+  Samīr is sitting on a sack of flour with his arms folded.
+dialogue:
+- who: rim
+  ar: سمير؟ ليْش قاعِد؟ العجين مِش جاهِز!
+  tr: samīr? lēš ʔē3id? il3ajīn miš jēhiz!
+  en: Samīr? Why are you sitting down? The dough isn't ready!
+- who: samir
+  ar: أنا مِش مْكمِّل اليوْم. بِدّي إحْكي مع المُدير.
+  tr: ána miš mkámmil ilyōm. bíddi íɧki ma3 ilmudīr.
+  en: I'm not carrying on today. I want to talk to the boss.
+- who: abu_rim
+  ar: المُدير؟ أنا المُدير! شو في؟
+  tr: ilmudīr? ána -lmudīr! šū fī?
+  en: The boss? I'm the boss! What's the matter?
+- who: samir
+  ar: صرْلي سِنْتيْن بِشْتِغِل هوْن. الدَّوام بِاللّيْل صعْب، والتِّنْضيف بعْد الشِّغِل أصْعب… وما أخدِت ولا زَوْدِة.
+  tr: ʂárli sintēn bištíɣil hōn. iddawēm bi-llēl ʂa3b, w ittinɖīf ba3d iššíɣil áʂ3ab… w ma axádit wála záwdi.
+  en: I've been working here for two years. The night shift is hard, and cleaning up after work is harder… and I haven't had a single raise.
+- who: abu_rim
+  ar: زَوْدِة؟ بِهالأيّام؟
+  tr: záwdi? b-ha-lʔayyēm?
+  en: A raise? These days?
+- who: samir
+  ar: هالأيّام صعْبِة عالكِلّ، يا مْعلِّم. بسّ المنْقوشِة صار سِعْرا أغْلى… والمعاش لأ.
+  tr: ha-lʔayyēm ʂá3bi 3a-lkill, ya m3állim. bass ilmanʔūši ʂār sí3ra áɣla… w ilma3āš laʔ.
+  en: These days are hard for everyone, boss. But the manʔūshe has got more expensive… and the wages haven't.
+- who: samir
+  ar: وإمّي بِالشّام بْتِسْتنّى مصاري مِنّي كِلّ شهِر.
+  tr: w ímmi bi-ššām btistánna maʂāri mínni kill šáhir.
+  en: And my mother in Damascus waits for money from me every month.
+- who: abu_rim
+  stage: more gently
+  ar: بعْرِف يا إبْني… بعْرِف.
+  tr: bá3rif ya íbni… bá3rif.
+  en: I know, son… I know.
+- who: rim
+  ar: بَيّي، معو حقّ.
+  tr: báyyi, má3u ɧaʔʔ.
+  en: Dad, he's right.
+- who: abu_rim
+  ar: وإنْتي مع مين؟ مع بَيِّك أو مع العُمّال؟
+  tr: w ínti ma3 mīn? ma3 báyyik aw ma3 il3ummēl?
+  en: And whose side are you on? Your father's or the workers'?
+- who: rim
+  ar: مع المنْقوشِة. إذا سمير راح، مين بْيِعْمِل أطْيب منْقوشِة بِالحيّ؟
+  tr: ma3 ilmanʔūši. íza samīr rāɧ, mīn byá3mil áʈyab manʔūši bi-lɧayy?
+  en: The manʔūshe's. If Samīr goes, who'll make the best manʔūshe in the neighbourhood?
+- who: abu_rim
+  stage: after a long silence
+  ar: طيِّب… زَوْدِة صْغيرة.
+  tr: ʈáyyib… záwdi ʂɣīri.
+  en: All right… a small raise.
+- who: samir
+  ar: قدّيْ صْغيرة؟
+  tr: ʔaddē ʂɣīri?
+  en: How small?
+- who: abu_rim
+  ar: مْنِحْكي.
+  tr: mníɧki.
+  en: We'll talk.
+- who: samir
+  stage: getting up, smiling
+  ar: '"مْنِحْكي"؟ بِالشّام يَعْني "لأ"… بسّ بِالجمّيْزِة صِرِت بعْرِف إنّو يَعْني "أيْه"!'
+  tr: '"mníɧki"? bi-ššām yá3ni "laʔ"… bass bi-ljimmēzi ʂírit bá3rif ínnu yá3ni "ē"!'
+  en: '"We''ll talk"? In Damascus that means "no"… but in Gemmayzeh I''ve learnt that it means "yes"!'
+- who: rim
+  ar: وهلّق، يَلّا… العجين!
+  tr: w hállaʔ, yálla… il3ajīn!
+  en: And now, come on… the dough!
+- who: samir
+  ar: قبِل العجين… قهْوِة. أنا عامِل جْديد، بِمعاش جْديد!
+  tr: ʔábil il3ajīn… ʔáhwi. ána 3āmil jdīd, b-ma3āš jdīd!
+  en: Before the dough… coffee. I'm a new worker, with a new salary!
+notes:
+- line: 2
+  at: 3
+  text: >-
+    {مْكمِّل|mkámmil} carrying on: the participle of kámmal (lesson 94). miš mkámmil, I'm stopping.
+- line: 4
+  at: 5
+  text: >-
+    {الدَّوام|iddawēm} working hours, the shift: iddawēm bi-llēl, the night shift. A verbal noun or a noun of
+    action can be the subject of a sentence, as in English: iddawēm… ʂa3b, the shift… is hard.
+- line: 4
+  at: 8
+  text: >-
+    {التِّنْضيف|ittinɖīf} cleaning, the cleaning: the verbal noun of náɖɖaf (lesson 76: Measure II makes ti-CCīC).
+    ittinɖīf ba3d iššíɣil áʂ3ab, cleaning up after work is harder.
+- line: 4
+  at: 15
+  text: >-
+    {زَوْدِة|záwdi} a raise, "an increase": from zēd he added (P4).
+- line: 6
+  at: 5
+  text: >-
+    {مْعلِّم|m3állim} boss, master: the way workers and customers address the owner, the driver, the craftsman.
+- line: 10
+  at: 8
+  text: >-
+    {العُمّال|il3ummēl} the workers: plural of {عامِل|3āmil} worker.
+- line: 15
+  at: 7
+  text: >-
+    {صِرِت بعْرِف|ʂírit bá3rif} I've come to know, I now know: ʂār + verb (P20).
+boxes:
+- title: "Words of the theme: work and jobs"
+  text: >-
+    {شِغِل|šíɣil} work, job · {وَظيفِة|waʐīfi} job, post · {شْتغل|štáɣal} to work · {دَوام|dawēm} working hours ·
+    {دَوام كامِل|dawēm kēmil} full-time · {نُصّ دَوام|nuʂʂ dawēm} part-time · {مكْتب|máktab} office ·
+    {شِرْكِة|šírki} company · {مُدير|mudīr} boss, manager · {زميل، زُملا|zamīl, zúmala} colleague, colleagues ·
+    {مْوَظّف|mwáʐʐaf} employee · {عامِل، عُمّال|3āmil, 3ummēl} worker, workers · {معاش|ma3āš} salary ·
+    {زَوْدِة|záwdi} raise · {ترْقْيِة|tárʔyi} promotion · {قبض|ʔábaɖ} to get paid · {يوْم القبِض|yōm ilʔábiɖ} payday ·
+    {خِبْرة|xíbra} experience · {قابل|ʔābal} to interview · {وَظّف|wáʐʐaf} to employ · {طرد|ʈárad} to fire ·
+    {سْتقال|staʔāl} to resign · {تْقاعد|tʔā3ad} to retire · {عاطِل عن العمل|3āʈil 3an il3ámal} unemployed ·
+    {خبّاز|xabbāz} baker · {طبّاخ|ʈabbāx} cook · {نجّار|najjār} carpenter · {مْهنْدِس|mhándis} engineer ·
+    {مُحاسِب|muɧāsib} accountant · {حلّاق|ɧallāʔ} barber.
+culture: >-
+  Since the crisis of 2019, wages in Lebanon have been renegotiated again and again, often informally, between a
+  boss and a worker who know each other well. In small family businesses like a neighbourhood bakery, the
+  conversation is rarely about contracts: it is about loyalty, respect… and who makes the best manʔūshe.
+words:
+- {ar: "زَوْدِة", tr: "záwdi", en: "raise"}
+- {ar: "مْكمِّل", tr: "mkámmil", en: "carrying on"}
+- {ar: "دَوام", tr: "dawēm", en: "working hours, shift"}
+- {ar: "تِنْضيف", tr: "tinɖīf", en: "cleaning"}
+- {ar: "مْعلِّم", tr: "m3állim", en: "boss (as a form of address); master"}
+- {ar: "عامِل", tr: "3āmil", en: "worker (pl 3ummēl)"}
+exercise1:
+- {ar: "الدَّوام بِاللّيْل كْتير صعْب.", tr: "iddawēm bi-llēl ktīr ʂa3b.", en: "The night shift is very hard."}
+- {ar: "أخدِت زَوْدِة هالشّهِر!", tr: "axádit záwdi ha-ššáhir!", en: "I got a raise this month!"}
+- {ar: "التِّنْضيف بعْد الأكِل عليْك.", tr: "ittinɖīf ba3d ilʔákil 3alēk.", en: "Cleaning up after the meal is your job."}
+- {ar: "إنْتَ مِش مْكمِّل؟", tr: "ínta miš mkámmil?", en: "Aren't you carrying on?"}
+- {ar: "صرْلي سنِة بِشْتِغِل بِهالشِّرْكِة.", tr: "ʂárli síni bištíɣil b-ha-ššírki.", en: "I've been working for this company for a year."}
+exercise2:
+- {en: "I want to talk to the boss.", ar: "بِدّي إحْكي مع المُدير.", tr: "bíddi íɧki ma3 ilmudīr.", gaps: [4]}
+- {en: "The night shift is hard.", ar: "الدَّوام بِاللّيْل صعْب.", tr: "iddawēm bi-llēl ʂa3b.", gaps: [1]}
+- {en: "I haven't had a single raise.", ar: "ما أخدِت ولا زَوْدِة.", tr: "ma axádit wála záwdi.", gaps: [4]}
+- {en: "Whose side are you on?", ar: "إنْتي مع مين؟", tr: "ínti ma3 mīn?", gaps: [2, 3]}
+- {en: "A new worker.", ar: "عامِل جْديد.", tr: "3āmil jdīd.", gaps: [1]}

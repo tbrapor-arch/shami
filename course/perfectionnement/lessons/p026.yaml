@@ -1,0 +1,154 @@
+n: 126
+title: {en: "On the radio", ar: "عالرّادْيو", tr: "3a-rrādyō"}
+setting: >-
+  Thursday 20 January, half past seven in the morning. A second storm has hit Beirut. Rāmi drives Adam to his school in
+  Ashrafieh on his way to Hamra, in Abu Ali's old taxi, with the radio on.
+dialogue:
+- who: radio
+  ar: 'صباح الخيْر. الطّقِس اليوْم بِشِع: شِتا، وهَوا قَوي، ودرجِة الحرارة تْمانْيِة.'
+  tr: 'ʂabāɧ ilxēr. iʈʈáʔis ilyōm bíši3: šíta, w háwa ʔáwi, w dárajit ilɧarāra tmēnyi.'
+  en: 'Good morning. The weather today is awful: rain, strong wind, and a temperature of eight degrees.'
+- who: rami
+  ar: سْمِعِت؟ قالوا إنّو الطّقِس بِشِع.
+  tr: smí3it? ʔālu ínnu iʈʈáʔis bíši3.
+  en: Did you hear? They said the weather is awful.
+- who: adam
+  stage: wiping the misted-up window
+  ar: ما بدّا رادْيو. شوف الشِّبّاك!
+  tr: ma bádda rādyō. šūf iššibbēk!
+  en: You don't need a radio for that. Look out of the window!
+- who: radio
+  ar: وعالجبل، التّلِج نازِل فوْق الألْف مِتِر، وطريق الجبل مسكّرة.
+  tr: w 3a-ljábal, ittálij nēzil fōʔ ilʔalf mítir, w ʈarīʔ iljábal msákkra.
+  en: And in the mountains, snow is falling above a thousand metres, and the mountain road is closed.
+- who: adam
+  ar: وبيْروت؟ شو بيقولوا عن بيْروت؟
+  tr: w bērūt? šū biʔūlu 3an bērūt?
+  en: And Beirut? What are they saying about Beirut?
+- who: radio
+  ar: وبِبيْروت، في فَيَضان بِالشَّوارِع الواطْيِة، والعجْقة كْبيرة.
+  tr: w b-bērūt, fī fayaɖān bi-ššawēri3 ilwāʈyi, w il3ájʔa kbīri.
+  en: And in Beirut, there's flooding in the low-lying streets, and the traffic is heavy.
+- who: rami
+  ar: بيقولوا إنّو في فَيَضان… ونِحْنا بِشارِع واطي.
+  tr: biʔūlu ínnu fī fayaɖān… w níɧna b-šēri3 wāʈi.
+  en: They say there's flooding… and we're in a low-lying street.
+- who: radio
+  ar: والدّوْلِة بْتِطْلُب مِن المُواطْنين يِبْقوا بِالبيْت.
+  tr: w iddáwli btíʈlub min ilmuwāʈnīn yíbʔu bi-lbēt.
+  en: And the authorities are asking citizens to stay at home.
+- who: adam
+  ar: ونِحْنا؟ مِش مُواطْنين؟
+  tr: w níɧna? miš muwāʈnīn?
+  en: And us? Aren't we citizens?
+- who: rami
+  ar: نِحْنا مِش مُواطْنين اليوْم. نِحْنا مْوَظّفين!
+  tr: níɧna miš muwāʈnīn ilyōm. níɧna mwaʐʐafīn!
+  en: We're not citizens today. We're employees!
+- who: adam
+  ar: وقالوا أيّا ساعة بْتِخْلص العاصْفِة؟
+  tr: w ʔālu áyya sē3a btíxlaʂ il3āʂfi?
+  en: And did they say what time the storm will end?
+- who: radio
+  ar: وحسب التّوقُّعات، العاصْفِة رح تِبْقى لَبُكْرا بِاللّيْل.
+  tr: w ɧásab ittawaʔʔu3āt, il3āʂfi raɧ tíbʔa la-búkra bi-llēl.
+  en: And according to the forecast, the storm will last until tomorrow night.
+- who: rami
+  stage: his phone rings
+  ar: أهْلا تيْتة… أيْه… أيْه… أكيد.
+  tr: áhla tēta… ē… ē… akīd.
+  en: Hello, Grandma… yes… yes… of course.
+- who: adam
+  ar: شو قالِت؟
+  tr: šū ʔālit?
+  en: What did she say?
+- who: rami
+  ar: قالِت إنّو رِكْبِتا بْتْقول إنّو العاصْفِة بْتِخْلص اليوْم الضُّهُر.
+  tr: ʔālit ínnu ríkbita btʔūl ínnu il3āʂfi btíxlaʂ ilyōm iɖɖúhur.
+  en: She said her knee says the storm will end today at noon.
+- who: adam
+  ar: والرّادْيو بيقول بُكْرا بِاللّيْل. مين مِنْصدِّق؟
+  tr: w irrādyō byʔūl búkra bi-llēl. mīn minʂáddiʔ?
+  en: And the radio says tomorrow night. Who do we believe?
+- who: radio
+  stage: at noon, the sun comes out over the city
+  ar: 'خبر جْديد: الشّمِس طِلْعِت فوْق بيْروت… قبِل التّوقُّعات.'
+  tr: 'xábar jdīd: iššámis ʈíl3it fōʔ bērūt… ʔábil ittawaʔʔu3āt.'
+  en: 'News just in: the sun has come out over Beirut… ahead of the forecast.'
+- who: rami
+  ar: لازِم تيْتة تِشْتِغِل بِالرّادْيو!
+  tr: lēzim tēta tíštiɣil bi-rrādyō!
+  en: Grandma should work for the radio!
+- who: adam
+  ar: هِيِّ ورِكْبِتا!
+  tr: híyyi w ríkbita!
+  en: Her and her knee!
+notes:
+- line: 1
+  at: 9
+  text: >-
+    {درجِة الحرارة|dárajit ilɧarāra} the temperature, "the degree of heat": {حرارة|ɧarāra} heat.
+- line: 2
+  at: 2
+  text: >-
+    {قالوا إنّو|ʔālu ínnu} they said that: reporting with ʔāl + ínnu (lesson 52). Here "they" is the radio, people in
+    general.
+- line: 4
+  at: 3
+  text: >-
+    {نازِل|nēzil} coming down, falling: the participle of nízil. ittálij nēzil, it's snowing.
+- line: 5
+  at: 3
+  text: >-
+    {بيقولوا|biʔūlu} they say, people say: for what is being said now (lesson 45). biʔūlu ínnu…, they say that…
+- line: 6
+  at: 2
+  text: >-
+    {فَيَضان|fayaɖān} a flood. {الواطْيِة|ilwāʈyi} low, low-lying (f): wāʈi (P15).
+- line: 12
+  at: 1
+  text: >-
+    {حسب التّوقُّعات|ɧásab ittawaʔʔu3āt} according to the forecast: {حسب|ɧásab} according to;
+    {توقُّعات|tawaʔʔu3āt} forecasts, expectations.
+- line: 15
+  at: 3
+  text: >-
+    {رِكْبِتا|ríkbita} her knee: {رِكْبِة|ríkbi} knee, + -a (lesson 51).
+boxes:
+- title: "Words of the theme: weather"
+  text: >-
+    {طقِس، جَوّ|ʈáʔis, jaww} weather · {حِلو، بِشِع|ɧílu, bíši3} nice, awful · {شمِس|šámis} sun · {غيْمِة|ɣēmi}
+    cloud · {شِتا|šíta} rain · {شتّت|šáttit} it rained · {هَوا|háwa} wind · {هبّ|habb} to blow · {تلِج|tálij} snow ·
+    {برد|bárad} hail · {ضباب|ɖabāb} fog · {عاصْفِة، عَواصِف|3āʂfi, 3awāʂif} storm, storms · {برِق|báriʔ} lightning ·
+    {رعِد|rá3id} thunder · {فَيَضان|fayaɖān} flood · {شوْب|šōb} heat · {برِد|bárid} cold · {دفا|dáfa} warmth ·
+    {درجِة الحرارة|dárajit ilɧarāra} temperature · {توقُّعات الجَوّ|tawaʔʔu3āt ijjaww} weather forecast ·
+    {النّشْرة الجَوِيِّة|innášra -ljawwíyyi} weather report · {رُطِب|rúʈib} humid · {ناشِف|nēšif} dry ·
+    {مُناخ|munēx} climate · {سما|sáma} sky · {شِتي|šíti} winter.
+culture: >-
+  Beirut's winters are mild but stormy: a few days of violent rain and wind each month flood the low streets and the
+  coastal motorway, while the mountains an hour away turn white. Then the sun comes back, often the same day, and
+  the city dries out as if nothing had happened.
+words:
+- {ar: "رادْيو", tr: "rādyō", en: "radio"}
+- {ar: "بِشِع", tr: "bíši3", en: "awful, ugly"}
+- {ar: "شِتا", tr: "šíta", en: "rain"}
+- {ar: "درجِة الحرارة", tr: "dárajit ilɧarāra", en: "temperature"}
+- {ar: "نازِل", tr: "nēzil", en: "coming down, falling"}
+- {ar: "فَيَضان", tr: "fayaɖān", en: "flood"}
+- {ar: "حسب", tr: "ɧásab", en: "according to"}
+- {ar: "مُواطِن", tr: "muwāʈin", en: "citizen"}
+- {ar: "مْوَظّف", tr: "mwáʐʐaf", en: "employee"}
+- {ar: "توقُّعات", tr: "tawaʔʔu3āt", en: "forecast, expectations"}
+- {ar: "ضُهُر", tr: "ɖúhur", en: "noon"}
+exercise1:
+- {ar: "قالوا عالرّادْيو إنّو رح تْشتي.", tr: "ʔālu 3a-rrādyō ínnu raɧ tšáti.", en: "They said on the radio that it's going to rain."}
+- {ar: "التّلِج نازِل عالجبل.", tr: "ittálij nēzil 3a-ljábal.", en: "It's snowing in the mountains."}
+- {ar: "حسب الحكيم، لازِم إرْتاح.", tr: "ɧásab ilɧakīm, lēzim irtēɧ.", en: "According to the doctor, I need to rest."}
+- {ar: "قدّيْ درجِة الحرارة اليوْم؟", tr: "ʔaddē dárajit ilɧarāra -lyōm?", en: "What's the temperature today?"}
+- {ar: "بيقولوا إنّو الصّيْف رح يْكون شوْب كْتير.", tr: "biʔūlu ínnu iʂʂēf raɧ ykūn šōb ktīr.", en: "They say the summer is going to be very hot."}
+exercise2:
+- {en: "They said the weather is awful.", ar: "قالوا إنّو الطّقِس بِشِع.", tr: "ʔālu ínnu iʈʈáʔis bíši3.", gaps: [1, 4]}
+- {en: "Strong wind.", ar: "هَوا قَوي.", tr: "háwa ʔáwi.", gaps: [1]}
+- {en: "According to the forecast.", ar: "حسب التّوقُّعات.", tr: "ɧásab ittawaʔʔu3āt.", gaps: [1]}
+- {en: "Who do we believe?", ar: "مين مِنْصدِّق؟", tr: "mīn minʂáddiʔ?", gaps: [2]}
+- {en: "Her and her knee!", ar: "هِيِّ ورِكْبِتا!", tr: "híyyi w ríkbita!", gaps: [2]}
