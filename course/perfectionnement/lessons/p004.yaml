@@ -73,8 +73,8 @@ notes:
 - line: 1
   at: 3
   text: >-
-    {تْأخّرِت|tʔaxxárit} I'm late, "I got delayed": {تْأخّر|tʔáxxar} he was late. Its participle: {مِتْأخِّر|mitʔáxxir}
-    late. {عجْقة|3ájʔa} a traffic jam, a crowd.
+    {تْأخّرِت|tʔaxxárit} I'm late, "I got delayed": {تْأخّر|tʔáxxar} he was late (lesson 58). Its participle: {مِتْأخِّر|mitʔáxxir}
+    late. {عجْقة|3ájʔa} a traffic jam, a crowd (lesson 13).
 - line: 2
   at: 3
   text: >-
@@ -105,8 +105,6 @@ culture: >-
   and the person in front of them. Emigrants come home with a fourth layer: the English of Canada or Australia,
   the Portuguese of Brazil, the Spanish of Argentina.
 words:
-- {ar: "تْأخّر", tr: "tʔáxxar", en: "he was late, delayed"}
-- {ar: "عجْقة", tr: "3ájʔa", en: "traffic jam, crowd"}
 - {ar: "زاد", tr: "zēd", en: "he added, increased"}
 - {ar: "جِمْلِة", tr: "jímli", en: "sentence"}
 - {ar: "وِجّ", tr: "wijj", en: "face"}

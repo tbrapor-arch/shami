@@ -1,0 +1,123 @@
+n: 113
+title: {en: "The rings", ar: "الخْواتِم", tr: "ilxwātim"}
+setting: >-
+  Saturday 25 September, the gold market in Bourj Hammoud. Adam and Rīm have come to choose their engagement rings,
+  with Tēta, who has bought gold in this street for sixty years.
+dialogue:
+- who: jeweller
+  ar: أهْلا وسهْلا! خْواتِم خُطْبِة؟ مبْروك!
+  tr: áhla w sáhla! xwātim xúʈbi? mabrūk!
+  en: Welcome! Engagement rings? Congratulations!
+- who: rim
+  ar: بدّْنا شي بسيط، مِش كْتير غالي.
+  tr: báddna šī basīʈ, miš ktīr ɣāli.
+  en: We'd like something simple, not too expensive.
+- who: jeweller
+  ar: هَيْدا دهب أصْفر، وهَيْدا دهب أبْيض.
+  tr: háyda dáhab áʂfar, w háyda dáhab ábyaɖ.
+  en: This is yellow gold, and this is white gold.
+- who: adam
+  ar: بْقدّيْ هَيْدا؟
+  tr: bʔaddē háyda?
+  en: How much is this one?
+- who: jeweller
+  ar: هَيْدا لَلعروس بِتْمنْمِيت دوْلار، وهَيْدا لَلعريس بِسِتّمِيت.
+  tr: háyda la-l3arūs b-tmanmīt dólar, w háyda la-l3arīs b-sittmīt.
+  en: This one, for the bride, is eight hundred dollars, and this one, for the groom, six hundred.
+- who: teta
+  stage: moving Adam aside
+  ar: لأ، لأ. إذا بِتْنزِّل، مْناخُد الاتْنين.
+  tr: laʔ, laʔ. íza bitnázzil, mnēxud litnīn.
+  en: No, no. If you bring the price down, we'll take both.
+- who: jeweller
+  ar: يا حجِّة، هَيْدا سِعِر الدّهب اليوْم!
+  tr: ya ɧájji, háyda sí3ir iddáhab ilyōm!
+  en: Madam, that's today's price of gold!
+- who: teta
+  ar: وإذا ما بِتْنزِّل، مِنْروح عالمحلّ يَلّي حدّك.
+  tr: w íza ma bitnázzil, minrūɧ 3a-lmaɧáll yálli ɧáddak.
+  en: And if you don't bring it down, we'll go to the shop next door.
+- who: jeweller
+  ar: طيِّب… إلْكُن، ألْف وتْلِتْمِيِّة لَلاتْنين.
+  tr: ʈáyyib… ílkun, alf w tlitmíyyi la-litnīn.
+  en: All right… for you, one thousand three hundred for both.
+- who: teta
+  ar: ألْف ومِيتيْن. وبْجيبْلك صحِن مُجدّرة.
+  tr: alf w mītēn. w bjíblak ʂáɧin mujáddara.
+  en: One thousand two hundred. And I'll bring you a plate of mujaddara.
+- who: jeweller
+  ar: مُجدّرة؟ … ماشي، ألْف ومِيتيْن!
+  tr: mujáddara? … mēši, alf w mītēn!
+  en: Mujaddara? … Fine, one thousand two hundred!
+- who: adam
+  stage: quietly, to Rīm
+  ar: لَوْ كِنْت لَحالي، كِنْت دفعِت ألْف وأرْبعمِيِّة.
+  tr: law kint la-ɧāli, kint dafá3it alf w arba3míyyi.
+  en: If I'd been on my own, I'd have paid one thousand four hundred.
+- who: rim
+  ar: لهيك تيْتك معنا.
+  tr: la-hēk tētak má3na.
+  en: That's why your grandmother is with us.
+- who: jeweller
+  stage: handing over the little box
+  ar: مبْروك… وما تِنْسوا المُجدّرة!
+  tr: mabrūk… w ma tínsu -lmujáddara!
+  en: Congratulations… and don't forget the mujaddara!
+- who: teta
+  ar: أبداً! بِتاكُلا قبِل العِرِس.
+  tr: ábadan! btēkula ʔábil il3íris.
+  en: Never! You'll eat it before the wedding.
+notes:
+- line: 1
+  at: 3
+  text: >-
+    {خْواتِم|xwātim} rings: plural of {خاتِم|xātim} a ring.
+- line: 5
+  at: 3
+  text: >-
+    {بِتْمنْمِيت|b-tmanmīt} for eight hundred: {تْمنْمِيِّة|tmanmíyyi} 800, shortened to tmanmīt before a noun, like
+    sittmīt (lesson 54).
+- line: 6
+  at: 3
+  text: >-
+    {إذا بِتْنزِّل|íza bitnázzil} if you lower (the price): íza + b-imperfect, for a real condition right now. {نزّل|
+    názzal} he brought down, lowered.
+- line: 7
+  at: 1
+  text: >-
+    {يا حجِّة|ya ɧájji} madam: a respectful way to address an older woman (to a man: ya ɧajj).
+- line: 8
+  at: 5
+  text: >-
+    {المحلّ|ilmaɧáll} the shop, the place.
+- line: 9
+  at: 2
+  text: >-
+    {إلْكُن|ílkun} for you (pl), "to you": il- + -kun, as in ílak (lesson 44).
+- line: 12
+  at: 1
+  text: >-
+    {لَوْ كِنْت… كِنْت دفعِت|law kint… kint dafá3it} if I had been…, I would have paid: law + kēn, then kēn + perfect.
+culture: >-
+  The gold souks of Bourj Hammoud, Beirut's Armenian quarter, and of downtown Beirut are where Lebanese families buy
+  engagement rings and wedding gold. Prices follow the world price of gold by the gram, plus the craftsman's work,
+  and that second part is where a grandmother earns her reputation.
+words:
+- {ar: "خاتِم", tr: "xātim", en: "ring (pl xwātim)"}
+- {ar: "دهب", tr: "dáhab", en: "gold"}
+- {ar: "نزّل", tr: "názzal", en: "he lowered, brought down"}
+- {ar: "حجِّة", tr: "ɧájji", en: "madam (to an older woman)"}
+- {ar: "تْمنْمِيِّة", tr: "tmanmíyyi", en: "eight hundred"}
+- {ar: "تْلِتْمِيِّة", tr: "tlitmíyyi", en: "three hundred"}
+exercise1:
+- {ar: "إذا بِتْنزِّل شْوَيّ، باخْدو.", tr: "íza bitnázzil šwayy, bēxdu.", en: "If you bring it down a bit, I'll take it."}
+- {ar: "هالخاتِم غالي كْتير.", tr: "ha-lxātim ɣāli ktīr.", en: "This ring is very expensive."}
+- {ar: "قدّيْ سِعِر الكيلو؟", tr: "ʔaddē sí3ir ilkīlu?", en: "What's the price per kilo?"}
+- {ar: "المحلّ مسكّر يوْم الأحد.", tr: "ilmaɧáll msákkar yōm ilʔáɧad.", en: "The shop is closed on Sundays."}
+- {ar: "لَوْ كِنْت إعْرِف، كِنْت جيت.", tr: "law kint í3rif, kint jīt.", en: "If I'd known, I'd have come."}
+exercise2:
+- {en: "Engagement rings.", ar: "خْواتِم خُطْبِة.", tr: "xwātim xúʈbi.", gaps: [1]}
+- {en: "Not too expensive.", ar: "مِش كْتير غالي.", tr: "miš ktīr ɣāli.", gaps: [3]}
+- {en: "If you bring it down, we'll take both.", ar: "إذا بِتْنزِّل، مْناخُد الاتْنين.", tr: "íza bitnázzil, mnēxud litnīn.", gaps: [2]}
+- {en: "Today's price of gold.", ar: "سِعِر الدّهب اليوْم.", tr: "sí3ir iddáhab ilyōm.", gaps: [1, 2]}
+- {en: "That's why.", ar: "لهيك.", tr: "la-hēk.", gaps: [1]}

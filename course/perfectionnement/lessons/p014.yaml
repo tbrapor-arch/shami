@@ -1,0 +1,89 @@
+n: 114
+review: true
+title: {en: "Revision 2", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of "ifs": the real ones with íza, the imagined ones with law, and the regrets with kēn lēzim. And a ring,
+  at the end of it.
+setting: >-
+  Sunday 26 September, evening. Adam writes in his diary. On his desk, a little box from Bourj Hammoud.
+dialogue:
+- who: adam
+  ar: الثّلاثا، رامي قلّي عالكوْرْنيش "إذا قال لأ، بْيِقول أيْه بعْد جِمْعة". ما كان لازِم خاف.
+  tr: ittalēta, rāmi ʔálli 3a-lkōrnīš "íza ʔāl laʔ, byʔūl ē ba3d jím3a". ma kēn lēzim xāf.
+  en: On Tuesday, on the Corniche, Rāmi told me "if he says no, he'll say yes a week later". I shouldn't have been scared.
+- who: adam
+  ar: الخميس، تيْتة وإمّ رامي علّموني الشّغْلات… والقهْوِة ما بْتِنْشِرب إلّا بعْد الجّواب.
+  tr: ilxamīs, tēta w imm rāmi 3allamūni -ššaɣlēt… w ilʔáhwi ma btinšírib ílla ba3d ijjawēb.
+  en: On Thursday, Grandma and Imm Rāmi taught me the rules… and the coffee isn't drunk until after the answer.
+- who: adam
+  ar: 'السّبِت، بابا قلّي: "لَوْ ما سافرِت، ما كان في آدم."'
+  tr: 'issábit, bāba ʔálli: "law ma sēfarit, ma kēn fī ādam."'
+  en: 'On Saturday, Dad said to me: "If I hadn''t left, there''d be no Adam."'
+- who: adam
+  ar: والأحد، أبو ريم سألْني عن منْقوشِة محْروقة… وشْرِبْنا القهْوِة.
+  tr: w ilʔáɧad, ábu rīm saʔálni 3an manʔūši maɧrūʔa… w šríbna -lʔáhwi.
+  en: And on Sunday, Abu Rīm asked me about a burnt manʔūshe… and we drank the coffee.
+- who: adam
+  ar: واليوْم، الخاتِم بِإيد ريم. لَوْ ما تيْتة، كان سِعْرُن أغْلى بِمِيتيْن دوْلار.
+  tr: w ilyōm, ilxātim b-īd rīm. law ma tēta, kēn sí3run áɣla b-mītēn dólar.
+  en: And today the ring is on Rīm's hand. If it weren't for Grandma, the rings would have cost two hundred dollars more.
+notes:
+- line: 2
+  at: 9
+  text: >-
+    {بْتِنْشِرب|btinšírib} is drunk: n- + širib, the passive (P6). ma btinšírib ílla ba3d ijjawēb, it isn't drunk until
+    after the answer.
+- line: 5
+  at: 10
+  text: >-
+    {أغْلى بِمِيتيْن|áɣla b-mītēn} two hundred more expensive: {أغْلى|áɣla} more expensive, from ɣāli; b- for the
+    difference.
+review_sections:
+- title: "1 íza: real conditions"
+  text: >-
+    íza + perfect for what may happen; íza + b-imperfect or a participle for what is true now.
+  rows:
+  - ["إذا قال لأ، شو بعْمِل؟", "íza ʔāl laʔ, šū bá3mil?", "if he says no, what do I do? (P8)"]
+  - ["إذا خايِف، خُد تيْتة معك", "íza xāyif, xud tēta má3ak", "if you're scared, take Grandma"]
+  - ["إذا بِتْنزِّل، مْناخُد الاتْنين", "íza bitnázzil, mnēxud litnīn", "if you lower the price, we'll take both (P13)"]
+  - ["إلّا إذا", "ílla íza", "unless (P9)"]
+- title: "2 law: unreal conditions"
+  text: >-
+    law + kēn (or law ma + perfect) for what isn't or wasn't so; the answer with kēn.
+  rows:
+  - ["لَوْ كِنْت هوْن، كان أسْهل", "law kint hōn, kēn áshal", "if you were here, it would be easier (P10)"]
+  - ["لَوْ ما سافرِت، ما كان في آدم", "law ma sēfarit, ma kēn fī ādam", "if I hadn't left, there'd be no Adam"]
+  - ["لَوْ ما إنْتَ", "law ma ínta", "if it weren't for you"]
+  - ["لَوْ ما عجبْتو، ما كان علّمك", "law ma 3ajábtu, ma kēn 3államak", "if he didn't like you, he wouldn't have taught you (P8)"]
+- title: "3 Should have, could have"
+  rows:
+  - ["كان لازِم تْخبّْروني", "kēn lēzim txabbrūni", "you should have told me (P12)"]
+  - ["ما كان لازِم", "ma kēn lēzim", "you shouldn't have (P11)"]
+  - ["كان فيكُن تْصوّْروا", "kēn fīkun tʂáwwru", "you could have filmed"]
+- title: "4 A formal visit"
+  rows:
+  - ["نوّرْتونا! – البيْت مْنوّر بِأصْحابو", "nawwartūna! – ilbēt mnáwwar b-aʂɧābu", "what an honour! – the honour is ours (P11)"]
+  - ["هَيْدا شي صْغير", "háyda šī ʂɣīr", "just a little something"]
+  - ["لَوْ سمحْت", "law samáɧt", "if you'll allow me"]
+  - ["جايين نِطْلُب إيد…", "jēyīn níʈlub īd…", "we've come to ask for the hand of…"]
+- title: "5 Good news"
+  rows:
+  - ["مبْروك! – الله يْبارِك فيك", "mabrūk! – álla ybērik fīk", "congratulations! – thank you (P12)"]
+  - ["خْواتِم خُطْبِة", "xwātim xúʈbi", "engagement rings (P13)"]
+closing: >-
+  Two weeks of the Perfectionnement, and Adam and Rīm are engaged. Next week, the passive voice arrives with a
+  removal van: Karīm is moving back to Beirut.
+words:
+- {ar: "أغْلى", tr: "áɣla", en: "more expensive"}
+exercise1:
+- {ar: "إذا جيت بُكْرا، مْنِشْرب قهْوِة.", tr: "íza jīt búkra, mníšrab ʔáhwi.", en: "If you come tomorrow, we'll have coffee."}
+- {ar: "لَوْ كِنْت إعْرِف، ما كِنْت جيت.", tr: "law kint í3rif, ma kint jīt.", en: "If I'd known, I wouldn't have come."}
+- {ar: "كان لازِم تْروح عالحكيم.", tr: "kēn lēzim trūɧ 3a-lɧakīm.", en: "You should have gone to the doctor."}
+- {ar: "هَيْدا أغْلى مِن التّاني.", tr: "háyda áɣla min ittēni.", en: "This one is more expensive than the other."}
+- {ar: "ما بْروح إلّا إذا جيت.", tr: "ma brūɧ ílla íza jīt.", en: "I won't go unless you come."}
+exercise2:
+- {en: "If he says no?", ar: "إذا قال لأ؟", tr: "íza ʔāl laʔ?", gaps: [1]}
+- {en: "If you were here.", ar: "لَوْ كِنْت هوْن.", tr: "law kint hōn.", gaps: [1]}
+- {en: "You should have told me.", ar: "كان لازِم تْقِلّي.", tr: "kēn lēzim tʔílli.", gaps: [1, 2]}
+- {en: "You shouldn't have.", ar: "ما كان لازِم.", tr: "ma kēn lēzim.", gaps: [1]}
+- {en: "Congratulations!", ar: "مبْروك!", tr: "mabrūk!", gaps: [1]}

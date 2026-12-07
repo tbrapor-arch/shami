@@ -1,0 +1,128 @@
+n: 111
+title: {en: "The visit", ar: "الزْيارة", tr: "izzyāra"}
+setting: >-
+  Sunday 19 September, six o'clock sharp, Abu Rīm and Imm Rīm's living room above the bakery. Tēta, Abu Rāmi, Imm
+  Rāmi and Adam, in a suit, with a box of sweets and red roses. Abu Rāmi's phone is on the table, on speaker.
+dialogue:
+- who: imm_rim
+  ar: أهْلا وسهْلا، تْفضّلوا. نوّرْتونا!
+  tr: áhla w sáhla, tfáɖɖalu. nawwartūna!
+  en: Welcome, come in. What an honour!
+  lit: you-lit-us-up
+- who: abu_rami
+  ar: البيْت مْنوّر بِأصْحابو.
+  tr: ilbēt mnáwwar b-aʂɧābu.
+  en: The honour is ours.
+  lit: the-house lit-up with-its-people
+- who: teta
+  stage: handing over the sweets
+  ar: هَيْدا شي صْغير.
+  tr: háyda šī ʂɣīr.
+  en: Just a little something.
+- who: abu_rim
+  ar: يَعْطيكُن العافْيِة، ما كان لازِم.
+  tr: ya3ʈīkun il3āfyi, ma kēn lēzim.
+  en: Thank you, you shouldn't have.
+- who: abu_rami
+  ar: الطّقِس حِلو اليوْم، مِش هيك؟
+  tr: iʈʈáʔis ɧílu ilyōm, miš hēk?
+  en: Lovely weather today, isn't it?
+- who: abu_rim
+  ar: حِلو كْتير… بسّ شوْب شْوَيّ.
+  tr: ɧílu ktīr… bass šōb šwayy.
+  en: Very lovely… a bit hot, though.
+- who: rim
+  stage: bringing the coffee, without looking at Adam
+  ar: تْفضّلوا القهْوِة.
+  tr: tfáɖɖalu -lʔáhwi.
+  en: Here's the coffee.
+- who: abu_rami
+  stage: putting his cup down without touching it
+  ar: يا أبو ريم، لَوْ سمحْت… ما مْنِشْرب قهوِتْكُن إلّا إذا عطيْتونا ريم، لَإبِن خيّي آدم.
+  tr: ya ábu rīm, law samáɧt… ma mníšrab ʔáhūtkun ílla íza 3aʈaytūna rīm, la-íbn xáyyi ādam.
+  en: Abu Rīm, if you'll allow me… we won't drink your coffee unless you give us Rīm, for my brother's son Adam.
+- who: father
+  stage: from the phone
+  ar: وأنا كمان! مِن باريس!
+  tr: w ána kamēn! min bārīs!
+  en: And me too! From Paris!
+- who: abu_rim
+  stage: a long silence; he looks at Adam
+  ar: مْنِحْكي… بسّ قبِل ما جاوِب، عِنْدي سُؤال لَآدم.
+  tr: mníɧki… bass ʔábil ma jēwib, 3índi suʔāl la-ādam.
+  en: We'll talk… but before I answer, I have a question for Adam.
+- who: adam
+  stage: forgetting that he mustn't speak
+  ar: تْفضّل!
+  tr: tfáɖɖal!
+  en: Go ahead!
+- who: abu_rim
+  ar: المنْقوشِة يَلّي عْمِلْتا معي السِّنِة الماضْيِة… كانِت محْروقة أو لأ؟
+  tr: ilmanʔūši yálli 3mílta má3i issíni -lmāɖyi… kēnit maɧrūʔa aw laʔ?
+  en: The manʔūshe you made with me last year… was it burnt or not?
+- who: adam
+  ar: محْروقة، يا عمّي. كْتير.
+  tr: maɧrūʔa, ya 3ámmi. ktīr.
+  en: Burnt, uncle. Very.
+- who: abu_rim
+  ar: صادِق. هيك بدّي جوْز بِنْتي. اِشْربوا القهْوِة قبِل ما تِبْرد!
+  tr: ʂādiʔ. hēk báddi jōz bínti. íšrabu -lʔáhwi ʔábil ma tíbrad!
+  en: Honest. That's the kind of husband I want for my daughter. Drink your coffee before it gets cold!
+- who: teta
+  stage: standing up
+  ar: وأنا بْغنّي!
+  tr: w ána bɣánni!
+  en: And I'm singing!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {نوّرْتونا|nawwartūna} you've honoured us, "you've lit us up": from nūr, light. The answer: {مْنوّر بِأصْحابو|mnáwwar
+    b-aʂɧābu} it is lit up by its owners: aʂɧāb, plural of ʂāɧib (lesson 31).
+- line: 3
+  at: 2
+  text: >-
+    {شي صْغير|šī ʂɣīr} a little something: what you say when you hand over a present, however big.
+- line: 4
+  at: 3
+  text: >-
+    {ما كان لازِم|ma kēn lēzim} you shouldn't have, "it wasn't necessary": kēn lēzim, should have; ma kēn lēzim,
+    shouldn't have. More in P12.
+- line: 6
+  at: 4
+  text: >-
+    {شوْب|šōb} hot (weather).
+- line: 8
+  at: 4
+  text: >-
+    {لَوْ سمحْت|law samáɧt} if you please, if you'll allow me: law here is a polite "if".
+- line: 10
+  at: 5
+  text: >-
+    {جاوِب|jēwib} (I) answer: {جاوب|jēwab} he answered. ʔábil ma jēwib, before I answer.
+- line: 14
+  at: 1
+  text: >-
+    {صادِق|ʂādiʔ} honest, truthful.
+culture: >-
+  The ritual is a performance that everyone knows by heart: the visitors talk about the weather, the hosts insist on
+  coffee, the request is made in a formal sentence by the senior man, and the bride's father keeps everybody
+  waiting, if only for the pleasure of it. Some fathers ask a question first; the answer matters less than how it
+  is given.
+words:
+- {ar: "نوّر", tr: "náwwar", en: "he lit up; he honoured (nawwartūna)"}
+- {ar: "شوْب", tr: "šōb", en: "hot (weather)"}
+- {ar: "جاوب", tr: "jēwab", en: "he answered"}
+- {ar: "صادِق", tr: "ʂādiʔ", en: "honest"}
+exercise1:
+- {ar: "نوّرْتونا! تْفضّلوا.", tr: "nawwartūna! tfáɖɖalu.", en: "Welcome, what an honour! Come in."}
+- {ar: "اليوْم شوْب كْتير.", tr: "ilyōm šōb ktīr.", en: "It's very hot today."}
+- {ar: "ليْش ما جاوبِت عالتِّلِفوْن؟", tr: "lēš ma jēwabit 3a-ttelefōn?", en: "Why didn't you answer the phone?"}
+- {ar: "إشْرب الشّاي قبِل ما يِبْرد.", tr: "íšrab iššēy ʔábil ma yíbrad.", en: "Drink the tea before it gets cold."}
+- {ar: "هَيْدا شي صْغير، كِرْمالك.", tr: "háyda šī ʂɣīr, kirmēlak.", en: "This is a little something, for you."}
+exercise2:
+- {en: "What an honour!", ar: "نوّرْتونا!", tr: "nawwartūna!", gaps: [1]}
+- {en: "Just a little something.", ar: "هَيْدا شي صْغير.", tr: "háyda šī ʂɣīr.", gaps: [3]}
+- {en: "You shouldn't have.", ar: "ما كان لازِم.", tr: "ma kēn lēzim.", gaps: [3]}
+- {en: "Before I answer.", ar: "قبِل ما جاوِب.", tr: "ʔábil ma jēwib.", gaps: [3]}
+- {en: "Before it gets cold.", ar: "قبِل ما تِبْرد.", tr: "ʔábil ma tíbrad.", gaps: [3]}

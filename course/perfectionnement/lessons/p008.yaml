@@ -1,0 +1,118 @@
+n: 108
+title: {en: "If he says no", ar: "إذا قال لأ", tr: "íza ʔāl laʔ"}
+intro: >-
+  A new week, a new big point: "if". Lebanese has two ways to say it. íza for what may really happen, and law for
+  what is only imagined or did not happen. This week they come in every lesson.
+setting: >-
+  Tuesday 14 September, seven in the morning, the Corniche. Rāmi has kept his promise of "sport every day… from
+  tomorrow" for exactly three weeks. Today Adam runs with him, and thinks about Sunday.
+dialogue:
+- who: rami
+  ar: يَلّا، رْكُض! كمان خمْس دْقايِق بسّ.
+  tr: yálla, rkuɖ! kamēn xams dʔāyiʔ bass.
+  en: Come on, run! Only five more minutes.
+- who: adam
+  stage: stopping
+  ar: رامي… إذا قال لأ؟
+  tr: rāmi… íza ʔāl laʔ?
+  en: Rāmi… what if he says no?
+- who: rami
+  ar: مين؟
+  tr: mīn?
+  en: Who?
+- who: adam
+  ar: أبو ريم! إذا قال لأ، شو بعْمِل؟
+  tr: ábu rīm! íza ʔāl laʔ, šū bá3mil?
+  en: Abu Rīm! If he says no, what do I do?
+- who: rami
+  ar: إذا قال لأ، بْيِرْجع بْيِقول أيْه بعْد جِمْعة. هيك بْيِعْمِل كِلّ بَيّ.
+  tr: íza ʔāl laʔ, byírja3 byʔūl ē ba3d jím3a. hēk byá3mil kill bayy.
+  en: If he says no, he'll say yes a week later. Every father does that.
+- who: adam
+  ar: وإذا ما قال ولا شي؟ إذا قال بسّ "مْنِحْكي"؟
+  tr: w íza ma ʔāl wála šī? íza ʔāl bass "mníɧki"?
+  en: And if he doesn't say anything? If he just says "we'll talk"?
+- who: rami
+  ar: إذا قال "مْنِحْكي"، بْتِحْكوا. بسيطة.
+  tr: íza ʔāl "mníɧki", btíɧku. basīʈa.
+  en: If he says "we'll talk", you'll talk. Simple.
+- who: adam
+  ar: وإذا أنا ما عجبْتو؟
+  tr: w íza ána ma 3ajábtu?
+  en: And if he doesn't like me?
+- who: rami
+  ar: آدم! لَوْ ما عجبْتو، ما كان علّمك تِعْمِل عجين السّاعة خمْسِة الصُّبُح.
+  tr: ādam! law ma 3ajábtu, ma kēn 3államak tá3mil 3ajīn issē3a xámsi -ʂʂúbuɧ.
+  en: Adam! If he didn't like you, he wouldn't have taught you to make dough at five in the morning.
+- who: adam
+  ar: معك حقّ.
+  tr: má3ak ɧaʔʔ.
+  en: You're right.
+- who: rami
+  ar: وإذا خايِف كْتير، خُد تيْتة معك. إذا تيْتة هوْن، ما حدا بْيِقول لأ.
+  tr: w íza xāyif ktīr, xud tēta má3ak. íza tēta hōn, ma ɧáda byʔūl laʔ.
+  en: And if you're really scared, take Grandma with you. If Grandma's there, nobody says no.
+- who: adam
+  ar: تيْتة جايِة أكيد. هِيِّ يَلّي رتّبِت كِلّ شي!
+  tr: tēta jēyi akīd. híyyi yálli ráttabit kill šī!
+  en: Grandma's coming, of course. She's the one who arranged everything!
+- who: rami
+  ar: يَعْني ما في مشْكل. يَلّا، كمان خمْس دْقايِق!
+  tr: yá3ni ma fī máškal. yálla, kamēn xams dʔāyiʔ!
+  en: So there's no problem. Come on, five more minutes!
+- who: adam
+  ar: إذا ركضِت كمان خمْس دْقايِق، ما بوصل عالأحد!
+  tr: íza rakáɖit kamēn xams dʔāyiʔ, ma būʂal 3a-lʔáɧad!
+  en: If I run five more minutes, I won't make it to Sunday!
+notes:
+- line: 4
+  at: 3
+  text: >-
+    {إذا قال|íza ʔāl} if he says: after íza, the perfect often looks to the future: íza ʔāl laʔ, if he says no. The
+    answer is in the present or with b-: šū bá3mil? what do I do?
+- line: 5
+  at: 4
+  text: >-
+    {بْيِرْجع بْيِقول|byírja3 byʔūl} he'll come back and say, he'll end up saying: ríji3 + verb, "do again" (lesson
+    45).
+- line: 7
+  at: 5
+  text: >-
+    {بسيطة|basīʈa} simple, no problem, "it's a simple thing".
+- line: 8
+  at: 4
+  text: >-
+    {عجبْتو|3ajábtu} I pleased him: {عجب|3ájab} he pleased. Lebanese says "it pleases me" for "I like it": 3ajábni.
+- line: 9
+  at: 2
+  text: >-
+    {لَوْ ما|law ma} if… not, for something that is not true: law ma 3ajábtu, if he didn't like you (but he does).
+    The answer has ma kēn + perfect: ma kēn 3államak, he wouldn't have taught you (lesson 64).
+- line: 11
+  at: 1
+  text: >-
+    {إذا خايِف|íza xāyif} if you're scared: íza + a participle or an adjective, for a present situation.
+- line: 14
+  at: 1
+  text: >-
+    {إذا ركضِت|íza rakáɖit} if I run: perfect again after íza, for the future. ma būʂal, I won't make it.
+culture: >-
+  The Corniche of Beirut, the long seafront promenade from the lighthouse to Ramlet el-Bayda, is the city's running
+  track, café terrace and debating club all at once. At seven in the morning it belongs to runners, fishermen and
+  old men in tracksuits who walk fast and talk politics even faster.
+words:
+- {ar: "بسيطة", tr: "basīʈa", en: "simple; no problem"}
+- {ar: "عجب", tr: "3ájab", en: "he pleased (3ajábni: I liked it)"}
+- {ar: "لَوْ ما", tr: "law ma", en: "if… not (unreal)"}
+exercise1:
+- {ar: "إذا شتّت، ما مْنِطْلع.", tr: "íza šáttit, ma mníʈla3.", en: "If it rains, we won't go out."}
+- {ar: "إذا تعْبان، نام شْوَيّ.", tr: "íza ta3bēn, nēm šwayy.", en: "If you're tired, sleep a little."}
+- {ar: "الفيلْم عجبْني كْتير.", tr: "ilfílm 3ajábni ktīr.", en: "I liked the film a lot."}
+- {ar: "لَوْ ما إنْتَ، ما كِنْت عْرِفِت.", tr: "law ma ínta, ma kint 3rífit.", en: "If it weren't for you, I wouldn't have known."}
+- {ar: "مين علّمك العربي؟", tr: "mīn 3államak il3árabi?", en: "Who taught you Arabic?"}
+exercise2:
+- {en: "If he says no?", ar: "إذا قال لأ؟", tr: "íza ʔāl laʔ?", gaps: [1, 2]}
+- {en: "Simple.", ar: "بسيطة.", tr: "basīʈa.", gaps: [1]}
+- {en: "If he didn't like you…", ar: "لَوْ ما عجبْتو…", tr: "law ma 3ajábtu…", gaps: [1, 2]}
+- {en: "If you're scared, take Grandma.", ar: "إذا خايِف، خُد تيْتة.", tr: "íza xāyif, xud tēta.", gaps: [3]}
+- {en: "Nobody says no.", ar: "ما حدا بْيِقول لأ.", tr: "ma ɧáda byʔūl laʔ.", gaps: [3]}

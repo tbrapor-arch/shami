@@ -132,3 +132,10 @@ Adam proposed and Rīm said "ask my father first"; Náda home from Montreal for 
 son of the Lebanese baker there, and back to Canada on 12 Sep; Karīm will stop working at the end of 2027 and move
 back to Gemmayzeh; Adam heads the French department, Abu Rīm joins the beginners' class; Tēta has fixed the formal
 visit to ask for Rīm's hand for Sunday 19 Sep at six, Abu Rāmi leading the family and Karīm on the phone.
+P8–P14 (Tue 14 – Sun 26 Sep 2027, conditionals): Rāmi coaches a nervous Adam on the Corniche; Tēta and Imm Rāmi
+teach the customs (sweets, red roses, "we won't drink your coffee unless you give us Rīm"); Karīm, on the phone,
+remembers the question he never asked Lēli's father ("if I hadn't left, there'd be no Adam"); the formal visit on
+the 19th: Abu Rīm says "we'll talk…", asks Adam whether the manʔūshe was burnt, likes the honest answer, and the
+coffee is drunk; Náda, in Montreal, hears the news from the Lebanese baker there (Abu Ali phoned him) before the
+family's message; the rings at the Bourj Hammoud gold souk, Tēta bargains them down with a plate of mujaddara.
+Adam and Rīm are engaged. Next: week 3 (P15–P21), Karīm moves back, the passive.

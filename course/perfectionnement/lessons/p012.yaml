@@ -1,0 +1,116 @@
+n: 112
+title: {en: "The answer", ar: "الجّواب", tr: "ijjawēb"}
+setting: >-
+  Monday 20 September, evening. Adam and Rāmi are at the café in Mar Mikhael. Náda calls from Montreal, where it is
+  seven hours earlier, and she is not happy.
+dialogue:
+- who: nada
+  ar: آدم! مبْروك! بسّ ليْش ما حدا خبّرْني؟!
+  tr: ādam! mabrūk! bass lēš ma ɧáda xabbárni?!
+  en: Adam! Congratulations! But why did nobody tell me?!
+- who: adam
+  ar: خبّرْناكي! رامي بعتِلِك رِسالِة اليوْم الصُّبُح.
+  tr: xabbarnēki! rāmi ba3átlik risēli ilyōm iʂʂúbuɧ.
+  en: We did tell you! Rāmi sent you a message this morning.
+- who: nada
+  ar: اليوْم الصُّبُح؟! كان لازِم تْخبّْروني مْبارِح، أوّل ما قال أيْه!
+  tr: ilyōm iʂʂúbuɧ?! kēn lēzim txabbrūni mbēriɧ, áwwal ma ʔāl ē!
+  en: This morning?! You should have told me yesterday, as soon as he said yes!
+- who: rami
+  ar: كان عمّي كريم عالتِّلِفوْن… قِلْنا هُوِّ بْيِخْبّرِك!
+  tr: kēn 3ámmi karīm 3a-ttelefōn… ʔílna húwwi bixabbrik!
+  en: Uncle Karīm was on the phone… we thought he'd tell you!
+- who: nada
+  ar: كان فيكُن تْصوّْروا! حدا صوّر؟
+  tr: kēn fīkun tʂáwwru! ɧáda ʂáwwar?
+  en: You could have filmed it! Did anybody film it?
+- who: adam
+  ar: لأ. كان لازِم… بسّ ما حدا فكّر.
+  tr: laʔ. kēn lēzim… bass ma ɧáda fákkar.
+  en: No. We should have… but nobody thought of it.
+- who: nada
+  ar: وتيْتة؟ غنِّت؟
+  tr: w tēta? ɣánnit?
+  en: And Grandma? Did she sing?
+- who: rami
+  ar: غنِّت، وبِكْيِت، ورقصِت مع أبو ريم!
+  tr: ɣánnit, w bíkyit, w ráʔaʂit ma3 ábu rīm!
+  en: She sang, and cried, and danced with Abu Rīm!
+- who: nada
+  ar: يا ريْت كِنْت هوْن!
+  tr: ya rēt kint hōn!
+  en: If only I'd been there!
+- who: nada
+  ar: بسّ في شي غريب…
+  tr: bass fī šī ɣarīb…
+  en: But there's something strange…
+- who: adam
+  ar: شو؟
+  tr: šū?
+  en: What?
+- who: nada
+  ar: اليوْم الصُّبُح، صاحِب الفُرُن هوْن قلّي "مبْروك لَإبِن عمِّك"… قبِل ما شوف رِسالِة رامي!
+  tr: ilyōm iʂʂúbuɧ, ʂāɧib ilfúrun hōn ʔálli "mabrūk la-íbn 3ámmik"… ʔábil ma šūf risēlit rāmi!
+  en: This morning the owner of the bakery here said to me "congratulations on your cousin"… before I'd seen Rāmi's message!
+- who: rami
+  ar: كيف عِرِف؟!
+  tr: kīf 3írif?!
+  en: How did he know?!
+- who: nada
+  ar: أبو علي تلْفنْلو مْبارِح… ساعة بعْد القهْوِة!
+  tr: ábu 3áli talfánlu mbēriɧ… sē3a ba3d ilʔáhwi!
+  en: Abu Ali phoned him yesterday… an hour after the coffee!
+- who: rami
+  ar: وأنا يَلّي مشْهور إنّي بْخبِّر الكِلّ كِلّ شي!
+  tr: w ána yálli mašhūr ínni bxábbir ilkill kill šī!
+  en: And I'm the one who's famous for telling everyone everything!
+notes:
+- line: 2
+  at: 1
+  text: >-
+    {خبّرْناكي|xabbarnēki} we told you (f): xabbárna + -ki; after a long vowel, "you" (f) is -ki.
+- line: 3
+  at: 3
+  text: >-
+    {كان لازِم|kēn lēzim} should have: kēn lēzim txabbrūni, you should have told me. lēzim alone is "must" (lesson
+    19); with kēn it looks back with regret.
+- line: 5
+  at: 1
+  text: >-
+    {كان فيكُن|kēn fīkun} you could have: kēn + fī- (lesson 19). kēn fíyi, I could have; ma kēn fíyi, I couldn't.
+- line: 5
+  at: 3
+  text: >-
+    {تْصوّْروا|tʂáwwru} (that) you film, take photos: {صوّر|ʂáwwar} he took a photo, filmed.
+- line: 8
+  at: 2
+  text: >-
+    {بِكْيِت|bíkyit} she cried: bíki (lesson 85). {رقصِت|ráʔaʂit} she danced: ráʔaʂ.
+- line: 12
+  at: 7
+  text: >-
+    {مبْروك لَـ|mabrūk la-} congratulations on, for: mabrūk (lesson 85) + la- + the person.
+- line: 15
+  at: 3
+  text: >-
+    {مشْهور|mašhūr} famous, known (for): a passive participle again, like maktūb.
+culture: >-
+  When an engagement is agreed, the news travels by phone in concentric circles: parents, grandparents, uncles and
+  aunts, the neighbourhood, and then the cousins abroad, from Montreal to Sydney. "Mabrūk!" comes back from all of
+  them, and the answer is "álla ybērik fīk", may God bless you, or to the unmarried "3aʔbēlak", may it be your turn next.
+words:
+- {ar: "كان لازِم", tr: "kēn lēzim", en: "should have"}
+- {ar: "كان فيي", tr: "kēn fíyi", en: "I could have (kēn fīkun: you could have, pl)"}
+- {ar: "مشْهور", tr: "mašhūr", en: "famous, known"}
+exercise1:
+- {ar: "كان لازِم تْقِلّي!", tr: "kēn lēzim tʔílli!", en: "You should have told me!"}
+- {ar: "كان فيي إجي، بسّ كِنْت تعْبان.", tr: "kēn fíyi íji, bass kint ta3bēn.", en: "I could have come, but I was tired."}
+- {ar: "ما كان لازِم تِدْفع.", tr: "ma kēn lēzim tídfa3.", en: "You shouldn't have paid."}
+- {ar: "صوّرِت البحِر مِن الشِّبّاك.", tr: "ʂawwárit ilbáɧir min iššibbēk.", en: "I took a photo of the sea from the window."}
+- {ar: "مبْروك لَأخْتك!", tr: "mabrūk la-íxtak!", en: "Congratulations to your sister!"}
+exercise2:
+- {en: "You should have told me before!", ar: "كان لازِم تْخبّْروني قبِل!", tr: "kēn lēzim txabbrūni ʔábil!", gaps: [1, 2]}
+- {en: "You could have filmed!", ar: "كان فيكُن تْصوّْروا!", tr: "kēn fīkun tʂáwwru!", gaps: [2]}
+- {en: "She sang and danced.", ar: "غنِّت ورقصِت.", tr: "ɣánnit w ráʔaʂit.", gaps: [1]}
+- {en: "If only I'd been there!", ar: "يا ريْت كِنْت هوْن!", tr: "ya rēt kint hōn!", gaps: [3]}
+- {en: "Famous for telling everyone everything.", ar: "مشْهور إنّي بْخبِّر الكِلّ كِلّ شي.", tr: "mašhūr ínni bxábbir ilkill kill šī.", gaps: [1]}

@@ -1,0 +1,119 @@
+n: 110
+title: {en: "If it weren't for…", ar: "لَوْ ما…", tr: "law ma…"}
+setting: >-
+  Saturday 18 September, eleven at night. Adam can't sleep again. He calls his father in Paris, where it is an hour
+  earlier.
+dialogue:
+- who: father
+  ar: بُكْرا اليوْم الكْبير! كيفك؟
+  tr: búkra -lyōm ilkbīr! kīfak?
+  en: Tomorrow's the big day! How are you?
+- who: adam
+  ar: خايِف. لَوْ كِنْت هوْن، كان أسْهل.
+  tr: xāyif. law kint hōn, kēn áshal.
+  en: Scared. If you were here, it would be easier.
+- who: father
+  ar: لَوْ كِنْت هوْن، كِنْت أنا خايِف أكْتر مِنّك!
+  tr: law kint hōn, kint ána xāyif áktar mínnak!
+  en: If I were there, I'd be more scared than you!
+- who: adam
+  ar: إنْتَ؟ ليْش؟
+  tr: ínta? lēš?
+  en: You? Why?
+- who: father
+  ar: لِأنّو مِن تْلاتين سِنِة، كان في سُؤال… وما سألْتو.
+  tr: li-ánnu min tlētīn síni, kēn fī suʔāl… w ma saʔáltu.
+  en: Because thirty years ago, there was a question… and I never asked it.
+- who: adam
+  ar: لَإمّ ريم؟
+  tr: la-imm rīm?
+  en: To Imm Rīm?
+- who: father
+  ar: لَبيّا. بسّ أنا سافرِت قبِل.
+  tr: la-báyya. bass ána sēfarit ʔábil.
+  en: To her father. But I left before I did.
+- who: adam
+  ar: ولَوْ ما سافرِت؟
+  tr: w law ma sēfarit?
+  en: And if you hadn't left?
+- who: father
+  ar: لَوْ ما سافرِت، ما كِنْت تْعرّفْت عَإمّك… وما كان في آدم.
+  tr: law ma sēfarit, ma kint t3arráft 3a-ímmak… w ma kēn fī ādam.
+  en: If I hadn't left, I'd never have met your mother… and there'd be no Adam.
+- who: adam
+  ar: يَعْني كِلّ شي بْيِصير لَسبب.
+  tr: yá3ni kill šī byʂīr la-sábab.
+  en: So everything happens for a reason.
+- who: father
+  ar: وإذا ما في سبب، في تيْتك. هِيِّ بْترتِّب كِلّ شي.
+  tr: w íza ma fī sábab, fī tētak. híyyi btráttib kill šī.
+  en: And if there's no reason, there's your grandmother. She arranges everything.
+- who: adam
+  ar: بابا… لَوْ ما إنْتَ، ما كِنْت جيت عَلِبْنان أصْلاً.
+  tr: bāba… law ma ínta, ma kint jīt 3a-libnēn áʂlan.
+  en: Dad… if it weren't for you, I'd never have come to Lebanon in the first place.
+- who: father
+  ar: 'لأ… لَوْ ما تيْتك، ما كِنْت بْقيت. هِيِّ يَلّي قالِت: آدم بْيِبْقى!'
+  tr: 'laʔ… law ma tētak, ma kint bʔīt. híyyi yálli ʔālit: ādam byíbʔa!'
+  en: 'No… if it weren''t for your grandmother, you wouldn''t have stayed. She''s the one who said: Adam stays!'
+- who: adam
+  stage: laughing
+  ar: نام يا بابا. بُكْرا السّاعة سِتّة، عالتِّلِفوْن.
+  tr: nēm ya bāba. búkra -ssē3a sítti, 3a-ttelefōn.
+  en: Go to sleep, Dad. Tomorrow at six, on the phone.
+- who: father
+  ar: تِصْبح عَلى خيْر… وما تِنْسى الوَرِد الأحْمر.
+  tr: tíʂbaɧ 3ála xēr… w ma tínsi -lwárid ilʔáɧmar.
+  en: Good night… and don't forget the red roses.
+notes:
+- line: 2
+  at: 2
+  text: >-
+    {لَوْ كِنْت هوْن|law kint hōn} if you were here: law + kēn for something that isn't so (lesson 64). The other half:
+    kēn áshal, it would be easier.
+- line: 5
+  at: 2
+  text: >-
+    {مِن تْلاتين سِنِة|min tlētīn síni} thirty years ago.
+- line: 8
+  at: 1
+  text: >-
+    {لَوْ ما سافرِت|law ma sēfarit} if I hadn't left: law ma + perfect, for a past that went the other way.
+- line: 9
+  at: 6
+  text: >-
+    {تْعرّفْت عَـ|t3arráft 3a-} I got to know, I met: {تْعرّف عَـ|t3árraf 3a-} he got to know (someone).
+- line: 10
+  at: 5
+  text: >-
+    {لَسبب|la-sábab} for a reason: sábab (P5).
+- line: 12
+  at: 2
+  text: >-
+    {لَوْ ما إنْتَ|law ma ínta} if it weren't for you: law ma + a person or a thing. {أصْلاً|áʂlan} in the first
+    place, at all.
+- line: 13
+  at: 2
+  text: >-
+    {لَوْ ما تيْتك|law ma tētak} if it weren't for your grandmother: back to lesson 83, when Tēta had the last word:
+    "Adam stays".
+culture: >-
+  Many Lebanese families have a story like Karīm's: a departure, a question never asked, a life built elsewhere.
+  Emigration has shaped Lebanon for a hundred and fifty years, and almost every family can tell of a "what if": if
+  grandfather hadn't taken the boat, if the war hadn't come, if the visa had arrived a week earlier.
+words:
+- {ar: "أسْهل", tr: "áshal", en: "easier"}
+- {ar: "تْعرّف عَـ", tr: "t3árraf 3a-", en: "he got to know, met"}
+- {ar: "أصْلاً", tr: "áʂlan", en: "in the first place, at all"}
+exercise1:
+- {ar: "لَوْ كِنْت غني، كِنْت سافرِت كْتير.", tr: "law kint ɣáni, kint sēfarit ktīr.", en: "If I were rich, I'd have travelled a lot."}
+- {ar: "لَوْ ما الشِّتي، كِنّا رِحْنا عالبحِر.", tr: "law ma -ššíti, kínna ríɧna 3a-lbáɧir.", en: "If it weren't for the rain, we'd have gone to the sea."}
+- {ar: "وَيْن تْعرّفْت عَمرْتك؟", tr: "wēn t3arráft 3a-mártak?", en: "Where did you meet your wife?"}
+- {ar: "أنا أصْلاً ما بْحِبّ القهْوِة.", tr: "ána áʂlan ma bɧibb ilʔáhwi.", en: "I don't even like coffee in the first place."}
+- {ar: "هيك أسْهل.", tr: "hēk áshal.", en: "It's easier this way."}
+exercise2:
+- {en: "If you were here.", ar: "لَوْ كِنْت هوْن.", tr: "law kint hōn.", gaps: [1, 2]}
+- {en: "If I hadn't left.", ar: "لَوْ ما سافرِت.", tr: "law ma sēfarit.", gaps: [1, 2]}
+- {en: "If it weren't for you.", ar: "لَوْ ما إنْتَ.", tr: "law ma ínta.", gaps: [1, 2]}
+- {en: "Everything happens for a reason.", ar: "كِلّ شي بْيِصير لَسبب.", tr: "kill šī byʂīr la-sábab.", gaps: [4]}
+- {en: "I met your mother.", ar: "تْعرّفْت عَإمّك.", tr: "t3arráft 3a-ímmak.", gaps: [1]}

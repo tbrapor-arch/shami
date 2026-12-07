@@ -1,0 +1,117 @@
+n: 109
+title: {en: "How it's done", ar: "كيف بْيِنْعمِل", tr: "kīf byin3ámil"}
+setting: >-
+  Thursday 16 September, evening, at Tēta's. Tēta and Imm Rāmi have sat Adam down at the kitchen table. Tonight's
+  lesson is not French.
+dialogue:
+- who: teta
+  ar: إسْمع يا آدم. إذا بدّك تِطْلُب إيد بِنْت، في شغْلات لازِم تَعْرِفا.
+  tr: ísma3 ya ādam. íza báddak tíʈlub īd bint, fī šaɣlēt lēzim ta3rífa.
+  en: Listen, Adam. If you want to ask for a girl's hand, there are things you need to know.
+- who: imm_rami
+  ar: أوّلاً، ما بْتْروح بِإيدك فاضْيِة. بْتْجيب عِلْبِة حِلو، ووَرِد.
+  tr: áwwalan, ma btrūɧ b-īdak fāɖyi. btjīb 3ílbit ɧílu, w wárid.
+  en: First, you don't go empty-handed. You bring a box of sweets, and flowers.
+- who: teta
+  ar: والوَرِد أحْمر. إنْتَ بْتَعْرِف ليْش.
+  tr: w ilwárid áɧmar. ínta btá3rif lēš.
+  en: And the flowers are red. You know why.
+- who: adam
+  ar: وبعْدين؟
+  tr: w ba3dēn?
+  en: And then?
+- who: teta
+  ar: بْتِقْعْدوا، وبْتِحْكوا عن الطّقِس، وعن الشِّغِل، وعن كِلّ شي… إلّا عن الشّي يَلّي جايين كِرْمالو.
+  tr: btíʔ3du, w btíɧku 3an iʈʈáʔis, w 3an iššíɣil, w 3an kill šī… ílla 3an iššī yálli jēyīn kirmēlu.
+  en: You sit down, and you talk about the weather, and work, and everything… except the thing you've come for.
+- who: imm_rami
+  ar: بعْدين ريم بِتْجيب القهْوِة. بسّ إذا شْرِبْتوا القهْوِة قبِل الجّواب… غلط!
+  tr: ba3dēn rīm bitjīb ilʔáhwi. bass íza šríbtu -lʔáhwi ʔábil ijjawēb… ɣálaʈ!
+  en: Then Rīm brings the coffee. But if you drink the coffee before the answer… wrong!
+- who: teta
+  ar: 'عمّك أبو رامي بْيِقول: "ما مْنِشْرب قهوِتْكُن… إلّا إذا عطيْتونا ريم."'
+  tr: '3ámmak ábu rāmi byʔūl: "ma mníšrab ʔáhūtkun… ílla íza 3aʈaytūna rīm."'
+  en: 'Your uncle Abu Rāmi says: "We won''t drink your coffee… unless you give us Rīm."'
+- who: adam
+  ar: وإذا أبو ريم قال "اِشْربوا"؟
+  tr: w íza ábu rīm ʔāl "íšrabu"?
+  en: And if Abu Rīm says "drink"?
+- who: teta
+  ar: يَعْني أيْه. بْتِشْربوا القهْوِة، وأنا بْغنّي!
+  tr: yá3ni ē. btíšrabu -lʔáhwi, w ána bɣánni!
+  en: That means yes. You drink the coffee, and I sing!
+- who: adam
+  ar: وإذا قال "مْنِحْكي"؟
+  tr: w íza ʔāl "mníɧki"?
+  en: And if he says "we'll talk"?
+- who: teta
+  ar: إذا قال "مْنِحْكي"، بْتِشْربوا القهْوِة بارْدِة… الجِمْعة الجّايِة.
+  tr: íza ʔāl "mníɧki", btíšrabu -lʔáhwi bērdi… iljím3a -jjēyi.
+  en: If he says "we'll talk", you drink the coffee cold… next week.
+- who: imm_rami
+  ar: 'وما تِنْسى: إنْتَ ما بْتِحْكي ولا كِلْمِة.'
+  tr: 'w ma tínsi: ínta ma btíɧki wála kílmi.'
+  en: 'And don''t forget: you don''t say a single word.'
+- who: adam
+  ar: ولا كِلْمِة؟ بسّ أنا العريس!
+  tr: wála kílmi? bass ána -l3arīs!
+  en: Not a word? But I'm the groom!
+- who: teta
+  ar: لهيك.
+  tr: la-hēk.
+  en: That's why.
+notes:
+- line: 1
+  at: 10
+  text: >-
+    {شغْلات|šaɣlēt} things: plural of {شغْلِة|šáɣli} a thing, a matter. lēzim ta3rífa, you need to know them.
+- line: 2
+  at: 4
+  text: >-
+    {بِإيدك فاضْيِة|b-īdak fāɖyi} empty-handed, "with your hand empty": {فاضي|fāɖi} empty, free.
+- line: 2
+  at: 7
+  text: >-
+    {عِلْبِة حِلو|3ílbit ɧílu} a box of sweets: {عِلْبِة|3ílbi} box; {حِلو|ɧílu} is also the word for sweets,
+    dessert.
+- line: 5
+  at: 15
+  text: >-
+    {كِرْمالو|kirmēlu} for it, for its sake: kirmēl (lesson 62) + -u. iššī yálli jēyīn kirmēlu, the thing you've
+    come for.
+- line: 6
+  at: 6
+  text: >-
+    {إذا شْرِبْتوا|íza šríbtu} if you drink (pl): íza + perfect for a rule, a custom: "if ever you drink…".
+- line: 7
+  at: 8
+  text: >-
+    {إلّا إذا|ílla íza} unless, "except if".
+- line: 11
+  at: 6
+  text: >-
+    {بارْدِة|bērdi} cold (f): bērid (lesson 51). iljím3a -jjēyi, next week.
+culture: >-
+  The "ṭulbe", the asking for a bride's hand, follows old rules that most families still enjoy playing out. The
+  young man's family comes with sweets and flowers; the conversation goes everywhere except to the point; coffee is
+  served, and in many families the visitors leave their cups untouched until the bride's father has said yes. Then
+  the coffee is drunk, the women ululate, and the two families start planning.
+words:
+- {ar: "شغْلِة", tr: "šáɣli", en: "thing, matter (pl šaɣlēt)"}
+- {ar: "عِلْبِة", tr: "3ílbi", en: "box"}
+- {ar: "حِلو", tr: "ɧílu", en: "sweets, dessert (also: nice)"}
+- {ar: "إلّا إذا", tr: "ílla íza", en: "unless"}
+- {ar: "غنّى", tr: "ɣánna", en: "he sang"}
+- {ar: "عريس", tr: "3arīs", en: "groom"}
+exercise1:
+- {ar: "إذا رِحْت عَبيْت حدا، ما تْروح بِإيدك فاضْيِة.", tr: "íza ríɧit 3a-bēt ɧáda, ma trūɧ b-īdak fāɖyi.", en: "If you go to someone's house, don't go empty-handed."}
+- {ar: "جِبْنا عِلْبِة حِلو لَتيْتة.", tr: "jíbna 3ílbit ɧílu la-tēta.", en: "We brought Grandma a box of sweets."}
+- {ar: "ما بْروح إلّا إذا جيت معي.", tr: "ma brūɧ ílla íza jīt má3i.", en: "I won't go unless you come with me."}
+- {ar: "إنْتَ فاضي بُكْرا؟", tr: "ínta fāɖi búkra?", en: "Are you free tomorrow?"}
+- {ar: "في شغْلِة لازِم قِلّك ياها.", tr: "fī šáɣli lēzim ʔíllak yēha.", en: "There's something I need to tell you."}
+exercise2:
+- {en: "Empty-handed.", ar: "بِإيدك فاضْيِة.", tr: "b-īdak fāɖyi.", gaps: [2]}
+- {en: "A box of sweets.", ar: "عِلْبِة حِلو.", tr: "3ílbit ɧílu.", gaps: [1, 2]}
+- {en: "Unless you give us Rīm.", ar: "إلّا إذا عطيْتونا ريم.", tr: "ílla íza 3aʈaytūna rīm.", gaps: [1, 2]}
+- {en: "Next week.", ar: "الجِمْعة الجّايِة.", tr: "iljím3a -jjēyi.", gaps: [2]}
+- {en: "But I'm the groom!", ar: "بسّ أنا العريس!", tr: "bass ána -l3arīs!", gaps: [3]}
