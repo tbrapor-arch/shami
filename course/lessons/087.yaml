@@ -1,0 +1,129 @@
+n: 87
+title: {en: "A ticket to Canada", ar: "تذْكرة لَكندا", tr: "tázkara la-kánada"}
+setting: >-
+  Saturday 28 February, a travel agency in Hamra. Náda has come to book her ticket to Canada, and Adam has come
+  along.
+dialogue:
+- who: agent
+  ar: أهْلا وسهْلا. كيف فيي ساعْدِك؟
+  tr: áhla w sáhla. kīf fíyi sē3dik?
+  en: Welcome. How can I help you?
+- who: nada
+  ar: بدّي إحْجُز تذْكرة لَكندا، رَوْحة بسّ.
+  tr: báddi íɧjuz tázkara la-kánada, ráwɧa bass.
+  en: I'd like to book a ticket to Canada, one way.
+  lit: a-going only
+- who: agent
+  ar: رَوْحة بسّ؟ وما بدِّك تِرْجعي؟
+  tr: ráwɧa bass? w ma báddik tírja3i?
+  en: One way? Don't you want to come back?
+- who: nada
+  ar: أكيد، بسّ بعْد سِنْتيْن. رايْحة إدْرُس هونيك.
+  tr: akīd, bass ba3d sintēn. rāyɧa ídrus hunīk.
+  en: Of course, but in two years. I'm going there to study.
+- who: agent
+  ar: أيّا يوْم بدِّك تْسافْري؟
+  tr: áyya yōm báddik tsēfri?
+  en: What day do you want to travel?
+- who: nada
+  ar: بِنُصّ تمّوز، بعْد الامْتِحانات.
+  tr: b-nuʂʂ tammūz, ba3d ilʔimtiɧānēt.
+  en: In mid-July, after the exams.
+- who: agent
+  ar: في طيّارة بِخمْسْتاعِش تمّوز، بسّ فيها تْرانْزيت بِباريس، ليْلِة كامْلِة.
+  tr: fī ʈayyāra b-xamstā3iš tammūz, bass fīha trānzīt bi-bārīs, lēli kēmli.
+  en: There's a plane on the 15th of July, but it has a stopover in Paris, a whole night.
+- who: adam
+  ar: بِباريس؟! بابا فِيو يِجي ياخْدِك عالبيْت!
+  tr: bi-bārīs?! bāba fíyu yíji yēxdik 3a-lbēt!
+  en: In Paris?! Dad can come and take you home for the night!
+- who: nada
+  ar: وكم كيلو فيي آخُد بِالشّنْطة؟
+  tr: w kam kīlu fíyi ēxud bi-ššánʈa?
+  en: And how many kilos can I take in the suitcase?
+- who: agent
+  ar: شنْطْتيْن، كِلّ وِحْدِة تْلاتة وعِشْرين كيلو.
+  tr: šanʈtēn, kill wíɧdi tlēta w 3išrīn kīlu.
+  en: Two suitcases, twenty-three kilos each.
+- who: nada
+  ar: شنْطة لَتْيابي… وشنْطة لَلمكْدوس تبع تيْتة.
+  tr: šánʈa la-tyēbi… w šánʈa la-lmakdūs tába3 tēta.
+  en: One suitcase for my clothes… and one for Tēta's makdūs.
+- who: adam
+  ar: وبابا؟ إذا شاف المكْدوس بِالتّْرانْزيت، ما بْيِبْقى ولا وِحْدِة!
+  tr: w bāba? íza šēf ilmakdūs bi-ttrānzīt, ma byíbʔa wála wíɧdi!
+  en: And Dad? If he sees the makdūs at the stopover, there won't be a single one left!
+- who: nada
+  ar: ما تْخاف. الشِّنط بْتِطْلع عَكندا دِغْري… وعمّي بْياخُد بوْسِة بسّ.
+  tr: ma txāf. iššínaʈ btíʈla3 3a-kánada díɣri… w 3ámmi byēxud báwsi bass.
+  en: Don't worry. The suitcases go straight to Canada… and my uncle just gets a kiss.
+- who: agent
+  ar: طيِّب. رَوْحة بسّ، خمْسْتاعِش تمّوز. شو الاِسِم عالباسْبوْر؟
+  tr: ʈáyyib. ráwɧa bass, xamstā3iš tammūz. šū il-ísim 3a-lpāspōr?
+  en: Right. One way, 15 July. What's the name on the passport?
+- who: nada
+  ar: ندى… وهَيْدا أوّل باسْبوْر بِحَياتي!
+  tr: náda… w háyda áwwal pāspōr b-ɧayēti!
+  en: Náda… and this is the first passport of my life!
+notes:
+- line: 2
+  at: 2
+  text: >-
+    {إحْجُز|íɧjuz} (to) book, reserve: {حجز|ɧájaz} he booked. A room in a hotel is booked the same way.
+- line: 2
+  at: 6
+  text: >-
+    {رَوْحة بسّ|ráwɧa bass} one way, "a going only". A return ticket: {رَوْحة رجْعة|ráwɧa ráj3a} "a going, a
+    coming back".
+- line: 5
+  at: 1
+  text: >-
+    {أيّا يوْم|áyya yōm} which day, what day: {أيّا|áyya} which, before any noun: áyya sē3a? at what time?
+- line: 7
+  at: 7
+  text: >-
+    {تْرانْزيت|trānzīt} a stopover, a change of plane: the international word, said the Lebanese way.
+- line: 10
+  at: 1
+  text: >-
+    {شنْطْتيْن|šanʈtēn} two suitcases: the dual (lesson 47) of {شنْطة|šánʈa} suitcase, bag (lesson 44), with the -t- of the
+    feminine coming back.
+- line: 13
+  at: 3
+  text: >-
+    {الشِّنط|iššínaʈ} the suitcases: plural of šánʈa. {بْتِطْلع|btíʈla3} "go up": ʈíli3 is also to board, to leave
+    on a plane or a bus.
+- line: 14
+  at: 8
+  text: >-
+    {باسْبوْر|pāspōr} passport, from the French "passeport". The Arabic word {جَواز سفر|jawāz sáfar} is on the
+    passport itself.
+culture: >-
+  More Lebanese live abroad than in Lebanon: in Brazil, France, Canada, Australia, the Gulf and West Africa. Almost
+  every family has someone "barra", abroad, and every departure has its ritual: suitcases weighed on the bathroom
+  scales, and a few kilos kept for jars of makdūs (small aubergines stuffed with walnuts, in oil), za3tar and
+  sweets from home.
+words:
+- {ar: "تذْكرة", tr: "tázkara", en: "ticket"}
+- {ar: "حجز", tr: "ɧájaz", en: "he booked, reserved"}
+- {ar: "رَوْحة بسّ", tr: "ráwɧa bass", en: "one way"}
+- {ar: "رَوْحة رجْعة", tr: "ráwɧa ráj3a", en: "return (ticket)"}
+- {ar: "أيّا", tr: "áyya", en: "which"}
+- {ar: "طيّارة", tr: "ʈayyāra", en: "plane"}
+- {ar: "تمّوز", tr: "tammūz", en: "July"}
+- {ar: "تْرانْزيت", tr: "trānzīt", en: "stopover"}
+- {ar: "باسْبوْر", tr: "pāspōr", en: "passport"}
+- {ar: "مكْدوس", tr: "makdūs", en: "stuffed aubergines in oil"}
+- {ar: "فِيو", tr: "fíyu", en: "he can (fíyi I can, fīk you can)"}
+exercise1:
+- {ar: "بدّي إحْجُز تذْكرة رَوْحة رجْعة لَباريس.", tr: "báddi íɧjuz tázkara ráwɧa ráj3a la-bārīs.", en: "I'd like to book a return ticket to Paris."}
+- {ar: "أيّا يوْم رايِح عالضّيْعة؟", tr: "áyya yōm rāyiɧ 3a-ɖɖē3a?", en: "What day are you going to the village?"}
+- {ar: "الطّيّارة فيها تْرانْزيت بِدُبي.", tr: "iʈʈayyāra fīha trānzīt bi-dubáy.", en: "The plane has a stopover in Dubai."}
+- {ar: "شنْطْتي فيها عِشْرين كيلو.", tr: "šánʈti fīha 3išrīn kīlu.", en: "My suitcase weighs twenty kilos."}
+- {ar: "وَيْن الباسْبوْر تبعي؟", tr: "wēn ilpāspōr tába3i?", en: "Where's my passport?"}
+- {ar: "بِتْموز بْروح عالبحِر.", tr: "b-tammūz brūɧ 3a-lbáɧir.", en: "In July I go to the sea."}
+exercise2:
+- {en: "A one-way ticket.", ar: "تذْكرة رَوْحة بسّ.", tr: "tázkara ráwɧa bass.", gaps: [2, 3]}
+- {en: "What day do you want to travel?", ar: "أيّا يوْم بدّك تْسافِر؟", tr: "áyya yōm báddak tsēfir?", gaps: [1]}
+- {en: "Two suitcases.", ar: "شنْطْتيْن.", tr: "šanʈtēn.", gaps: [1]}
+- {en: "Dad can come.", ar: "بابا فِيو يِجي.", tr: "bāba fíyu yíji.", gaps: [2]}

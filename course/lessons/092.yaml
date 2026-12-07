@@ -1,0 +1,121 @@
+n: 92
+title: {en: "A formal meeting", ar: "اِجْتِماع رسْمي", tr: "ijtimē3 rásmi"}
+setting: >-
+  Wednesday 15 April, at the language school in Ashrafieh. Before signing his contract for next year, Adam meets
+  the owner of the school for the first time: a serious man in a grey suit.
+dialogue:
+- who: owner
+  ar: تْفضّل، تْفضّل. أهْلا وسهْلا.
+  tr: tfáɖɖal, tfáɖɖal. áhla w sáhla.
+  en: Please, come in, sit down. Welcome.
+- who: adam
+  ar: أهْلا فيك. تْشرّفْنا.
+  tr: áhla fīk. tšarráfna.
+  en: Thank you. Pleased to meet you.
+- who: owner
+  ar: سْمِعْت كْتير عن حضِرْتك. التّلاميذ كْتير مبْسوطين.
+  tr: smí3it ktīr 3an ɧáɖirtak. ittalēmīz ktīr mabsūʈīn.
+  en: I've heard a lot about you. The students are very happy.
+  lit: I-heard a-lot about your-presence
+- who: adam
+  ar: شُكْراً عَلُطْفك.
+  tr: šúkran 3a-lúʈfak.
+  en: Thank you, that's kind of you.
+  lit: thanks on-your-kindness
+- who: owner
+  ar: العقِد جاهِز. بِتْحِبّ تِقْراه قبِل ما تْوَقِّع؟
+  tr: il3áʔid jēhiz. bitɧíbb tiʔrā ʔábil ma twáʔʔi3?
+  en: The contract is ready. Would you like to read it before you sign?
+- who: adam
+  ar: إذا مسْموح، أيْه.
+  tr: íza masmūɧ, ē.
+  en: If I may, yes.
+- who: owner
+  stage: reading the first page
+  ar: ووالِد حضِرْتك… اِسْمو كريم؟ وكان ساكِن بِالجمّيْزِة؟
+  tr: w wēlid ɧáɖirtak… ísmu karīm? w kēn sēkin bi-ljimmēzi?
+  en: And your father… is his name Karīm? And did he live in Gemmayzeh?
+- who: adam
+  ar: أيْه… بْتِعْرْفو؟
+  tr: ē… btá3rfu?
+  en: Yes… do you know him?
+- who: owner
+  ar: إذا بعْرْفو؟! كان قاعِد حدّي بِالمدْرسِة عشْر سْنين، وكان يِنْقُل مِنّي بِكِلّ امْتِحان!
+  tr: íza bá3rfu?! kēn ʔē3id ɧáddi bi-lmádrasi 3ašr snīn, w kēn yínʔul mínni b-kill imtiɧān!
+  en: Do I know him?! He sat next to me at school for ten years, and he copied from me in every exam!
+- who: adam
+  ar: بابا؟ ما بْصدِّق!
+  tr: bāba? ma bʂáddiʔ!
+  en: Dad? I don't believe it!
+- who: owner
+  stage: loosening his tie
+  ar: خلّينا نِحْكي عادي. قِلّي، بعْدو بْيِحْكي عن الفوتْبوْل؟
+  tr: xallīna níɧki 3ādi. ʔílli, bá3du byíɧki 3an ilfūtbōl?
+  en: Let's talk normally. Tell me, does he still go on about football?
+- who: adam
+  ar: كِلّ يوْم! ورح يْكون هوْن بِآخِر تمّوز.
+  tr: kill yōm! w raɧ ykūn hōn b-ēxir tammūz.
+  en: Every day! And he'll be here at the end of July.
+- who: owner
+  ar: 'مْنيح. وَقِّع هوْن… وقِلّو: هالمرّة، الإبِن هُوِّ يَلّي بْيَعْطي الامْتِحانات!'
+  tr: 'mnīɧ. wáʔʔi3 hōn… w ʔíllu: ha-lmárra, ilʔíbin húwwi yálli byá3ʈi -lʔimtiɧānēt!'
+  en: 'Good. Sign here… and tell him: this time, it''s the son who sets the exams!'
+  lit: … the son he who gives the exams
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {تْفضّل|tfáɖɖal} (lesson 50) does all the work here: come in, sit down, help yourself. Twice is more polite.
+- line: 2
+  at: 3
+  text: >-
+    {تْشرّفْنا|tšarráfna} pleased to meet you, "we have been honoured" (lesson 50).
+- line: 3
+  at: 4
+  text: >-
+    {حضِرْتك|ɧáɖirtak} you (polite), "your presence"; to a woman {حضِرْتِك|ɧáɖirtik}. The verb stays in the third
+    person: ɧáɖirtak bitɧíbb…? would you like…?
+- line: 5
+  at: 7
+  text: >-
+    {تْوَقِّع|twáʔʔi3} you sign: {وَقّع|wáʔʔa3} he signed. {العقِد|il3áʔid} the contract (lesson 82).
+- line: 6
+  at: 2
+  text: >-
+    {إذا مسْموح|íza masmūɧ} if I may, "if it's allowed": {مسْموح|masmūɧ} allowed.
+- line: 7
+  at: 1
+  text: >-
+    {ووالِد حضِرْتك|w wēlid ɧáɖirtak} and your father: {والِد|wēlid} father, the polite word; at home, báyy or bāba.
+- line: 9
+  at: 10
+  text: >-
+    {يِنْقُل|yínʔul} copy (from someone in an exam): {نقل|náʔal} he copied, he moved.
+culture: >-
+  Lebanese politeness has layers. ɧáɖirtak is for a stranger, an official or an older person, and set phrases
+  like tfáɖɖal and 3a-lúʈfak smooth every meeting. But formality rarely lasts: one shared name, one shared school,
+  one shared village, and the tie comes off. In a small country, everyone is somebody's classmate.
+words:
+- {ar: "اِجْتِماع", tr: "ijtimē3", en: "meeting"}
+- {ar: "رسْمي", tr: "rásmi", en: "formal, official"}
+- {ar: "حضِرْتك", tr: "ɧáɖirtak", en: "you (polite)"}
+- {ar: "تِلْميذ", tr: "tilmīz", en: "student, pupil (plural talēmīz)"}
+- {ar: "لُطْف", tr: "luʈf", en: "kindness"}
+- {ar: "جاهِز", tr: "jēhiz", en: "ready"}
+- {ar: "وَقّع", tr: "wáʔʔa3", en: "he signed"}
+- {ar: "مسْموح", tr: "masmūɧ", en: "allowed"}
+- {ar: "والِد", tr: "wēlid", en: "father (polite)"}
+- {ar: "نقل", tr: "náʔal", en: "he copied; he moved"}
+- {ar: "صدّق", tr: "ʂáddaʔ", en: "he believed"}
+exercise1:
+- {ar: "حضِرْتك مِن بيْروت؟", tr: "ɧáɖirtak min bērūt?", en: "Are you from Beirut? (polite)"}
+- {ar: "العشا جاهِز، تْفضّلوا.", tr: "il3áša jēhiz, tfáɖɖalu.", en: "Dinner's ready, come and eat."}
+- {ar: "وين لازِم وَقِّع؟", tr: "wēn lēzim wáʔʔi3?", en: "Where do I have to sign?"}
+- {ar: "التِّدْخين مِش مسْموح هوْن.", tr: "ittidxīn miš masmūɧ hōn.", en: "Smoking is not allowed here."}
+- {ar: "ما بْصدِّق إنّو صرْلي سِنِة بِلِبْنان!", tr: "ma bʂáddiʔ ínnu ʂárli síni bi-libnēn!", en: "I can't believe I've been in Lebanon for a year!"}
+- {ar: "التّلاميذ عم يِقْروا.", tr: "ittalēmīz 3am yíʔru.", en: "The students are reading."}
+exercise2:
+- {en: "I've heard a lot about you. (polite)", ar: "سْمِعْت كْتير عن حضِرْتك.", tr: "smí3it ktīr 3an ɧáɖirtak.", gaps: [4]}
+- {en: "Thank you, that's kind of you.", ar: "شُكْراً عَلُطْفك.", tr: "šúkran 3a-lúʈfak.", gaps: [2]}
+- {en: "If I may.", ar: "إذا مسْموح.", tr: "íza masmūɧ.", gaps: [2]}
+- {en: "Sign here.", ar: "وَقِّع هوْن.", tr: "wáʔʔi3 hōn.", gaps: [1]}

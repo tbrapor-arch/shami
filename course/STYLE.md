@@ -103,7 +103,14 @@ verbal nouns); old photos, Tēta used to follow Karīm and Lēli to the Hamra ci
 (79, topic first); Tēta cheats at cards (80); Samīr from Damascus works at the bakery (81, Syrian vs Lebanese, new
 cast `samir`); the school offers Adam a one-year contract (82); family debate, Adam stays a year, Karīm to come in
 the summer and bring Adam's clothes (83); Tēta's TV series (85, set expressions); Rāmi at the gym (86, new cast
-`coach`). Open threads: Náda leaves for Canada in summer, Karīm's summer visit, Adam and Rīm. Lesson 87 is next.
+`coach`). Weeks 13–14 (87–93; story year: Jan–Aug 2026, 87 = Sat 28 Feb, 92 = Wed 15 Apr, 93 = Fri 8 May): Náda books a
+one-way ticket to Canada for 15 July, with a one-night stopover in Paris at Karīm's (new cast `agent`); a rainy
+Sunday of wishes at the bakery, Adam invites Rīm to Paris and Abu Rīm overhears ("we'll talk"); Karīm phones Tēta:
+Adam needn't come to Paris, Karīm comes to Beirut at the end of July for a month and will sleep at Adam's, "closer
+to… everything" (Tēta's proverbs); spring cleaning at Tēta's, Rāmi arrives when it's over and washes the pot; the
+owner of the language school (new cast `owner`) turns out to be Karīm's old classmate who let him copy; Rīm hears
+from Náda that Adam "might" go back to Paris after the year: their first quarrel in the street, and Abu Rīm takes
+Adam in for a coffee. Open threads: making up, Náda's departure, Karīm's arrival. Lesson 94 is next.
 
 Before a week is committed, have its story read cold by a reviewer who sees only the settings and the dialogues:
 every surprise must be understandable without the notes, days and places must follow from one lesson to the next,

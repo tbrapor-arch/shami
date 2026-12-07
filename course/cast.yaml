@@ -24,3 +24,5 @@ director: {en: "The director of the language school"}
 villager: {ar: أبو نبيل, tr: ábu nabīl, en: "Abu Nabīl, an old neighbour in Tēta's village"}
 samir: {ar: سمير, tr: samīr, en: "Samīr, a young Damascene who has just started working at the bakery"}
 coach: {en: "The coach at the gym"}
+agent: {en: "The travel agent"}
+owner: {en: "The owner of the language school"}

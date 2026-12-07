@@ -1,0 +1,124 @@
+n: 93
+title: {en: "A quarrel", ar: "مشْكل", tr: "máškal"}
+setting: >-
+  Friday 8 May, nine in the evening. Rīm is closing the bakery. Adam comes down from his flat with two cinema tickets and a big smile,
+  which does not last long.
+dialogue:
+- who: rim
+  stage: pulling down the shutter, without looking at him
+  ar: ما بدّي إحْكي.
+  tr: ma báddi íɧki.
+  en: I don't want to talk.
+- who: adam
+  ar: ريم، شو صار؟ شو عْمِلِت؟
+  tr: rīm, šū ʂār? šū 3mílit?
+  en: Rīm, what's happened? What have I done?
+- who: rim
+  ar: ندى قالِتْلي إنّو بعْد سِنِة، يِمْكِن تِرْجع عَباريس.
+  tr: náda ʔālítli ínnu ba3d síni, yímkin tírja3 3a-bārīs.
+  en: Náda told me that in a year, you might go back to Paris.
+- who: adam
+  ar: قِلِت "يِمْكِن"! "يِمْكِن" مِش "أكيد"!
+  tr: ʔílit "yímkin"! "yímkin" miš "akīd"!
+  en: I said "maybe"! "Maybe" isn't "definitely"!
+- who: rim
+  ar: وأنا؟ أنا كمان "يِمْكِن"؟
+  tr: w ána? ána kamēn "yímkin"?
+  en: And me? Am I a "maybe" too?
+- who: adam
+  ar: لأ! بسّ ما بعْرِف شو رح يْصير بعْد سِنِة…
+  tr: laʔ! bass ma bá3rif šū raɧ yʂīr ba3d síni…
+  en: No! But I don't know what will happen in a year…
+- who: rim
+  ar: ولَيْش أنا بِسْمع هالشّي مِن ندى، ومِش مِنّك؟
+  tr: w lēš ána bísma3 ha-ššī min náda, w miš mínnak?
+  en: And why do I hear this from Náda, and not from you?
+- who: adam
+  ar: لِأنّو… ما فكّرِت فيه مْنيح.
+  tr: li-ánnu… ma fakkárit fī mnīɧ.
+  en: Because… I hadn't really thought about it.
+- who: rim
+  ar: إنْتَ ما بْتْفكِّر بِشي! لا بِالشِّغِل، ولا بِبَيّك، ولا فيي!
+  tr: ínta ma btfákkir b-šī! la bi-ššíɣil, w la b-báyyak, w la fíyi!
+  en: You never think about anything! Not about your work, not about your dad, not about me!
+- who: adam
+  ar: وإنْتي؟ قِلْتي "هَيْدا قرارك"، وهلّق إنْتي عم تْقرّري!
+  tr: w ínti? ʔílti "háyda ʔarārak", w hállaʔ ínti 3am tʔarríri!
+  en: And you? You said "it's your decision", and now you're the one deciding!
+- who: rim
+  ar: لِأنّو ما بدّي كون أنا يَلّي خلّيْتك تِبْقى!
+  tr: li-ánnu ma báddi kūn ána yálli xallētak tíbʔa!
+  en: Because I don't want to be the one who made you stay!
+- who: rim
+  stage: the shutter comes down with a bang
+  ar: تِصْبح عَلى خيْر، آدم.
+  tr: tíʂbaɧ 3ála xēr, ādam.
+  en: Good night, Adam.
+- who: abu_rim
+  stage: the side door opens; Abu Rīm, in his pyjamas
+  ar: كِلّ الحيّ سِمِع كِلّ شي. فوت، مْنِشْرب قهْوِة.
+  tr: kill ilɧayy sími3 kill šī. fūt, mníšrab ʔáhwi.
+  en: The whole neighbourhood heard everything. Come in, we'll have a coffee.
+- who: adam
+  ar: قهْوِة؟ هلّق؟
+  tr: ʔáhwi? hállaʔ?
+  en: Coffee? Now?
+- who: abu_rim
+  ar: أيْه. أنا تْجوّزِت مِن تْلاتين سِنِة… بعْرِف شو بدّك.
+  tr: ē. ána tjawwázit min tlētīn síni… bá3rif šū báddak.
+  en: Yes. I got married thirty years ago… I know what you need.
+notes:
+- line: 3
+  at: 6
+  text: >-
+    {يِمْكِن|yímkin} maybe, perhaps; also "it's possible that", followed by the plain form: yímkin tírja3, you
+    might go back.
+- line: 4
+  at: 5
+  text: >-
+    {أكيد|akīd} sure, definitely (lesson 12).
+- line: 8
+  at: 1
+  text: >-
+    {لِأنّو|li-ánnu} because: you met it in lesson 37.
+- line: 9
+  at: 4
+  text: >-
+    {بِشي|b-šī} about anything: fákkar b- think about. With a person, Lebanese often uses fī: {فيي|fíyi} about me,
+    the same word as "I can" (lesson 19).
+- line: 11
+  at: 7
+  text: >-
+    {خلّيْتك تِبْقى|xallētak tíbʔa} I made you stay: xallēt I let, I made (lesson 90) + -ak + the plain form.
+- line: 12
+  at: 1
+  text: >-
+    {تِصْبح عَلى خيْر|tíʂbaɧ 3ála xēr} good night, "may you wake up to good"; to a woman {تِصْبحي|tíʂbaɧi}. Said
+    coldly, it closes a conversation.
+- line: 15
+  at: 3
+  text: >-
+    {تْجوّزِت|tjawwázit} I got married: {تْجوّز|tjáwwaz} he got married. Abu Rīm's "I know what you need" is a
+    coffee… and some advice.
+culture: >-
+  In a Beirut neighbourhood, a quarrel in the street is a public event: balconies fill, shutters half-open, and by
+  the morning the grocer has his own version. The other side of it is that nobody is left alone with their
+  trouble for long. Someone will always put the coffee pot on.
+words:
+- {ar: "مشْكل", tr: "máškal", en: "quarrel, problem"}
+- {ar: "يِمْكِن", tr: "yímkin", en: "maybe, perhaps"}
+- {ar: "تِصْبح عَلى خيْر", tr: "tíʂbaɧ 3ála xēr", en: "good night"}
+- {ar: "فات", tr: "fēt", en: "he went in (fūt! come in!)"}
+- {ar: "تْجوّز", tr: "tjáwwaz", en: "he got married"}
+exercise1:
+- {ar: "يِمْكِن نْروح عالبحِر بُكْرا.", tr: "yímkin nrūɧ 3a-lbáɧir búkra.", en: "Maybe we'll go to the sea tomorrow."}
+- {ar: "ما جيت لِأنّو كِنِت تعْبان.", tr: "ma jīt li-ánnu kínit ta3bēn.", en: "I didn't come because I was tired."}
+- {ar: "تِصْبحي عَلى خيْر يا تيْتة.", tr: "tíʂbaɧi 3ála xēr ya tēta.", en: "Good night, Grandma."}
+- {ar: "عم فكِّر فيك.", tr: "3am fákkir fīk.", en: "I'm thinking about you."}
+- {ar: "إخْتي تْجوّزِت السِّنِة الماضْيِة.", tr: "íxti tjawwázit issíni -lmāɖyi.", en: "My sister got married last year."}
+- {ar: "فوت، الباب مفْتوح.", tr: "fūt, ilbēb maftūɧ.", en: "Come in, the door's open."}
+exercise2:
+- {en: "Maybe, not definitely.", ar: "يِمْكِن، مِش أكيد.", tr: "yímkin, miš akīd.", gaps: [1, 3]}
+- {en: "Because I didn't think about it.", ar: "لِأنّو ما فكّرِت فيه.", tr: "li-ánnu ma fakkárit fī.", gaps: [1]}
+- {en: "Good night, Adam.", ar: "تِصْبح عَلى خيْر، آدم.", tr: "tíʂbaɧ 3ála xēr, ādam.", gaps: [1, 3]}
+- {en: "I got married thirty years ago.", ar: "تْجوّزِت مِن تْلاتين سِنِة.", tr: "tjawwázit min tlētīn síni.", gaps: [1]}

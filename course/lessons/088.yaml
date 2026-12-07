@@ -1,0 +1,119 @@
+n: 88
+title: {en: "If only", ar: "يا ريْت", tr: "ya rēt"}
+setting: >-
+  A rainy Sunday afternoon in mid-March. The bakery is empty. Adam sits on a stool by the counter; Rīm serves
+  nobody; Samīr sweeps the floor. Abu Rīm is at the oven, at the back.
+dialogue:
+- who: rim
+  ar: يا ريْت الشّمِس طالْعة اليوْم!
+  tr: ya rēt iššámis ʈāl3a -lyōm!
+  en: If only the sun were out today!
+  lit: o-wish the-sun coming-out today
+- who: adam
+  ar: وأنا، يا ريْت كِنِت خْلِقِت هوْن، بِبيْروت.
+  tr: w ána, ya rēt kínit xlíʔit hōn, bi-bērūt.
+  en: And I wish I'd been born here, in Beirut.
+- who: rim
+  ar: لَيْش؟
+  tr: lēš?
+  en: Why?
+- who: adam
+  ar: كان عِنْدي تيْتة كِلّ يوْم، وكِنِت بعْرِف إحْكي عربي مْنيح مِن زمان.
+  tr: kēn 3índi tēta kill yōm, w kínit bá3rif íɧki 3árabi mnīɧ min zamēn.
+  en: I'd have had Grandma every day, and I'd have spoken good Arabic for ages.
+- who: rim
+  ar: وأنا يا ريْت سافرْت ولَوْ مرّة. ما شِفِت ولا بلد غيْر لِبْنان.
+  tr: w ána ya rēt sēfarit w law márra. ma šífit wála bálad ɣēr libnēn.
+  en: And I wish I'd travelled, even once. I've never seen any country but Lebanon.
+- who: adam
+  ar: بعْدِك صْغيرة! بِالصّيْف، تَعي معي عَباريس.
+  tr: bá3dik ʂɣīri! bi-ʂʂēf, tá3i má3i 3a-bārīs.
+  en: You're still young! In the summer, come with me to Paris.
+- who: rim
+  ar: يا ريْت! بسّ بَيّي… ما بْيِقْبل.
+  tr: ya rēt! bass báyyi… ma byíʔbal.
+  en: I wish! But my dad… he'd never agree.
+- who: abu_rim
+  stage: coming out from the oven, flour up to his elbows
+  ar: مين ما بْيِقْبل؟
+  tr: mīn ma byíʔbal?
+  en: Who'd never agree?
+- who: adam
+  ar: ولا حدا! كِنّا عم نِحْكي عن… الطّقِس.
+  tr: wála ɧáda! kínna 3am níɧki 3an… iʈʈáʔis.
+  en: Nobody! We were talking about… the weather.
+- who: abu_rim
+  ar: الطّقِس؟ وكيف الطّقِس بِباريس بِالصّيْف؟
+  tr: iʈʈáʔis? w kīf iʈʈáʔis bi-bārīs bi-ʂʂēf?
+  en: The weather? And what's the weather like in Paris in the summer?
+- who: adam
+  ar: حِلو… حِلو كْتير.
+  tr: ɧílu… ɧílu ktīr.
+  en: Nice… very nice.
+- who: abu_rim
+  ar: يا ريْت سألْتْني أنا أوّل… بسّ ماشي. مْنِحْكي.
+  tr: ya rēt saʔáltni ána áwwal… bass mēši. mníɧki.
+  en: I wish you'd asked me first… but fine. We'll talk.
+- who: rim
+  stage: once he has gone back to the oven
+  ar: يَعْني… إيْه؟!
+  tr: yá3ni… ē?!
+  en: Does that mean… yes?!
+- who: samir
+  ar: بِالشّام، "مْنِحْكي" يَعْني "لأ"… بسّ بِبيْروت، ما بعْرِف!
+  tr: bi-ššām, "mníɧki" yá3ni "laʔ"… bass bi-bērūt, ma bá3rif!
+  en: In Damascus, "we'll talk" means "no"… but in Beirut, I don't know!
+notes:
+- line: 1
+  at: 1
+  text: >-
+    {يا ريْت|ya rēt} if only, I wish: followed by what you wish for, as it is: ya rēt iššámis ʈāl3a, if only the
+    sun were out. {طالْعة|ʈāl3a} coming out (f), from ʈíli3.
+- line: 2
+  at: 4
+  text: >-
+    {كِنِت خْلِقِت|kínit xlíʔit} I had been born: kēn + perfect (lesson 73). After ya rēt, it is a wish about the
+    past, one that can no longer come true. {خِلِق|xíliʔ} he was born (lesson 75).
+- line: 4
+  at: 1
+  text: >-
+    {كان عِنْدي|kēn 3índi} I'd have had: kēn also means "would" (lesson 64), here without law, because the "if"
+    is understood.
+- line: 5
+  at: 5
+  text: >-
+    {ولَوْ مرّة|w law márra} even once: w law, even (if) (lesson 65). {غيْر|ɣēr} other than, except (lesson 78).
+- line: 7
+  at: 6
+  text: >-
+    {بْيِقْبل|byíʔbal} he agrees, accepts: {قِبِل|ʔíbil} he accepted.
+- line: 12
+  at: 3
+  text: >-
+    {سألْتْني|saʔáltni} you asked me: saʔálit you asked (lesson 52) + -ni; the i drops as in šífta (lesson 26).
+- line: 12
+  at: 8
+  text: >-
+    {مْنِحْكي|mníɧki} we'll talk: b- + n- "we" becomes mn- (lesson 23). Parents everywhere say it to mean "not
+    now"… or "no".
+culture: >-
+  In Lebanon, a young man who is serious about a girl is expected, sooner or later, to speak to her father, and a
+  trip abroad together is a big step for many families. Things are changing fast in Beirut, but "did you ask her
+  father?" is still a question you hear, half joking, half not.
+words:
+- {ar: "يا ريْت", tr: "ya rēt", en: "if only, I wish"}
+- {ar: "قِبِل", tr: "ʔíbil", en: "he accepted, agreed"}
+- {ar: "طقِس", tr: "ʈáʔis", en: "weather"}
+- {ar: "ماشي", tr: "mēši", en: "fine, OK"}
+exercise1:
+- {ar: "يا ريْت إنْتَ هوْن!", tr: "ya rēt ínta hōn!", en: "If only you were here!"}
+- {ar: "يا ريْت كِنِت سافرْت مع بَيّي.", tr: "ya rēt kínit sēfarit ma3 báyyi.", en: "I wish I'd travelled with my father."}
+- {ar: "ما بعْرِف ولا حدا غيْرك.", tr: "ma bá3rif wála ɧáda ɣērak.", en: "I don't know anybody but you."}
+- {ar: "إمّي ما قِبْلِت.", tr: "ímmi ma ʔíblit.", en: "My mum didn't agree."}
+- {ar: "كيف الطّقِس اليوْم؟", tr: "kīf iʈʈáʔis ilyōm?", en: "What's the weather like today?"}
+- {ar: "ماشي، مْنِحْكي بُكْرا.", tr: "mēši, mníɧki búkra.", en: "Fine, we'll talk tomorrow."}
+exercise2:
+- {en: "If only the sun were out!", ar: "يا ريْت الشّمِس طالْعة!", tr: "ya rēt iššámis ʈāl3a!", gaps: [1, 2]}
+- {en: "I've never seen any country but Lebanon.", ar: "ما شِفِت ولا بلد غيْر لِبْنان.", tr: "ma šífit wála bálad ɣēr libnēn.", gaps: [5]}
+- {en: "He'd never agree.", ar: "ما بْيِقْبل.", tr: "ma byíʔbal.", gaps: [2]}
+- {en: "We'll talk.", ar: "مْنِحْكي.", tr: "mníɧki.", gaps: [1]}

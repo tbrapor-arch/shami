@@ -1,0 +1,117 @@
+n: 90
+title: {en: "Housework", ar: "شِغِل البيْت", tr: "šíɣl ilbēt"}
+setting: >-
+  Saturday morning, early April, at Tēta's: the big spring cleaning. Tēta has called in Adam, Náda and Rāmi for
+  nine o'clock sharp.
+dialogue:
+- who: teta
+  ar: يَلّا شباب! اليوْم مِنْنضِّف البيْت كِلّو، مِن فوْق لَتحِت.
+  tr: yálla šabēb! ilyōm minnáɖɖif ilbēt kíllu, min fōʔ la-táɧit.
+  en: Come on, guys! Today we clean the whole house, from top to bottom.
+- who: nada
+  ar: كِلّو؟ تيْتة، عِنْدي امْتِحان الإثْنيْن…
+  tr: kíllu? tēta, 3índi imtiɧān ittnēn…
+  en: All of it? Grandma, I've got an exam on Monday…
+- who: teta
+  ar: ماشي. خلّيكي إنْتي بِالمطْبخ، وغسّْلي الصّْحون.
+  tr: mēši. xallīki ínti bi-lmáʈbax, w ɣássli -ʂʂɧūn.
+  en: All right. You stay in the kitchen, and wash the dishes.
+  lit: keep-yourself you in-the-kitchen
+- who: teta
+  ar: وإنْتَ يا آدم، إنْتَ طويل. خلّيك عالشّبابيك.
+  tr: w ínta ya ādam, ínta ʈawīl. xallīk 3a-ššababīk.
+  en: And you, Adam, you're tall. You take the windows.
+- who: adam
+  ar: ورامي؟
+  tr: w rāmi?
+  en: And Rāmi?
+- who: teta
+  ar: رامي قال إنّو جايي السّاعة عشرة.
+  tr: rāmi ʔāl ínnu jēyi -ssē3a 3ášra.
+  en: Rāmi said he's coming at ten.
+- who: adam
+  stage: two hours later
+  ar: تيْتة، خلّيني إرْتاح شْوَيّ… خِلْصِت الشّبابيك!
+  tr: tēta, xallīni irtēɧ šwayy… xílʂit iššababīk!
+  en: Grandma, let me rest a bit… the windows are done!
+- who: teta
+  ar: بعْد السِّجّادِة. خلّي ندى تْساعْدك.
+  tr: ba3d issijjēdi. xálli náda tsē3dak.
+  en: After the carpet. Let Náda help you.
+- who: nada
+  stage: from the kitchen
+  ar: ما فيي، تيْتة! بعْد في صْحون… كْتير صْحون!
+  tr: ma fíyi, tēta! ba3d fī ʂɧūn… ktīr ʂɧūn!
+  en: I can't, Grandma! There are still dishes… lots of dishes!
+- who: teta
+  ar: وَيْن رامي؟ صارِت السّاعة وِحْدِة!
+  tr: wēn rāmi? ʂārit issē3a wíɧdi!
+  en: Where's Rāmi? It's already one o'clock!
+- who: rami
+  stage: in the doorway, in his gym clothes
+  ar: وْصِلِت! كِنِت بِالنّادي. شو فيي ساعِد؟
+  tr: wʂílit! kínit bi-nnēdi. šū fíyi sē3id?
+  en: I'm here! I was at the gym. What can I do to help?
+- who: adam
+  ar: ولا شي. خْلِصْنا كِلّ شي.
+  tr: wála šī. xlíʂna kill šī.
+  en: Nothing. We've finished everything.
+- who: teta
+  ar: إلّا شي واحد. هلّق مْنِشْرب قهْوِة… وإنْتَ بْتْغسِّل الرّكْوِة.
+  tr: ílla šī wāɧad. hállaʔ mníšrab ʔáhwi… w ínta btɣássil irrákwi.
+  en: Except one thing. Now we're having coffee… and you're washing the pot.
+- who: rami
+  ar: دايْماً أنا والرّكْوِة!
+  tr: dēyman ána w irrákwi!
+  en: Always me and the coffee pot!
+notes:
+- line: 1
+  at: 4
+  text: >-
+    {مِنْنضِّف|minnáɖɖif} we clean: {نضّف|náɖɖaf} he cleaned (lesson 43). With a Measure II verb, "we" is min- + the verb.
+- line: 3
+  at: 2
+  text: >-
+    {خلّيكي|xallīki} stay, keep yourself (f), from {خلّى|xálla} he let, he kept. To a man: {خلّيك|xallīk}.
+    xallīk 3a-ššababīk: you stick to the windows.
+- line: 3
+  at: 5
+  text: >-
+    {غسّْلي|ɣássli} wash (f)!: {غسّل|ɣással} he washed (lesson 20). {الصّْحون|iʂʂɧūn} the plates,
+    the dishes.
+- line: 7
+  at: 2
+  text: >-
+    {خلّيني إرْتاح|xallīni irtēɧ} let me rest: xálli + -ni + the plain form of the verb. {اِرْتاح|rtēɧ} he rested.
+- line: 8
+  at: 4
+  text: >-
+    {خلّي ندى تْساعْدك|xálli náda tsē3dak} let Náda help you, get Náda to help you: xálli + a name + the plain
+    form. {ساعد|sē3ad} he helped (lesson 43).
+- line: 12
+  at: 3
+  text: >-
+    {خْلِصْنا|xlíʂna} we've finished: {خِلِص|xíliʂ} it ended, we were done (lesson 73); {خلّص|xállaʂ} (lesson 84) is to finish
+    something.
+culture: >-
+  Spring cleaning in Lebanon is a family affair, usually just before Easter, when the carpets are rolled up and
+  beaten on the balcony, the winter curtains washed, and every window cleaned for the long dry season. Like the
+  card game and the Sunday lunch, it is one more reason for the whole family to be under the grandmother's roof.
+words:
+- {ar: "تحِت", tr: "táɧit", en: "down, downstairs, under"}
+- {ar: "خلّى", tr: "xálla", en: "he let, kept (xálli let!, xallīk stay!)"}
+- {ar: "صْحون", tr: "ʂɧūn", en: "plates, dishes"}
+- {ar: "اِرْتاح", tr: "rtēɧ", en: "he rested"}
+- {ar: "سِجّادِة", tr: "sijjēdi", en: "carpet, rug"}
+exercise1:
+- {ar: "خلّيني فكِّر شْوَيّ.", tr: "xallīni fákkir šwayy.", en: "Let me think a little."}
+- {ar: "خلّي رامي يْغسِّل السّيّارة.", tr: "xálli rāmi yɣássil issayyāra.", en: "Let Rāmi wash the car."}
+- {ar: "خلّيك هوْن، أنا راجِع.", tr: "xallīk hōn, ána rēji3.", en: "Stay here, I'll be back."}
+- {ar: "ما تْخلّيه يْنام عالكنبايِة.", tr: "ma txallī ynēm 3a-lkanabēyi.", en: "Don't let him sleep on the sofa."}
+- {ar: "خِلْصِت الحلْقة؟", tr: "xílʂit ilɧálʔa?", en: "Is the episode over?"}
+- {ar: "مِنْنضِّف المطْبخ بعْد الأكِل.", tr: "minnáɖɖif ilmáʈbax ba3d ilʔákil.", en: "We clean the kitchen after the meal."}
+exercise2:
+- {en: "Let me rest a bit.", ar: "خلّيني إرْتاح شْوَيّ.", tr: "xallīni irtēɧ šwayy.", gaps: [1]}
+- {en: "Let Náda help you.", ar: "خلّي ندى تْساعْدك.", tr: "xálli náda tsē3dak.", gaps: [1, 3]}
+- {en: "We've finished everything.", ar: "خْلِصْنا كِلّ شي.", tr: "xlíʂna kill šī.", gaps: [1]}
+- {en: "From top to bottom.", ar: "مِن فوْق لَتحِت.", tr: "min fōʔ la-táɧit.", gaps: [2, 3]}

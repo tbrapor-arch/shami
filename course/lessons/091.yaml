@@ -1,0 +1,87 @@
+n: 91
+review: true
+title: {en: "Revision 13", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  Six lessons towards the summer: a TV series, the gym, a ticket to Canada, wishes, proverbs and the big spring
+  cleaning. Nothing new today: read, listen to yourself, and enjoy how far you have come.
+setting: >-
+  Sunday evening, early April. Adam writes in his diary, his arms still aching from Tēta's windows.
+dialogue:
+- who: adam
+  ar: بِشْباط، رامي قال "رِياضة كِلّ يوْم"… مِن بُكْرا. ومْبارِح، أخيراً راح عالنّادي… ساعِة التِّنْضيف!
+  tr: b-šbāʈ, rāmi ʔāl "riyāɖa kill yōm"… min búkra. w mbēriɧ, axīran rāɧ 3a-nnēdi… sē3it ittinɖīf!
+  en: In February Rāmi said "sport every day"… from tomorrow. And yesterday he finally went to the gym… just when it was time to clean!
+- who: adam
+  ar: ندى حجزِت تذْكرة رَوْحة بسّ لَكندا، وفيها تْرانْزيت ليْلِة بِباريس، عِنْد بابا.
+  tr: náda ɧájazit tázkara ráwɧa bass la-kánada, w fīha trānzīt lēli bi-bārīs, 3ind bāba.
+  en: Náda has booked a one-way ticket to Canada, with a one-night stopover in Paris, at Dad's.
+- who: adam
+  ar: قِلِت لَريم "تَعي معي عَباريس"، وبَيّا قال "مْنِحْكي". لهلّق ما حْكينا.
+  tr: ʔílit la-rīm "tá3i má3i 3a-bārīs", w báyya ʔāl "mníɧki". la-hállaʔ ma ɧkīna.
+  en: I told Rīm "come with me to Paris", and her dad said "we'll talk". We haven't talked yet.
+- who: adam
+  ar: 'وبابا جايي لَهوْن بِآخِر تمّوز، يَعْني ما في باريس هالصّيْف. تيْتة قالِت: "الجّار قبْل الدّار"… وهُوِّ عمِل حالو ما سِمِع.'
+  tr: w bāba jēyi la-hōn b-ēxir tammūz, yá3ni ma fī bārīs ha-ʂʂēf. tēta ʔālit "ijjār ʔabl iddār"… w húwwi 3ímil ɧālu ma sími3.
+  en: And Dad is coming here at the end of July, so no Paris this summer. Grandma said "the neighbour before the house"… and he pretended not to hear.
+- who: adam
+  ar: ومْبارِح، خلّتْني نضِّف كِلّ الشّبابيك. وبعْدين، رامي غسّل الرّكْوِة.
+  tr: w mbēriɧ, xallítni náɖɖif kill iššababīk. w ba3dēn, rāmi ɣással irrákwi.
+  en: And yesterday she had me clean all the windows. And afterwards, Rāmi washed the coffee pot.
+notes:
+- line: 3
+  at: 9
+  text: >-
+    {لهلّق ما حْكينا|la-hállaʔ ma ɧkīna} we haven't talked yet, "until now we didn't talk".
+- line: 4
+  at: 17
+  text: >-
+    {عمِل حالو|3ímil ɧālu} he pretended, "he made himself": 3ímil ɧālu ma sími3, he acted as if he hadn't heard.
+review_sections:
+- title: "1 Set phrases"
+  rows:
+  - ["شْتقْتِلك، شْتقْتِلِك", "štáʔtilak, štáʔtilik", "I miss you (m, f) (lesson 85)"]
+  - ["الله يْكون معك", "álla ykūn má3ak", "God be with you (goodbye)"]
+  - ["الله يِشْفيك", "álla yišfīk", "get well soon"]
+- title: "2 Travelling"
+  rows:
+  - ["بدّي إحْجُز تذْكرة", "báddi íɧjuz tázkara", "I'd like to book a ticket (lesson 87)"]
+  - ["رَوْحة بسّ، رَوْحة رجْعة", "ráwɧa bass, ráwɧa ráj3a", "one way, return"]
+  - ["أيّا يوْم؟ أيّا ساعة؟", "áyya yōm? áyya sē3a?", "what day? what time?"]
+  - ["شنْطْتيْن", "šanʈtēn", "two suitcases"]
+- title: "3 Wishes"
+  text: >-
+    ya rēt + what you wish for. With kēn + the past, a wish that can no longer come true.
+  rows:
+  - ["يا ريْت الشّمِس طالْعة!", "ya rēt iššámis ʈāl3a!", "if only the sun were out! (lesson 88)"]
+  - ["يا ريْت سافرْت", "ya rēt sēfarit", "I wish I'd travelled"]
+  - ["يا ريْت كِنِت خْلِقِت هوْن", "ya rēt kínit xlíʔit hōn", "I wish I'd been born here"]
+- title: "4 Proverbs"
+  rows:
+  - ["قلْبي عَإبْني، وقلْب إبْني عالحجر", "ʔálbi 3a-íbni, w ʔálb íbni 3a-lɧájar", "my heart is on my son, his heart is on a stone (lesson 89)"]
+  - ["الجّار قبْل الدّار", "ijjār ʔabl iddār", "the neighbour before the house"]
+  - ["القِرِد بِعيْن إمّو غزال", "ilʔírid b-3ēn ímmu ɣazēl", "the monkey is a gazelle in his mother's eyes"]
+- title: "5 Let, keep: xálli"
+  text: >-
+    xálli + a person + the plain form: let, have someone do. xallīk / xallīki: stay.
+  rows:
+  - ["خلّيني إرْتاح", "xallīni irtēɧ", "let me rest (lesson 90)"]
+  - ["خلّي ندى تْساعْدك", "xálli náda tsē3dak", "let Náda help you"]
+  - ["خلّيك هوْن", "xallīk hōn", "stay here"]
+  - ["خلّتْني نضِّف", "xallítni náɖɖif", "she had me clean"]
+closing: >-
+  Ninety-one lessons. Spring is here, the windows are clean, and the summer is coming with its departures and its
+  arrivals. Two more weeks to go: keep the daily rhythm, it is what got you this far.
+words:
+- {ar: "عمِل حالو", tr: "3ímil ɧālu", en: "he pretended"}
+exercise1:
+- {ar: "حجزِت تذْكرة رَوْحة رجْعة.", tr: "ɧajázit tázkara ráwɧa ráj3a.", en: "I've booked a return ticket."}
+- {ar: "يا ريْت إمّي هوْن.", tr: "ya rēt ímmi hōn.", en: "If only my mum were here."}
+- {ar: "خلّيني شوف!", tr: "xallīni šūf!", en: "Let me see!"}
+- {ar: "عمِل حالو نايِم.", tr: "3ímil ɧālu nēyim.", en: "He pretended to be asleep."}
+- {ar: "لهلّق ما خلّصِت الكْتاب.", tr: "la-hállaʔ ma xalláʂit liktēb.", en: "I haven't finished the book yet."}
+- {ar: "خلّيكي معنا عالعشا.", tr: "xallīki má3na 3a-l3áša.", en: "Stay with us for dinner."}
+exercise2:
+- {en: "One way only.", ar: "رَوْحة بسّ.", tr: "ráwɧa bass.", gaps: [1]}
+- {en: "I wish I'd travelled.", ar: "يا ريْت سافرْت.", tr: "ya rēt sēfarit.", gaps: [1, 2]}
+- {en: "Let me rest.", ar: "خلّيني إرْتاح.", tr: "xallīni irtēɧ.", gaps: [1]}
+- {en: "He pretended not to hear.", ar: "عمِل حالو ما سِمِع.", tr: "3ímil ɧālu ma sími3.", gaps: [2]}

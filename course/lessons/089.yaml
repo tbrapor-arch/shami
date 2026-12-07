@@ -1,0 +1,128 @@
+n: 89
+title: {en: "Proverbs", ar: "مِتِل ما بيقولوا", tr: "mítil ma biʔūlu"}
+setting: >-
+  A Wednesday evening at the end of March, at Tēta's. Adam is helping her with the dishes when her phone rings.
+  It is Karīm, on a video call from Paris.
+dialogue:
+- who: teta
+  ar: هَيْدا كريم! صرْلو جِمِعْتيْن ما تلْفنْلي.
+  tr: háyda karīm! ʂárlu jimi3tēn ma talfánli.
+  en: It's Karīm! He hasn't phoned me for two weeks.
+- who: father
+  ar: مرْحبا يا إمّي! كيفِك؟
+  tr: márɧaba ya ímmi! kīfik?
+  en: Hello, Mum! How are you?
+- who: teta
+  ar: هلّق تْذكّرِت إنّو عِنْدك إمّ؟ قلْبي عَإبْني، وقلْب إبْني عالحجر!
+  tr: hállaʔ tzakkárit ínnu 3índak imm? ʔálbi 3a-íbni, w ʔálb íbni 3a-lɧájar!
+  en: Now you remember you have a mother? My heart is on my son, and my son's heart is on a stone!
+  lit: my-heart on-my-son, and heart my-son on-the-stone
+- who: adam
+  stage: quietly
+  ar: شو يَعْني؟
+  tr: šū yá3ni?
+  en: What does that mean?
+- who: teta
+  ar: يَعْني أنا بْفكِّر فيه كِلّ يوْم، وهُوِّ لأ.
+  tr: yá3ni ána bfákkir fī kill yōm, w húwwi laʔ.
+  en: It means I think about him every day, and he doesn't.
+- who: father
+  ar: 'يا إمّي، خبر حِلو: آدم مِش لازِم يِجي لَهوْن بِالصّيْف… أنا جايي لَعِنْدكُن بِآخِر تمّوز، وبِبْقى شهِر كامِل!'
+  tr: 'ya ímmi, xábar ɧílu: ādam miš lēzim yíji la-hōn bi-ʂʂēf… ána jēyi la-3índkun b-ēxir tammūz, w bíbʔa šáhir kēmil!'
+  en: 'Mum, good news: Adam doesn''t need to come here this summer… I''m coming to you at the end of July, and staying a whole month!'
+- who: teta
+  ar: يا قلْبي! وَيْن بدّك تْنام؟ بِغُرْفْتك القْديمِة؟
+  tr: ya ʔálbi! wēn báddak tnēm? b-ɣúrftak ilʔadīmi?
+  en: Oh, my darling! Where are you going to sleep? In your old room?
+- who: father
+  ar: لأ، عِنْد آدم. أقْرب لَـ… كِلّ شي.
+  tr: laʔ, 3ind ādam. áʔrab la… kill šī.
+  en: No, at Adam's. It's closer to… everything.
+- who: adam
+  ar: عِنْدي أنا؟ ما حدا سألْني!
+  tr: 3índi ána? ma ɧáda saʔálni!
+  en: At mine? Nobody asked me!
+- who: teta
+  ar: آه… الجّار قبْل الدّار، مِش هيك؟
+  tr: ah… ijjār ʔabl iddār, miš hēk?
+  en: Ah… the neighbour before the house, isn't that right?
+- who: father
+  ar: شو؟ ما سْمِعْت! الخطّ مِش مْنيح!
+  tr: šū? ma smí3it! ilxaʈʈ miš mnīɧ!
+  en: What? I didn't hear! The line's bad!
+- who: teta
+  ar: الخطّ مْنيح كْتير، يا كريم.
+  tr: ilxaʈʈ mnīɧ ktīr, ya karīm.
+  en: The line is very good, Karīm.
+- who: adam
+  stage: quietly
+  ar: تيْتة… يَعْني إمّ ريم؟
+  tr: tēta… yá3ni imm rīm?
+  en: Grandma… you mean Imm Rīm?
+- who: teta
+  ar: أنا؟ قِلِت شي؟
+  tr: ána? ʔílit šī?
+  en: Me? Did I say anything?
+- who: father
+  ar: وآدم؟ بعْدو ما قصّ دقْنو؟ صار مِتِل القِرِد!
+  tr: w ādam? bá3du ma ʔaʂʂ dáʔnu? ʂār mítil ilʔírid!
+  en: And Adam? Still hasn't cut his beard? He looks like a monkey!
+- who: teta
+  ar: القِرِد بِعيْن إمّو غزال… وبِعيْن تيْتو كمان!
+  tr: ilʔírid b-3ēn ímmu ɣazēl… w b-3ēn tētu kamēn!
+  en: In his mother's eyes the monkey is a gazelle… and in his grandma's eyes too!
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {تلْفنْلي|talfánli} he phoned me: {تلْفن|tálfan} he phoned (lesson 53) + -li. {جِمِعْتيْن|jimi3tēn} two weeks.
+- line: 3
+  at: 2
+  text: >-
+    {تْذكّرِت|tzakkárit} you remembered: {تْذكّر|tzákkar} he remembered, a t- verb (lesson 37).
+- line: 3
+  at: 7
+  text: >-
+    {قلْبي عَإبْني، وقلْب إبْني عالحجر|ʔálbi 3a-íbni, w ʔálb íbni 3a-lɧájar} a mother's complaint: my heart is
+    soft with my son, and his is hard as stone with me. {قلِب|ʔálib} heart (lesson 41), ʔálb- before an ending or a noun.
+- line: 5
+  at: 3
+  text: >-
+    {بْفكِّر فيه|bfákkir fī} I think about him: {فكّر|fákkar} he thought (lesson 65), + {في|fī} in, about, with -h: fī.
+- line: 7
+  at: 1
+  text: >-
+    {يا قلْبي|ya ʔálbi} "o my heart": my darling, said to a child, a son, a grandson.
+- line: 10
+  at: 2
+  text: >-
+    {الجّار قبْل الدّار|ijjār ʔabl iddār} "the neighbour before the house": choose your neighbours before you choose
+    a house. Tēta means another neighbour, of course: the one at the bakery.
+- line: 16
+  at: 1
+  text: >-
+    {القِرِد بِعيْن إمّو غزال|ilʔírid b-3ēn ímmu ɣazēl} "the monkey, in his mother's eyes, is a gazelle": love is
+    blind, especially a mother's. {قِرِد|ʔírid} monkey; {غزال|ɣazēl} gazelle.
+culture: >-
+  Lebanese grandmothers have a proverb for every occasion, and many of them are shared with Syria, Palestine and
+  Jordan. They come out at the right moment, in a discussion, a complaint or a joke, and a learner who drops one
+  at the right time is sure of a big smile. Start with these three; there are hundreds more.
+words:
+- {ar: "جِمِعْتيْن", tr: "jimi3tēn", en: "two weeks"}
+- {ar: "تْذكّر", tr: "tzákkar", en: "he remembered"}
+- {ar: "كامِل", tr: "kēmil", en: "whole, complete"}
+- {ar: "دار", tr: "dār", en: "house, home"}
+- {ar: "دقِن", tr: "dáʔin", en: "beard, chin"}
+- {ar: "قِرِد", tr: "ʔírid", en: "monkey"}
+exercise1:
+- {ar: "صرْلي جِمِعْتيْن ما شِفْتك!", tr: "ʂárli jimi3tēn ma šíftak!", en: "I haven't seen you for two weeks!"}
+- {ar: "تْذكّرِت إسْما؟", tr: "tzakkárit ísma?", en: "Did you remember her name?"}
+- {ar: "عم فكِّر بِالسّفر.", tr: "3am fákkir bi-ssáfar.", en: "I'm thinking about the trip."}
+- {ar: "بْقيت نهار كامِل بِالبيْت.", tr: "bʔīt nhār kēmil bi-lbēt.", en: "I stayed home a whole day."}
+- {ar: "جارْنا قصّ شعْرو.", tr: "jārna ʔaʂʂ šá3ru.", en: "Our neighbour has had his hair cut."}
+- {ar: "يا قلْبي، تعا لَهوْن!", tr: "ya ʔálbi, tá3a la-hōn!", en: "My darling, come here!"}
+exercise2:
+- {en: "I think about him every day.", ar: "بْفكِّر فيه كِلّ يوْم.", tr: "bfákkir fī kill yōm.", gaps: [1]}
+- {en: "The neighbour before the house.", ar: "الجّار قبْل الدّار.", tr: "ijjār ʔabl iddār.", gaps: [1, 3]}
+- {en: "Now you remember?", ar: "هلّق تْذكّرِت؟", tr: "hállaʔ tzakkárit?", gaps: [2]}
+- {en: "A whole month.", ar: "شهِر كامِل.", tr: "šáhir kēmil.", gaps: [2]}
