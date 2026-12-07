@@ -1,0 +1,179 @@
+n: 143
+title: {en: "Samīr's project", ar: "مشْروع سمير", tr: "mašrū3 samīr"}
+intro: >-
+  Week 7: work and money. Big numbers, prices, percentages, a bank, a strike and a shop opening. Read the numbers
+  aloud every time: they are the hardest thing to understand when Lebanese speak fast.
+setting: >-
+  Saturday 25 March, five in the morning, the bakery. Abu Rīm is at the oven, Samīr is shaping the dough, and Adam,
+  who now comes to help at dawn on Saturdays, is spreading zaatar.
+dialogue:
+- who: samir
+  ar: مْعلِّم، فيني إحْكيك بِموْضوع؟
+  tr: m3állim, fīni iɧkīk b-mawɖū3?
+  en: Boss, can I talk to you about something?
+- who: abu_rim
+  ar: قول يا إبْني. بسّ إذا بدّك زَوْدِة كمان… مْنِحْكي!
+  tr: ʔūl ya íbni. bass íza báddak záwdi kamēn… mníɧki!
+  en: Go ahead, son. But if you want another raise… we'll talk!
+- who: samir
+  ar: لأ، مِش زَوْدِة. بدّي إفْتح فُرُن زْغير لَإلي، بِمار مِخايِل.
+  tr: laʔ, miš záwdi. báddi íftaɧ fúrun zɣīr la-íli, b-mār mixāyēl.
+  en: No, not a raise. I want to open a little bakery of my own, in Mar Mikhael.
+- who: adam
+  ar: فُرُن إلك؟! مبْروك! وقدّيْ بْيِكلِّف فُرُن؟
+  tr: fúrun ílak?! mabrūk! w ʔaddē bikállif fúrun?
+  en: A bakery of your own?! Congratulations! And how much does a bakery cost?
+- who: samir
+  ar: 'حسبْت كِلّ شي. الأجار ألْف دوْلار بِالشّهِر، والمالِك بدّو تْلات شْهور سلف: يَعْني تْلاتّلاف.'
+  tr: 'ɧasábit kill šī. ilʔajār alf dōlār bi-ššáhir, w ilmālik báddu tlēt šhūr sálaf: yá3ni tlattalēf.'
+  en: 'I''ve worked it all out. The rent is a thousand dollars a month, and the owner wants three months in advance: that''s three thousand.'
+- who: samir
+  ar: الفُرُن نفْسو، يَعْني الماكينة، تْناعْشِر ألْف. والباقي، الطّاوْلات والصّواني والزّيْت، ألْفيْن.
+  tr: ilfúrun náfsu, yá3ni -lmakīna, tna3šar alf. w ilbēʔi, iʈʈāwlēt w iʂʂawēni w izzēt, alfēn.
+  en: The oven itself, I mean the machine, twelve thousand. And the rest, the tables, the trays and the oil, two thousand.
+- who: adam
+  ar: يَعْني بِالكِلّ… سبتاعْشِر ألْف دوْلار.
+  tr: yá3ni bi-lkill… sabata3šar alf dōlār.
+  en: So altogether… seventeen thousand dollars.
+- who: abu_rim
+  ar: وقدّيْ معك؟
+  tr: w ʔaddē má3ak?
+  en: And how much have you got?
+- who: samir
+  ar: وفّرْت سبْعْتلاف بِسِنْتيْن. يَعْني ناقِصْني عشِرْتلاف.
+  tr: waffárit sab3talēf b-sintēn. yá3ni nāʔíʂni 3aširtalēf.
+  en: I've saved seven thousand in two years. So I'm ten thousand short.
+  lit: … meaning lacking-me ten thousand
+- who: samir
+  ar: الثّلاثا رايِح عالبنْك، عِنْد رامي، تا إطْلُب قرُض.
+  tr: ittalēta rāyiɧ 3a-lbank, 3ind rāmi, ta íʈlub qáruɖ.
+  en: On Tuesday I'm going to the bank, to see Rāmi, to ask for a loan.
+- who: abu_rim
+  ar: والفَوايِد؟ البنْك بْياخُد مِنّك خمْسْتاعْشِر بِالمِيِّة بِالسِّنِة، وإنْتَ بْتِشْتِغِل لَإلو.
+  tr: w ilfawēyid? ilbank byēxud mínnak xamsta3šar bi-lmíyyi bi-ssíni, w ínta btištíɣil la-ílu.
+  en: And the interest? The bank will take fifteen per cent a year from you, and you'll be working for it.
+- who: abu_rim
+  stage: wiping his hands on his apron
+  ar: إسْمع يا سمير. أنا بعْطيك نُصّ النّاقِص، خمْسْتلاف. وإنْتَ بْتعْطيني عِشْرين بِالمِيِّة مِن الرِّبِح.
+  tr: ísma3 ya samīr. ána b3ʈīk nuʂʂ innēʔiʂ, xamstalēf. w ínta bta3ʈīni 3išrīn bi-lmíyyi min irríbiɧ.
+  en: Listen, Samīr. I'll give you half of what's missing, five thousand. And you give me twenty per cent of the profit.
+- who: samir
+  ar: مْعلِّم… أنا ما بعْرِف شو بقول.
+  tr: m3állim… ána ma bá3rif šū bʔūl.
+  en: Boss… I don't know what to say.
+- who: abu_rim
+  ar: ما تْقول شي. صرْلك سِنْتيْن بِهالفُرُن، وما غِبْت ولا يوْم. بِتْكون شْريكي.
+  tr: ma tʔūl šī. ʂárlak sintēn b-ha-lfúrun, w ma ɣíbt wála yōm. btkūn šrīki.
+  en: Don't say anything. You've been at this bakery for two years, and you haven't missed a single day. You'll be my partner.
+- who: samir
+  ar: وإمّ ريم؟
+  tr: w imm rīm?
+  en: And Imm Rīm?
+- who: abu_rim
+  ar: مين بْتِفْتِكِر بعتْني؟
+  tr: mīn btiftíkir bá3atni?
+  en: Who do you think sent me?
+- who: adam
+  ar: بسّ ليْش بدّك فُرُن لَإلك؟ هوْن مْنيح.
+  tr: bass lēš báddak fúrun la-ílak? hōn mnīɧ.
+  en: But why do you want a bakery of your own? It's good here.
+- who: samir
+  stage: going red
+  ar: 'لِأنّو… إمّي بِالشّام قالِت: ما في عِرِس قبِل ما يْكون عِنْدك شِغْلك الخاصّ.'
+  tr: 'li-ánnu… ímmi bi-ššēm ʔālit: ma fī 3íris ʔábil ma ykūn 3índak šíɣlak ilxāʂʂ.'
+  en: 'Because… my mother in Damascus said: no wedding before you have your own business.'
+- who: abu_rim
+  ar: إمّك عِنْدا حقّ. بيّ ليْلي قلّي نفْس الشّي… وهيْك تْجوّزْت الفُرُن!
+  tr: ímmak 3índa ɧaʔʔ. bayy lēli ʔálli nafs iššī… w hēk tjawwázt ilfúrun!
+  en: Your mother's right. Lēli's father told me the same thing… and that's how I married the bakery!
+- who: adam
+  ar: ومين بْيِخبِّر أبو علي؟
+  tr: w mīn bixábbir ábu 3áli?
+  en: And who's going to tell Abu Ali?
+- who: driver
+  stage: at the door, at five past five, as every morning
+  ar: صباح الخيْر! شو سْمِعِت؟ في فُرُن جْديد بِمار مِخايِل؟
+  tr: ʂabāɧ ilxēr! šū smí3it? fī fúrun jdīd b-mār mixāyēl?
+  en: Good morning! What's this I hear? There's a new bakery in Mar Mikhael?
+notes:
+- line: 5
+  at: 12
+  text: >-
+    {سلف|sálaf} in advance: tlēt šhūr sálaf, three months in advance. {تْلاتّلاف|tlattalēf} three thousand: after 3
+    to 10, alf becomes -talēf (alfēn, tlattalēf, xamstalēf, 3aširtalēf); from 11 on, alf (tna3šar alf).
+- line: 6
+  at: 4
+  text: >-
+    {الماكينة|ilmakīna} the machine. {الصّواني|iʂʂawēni} the trays: {صينِيِّة|ʂīníyyi} a tray.
+- line: 7
+  at: 2
+  text: >-
+    {بِالكِلّ|bi-lkill} altogether, in all. {سبتاعْشِر|sabata3šar} seventeen, before a noun: sabatā3iš alone.
+- line: 9
+  at: 1
+  text: >-
+    {وفّرْت|waffárit} I saved: {وفّر|wáffar} he saved (money). {ناقِصْني|nāʔíʂni} I'm short (of), "lacking me":
+    nāʔiʂ, missing, + -ni.
+- line: 10
+  at: 8
+  text: >-
+    {قرُض|qáruɖ} a loan, with the q of fuṣḥa, as at the bank (P16).
+- line: 11
+  at: 5
+  text: >-
+    {خمْسْتاعْشِر بِالمِيِّة|xamsta3šar bi-lmíyyi} fifteen per cent, "fifteen in the hundred". {الفَوايِد|ilfawēyid}
+    the interest (P16).
+- line: 12
+  at: 14
+  text: >-
+    {الرِّبِح|irríbiɧ} the profit: the noun of ríbiɧ, he won, he earned.
+- line: 14
+  at: 12
+  text: >-
+    {شْريك|šrīk} partner: btkūn šrīki, you'll be my partner.
+- line: 18
+  at: 12
+  text: >-
+    {شِغْلك الخاصّ|šíɣlak ilxāʂʂ} your own business, "your private work": xāʂʂ, private (P22).
+boxes:
+- title: "Words of the theme: money"
+  text: >-
+    {مصاري|maʂāri} money · {عِمْلِة|3ímli} currency · {دوْلار|dōlār} dollar · {يوروْ|yūrō} euro · {ليرة
+    لِبْنانِيِّة|līra libnēníyyi} Lebanese pound · {قِرِش، قْروش|ʔíriš, ʔrūš} piastre, piastres · {عِمْلِة
+    معْدنِيِّة|3ímli ma3daníyyi} coin · {وَرْقة|wárʔa} banknote · {صْرافِة|ʂrāfi} change, coins · {صرّف|ʂárraf} he
+    changed (money) · {ضريبِة، ضرايِب|ɖarībi, ɖarāyib} tax, taxes · {دخِل|dáxil} income · {مْصاريف|maʂārīf} expenses ·
+    {أمْوال|amwēl} funds · {مالي|mēli} financial · {غني|ɣáni} rich · {فقير|faʔīr} poor · {فِقِر|fíʔir} poverty ·
+    {ثرْوِة|ŧárwi} wealth · {الطّبقة المُتوسِّطة|iʈʈábaʔa lmutawássiʈa} the middle class · {حسب|ɧásab} he
+    calculated · {جمع، طرح|jáma3, ʈáraɧ} he added, he subtracted · {زائِد، ناقِص|zēʔid, nāʔiʂ} plus, minus ·
+    {ضرِب، قِسْمِة|ɖárib, ʔísmi} times, divided by · {آلِة حاسْبِة|ēli ɧēsbi} calculator.
+culture: >-
+  Lebanon lives in two currencies: since the crisis of 2019, rents, salaries and big purchases are counted in
+  dollars, small change in Lebanese pounds, and every shop has its own exchange rate written on a piece of paper.
+  Bank loans became rare and expensive, so new businesses are often financed by family, friends and a partner who
+  takes a share of the profit.
+words:
+- {ar: "مشْروع", tr: "mašrū3", en: "project, plan"}
+- {ar: "سلف", tr: "sálaf", en: "in advance"}
+- {ar: "تْلاتّلاف", tr: "tlattalēf", en: "three thousand"}
+- {ar: "ماكينة", tr: "makīna", en: "machine"}
+- {ar: "بِالكِلّ", tr: "bi-lkill", en: "altogether, in all"}
+- {ar: "سبتاعِش", tr: "sabatā3iš", en: "seventeen"}
+- {ar: "وفّر", tr: "wáffar", en: "he saved (money)"}
+- {ar: "ناقِص", tr: "nāʔiʂ", en: "missing, lacking; minus"}
+- {ar: "عشِرْتلاف", tr: "3aširtalēf", en: "ten thousand"}
+- {ar: "بِالمِيِّة", tr: "bi-lmíyyi", en: "per cent"}
+- {ar: "رِبِح", tr: "ríbiɧ", en: "profit"}
+- {ar: "شْريك", tr: "šrīk", en: "partner"}
+- {ar: "غاب", tr: "ɣēb", en: "he was absent, missed (a day)"}
+exercise1:
+- {ar: "الأجار ألْفيْن دوْلار بِالشّهِر.", tr: "ilʔajār alfēn dōlār bi-ššáhir.", en: "The rent is two thousand dollars a month."}
+- {ar: "قدّيْ بِالكِلّ؟", tr: "ʔaddē bi-lkill?", en: "How much altogether?"}
+- {ar: "ناقِصْني خمْسْتلاف.", tr: "nāʔíʂni xamstalēf.", en: "I'm five thousand short."}
+- {ar: "البنْك بْياخُد عشْرة بِالمِيِّة.", tr: "ilbank byēxud 3ášra bi-lmíyyi.", en: "The bank takes ten per cent."}
+- {ar: "عم وفِّر مصاري لَلعِرِس.", tr: "3am wáffir maʂāri la-l3íris.", en: "I'm saving money for the wedding."}
+exercise2:
+- {en: "Three thousand.", ar: "تْلاتّلاف.", tr: "tlattalēf.", gaps: [1]}
+- {en: "Twelve thousand.", ar: "تْناعْشِر ألْف.", tr: "tna3šar alf.", gaps: [1, 2]}
+- {en: "Fifteen per cent.", ar: "خمْسْتاعْشِر بِالمِيِّة.", tr: "xamsta3šar bi-lmíyyi.", gaps: [2]}
+- {en: "Twenty per cent of the profit.", ar: "عِشْرين بِالمِيِّة مِن الرِّبِح.", tr: "3išrīn bi-lmíyyi min irríbiɧ.", gaps: [4]}
+- {en: "You'll be my partner.", ar: "بِتْكون شْريكي.", tr: "btkūn šrīki.", gaps: [2]}

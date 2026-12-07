@@ -1,0 +1,95 @@
+n: 149
+review: true
+title: {en: "Revision 7", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of work and money: a plan, a bank, a strike, a negotiation, an interview, an opening and the accounts.
+  Nothing new today. Read the recap, say every number aloud, then go back to the six theme boxes: money, business,
+  how much and how many, the mind and wishes, countries and peoples, shapes and measures.
+setting: >-
+  Sunday 4 June, evening. Adam writes in his diary. Two months have gone by since Samīr first spoke of his bakery.
+dialogue:
+- who: adam
+  ar: بِآخِر آزار، سمير قال لَأبو ريم إنّو بدّو فُرُن لَإلو. كان ناقْصو عشِرْتلاف دوْلار، وأبو ريم صار شْريكو.
+  tr: b-ēxir āzār, samīr ʔāl la-ábu rīm ínnu báddu fúrun la-ílu. kēn nāʔʂu 3aširtalēf dōlār, w ábu rīm ʂār šrīku.
+  en: At the end of March, Samīr told Abu Rīm he wanted a bakery of his own. He was ten thousand dollars short, and Abu Rīm became his partner.
+- who: adam
+  ar: رامي عطاه القرُض يوْميْن قبِل الإِضْراب. والمُدير؟ بْيِشْتِري منْقوشْتو مِن أبو ريم.
+  tr: rāmi 3aʈā ilqáruɖ yawmēn ʔábl iliɖrāb. w ilmudīr? byíštiri manʔūštu min ábu rīm.
+  en: Rāmi gave him the loan two days before the strike. And the manager? He buys his manʔūshe from Abu Rīm.
+- who: adam
+  ar: تيْتة نزّلِت الأجار مِن ألْف وتْلِتْمِيِّة لَألْف، والباب عَحْساب المالِك. والمالِك عرض عليْها شِغِل.
+  tr: tēta názzalit ilʔajār min alf w tlitmíyyi la-alf, w ilbēb 3a-ɧsēb ilmālik. w ilmālik 3áraɖ 3alēha šíɣil.
+  en: Grandma brought the rent down from one thousand three hundred to a thousand, with the door at the owner's expense. And the owner offered her a job.
+- who: adam
+  ar: 'سمير وظّف زينة، حفيدِة أبو علي. بالاِفْتِتاحِيِّة لاقى أبو علي قرايِب مِن البْرازيل، وعِرِفْنا إسِم البِنِت يَلّي اِخْتارِتْلو ياها إمّو: هالة.'
+  tr: 'samīr wáʐʐaf zēna, ɧafīdit ábu 3áli. bi-lʔiftitāɧíyyi lēʔa ábu 3áli ʔarāyib min ilbrazīl, w 3rífna ísm ilbínit yálli xtarítlu yēha ímmu: hāla.'
+  en: 'Samīr hired Zēna, Abu Ali''s granddaughter. At the opening Abu Ali found relatives from Brazil, and we learnt the name of the girl Samīr''s mother chose for him: Hāla.'
+- who: adam
+  ar: 'والخميس عِمْلوا الحْساب: ألْفيْن وخمْسْمِيِّة رِبِح بِأوّل شهِر… ناقِص حفْنِة زعْتر كِلّ يوْم.'
+  tr: 'w ilxamīs 3ímlu -lɧsēb: alfēn w xamsmíyyi ríbiɧ b-áwwal šáhir… nāʔiʂ ɧáfnit zá3tar kill yōm.'
+  en: 'And on Thursday they did the accounts: two thousand five hundred profit in the first month… minus a handful of zaatar a day.'
+notes:
+- line: 3
+  at: 2
+  text: >-
+    {نزّلِت|názzalit} she brought down, lowered: {نزّل|názzal} he lowered, took down.
+- line: 3
+  at: 12
+  text: >-
+    {عرض عليْها|3áraɖ 3alēha} he offered her: {عرض|3áraɖ} he offered (3áriɖ, an offer: P44).
+- line: 5
+  at: 9
+  text: >-
+    {ناقِص|nāʔiʂ} minus, less (P43): alfēn ríbiɧ nāʔiʂ ɧáfnit zá3tar.
+review_sections:
+- title: "1 Big numbers"
+  rows:
+  - ["ألْف، ألْفيْن، تْلاتّلاف… عشِرْتلاف", "alf, alfēn, tlattalēf… 3aširtalēf", "1,000, 2,000, 3,000… 10,000 (P43)"]
+  - ["تْناعْشِر ألْف، سبتاعْشِر ألْف، مِيت ألْف", "tna3šar alf, sabata3šar alf, mīt alf", "12,000, 17,000, 100,000"]
+  - ["ألْف وتْلِتْمِيِّة دوْلار", "alf w tlitmíyyit dōlār", "1,300 dollars (P45)"]
+  - ["سِنِة الخمْسين", "sínt ilxamsīn", "in 1950 (P47)"]
+- title: "2 Per cent, parts and measures"
+  rows:
+  - ["خمْسْتاعْشِر بِالمِيِّة", "xamsta3šar bi-lmíyyi", "fifteen per cent (P43)"]
+  - ["نُصّ، رِبِع، تِلِت", "nuʂʂ, ríbi3, tílit", "half, quarter, third"]
+  - ["نُصّ كيلو – تْلاتين غْرام", "nuʂʂ kīlu – tlētīn grām", "half a kilo – thirty grams (P48)"]
+  - ["بِالكِلّ – المجْموع", "bi-lkill – ilmajmū3", "altogether – the total"]
+- title: "3 Money talk"
+  rows:
+  - ["قرُض، فايْدِة، قُسُط، كفيل", "qáruɖ, fēydi, ʔúsuʈ, kafīl", "loan, interest, instalment, guarantor (P44)"]
+  - ["قدّيْ بْتِقْبض بِالشّهِر؟", "ʔaddē btíʔbaɖ bi-ššáhir?", "how much do you earn a month?"]
+  - ["المدْخول، المْصاريف، الرِّبِح", "ilmadxūl, ilmaʂārīf, irríbiɧ", "takings, expenses, profit (P48)"]
+  - ["عامْلين إِضْراب", "3āmlīn iɖrāb", "on strike (P44)"]
+- title: "4 Bargaining"
+  rows:
+  - ["هَيْدا آخِر سِعِر", "háyda ēxir sí3ir", "that's the last price (P45)"]
+  - ["ما في شي إسْمو…", "ma fī šī ísmu…", "there's no such thing as…"]
+  - ["هَيْدا مِش مقْبول – ما في أقلّ مِن هيْك", "háyda miš maʔbūl – ma fī aʔáll min hēk", "that's not acceptable – nothing less than that"]
+  - ["أحْسنْلك… وِلّا…؟", "aɧsánlak… wílla…?", "is it better for you… or…?"]
+- title: "5 An interview"
+  rows:
+  - ["فيكي تْعرّْفيني عن حالِك؟", "fīki t3arrfīni 3an ɧālik?", "could you introduce yourself? (P46)"]
+  - ["عِنْدِك خِبْرة؟ – نُصّ دَوام", "3índik xíbra? – nuʂʂ dawēm", "do you have experience? – part-time"]
+  - ["بِتْمنّى…", "bitmánna…", "I hope…"]
+- title: "6 Wishes for a business"
+  rows:
+  - ["مبْروك الاِفْتِتاحِيِّة!", "mabrūk ilʔiftitāɧíyyi!", "congratulations on the opening! (P47)"]
+  - ["الله يْوَفّْقك – إنْشالله بْيِكْتر الخيْر", "álla ywáffʔak – nšálla byíktar ilxēr", "good luck – may business grow"]
+  - ["لَوْلا إنْتي… – مِن دوْن زعل", "láwla ínti… – min dūn zá3al", "if it weren't for you… – no offence"]
+closing: >-
+  Seven weeks of the Perfectionnement: you can now follow a bank appointment, bargain for a rent, run an interview,
+  wish a new shop well and check its accounts. Next week is about songs, stage and poets, and the idioms of the
+  heart, the eye and the head.
+words: []
+exercise1:
+- {ar: "الأجار ألْف وخمْسْمِيِّة دوْلار.", tr: "ilʔajār alf w xamsmíyyit dōlār.", en: "The rent is one thousand five hundred dollars."}
+- {ar: "البنْك بْياخُد عِشْرين بِالمِيِّة.", tr: "ilbank byēxud 3išrīn bi-lmíyyi.", en: "The bank takes twenty per cent."}
+- {ar: "قدّيْ المْصاريف بِالشّهِر؟", tr: "ʔaddē -lmaʂārīf bi-ššáhir?", en: "How much are the expenses a month?"}
+- {ar: "هَيْدا آخِر سِعِر؟ – أيْه، ما في أقلّ.", tr: "háyda ēxir sí3ir? – ē, ma fī aʔáll.", en: "Is that the last price? – Yes, nothing lower."}
+- {ar: "مبْروك المحلّ الجْديد! الله يْوَفّْقك.", tr: "mabrūk ilmaɧáll ijjdīd! álla ywáffʔak.", en: "Congratulations on the new shop! Good luck."}
+exercise2:
+- {en: "Ten thousand dollars.", ar: "عشِرْتلاف دوْلار.", tr: "3aširtalēf dōlār.", gaps: [1]}
+- {en: "Fifteen per cent.", ar: "خمْسْتاعْشِر بِالمِيِّة.", tr: "xamsta3šar bi-lmíyyi.", gaps: [1, 2]}
+- {en: "That's not acceptable!", ar: "هَيْدا مِش مقْبول!", tr: "háyda miš maʔbūl!", gaps: [3]}
+- {en: "Do you have experience?", ar: "عِنْدِك خِبْرة؟", tr: "3índik xíbra?", gaps: [2]}
+- {en: "A handful of zaatar.", ar: "حفْنِة زعْتر.", tr: "ɧáfnit zá3tar.", gaps: [1]}

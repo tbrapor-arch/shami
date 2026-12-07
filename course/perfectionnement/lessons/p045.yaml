@@ -1,0 +1,159 @@
+n: 145
+title: {en: "The last price", ar: "آخِر سِعِر", tr: "ēxir sí3ir"}
+setting: >-
+  Saturday 1 April, four in the afternoon, an empty shop on the main street of Mar Mikhael. Samīr and Abu Rīm have come
+  to see the owner about the rent. Tēta has come too, "just to look", and Abu Rīm has brought her a chair.
+dialogue:
+- who: shopowner
+  ar: 'هَيْدا المحلّ: أرْبْعين مِتِر، والواجْهة عالشّارِع. الأجار ألْف وتْلِتْمِيِّة دوْلار بِالشّهِر.'
+  tr: 'háyda -lmaɧáll: arb3īn mítir, w ilwējha 3a-ššēri3. ilʔajār alf w tlitmíyyit dōlār bi-ššáhir.'
+  en: 'This is the shop: forty square metres, and the front on the street. The rent is one thousand three hundred dollars a month.'
+- who: samir
+  ar: ألْف وتْلِتْمِيِّة؟! حْكينا عالتِّلِفوْن ألْف!
+  tr: alf w tlitmíyyi?! ɧkīna 3a-ttelefōn alf!
+  en: One thousand three hundred?! We said a thousand on the phone!
+- who: shopowner
+  ar: أيْه، بسّ صار في طلب كْتير على مار مِخايِل. ألْف وتْلِتْمِيِّة، وهَيْدا آخِر سِعِر.
+  tr: ē, bass ʂār fī ʈálab ktīr 3ála mār mixāyēl. alf w tlitmíyyi, w háyda ēxir sí3ir.
+  en: Yes, but there's been a lot of demand for Mar Mikhael. One thousand three hundred, and that's the last price.
+- who: teta
+  ar: آخِر سِعِر؟ يا إبْني، صرْلي سبْعين سِنِة بِشْتْري وبْبيع بِهالبلد. ما في شي إسْمو "آخِر سِعِر".
+  tr: ēxir sí3ir? ya íbni, ʂárli sab3īn síni bíštri w bbī3 b-ha-lbálad. ma fī šī ísmu "ēxir sí3ir".
+  en: The last price? My boy, I've been buying and selling in this country for seventy years. There's no such thing as "the last price".
+- who: shopowner
+  ar: يا سِتّ، الأسْعار طِلْعِت كْتير.
+  tr: ya sitt, ilʔas3ār ʈíl3it ktīr.
+  en: Madam, prices have gone up a lot.
+- who: teta
+  ar: 'والمحلّ؟ شوف: الحيط فيه رُطوبِة، الباب مكْسور، وما في مَيّ سُخْنِة.'
+  tr: 'w ilmaɧáll? šūf: ilɧēʈ fī ruʈūbi, ilbēb maksūr, w ma fī mayy súxni.'
+  en: 'And the shop? Look: the wall is damp, the door is broken, and there''s no hot water.'
+- who: abu_rim
+  ar: والمحلّ صرْلو سِنِة فاضي. أحْسنْلك يْكون في حدا يِدْفع كِلّ شهِر، وِلّا يِبْقى فاضي؟
+  tr: w ilmaɧáll ʂárlu síni fāɖi. aɧsánlak ykūn fī ɧáda yídfa3 kill šáhir, wílla yíbʔa fāɖi?
+  en: And the shop has been empty for a year. Isn't it better for you to have someone paying every month, or for it to stay empty?
+- who: shopowner
+  ar: طيِّب… ألْف ومِيتيْن.
+  tr: ʈáyyib… alf w mītēn.
+  en: All right… one thousand two hundred.
+- who: teta
+  ar: تِسْعْمِيِّة.
+  tr: tis3míyyi.
+  en: Nine hundred.
+- who: shopowner
+  ar: تِسْعْمِيِّة؟! يا سِتّ، هَيْدا مِش مقْبول!
+  tr: tis3míyyi?! ya sitt, háyda miš maʔbūl!
+  en: Nine hundred?! Madam, that's not acceptable!
+- who: samir
+  stage: whispering to Abu Rīm
+  ar: مْعلِّم، رح يْطلِّعْنا مِن المحلّ…
+  tr: m3állim, raɧ yʈallí3na min ilmaɧáll…
+  en: Boss, he's going to throw us out of the shop…
+- who: teta
+  ar: تِسْعْمِيِّة، ومْنِمْضي عَخمِس سْنين، مِش سِنِة.
+  tr: tis3míyyi, w mnímɖi 3a-xams snīn, miš síni.
+  en: Nine hundred, and we sign for five years, not one.
+- who: shopowner
+  ar: خمِس سْنين… ألْف، وما في أقلّ مِن هيْك.
+  tr: xams snīn… alf, w ma fī aʔáll min hēk.
+  en: Five years… one thousand, and nothing less than that.
+- who: teta
+  ar: ألْف، والباب عَحْسابك، وأوّل شهِر بِبلاش.
+  tr: alf, w ilbēb 3a-ɧsēbak, w áwwal šáhir bi-balēš.
+  en: A thousand, and the door at your expense, and the first month free.
+- who: shopowner
+  ar: يا سِتّ، إنْتي مِن وَيْن؟
+  tr: ya sitt, ínti min wēn?
+  en: Madam, where are you from?
+- who: teta
+  ar: مِن الجمّيْزِة. وكِلّ الحيّ رح يِشْتِري منْقوشِة مِن سمير… وكِلّ الحيّ رح يَعْرِف إذا كِنْت مْنيح أو لأ.
+  tr: min ijjimmēzi. w kill ilɧayy raɧ yíštiri manʔūši min samīr… w kill ilɧayy raɧ yá3rif íza kínit mnīɧ aw laʔ.
+  en: From Gemmayzeh. And the whole neighbourhood is going to buy manʔūshe from Samīr… and the whole neighbourhood will know whether you were decent or not.
+- who: shopowner
+  stage: laughing in spite of himself
+  ar: طيِّب، طيِّب. ألْف، والباب عليّ. بسّ أوّل شهِر… نُصّ.
+  tr: ʈáyyib, ʈáyyib. alf, w ilbēb 3láyi. bass áwwal šáhir… nuʂʂ.
+  en: All right, all right. A thousand, and the door's on me. But the first month… half.
+- who: teta
+  ar: نُصّ. ومنْقوشِة كِلّ يوْم إلك، بِبلاش.
+  tr: nuʂʂ. w manʔūši kill yōm ílak, bi-balēš.
+  en: Half. And a manʔūshe every day for you, free.
+- who: shopowner
+  ar: اِتّفقْنا! والأجار بِيْبلِّش يوْم بْتِفْتحوا. وإنْتي يا سِتّ، إذا بدِّك شِغِل، تعي اِشْتِغْلي عِنْدي.
+  tr: ttafáʔna! w ilʔajār bibálliš yōm btíftaɧu. w ínti ya sitt, íza báddik šíɣil, tá3i štíɣli 3índi.
+  en: It's a deal! And the rent starts the day you open. And you, madam, if you ever want a job, come and work for me.
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {المحلّ|ilmaɧáll} the shop, the premises (lesson 40). {الواجْهة|ilwējha} the front, the shop window.
+- line: 3
+  at: 5
+  text: >-
+    {طلب|ʈálab} demand, request (also he asked, lesson 62): ʂār fī ʈálab ktīr, there's been a lot of demand. {آخِر سِعِر|ēxir sí3ir} the last
+    price, the final offer.
+- line: 4
+  at: 11
+  text: >-
+    {ما في شي إسْمو…|ma fī šī ísmu…} there's no such thing as…, "there's nothing whose name is…".
+- line: 6
+  at: 5
+  text: >-
+    {رُطوبِة|ruʈūbi} damp, humidity: fī ruʈūbi, it's damp. {مَيّ سُخْنِة|mayy súxni} hot water.
+- line: 7
+  at: 5
+  text: >-
+    {أحْسنْلك|aɧsánlak} it's better for you, "better for-you": aɧsánlak… wílla…?, is it better for you… or…?
+- line: 10
+  at: 6
+  text: >-
+    {مقْبول|maʔbūl} acceptable: miš maʔbūl, out of the question. The passive participle of ʔíbil, he accepted.
+- line: 12
+  at: 2
+  text: >-
+    {مْنِمْضي|mnímɖi} we sign: {مضى|máɖa} he signed (imɖāʔ, a signature: P16).
+- line: 13
+  at: 6
+  text: >-
+    {أقلّ مِن هيْك|aʔáll min hēk} less than that: aʔáll, less, fewer.
+- line: 14
+  at: 6
+  text: >-
+    {بِبلاش|bi-balēš} free, for nothing.
+boxes:
+- title: "Words of the theme: how much, how many"
+  text: >-
+    {كِلّ|kill} every, all · {مُعْظم|mú3ʐam} most · {مُعْظم النّاس|mú3ʐam innēs} most people · {بعِض|bá3iɖ} some ·
+    {ولا واحد مِن|wála wāɧad min} none of · {كْتير|ktīr} a lot of · {قليل|ʔalīl} little, few · {شْوَيِّة|šwáyyit} a
+    little, a few · {جوْز|jōz} a couple of · {كذا|káza} several · {أقلّ|aʔáll} less · {أكْتر|áktar} more ·
+    {نُصّ|nuʂʂ} half · {رِبِع|ríbi3} quarter · {جِزِء، أجْزاء|jíziʔ, ajzēʔ} fraction, part · {أوّل، تاني، تالِت|áwwal,
+    tēni, tēlit} first, second, third · {رابِع، خامِس|rābi3, xāmis} fourth, fifth · {آخِر|ēxir} last ·
+    {مِيتيْن|mītēn} two hundred · {تْلِتْمِيِّة|tlitmíyyi} three hundred · {ألْفيْن|alfēn} two thousand ·
+    {مِيت ألْف|mīt alf} a hundred thousand · {ميلْيون|mīlyōn} million · {ميلْيار|mīlyār} billion · {ساوى|sēwa} it
+    equalled · {بْيَعْطي|byá3ʈi} makes, equals.
+culture: >-
+  Bargaining is a social game more than a fight. The seller names a price "and that's the last one", the buyer
+  points out every defect, older relatives are brought along for their experience, and the deal is often closed
+  with a little extra that costs nothing: a coffee, a gift, a promise. The rent, like most big prices, is in dollars.
+words:
+- {ar: "واجْهة", tr: "wējha", en: "front, shop window"}
+- {ar: "آخِر سِعِر", tr: "ēxir sí3ir", en: "last price, final offer"}
+- {ar: "أسْعار", tr: "as3ār", en: "prices"}
+- {ar: "رُطوبِة", tr: "ruʈūbi", en: "damp, humidity"}
+- {ar: "أحْسنْلك", tr: "aɧsánlak", en: "it's better for you"}
+- {ar: "مقْبول", tr: "maʔbūl", en: "acceptable"}
+- {ar: "مضى", tr: "máɖa", en: "he signed"}
+- {ar: "أقلّ", tr: "aʔáll", en: "less, fewer"}
+- {ar: "بِبلاش", tr: "bi-balēš", en: "free, for nothing"}
+exercise1:
+- {ar: "هَيْدا آخِر سِعِر؟", tr: "háyda ēxir sí3ir?", en: "Is that your last price?"}
+- {ar: "ما في شي إسْمو مُسْتحيل.", tr: "ma fī šī ísmu mustaɧīl.", en: "There's no such thing as impossible."}
+- {ar: "أحْسنْلك تِسْتنّى لَبُكْرا.", tr: "aɧsánlak tistánna la-búkra.", en: "You'd better wait until tomorrow."}
+- {ar: "الدّخول بِبلاش.", tr: "iddxūl bi-balēš.", en: "Entry is free."}
+- {ar: "ما بْقْدر إدْفع أقلّ مِن هيْك.", tr: "ma bʔídir ídfa3 aʔáll min hēk.", en: "I can't pay less than that."}
+exercise2:
+- {en: "That's the last price.", ar: "هَيْدا آخِر سِعِر.", tr: "háyda ēxir sí3ir.", gaps: [2, 3]}
+- {en: "That's not acceptable!", ar: "هَيْدا مِش مقْبول!", tr: "háyda miš maʔbūl!", gaps: [3]}
+- {en: "Nothing less than that.", ar: "ما في أقلّ مِن هيْك.", tr: "ma fī aʔáll min hēk.", gaps: [3]}
+- {en: "The first month free.", ar: "أوّل شهِر بِبلاش.", tr: "áwwal šáhir bi-balēš.", gaps: [3]}
+- {en: "One thousand three hundred dollars.", ar: "ألْف وتْلِتْمِيِّة دوْلار.", tr: "alf w tlitmíyyit dōlār.", gaps: [2]}

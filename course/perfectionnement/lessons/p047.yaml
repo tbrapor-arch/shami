@@ -1,0 +1,161 @@
+n: 147
+title: {en: "The opening", ar: "الاِفْتِتاحِيِّة", tr: "ilʔiftitāɧíyyi"}
+setting: >-
+  Sunday 30 April, seven in the morning, Mar Mikhael. Samīr's bakery opens today: a new sign, a new oven, Zēna at the
+  till, balloons tied to the door by Rīm. Abu Rīm, Tēta, Adam and Rīm have come early; Imm Rīm has stayed behind to mind the old bakery. A queue is already waiting.
+dialogue:
+- who: driver
+  stage: first in the queue
+  ar: صباح الخيْر! أنا أوّل زْبون، متِل ما قِلْتِلك!
+  tr: ʂabāɧ ilxēr! ána áwwal zbūn, mítil ma ʔiltílak!
+  en: Good morning! I'm the first customer, just as I told you!
+- who: samir
+  ar: أهْلا وسهْلا يا أبو علي! أوّل منْقوشِة إلك، بِبلاش.
+  tr: áhla w sáhla ya ábu 3áli! áwwal manʔūši ílak, bi-balēš.
+  en: Welcome, Abu Ali! The first manʔūshe is for you, free.
+- who: driver
+  ar: لأ! أوّل منْقوشِة بِدْفع حقّا. هيْك بْتِدْخُل البركة عالمحلّ.
+  tr: laʔ! áwwal manʔūši bídfa3 ɧáʔʔa. hēk btídxul ilbáraki 3a-lmaɧáll.
+  en: No! I pay for the first manʔūshe. That's how blessing comes into a shop.
+- who: teta
+  ar: مبْروك الاِفْتِتاحِيِّة يا سمير! الله يْوَفّْقك، وإنْشالله بْيِكْتر الخيْر.
+  tr: mabrūk ilʔiftitāɧíyyi ya samīr! álla ywáffʔak, w nšálla byíktar ilxēr.
+  en: Congratulations on the opening, Samīr! Good luck, and may business grow.
+  lit: … may God make you succeed, and God willing the good increases
+- who: samir
+  ar: الله يْبارِك فيكي يا تيْتة. لَوْلا إنْتي، كان الأجار ألْف وتْلِتْمِيِّة.
+  tr: álla ybērik fīki ya tēta. láwla ínti, kēn ilʔajār alf w tlitmíyyi.
+  en: Thank you, Grandma. If it weren't for you, the rent would be one thousand three hundred.
+- who: abu_rim
+  stage: tasting a manʔūshe from the new oven
+  ar: الفُرُن الجْديد مْنيح… بسّ الزّعْتر بِفُرُني أطْيب. مِن دوْن زعل.
+  tr: ilfúrun ijjdīd mnīɧ… bass izzá3tar b-fúrni áʈyab. min dūn zá3al.
+  en: The new oven is good… but the zaatar is tastier at my bakery. No offence.
+- who: samir
+  ar: إنْتَ شْريكي يا مْعلِّم. الزّعْتر هوْن… هُوِّ زعْترك.
+  tr: ínta šrīki ya m3állim. izzá3tar hōn… húwwi zá3tarak.
+  en: You're my partner, boss. The zaatar here… is your zaatar.
+- who: visitor
+  stage: a woman in her forties, with a guidebook in Portuguese
+  ar: مرْحبا… أنا مِن البْرازيل. جدّي كان لِبْناني، مِن الجمّيْزِة.
+  tr: márɧaba… ána min ilbrazīl. jáddi kēn libnēni, min ijjimmēzi.
+  en: Hello… I'm from Brazil. My grandfather was Lebanese, from Gemmayzeh.
+- who: driver
+  ar: مِن الجمّيْزِة؟! شو كان إسْمو جدِّك؟
+  tr: min ijjimmēzi?! šū kēn ísmu jáddik?
+  en: From Gemmayzeh?! What was your grandfather's name?
+- who: visitor
+  ar: إلْياس… إلْياس الحدّاد. سافر سِنِة الخمْسين.
+  tr: ilyēs… ilyēs ilɧaddēd. sēfar sínt ilxamsīn.
+  en: Elias… Elias Haddad. He left in 1950.
+- who: driver
+  ar: إلْياس الحدّاد! هَيْدا كان إبِن خالِة بَيّي! يَعْني نِحْنا قرايِب!
+  tr: ilyēs ilɧaddēd! háyda kēn íbin xālit báyyi! yá3ni níɧna ʔarāyib!
+  en: Elias Haddad! He was my father's cousin! So we're related!
+- who: adam
+  stage: to Rīm, in a low voice
+  ar: بْتِعْرْفي شي؟ كِلّ لِبْنان قرايِب أبو علي.
+  tr: btá3rfi šī? kill libnēn ʔarāyib ábu 3áli.
+  en: You know what? The whole of Lebanon is related to Abu Ali.
+- who: visitor
+  ar: وهَيْدي المنْقوشِة يَلّي كان جدّي يِحْكيلْنا عنّا بِالبْرازيل… "مع الزّعْتر، مع الزّعْتر".
+  tr: w háydi -lmanʔūši yálli kēn jáddi yiɧkīlna 3ánna bi-lbrazīl… "ma3 izzá3tar, ma3 izzá3tar".
+  en: And this is the manʔūshe my grandfather used to tell us about in Brazil… "with zaatar, with zaatar".
+- who: samir
+  ar: هَيْدي عَحْساب المحلّ يا سِتّي. أهْلا وسهْلا بِحيّ جدِّك.
+  tr: háydi 3a-ɧsēb ilmaɧáll ya sítti. áhla w sáhla b-ɧayy jáddik.
+  en: This one's on the house, madam. Welcome to your grandfather's neighbourhood.
+- who: zeina
+  stage: at the till, waving a phone
+  ar: سمير! في رِسالِة مِن الشّام.
+  tr: samīr! fī risēli min iššēm.
+  en: Samīr! There's a message from Damascus.
+- who: samir
+  stage: reading, going red again
+  ar: 'إمّي بْتِكْتُب: "مبْروك يا إبْني، قدّيْ أنا فخورة فيك". وهالة بْتْقول: "مبْروك".'
+  tr: 'ímmi btíktub: "mabrūk ya íbni, ʔaddē ána faxūra fīk". w hāla btʔūl: "mabrūk".'
+  en: 'My mother writes: "Congratulations, son, I''m so proud of you". And Hāla says: "Congratulations".'
+- who: driver
+  ar: هالة؟! صار عِنْدا إسِم!
+  tr: hāla?! ʂār 3índa ísim!
+  en: Hāla?! Now she's got a name!
+- who: teta
+  ar: والمحلّ صار عِنْدو زبايِن، والزّبايِن صار عِنْدُن قرايِب. يَلّا يا سمير، الطّابور طويل!
+  tr: w ilmaɧáll ʂār 3índu zabēyin, w izzabēyin ʂār 3índun ʔarāyib. yálla ya samīr, iʈʈābūr ʈawīl!
+  en: And the shop's got customers, and the customers have got relatives. Come on, Samīr, the queue's long!
+notes:
+- line: 3
+  at: 8
+  text: >-
+    {البركة|ilbáraki} the blessing, good fortune: the first sale of a new shop is said to bring it. Abu Ali pays on
+    purpose.
+- line: 4
+  at: 1
+  text: >-
+    {مبْروك الاِفْتِتاحِيِّة|mabrūk ilʔiftitāɧíyyi} congratulations on the opening: {اِفْتِتاحِيِّة|iftitāɧíyyi}
+    the opening of a shop. {الله يْوَفّْقك|álla ywáffʔak} good luck, "may God give you success".
+- line: 4
+  at: 8
+  text: >-
+    {بْيِكْتر الخيْر|byíktar ilxēr} may there be plenty, "the good increases": the wish for a business.
+- line: 5
+  at: 6
+  text: >-
+    {لَوْلا إنْتي|láwla ínti} if it weren't for you: láwla + a pronoun or noun, then kēn (week 2).
+- line: 6
+  at: 8
+  text: >-
+    {مِن دوْن زعل|min dūn zá3al} no offence, "without upset": said before or after a criticism.
+- line: 8
+  at: 4
+  text: >-
+    {البْرازيل|ilbrazīl} Brazil: like libnēn, the country is said with the article in Lebanese, as in fuṣḥa.
+- line: 10
+  at: 5
+  text: >-
+    {سِنِة الخمْسين|sínt ilxamsīn} in 1950, "the year of the fifty": dates of the last century are said this way.
+- line: 16
+  at: 8
+  text: >-
+    {فخورة فيك|faxūra fīk} proud of you (f): {فخور|faxūr} proud (P31).
+- line: 18
+  at: 12
+  text: >-
+    {الطّابور|iʈʈābūr} the queue: ʈābūr ʈawīl, a long queue.
+boxes:
+- title: "Words of the theme: countries and peoples"
+  text: >-
+    {بلد، بْلاد|bálad, blēd} country, countries · {أجْنبي، أجانِب|ájnabi, ajēnib} foreigner, foreigners ·
+    {دُوَلي|dúwali} international · {عالمي|3ālami} worldwide · {ثقافِة|saʔāfi} culture · {العالم العربي|il3ālam
+    il3árabi} the Arab world · {مصِر، مصْري|máʂir, máʂri} Egypt, Egyptian · {سوريّا، سوري|sūríyya, sūri} Syria, Syrian ·
+    {فلسْطين|falasʈīn} Palestine · {الأُرْدُن|ilʔúrdun} Jordan · {العِراق|il3irāʔ} Iraq · {الخليج|ilxalīj} the
+    Gulf · {المغْرِب|ilmáɣrib} Morocco · {تِرْكِيّا|tirkíyya} Turkey · {فْرنْسا|fránsa} France ·
+    {ألْمانْيا، ألْماني|almānya, almēni} Germany, German · {إيطالْيا|īʈālya} Italy · {إسْبانْيا|isbānya} Spain ·
+    {أميْرْكا، أميرْكاني|amērka, amerkēni} America, American · {كندا|kánada} Canada · {أُسْتْرالْيا|ustrālya}
+    Australia · {البْرازيل|ilbrazīl} Brazil · {سايِح|sēyiɧ} tourist · {مْهاجِر|mhējir} emigrant.
+culture: >-
+  There are far more people of Lebanese origin abroad than in Lebanon: in Brazil alone, millions, the descendants
+  of emigrants who left from the 1880s on. Many come back to see "the village" or "the street" of a grandparent,
+  and often find, as here, someone who knew the family.
+words:
+- {ar: "الاِفْتِتاحِيِّة", tr: "ilʔiftitāɧíyyi", en: "the opening (of a shop)"}
+- {ar: "بركة", tr: "báraki", en: "blessing, good fortune"}
+- {ar: "الله يْوَفّْقك", tr: "álla ywáffʔak", en: "good luck"}
+- {ar: "كِتِر", tr: "kítir", en: "it increased, grew in number"}
+- {ar: "لَوْلا", tr: "láwla", en: "if it weren't for"}
+- {ar: "مِن دوْن زعل", tr: "min dūn zá3al", en: "no offence"}
+- {ar: "البْرازيل", tr: "ilbrazīl", en: "Brazil"}
+- {ar: "فخور", tr: "faxūr", en: "proud"}
+- {ar: "طابور", tr: "ʈābūr", en: "queue"}
+exercise1:
+- {ar: "مبْروك الاِفْتِتاحِيِّة! الله يْوَفّْقك.", tr: "mabrūk ilʔiftitāɧíyyi! álla ywáffʔak.", en: "Congratulations on the opening! Good luck."}
+- {ar: "لَوْلا بَيّي، ما كِنْت تْعلّمْت.", tr: "láwla báyyi, ma kínit t3allámit.", en: "If it weren't for my father, I wouldn't have learnt."}
+- {ar: "مِن دوْن زعل، الأكِل كان مالِح.", tr: "min dūn zá3al, ilʔákil kēn mēliɧ.", en: "No offence, but the food was salty."}
+- {ar: "في طابور طويل قِدّام الفُرُن.", tr: "fī ʈābūr ʈawīl ʔiddēm ilfúrun.", en: "There's a long queue in front of the bakery."}
+- {ar: "أنا كْتير فخور فيكي.", tr: "ána ktīr faxūr fīki.", en: "I'm very proud of you (f)."}
+exercise2:
+- {en: "Congratulations on the opening!", ar: "مبْروك الاِفْتِتاحِيِّة!", tr: "mabrūk ilʔiftitāɧíyyi!", gaps: [2]}
+- {en: "Good luck.", ar: "الله يْوَفّْقك.", tr: "álla ywáffʔak.", gaps: [2]}
+- {en: "If it weren't for you.", ar: "لَوْلا إنْتي.", tr: "láwla ínti.", gaps: [1]}
+- {en: "No offence.", ar: "مِن دوْن زعل.", tr: "min dūn zá3al.", gaps: [3]}
+- {en: "The queue's long!", ar: "الطّابور طويل!", tr: "iʈʈābūr ʈawīl!", gaps: [1]}

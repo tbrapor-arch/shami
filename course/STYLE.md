@@ -166,4 +166,11 @@ dies (Thu 24 Feb), funeral and condolences in the village; the party: mabrūk an
 mother chose in Damascus ("nothing official yet"); Karīm's formal e-mail to the municipality about the street
 light, fixed next day by Abu Ali's cousin; Náda's flu in voice messages, Ghassān brings her soup, Tēta invites him
 for the summer and will tell Imm Rāmi herself; the complaint at the Cedar (30% off; kibbeh promised for the
-wedding, place not yet decided). Next: week 7 (P43–P49), work and money.
+wedding, place not yet decided).
+P43–P49 (25 Mar–4 Jun 2028, work and money): Samīr plans his own bakery in Mar Mikhael (17,000 dollars, 7,000 saved);
+Abu Rīm, sent by Lēli, puts in 5,000 for 20% of the profit; Rāmi's bank lends 5,000 at 12% over two years (about 235
+a month) two days before a bank strike, the manager a customer of the bakery; Samīr keeps the night shift at Abu
+Rīm's; Tēta bargains the rent down to 1,000 (door at the owner's expense, half the first month); Samīr hires Zēna,
+Abu Ali's granddaughter, for weekends; the opening on Sun 30 Apr: Abu Ali first customer, a Brazilian visitor whose
+grandfather was Abu Ali's father's cousin, the girl Samīr's mother chose is called Hāla; first month's profit 2,500,
+and Abu Ali takes a handful of zaatar a day "for Tēta's breakfast". Next: week 8 (P50–P56), songs, stage, poets.

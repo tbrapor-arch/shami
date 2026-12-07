@@ -50,12 +50,12 @@ lessons:
 - {n: 141, en: "A complaint", grammar: "contrast and concession: ʂaɧīɧ… bass, ma3 ínnu, ámma, b-il3áks", theme: "restaurants and shops"}
 - {n: 142, en: "Revision 6", review: true}
 # Week 7 · Work and money · numbers in depth
-- {n: 143, en: "Samīr's project", grammar: "large numbers, percentages"}
-- {n: 144, en: "At Rāmi's bank", grammar: "loans and interest: formal vocabulary"}
-- {n: 145, en: "A job interview", grammar: "talking about oneself formally"}
-- {n: 146, en: "Negotiating", grammar: "polite insistence and refusal"}
-- {n: 147, en: "The opening", grammar: "wishes and blessings for a new business"}
-- {n: 148, en: "Accounts", grammar: "fractions, dates, prices"}
+- {n: 143, en: "Samīr's project", grammar: "large numbers, percentages", theme: "money"}
+- {n: 144, en: "A loan and a strike", grammar: "loans and interest: formal vocabulary", theme: "business"}
+- {n: 145, en: "The last price", grammar: "polite insistence and refusal: bargaining", theme: "quantity"}
+- {n: 146, en: "A job interview", grammar: "talking about oneself formally", theme: "the mind, wishes"}
+- {n: 147, en: "The opening", grammar: "wishes and blessings for a new business", theme: "countries and nationalities"}
+- {n: 148, en: "The first month's accounts", grammar: "fractions, measures, totals", theme: "shapes, sizes and measures"}
 - {n: 149, en: "Revision 7", review: true}
 # Week 8 · Songs, stage and poets · idioms
 - {n: 150, en: "Fairuz in the morning", grammar: "idioms with ʔalb and 3ēn"}

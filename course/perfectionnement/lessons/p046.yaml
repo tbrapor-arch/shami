@@ -1,0 +1,167 @@
+n: 146
+title: {en: "A job interview", ar: "مُقابلِة شِغِل", tr: "muʔābalit šíɣil"}
+setting: >-
+  Monday 3 April, six in the evening, the back room of Abu Rīm's bakery. Samīr needs someone for the weekends in the
+  new shop. His first candidate has just sat down opposite him; Abu Rīm is kneading dough in the corner, listening.
+dialogue:
+- who: samir
+  stage: holding a sheet of paper, very serious
+  ar: مسا الخيْر. أهْلا وسهْلا. فيكي تْعرّْفيني عن حالِك؟
+  tr: mása -lxēr. áhla w sáhla. fīki t3arrfīni 3an ɧālik?
+  en: Good evening. Welcome. Could you introduce yourself?
+- who: zeina
+  ar: 'أكيد. إسْمي زينة. عُمْري عِشْرين سِنِة، وبِدْرُس إدارِة أعْمال بِالجّامْعة اللِّبْنانِيِّة، سِنِة تالْتِة.'
+  tr: 'akīd. ísmi zēna. 3úmri 3išrīn síni, w bídrus idārit a3mēl bi-jjēm3a -llibnēníyyi, síni tēlti.'
+  en: 'Of course. My name is Zēna. I''m twenty, and I study business management at the Lebanese University, third year.'
+- who: samir
+  ar: وعِنْدِك خِبْرة؟
+  tr: w 3índik xíbra?
+  en: And do you have any experience?
+- who: zeina
+  ar: اِشْتغلْت صيْفيْن بِمحلّ تْياب بِالحمْرا، عالصّنْدوق. بعْرِف إحْسُب بْسِرْعة، وما بِنْسى ولا زْبون.
+  tr: štaɣált ʂēfēn b-maɧáll tyēb bi-lɧámra, 3a-ʂʂandūʔ. bá3rif íɧsub b-sír3a, w ma bínsa wála zbūn.
+  en: I worked two summers in a clothes shop in Hamra, on the till. I can count quickly, and I never forget a customer.
+- who: samir
+  ar: ليْش بدِّك تِشْتِغْلي عِنْدْنا؟
+  tr: lēš báddik tištíɣli 3índna?
+  en: Why do you want to work for us?
+- who: zeina
+  ar: لِأنّي بدّي إشْتِغِل نُصّ دَوام، السّبِت والأحد، وبْحِبّ المنْقوشِة… وبِتْمنّى يوْم يْكون عِنْدي مشْروع متِل مشْروعك.
+  tr: li-ánni báddi íštiɣil nuʂʂ dawēm, issábit w ilʔáɧad, w bɧibb ilmanʔūši… w bitmánna yōm ykūn 3índi mašrū3 mítil mašrū3ak.
+  en: Because I want to work part-time, Saturdays and Sundays, and I love manʔūshe… and I hope one day to have a project like yours.
+- who: abu_rim
+  stage: quietly, from his corner
+  ar: جَواب ذكي.
+  tr: jawēb záki.
+  en: A clever answer.
+- who: samir
+  ar: وشو بْتَعْرْفي عن الفُرُن؟
+  tr: w šū btá3rfi 3an ilfúrun?
+  en: And what do you know about bakeries?
+- who: zeina
+  ar: بعْرِف إنّو الزّعْتر لازِم يْكون مِن الجبل، إنّو العجين بِيِرْتاح اللّيْل كِلّو، وإنّو الزّبون بْيِرْجع عَشان صاحِب المحلّ، مِش بسّ عَشان المنْقوشِة.
+  tr: bá3rif ínnu -zzá3tar lēzim ykūn min iljábal, ínnu -l3ajīn byirtēɧ illēl kíllu, w ínnu -zzbūn byírja3 3ašēn ʂāɧib ilmaɧáll, miš bass 3ašēn ilmanʔūši.
+  en: I know the zaatar has to come from the mountains, the dough rests all night, and customers come back for the owner, not just for the manʔūshe.
+- who: samir
+  stage: impressed, looking at Abu Rīm
+  ar: مين علّمِك هيْك؟
+  tr: mīn 3allámik hēk?
+  en: Who taught you all that?
+- who: zeina
+  ar: جدّي. صرْلو خمْسين سِنِة بْياكُل منْقوشِة مِن هالفُرُن كِلّ يوْم الصُّبُح.
+  tr: jáddi. ʂárlu xamsīn síni byēkul manʔūši min ha-lfúrun kill yōm iʂʂúbuɧ.
+  en: My grandfather. He's been eating a manʔūshe from this bakery every morning for fifty years.
+- who: samir
+  ar: مين جدِّك؟
+  tr: mīn jáddik?
+  en: Who's your grandfather?
+- who: zeina
+  ar: أبو علي.
+  tr: ábu 3áli.
+  en: Abu Ali.
+- who: abu_rim
+  stage: dropping the dough
+  ar: أبو علي؟! يَعْني كِلّ شي بْيِصير بِالمحلّ الجْديد، أبو علي بْيَعْرْفو قبْلْنا؟
+  tr: ábu 3áli?! yá3ni kill šī biʂīr bi-lmaɧáll ijjdīd, ábu 3áli byá3rfu ʔábilna?
+  en: Abu Ali?! So everything that happens in the new shop, Abu Ali will know before we do?
+- who: zeina
+  ar: لأ، بِالعكْس! أنا ما بخبِّرو شي. هُوِّ يَلّي بْيِخبِّرْني كِلّ شي.
+  tr: laʔ, b-il3áks! ána ma bxábbru šī. húwwi yálli bixabbírni kill šī.
+  en: No, on the contrary! I don't tell him anything. He's the one who tells me everything.
+- who: samir
+  ar: يَعْني بْتَعْرْفي عن إمّي بِالشّام، وعن…
+  tr: yá3ni btá3rfi 3an ímmi bi-ššēm, w 3an…
+  en: So you know about my mother in Damascus, and about…
+- who: zeina
+  stage: smiling
+  ar: وعن البِنِت يَلّي إمّك اِخْتارِتْلك ياها. مبْروك سلف!
+  tr: w 3an ilbínit yálli ímmak xtarítlak yēha. mabrūk sálaf!
+  en: And about the girl your mother chose for you. Congratulations in advance!
+- who: samir
+  stage: after a silence, to Abu Rīm
+  ar: مْعلِّم… أنا وظّفْتا.
+  tr: m3állim… ána waʐʐáfta.
+  en: Boss… I'm hiring her.
+- who: abu_rim
+  ar: أكيد. أحْسنْلك تْكون معك، مِش ضِدّك!
+  tr: akīd. aɧsánlak tkūn má3ak, miš ɖíddak!
+  en: Of course. Better to have her with you than against you!
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {تْعرّْفيني عن حالِك|t3arrfīni 3an ɧālik} introduce yourself (to me), "make me know about yourself": the first
+    question of every interview.
+- line: 2
+  at: 8
+  text: >-
+    {إدارِة أعْمال|idārit a3mēl} business management: {إدارة|idāra} management, administration; {أعْمال|a3mēl}
+    business. {سِنِة تالْتِة|síni tēlti} third year (tēlit, third, P39).
+- line: 3
+  at: 2
+  text: >-
+    {خِبْرة|xíbra} experience: 3índik xíbra?, have you got experience?
+- line: 4
+  at: 6
+  text: >-
+    {عالصّنْدوق|3a-ʂʂandūʔ} on the till, the cash desk: ʂandūʔ, a box (lesson 43), a till. {بْسِرْعة|b-sír3a} quickly.
+- line: 6
+  at: 4
+  text: >-
+    {نُصّ دَوام|nuʂʂ dawēm} part-time, "half working hours"; full-time: {دَوام كامِل|dawēm kēmil}.
+- line: 6
+  at: 10
+  text: >-
+    {بِتْمنّى|bitmánna} I hope, I wish: {تْمنّى|tmánna} he wished (lesson 66).
+- line: 7
+  at: 2
+  text: >-
+    {ذكي|záki} clever, intelligent (lesson 71): the z of ذ, as in most fuṣḥa words.
+- line: 9
+  at: 16
+  text: >-
+    {عَشان|3ašēn} because of, for (the sake of): 3ašēn ʂāɧib ilmaɧáll, because of the owner.
+- line: 18
+  at: 3
+  text: >-
+    {وظّفْتا|waʐʐáfta} I'm hiring her, "I've hired her": {وَظّف|wáʐʐaf} he employed, hired. Samīr says it as already
+    done.
+boxes:
+- title: "Words of the theme: the mind and wishes"
+  text: >-
+    {عقِل|3áʔil} mind; good sense · {فكّر بْـ|fákkar bi-} he thought about · {تْذكّر|tzákkar} he remembered ·
+    {ذكّر بْـ|zákkar bi-} he reminded of · {خطّط لـ|xáʈʈaʈ la-} he planned · {خُطّة|xúʈʈa} plan · {نِسي|nísi} he
+    forgot · {زاكْرة|zēkra} memory · {صدّق|ʂáddaʔ} he believed · {فِهِم|fíhim} he understood · {قرّر|ʔárrar} he
+    decided · {قرار|ʔarār} decision · {معْرِفِة|má3rifi} knowledge · {تْخيّل|txáyyal} he imagined · {خَيال|xayēl}
+    imagination · {حِزِر|ɧízir} he guessed · {تْوَقّع|twáʔʔa3} he expected · {ذكي|záki} clever · {ذكاء|zakēʔ}
+    intelligence · {غبي|ɣábi} stupid · {رغْبِة|ráɣbi} desire · {نِيِّة|níyyi} intention · {تْمنّى|tmánna} he wished ·
+    {يا ريْت|ya rēt} if only · {مِتْشوِّق|mitšáwwiʔ} looking forward · {خِبْرة|xíbra} experience · {مُقابلِة شِغِل|muʔābalit
+    šíɣil} job interview.
+culture: >-
+  Many Lebanese students work while they study, in shops, cafés and family businesses, often part-time at
+  weekends. Jobs are still found mostly through someone: a cousin, a neighbour, a grandfather who has bought his
+  bread in the same place for fifty years. An interview is formal for the first two questions; then it becomes a
+  conversation about who knows whom.
+words:
+- {ar: "مُقابلِة شِغِل", tr: "muʔābalit šíɣil", en: "job interview"}
+- {ar: "عرّف عن حالو", tr: "3árraf 3an ɧālu", en: "he introduced himself"}
+- {ar: "إدارة", tr: "idāra", en: "management, administration"}
+- {ar: "أعْمال", tr: "a3mēl", en: "business"}
+- {ar: "خِبْرة", tr: "xíbra", en: "experience"}
+- {ar: "بْسِرْعة", tr: "b-sír3a", en: "quickly"}
+- {ar: "زْبون، زبايِن", tr: "zbūn, zabēyin", en: "customer, customers"}
+- {ar: "نُصّ دَوام", tr: "nuʂʂ dawēm", en: "part-time"}
+- {ar: "عَشان", tr: "3ašēn", en: "because of, for"}
+- {ar: "وَظّف", tr: "wáʐʐaf", en: "he hired, employed"}
+exercise1:
+- {ar: "عرِّفْنا عن حالك.", tr: "3arrífna 3an ɧālak.", en: "Introduce yourself to us."}
+- {ar: "ما عِنْدي خِبْرة، بسّ بِتْعلّم بْسِرْعة.", tr: "ma 3índi xíbra, bass bit3állam b-sír3a.", en: "I have no experience, but I learn quickly."}
+- {ar: "بْتِشْتِغْلي دَوام كامِل أو نُصّ دَوام؟", tr: "btištíɣli dawēm kēmil aw nuʂʂ dawēm?", en: "Do you (f) work full-time or part-time?"}
+- {ar: "بِتْمنّالك التَّوْفيق!", tr: "bitmannēlak ittawfīʔ!", en: "I wish you success!"}
+- {ar: "الشِّرْكِة وَظّفِت عشْرة مْوَظّفين جْداد.", tr: "iššírki waʐʐáfit 3ášra mwaʐʐafīn jdēd.", en: "The company has hired ten new employees."}
+exercise2:
+- {en: "Could you introduce yourself?", ar: "فيكي تْعرّْفيني عن حالِك؟", tr: "fīki t3arrfīni 3an ɧālik?", gaps: [2]}
+- {en: "Do you have experience?", ar: "عِنْدِك خِبْرة؟", tr: "3índik xíbra?", gaps: [2]}
+- {en: "Part-time.", ar: "نُصّ دَوام.", tr: "nuʂʂ dawēm.", gaps: [1, 2]}
+- {en: "I hope so.", ar: "بِتْمنّى.", tr: "bitmánna.", gaps: [1]}
+- {en: "A clever answer.", ar: "جَواب ذكي.", tr: "jawēb záki.", gaps: [2]}

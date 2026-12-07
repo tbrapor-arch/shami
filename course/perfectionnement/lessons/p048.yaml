@@ -1,0 +1,156 @@
+n: 148
+title: {en: "The first month's accounts", ar: "حْساب أوّل شهِر", tr: "ɧsēb áwwal šáhir"}
+setting: >-
+  Thursday 1 June, nine in the evening, the new bakery in Mar Mikhael, shutters half down. Samīr, Abu Rīm and Zēna sit
+  (Zēna has come straight from university) at a floury table with a calculator and a notebook: the accounts of the first month, May.
+dialogue:
+- who: zeina
+  stage: tapping on the calculator
+  ar: طيِّب. بِشهِر أيّار، بِعْنا سِتّْتلاف ومِيتيْن منْقوشِة.
+  tr: ʈáyyib. b-šáhr ayyār, bí3na sittalēf w mītēn manʔūši.
+  en: Right. In May, we sold six thousand two hundred manʔūshes.
+- who: samir
+  ar: سِتّْتلاف؟! وقدّيْ صار المجْموع؟
+  tr: sittalēf?! w ʔaddē ʂār ilmajmū3?
+  en: Six thousand?! And what does that come to in total?
+- who: zeina
+  ar: المدْخول، حَوالي سبْعْتلاف دوْلار.
+  tr: ilmadxūl, ɧawēli sab3talēf dōlār.
+  en: The takings, about seven thousand dollars.
+- who: abu_rim
+  ar: والمْصاريف؟
+  tr: w ilmaʂārīf?
+  en: And the expenses?
+- who: zeina
+  ar: 'الأجار، نُصّ شهِر: خمْسْمِيِّة. الطْحين والزّعْتر والزّيْت: ألْفيْن. الكهْربا والموْتوْر: سبِعْمِيِّة.'
+  tr: 'ilʔajār, nuʂʂ šáhir: xamsmíyyi. iʈʈɧīn w izzá3tar w izzēt: alfēn. ilkáhraba w ilmōtōr: sabi3míyyi.'
+  en: 'The rent, half a month: five hundred. Flour, zaatar and oil: two thousand. Electricity and the generator: seven hundred.'
+- who: zeina
+  ar: 'معاشي: تْلِتْمِيِّة. قُسُط القرُض: مِيتيْن وخمْسة وتْلاتين. والباقي، الغاز والأكْياس والصّابون: سبِعْمِيِّة وخمْسة وسِتّين.'
+  tr: 'ma3āši: tlitmíyyi. ʔúsuʈ ilqáruɖ: mītēn w xámsa w tlētīn. w ilbēʔi, ilɣāz w ilʔakyēs w iʂʂābūn: sabi3míyyi w xámsa w sittīn.'
+  en: 'My wages: three hundred. The loan instalment: two hundred and thirty-five. And the rest, gas, bags and soap: seven hundred and sixty-five.'
+- who: abu_rim
+  ar: يَعْني بِالكِلّ… أرْبعْتلاف وخمْسْمِيِّة.
+  tr: yá3ni bi-lkill… arba3talēf w xamsmíyyi.
+  en: So altogether… four thousand five hundred.
+- who: zeina
+  ar: 'صحّ. والرِّبِح: ألْفيْن وخمْسْمِيِّة دوْلار.'
+  tr: 'ʂaɧɧ. w irríbiɧ: alfēn w xamsmíyyi dōlār.'
+  en: 'Right. And the profit: two thousand five hundred dollars.'
+- who: abu_rim
+  ar: 'وعِشْرين بِالمِيِّة إلي: خمْسْمِيِّة. والباقي إلك، يا سمير: ألْفيْن.'
+  tr: 'w 3išrīn bi-lmíyyi íli: xamsmíyyi. w ilbēʔi ílak, ya samīr: alfēn.'
+  en: 'And twenty per cent for me: five hundred. And the rest is yours, Samīr: two thousand.'
+- who: samir
+  ar: 'ألْفيْن دوْلار… بِشهِر واحد! هلّق فيني قول لَإمّي: عِنْدي شِغْلي الخاصّ.'
+  tr: 'alfēn dōlār… b-šáhir wāɧad! hállaʔ fīni ʔūl la-ímmi: 3índi šíɣli lxāʂʂ.'
+  en: 'Two thousand dollars… in one month! Now I can tell my mother: I''ve got my own business.'
+- who: abu_rim
+  ar: 'عَمهْلك. أوّل شهِر دايْماً مْنيح: كِلّ الحيّ بْيِجي يْجرِّب. المْهِمّ التّاني والتّالِت.'
+  tr: '3a-máhlak. áwwal šáhir dēyman mnīɧ: kill ilɧayy byíji yjárrib. limhímm ittēni w ittēlit.'
+  en: 'Steady on. The first month is always good: the whole neighbourhood comes to try. What matters is the second and the third.'
+- who: zeina
+  ar: وفي شي تاني. الزّعْتر عم يِخْلص قبِل وَقْتو. كِلّ جِمْعة ناقِصْنا نُصّ كيلو زعْتر.
+  tr: w fī šī tēni. izzá3tar 3am yíxlaʂ ʔábil wáʔtu. kill jím3a nāʔíʂna nuʂʂ kīlu zá3tar.
+  en: And there's something else. The zaatar is running out too soon. Every week we're half a kilo of zaatar short.
+- who: samir
+  ar: نُصّ كيلو؟ بسّ كِلّ منْقوشِة فيها تْلاتين غْرام بِالزّبْط. مين بْياكُل الزّعْتر؟
+  tr: nuʂʂ kīlu? bass kill manʔūši fīha tlētīn grām bi-zzábʈ. mīn byēkul izzá3tar?
+  en: Half a kilo? But every manʔūshe has exactly thirty grams on it. Who's eating the zaatar?
+- who: zeina
+  stage: looking at the table
+  ar: جدّي. كِلّ يوْم بْيِجي، بْياخُد منْقوشْتو… وبْياخُد حفْنِة زعْتر لَلبيْت، "لَترْويقِةْ تيْتة".
+  tr: jáddi. kill yōm byíji, byēxud manʔūštu… w byēxud ɧáfnit zá3tar la-lbēt, "la-tirwīʔit tēta".
+  en: My grandfather. Every day he comes, takes his manʔūshe… and takes a handful of zaatar home, "for Grandma's breakfast".
+- who: abu_rim
+  stage: laughing
+  ar: أبو علي! منْقوشْتو عِنْدي السّاعة خمْسة، وزعْترو عِنْدك السّاعة سبْعة!
+  tr: ábu 3áli! manʔūštu 3índi issē3a xámsa, w zá3taru 3índak issē3a sáb3a!
+  en: Abu Ali! His manʔūshe at my bakery at five, and his zaatar at yours at seven!
+- who: zeina
+  ar: وقدّيْ حقّ الحفْنِة؟ بْحُطّا عالحْساب؟
+  tr: w ʔaddē ɧaʔʔ ilɧáfni? bɧuʈʈa 3a-lɧsēb?
+  en: And how much is the handful? Shall I put it on the bill?
+- who: samir
+  ar: لأ. حفْنِة أبو علي عَحْساب المحلّ. بسّ ما تْقولي لإلو!
+  tr: laʔ. ɧáfnit ábu 3áli 3a-ɧsēb ilmaɧáll. bass ma tʔūli la-ílu!
+  en: No. Abu Ali's handful is on the house. But don't tell him!
+- who: abu_rim
+  ar: ما في داعي. هُوِّ بْيَعْرِف… قبْلْنا.
+  tr: ma fī dē3i. húwwi byá3rif… ʔábilna.
+  en: No need. He knows… before we do.
+notes:
+- line: 1
+  at: 2
+  text: >-
+    {بِشهِر أيّار|b-šáhr ayyār} in (the month of) May: the Lebanese month names are the old Syriac ones: kēnūn tēni,
+    šbāʈ, āzār, nīsēn, ayyār, ɧzērān… {بِعْنا|bí3na} we sold: bē3, he sold.
+- line: 2
+  at: 4
+  text: >-
+    {المجْموع|ilmajmū3} the total.
+- line: 3
+  at: 1
+  text: >-
+    {المدْخول|ilmadxūl} the takings, the income (of a shop): from dáxal, to come in.
+- line: 5
+  at: 5
+  text: >-
+    {الطْحين|iʈʈɧīn} flour. {الموْتوْر|ilmōtōr} the generator, "the motor" (lesson 5): the private generator of the street.
+- line: 6
+  at: 3
+  text: >-
+    {قُسُط القرُض|ʔúsuʈ ilqáruɖ} the loan instalment (P44).
+- line: 11
+  at: 1
+  text: >-
+    {عَمهْلك|3a-máhlak} steady on, take it easy, "at your slowness".
+- line: 12
+  at: 11
+  text: >-
+    {ناقِصْنا|nāʔíʂna} we're short (P43). {نُصّ كيلو|nuʂʂ kīlu} half a kilo; a kilo and a half,
+    {كيلو ونُصّ|kīlu w nuʂʂ}.
+- line: 13
+  at: 8
+  text: >-
+    {غْرام|grām} gram: tlētīn grām, thirty grams. {بِالزّبْط|bi-zzábʈ} exactly.
+- line: 14
+  at: 8
+  text: >-
+    {حفْنِة|ɧáfni} a handful: ɧáfnit zá3tar, a handful of zaatar.
+boxes:
+- title: "Words of the theme: shapes, sizes and measures"
+  text: >-
+    {شكِل، أشْكال|šákil, aškēl} shape, shapes · {دايْرة|dēra} circle · {مُربّع|murábba3} square · {مُسْتطيل|mustaʈīl}
+    rectangle · {مُتلّت|musállas} triangle · {طول|ʈūl} length; height · {عرض|3áriɖ} width · {حجِم|ɧájim} size ·
+    {مساحة|masēɧa} area · {مسافِة|masēfi} distance · {قاس|ʔās} he measured · {مِقْياس|miʔyās} measurement ·
+    {سنْتِمِتِر|sántimitir} centimetre · {مِتِر، أمْتار|mítir, amtār} metre, metres · {كيلومِتِر|kīlōmitir} kilometre ·
+    {مِتِر مْربّع|mítir mrábba3} square metre · {وَزِن|wázin} weight · {وَزن|wázan} he weighed · {غْرام|grām}
+    gram · {كيلو|kīlu} kilo · {طُن|ʈun} ton · {نُصّ كيلو|nuʂʂ kīlu} half a kilo · {رِبِع كيلو|ríbi3 kīlu} a quarter
+    kilo · {تِلِت|tílit} a third · {لِتِر|lítir} litre.
+culture: >-
+  In Lebanese bakeries the shopkeeper still knows his regular customers by name, and the "on the house" for an old
+  neighbour is part of the business: a handful of zaatar, a free coffee, an extra manʔūshe for the children. It
+  costs little and brings customers back for years.
+words:
+- {ar: "باع", tr: "bē3", en: "he sold"}
+- {ar: "سِتّْتلاف", tr: "sittalēf", en: "six thousand"}
+- {ar: "مجْموع", tr: "majmū3", en: "total"}
+- {ar: "مدْخول", tr: "madxūl", en: "takings, income"}
+- {ar: "مْصاريف", tr: "maʂārīf", en: "expenses"}
+- {ar: "طْحين", tr: "ʈɧīn", en: "flour"}
+- {ar: "عَمهْلك", tr: "3a-máhlak", en: "steady on, take it easy"}
+- {ar: "غْرام", tr: "grām", en: "gram"}
+- {ar: "حفْنِة", tr: "ɧáfni", en: "handful"}
+exercise1:
+- {ar: "بِعْنا كِلّ شي قبِل الضُّهُر.", tr: "bí3na kill šī ʔábl iɖɖúhur.", en: "We sold everything before noon."}
+- {ar: "قدّيْ المجْموع؟", tr: "ʔaddē -lmajmū3?", en: "What's the total?"}
+- {ar: "بدّي نُصّ كيلو جْبنِة.", tr: "báddi nuʂʂ kīlu jíbni.", en: "I'd like half a kilo of cheese."}
+- {ar: "عَمهْلك، ما في عجْقة.", tr: "3a-máhlak, ma fī 3ájʔa.", en: "Take it easy, there's no rush."}
+- {ar: "المْصاريف كْتير هالشّهِر.", tr: "ilmaʂārīf ktīr ha-ššáhir.", en: "Expenses are high this month."}
+exercise2:
+- {en: "We sold six thousand.", ar: "بِعْنا سِتّْتلاف.", tr: "bí3na sittalēf.", gaps: [1, 2]}
+- {en: "And the expenses?", ar: "والمْصاريف؟", tr: "w ilmaʂārīf?", gaps: [1]}
+- {en: "A kilo and a half.", ar: "كيلو ونُصّ.", tr: "kīlu w nuʂʂ.", gaps: [2]}
+- {en: "Fifty grams exactly.", ar: "خمْسين غْرام بِالزّبْط.", tr: "xamsīn grām bi-zzábʈ.", gaps: [2]}
+- {en: "Steady on.", ar: "عَمهْلك.", tr: "3a-máhlak.", gaps: [1]}

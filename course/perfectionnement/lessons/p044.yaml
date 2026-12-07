@@ -1,0 +1,174 @@
+n: 144
+title: {en: "A loan and a strike", ar: "قرُض وإِضْراب", tr: "qáruɖ w iɖrāb"}
+setting: >-
+  Tuesday 28 March, ten in the morning, Rāmi's bank in Hamra. Samīr, in his only jacket, has come to ask for a loan of
+  five thousand dollars. Abu Rīm has come with him, in his apron under his coat.
+dialogue:
+- who: rami
+  stage: very formal, behind his desk
+  ar: أهْلا وسهْلا. تْفضّلوا. شو فينا نْقدِّمْلْكُن؟
+  tr: áhla w sáhla. tfaɖɖálu. šū fīna nʔaddímlkun?
+  en: Welcome. Please sit down. What can we do for you?
+- who: abu_rim
+  ar: يا رامي، شو هالرّسْمِيّات؟ ما بْنَعْرْفك مِن وَقْت كِنِت زْغير؟
+  tr: ya rāmi, šū ha-rrasmiyyēt? ma mná3rfak min wáʔt kínit zɣīr?
+  en: Rāmi, what's all this formality? Haven't we known you since you were little?
+- who: rami
+  stage: in a low voice
+  ar: هوْن أنا "الإسْتاذ رامي"، يا عمّو. المُدير عم يِتْطلّع فيي مِن ورا القْزاز.
+  tr: hōn ána "ilʔistēz rāmi", ya 3ámmu. ilmudīr 3am yiʈʈálla3 fíyi min wára -lʔzēz.
+  en: Here I'm "Mr Rāmi", Uncle. The manager is watching me through the glass.
+- who: samir
+  ar: إسْتاذ رامي، بدّي قرُض خمْسْتلاف دوْلار، لَمشْروع فُرُن بِمار مِخايِل.
+  tr: istēz rāmi, báddi qáruɖ xamstalēf dōlār, la-mašrū3 fúrun b-mār mixāyēl.
+  en: Mr Rāmi, I'd like a loan of five thousand dollars, for a bakery project in Mar Mikhael.
+- who: rami
+  ar: مْنيح. قدّيْ بْتِقْبض بِالشّهِر؟
+  tr: mnīɧ. ʔaddē btíʔbaɖ bi-ššáhir?
+  en: Good. How much do you earn a month?
+  lit: … how much do-you-receive in the month
+- who: samir
+  ar: تْمنْمِيِّة دوْلار، مع الزَّوْدِة.
+  tr: tmanmíyyit dōlār, ma3 izzáwdi.
+  en: Eight hundred dollars, with the raise.
+- who: rami
+  ar: ومين كفيلك؟
+  tr: w mīn kafīlak?
+  en: And who's your guarantor?
+- who: abu_rim
+  ar: أنا. والفُرُن القديم كِلّو كفيل.
+  tr: ána. w ilfúrun ilʔadīm kíllu kafīl.
+  en: Me. And the whole old bakery is his guarantor.
+- who: rami
+  stage: typing
+  ar: طيِّب. القرُض عَسِنْتيْن، بِفايْدِة تْناعْشِر بِالمِيِّة. يَعْني بْتِدْفع كِلّ شهِر قُسُط حَوالي مِيتيْن وخمْسة وتْلاتين دوْلار.
+  tr: ʈáyyib. ilqáruɖ 3a-sintēn, b-fēydi tna3šar bi-lmíyyi. yá3ni btídfa3 kill šáhir ʔúsuʈ ɧawēli mītēn w xámsa w tlētīn dōlār.
+  en: All right. The loan is over two years, at twelve per cent interest. So you pay a monthly instalment of about two hundred and thirty-five dollars.
+- who: samir
+  ar: مِيتيْن وخمْسة وتْلاتين مِن تْمنْمِيِّة… يَعْني بِيِبْقى معي خمْسْمِيِّة وخمْسة وسِتّين.
+  tr: mītēn w xámsa w tlētīn min tmanmíyyi… yá3ni byíbʔa má3i xamsmíyyi w xámsa w sittīn.
+  en: Two hundred and thirty-five out of eight hundred… so I'm left with five hundred and sixty-five.
+- who: abu_rim
+  ar: وبْتاكُل عِنْدي بِالفُرُن، متِل العادة. ما في مِشْكْلِة.
+  tr: w btēkul 3índi bi-lfúrun, mítil il3ādi. ma fī míškli.
+  en: And you eat at my bakery, as usual. No problem.
+- who: samir
+  ar: وأنا بِبْقى عِنْدك بِاللّيْل يا مْعلِّم، لَيِمْشي المحلّ الجْديد.
+  tr: w ána bíbʔa 3índak bi-llēl ya m3állim, la-yímši -lmaɧáll ijjdīd.
+  en: And I'll stay on nights with you, boss, until the new shop gets going.
+- who: abu_rim
+  ar: أكيد. مين بْيَعْمِل أطْيب منْقوشِة بِالحيّ غيْرك؟
+  tr: akīd. mīn byá3mil áʈyab manʔūši bi-lɧayy ɣáyrak?
+  en: Of course. Who else makes the best manʔūshe in the neighbourhood?
+- who: rami
+  ar: بسّ في مِشْكْلِة زْغيرة.
+  tr: bass fī míškli zɣīri.
+  en: But there's one small problem.
+- who: samir
+  ar: شو؟
+  tr: šū?
+  en: What?
+- who: rami
+  ar: مْوَظّفين البُنوك عامْلين إِضْراب مِن الخميس، لَمِدِّة ما حدا بْيَعْرِفْها. البُنوك رح تْكون مسكّرة.
+  tr: mwaʐʐafīn ilbunūk 3āmlīn iɖrāb min ilxamīs, la-míddi ma ɧáda byá3rífha. ilbunūk raɧ tkūn msákkra.
+  en: The bank employees are going on strike from Thursday, for how long nobody knows. The banks will be closed.
+- who: abu_rim
+  ar: إِضْراب؟! وإنْتَ؟
+  tr: iɖrāb?! w ínta?
+  en: A strike?! And you?
+- who: rami
+  ar: أنا مْوَظّف… يَعْني أنا معُن. لازِم نْخلِّص كِلّ الوَرق اليوْم، قبِل الخميس.
+  tr: ána mwáʐʐaf… yá3ni ána má3un. lēzim nxálliʂ kill ilwáraʔ ilyōm, ʔábil ilxamīs.
+  en: I'm an employee… so I'm with them. We have to finish all the paperwork today, before Thursday.
+- who: rami
+  stage: putting papers in front of Samīr
+  ar: إمْضي هوْن، وهوْن، وهوْن. وإنْتَ يا عمّو، هوْن.
+  tr: ímɖi hōn, w hōn, w hōn. w ínta ya 3ámmu, hōn.
+  en: Sign here, and here, and here. And you, Uncle, here.
+- who: samir
+  stage: signing
+  ar: وإذا ما وافقوا عالقرُض قبِل الإِضْراب؟
+  tr: w íza ma wēfaʔu 3a-lqáruɖ ʔábil iliɖrāb?
+  en: And if they don't approve the loan before the strike?
+- who: rami
+  stage: stamping the file
+  ar: وافقوا. المُدير مضى الصُّبُح… بْيِشْتِري منْقوشْتو مِن عِنْدك، يا عمّو!
+  tr: wēfaʔu. ilmudīr máɖa iʂʂúbuɧ… byíštiri manʔūštu min 3índak, ya 3ámmu!
+  en: Approved. The manager signed it this morning… he buys his manʔūshe from you, Uncle!
+notes:
+- line: 1
+  at: 6
+  text: >-
+    {نْقدِّمْلْكُن|nʔaddímlkun} (can) we offer you: {قدّم|ʔáddam} he offered, presented (lesson 82). The formal welcome of every
+    office counter.
+- line: 2
+  at: 4
+  text: >-
+    {الرّسْمِيّات|irrasmiyyēt} formalities, ceremony: from rásmi, formal (P36).
+- line: 3
+  at: 3
+  text: >-
+    {الإسْتاذ|ilʔistēz} Mr, sir (P23): the title for any man in an office. Rāmi says "ya 3ámmu" to
+    Abu Rīm, uncle, out of respect.
+- line: 5
+  at: 3
+  text: >-
+    {بْتِقْبض|btíʔbaɖ} you get paid, "you receive": {قبض|ʔábaɖ} he received (his pay).
+- line: 7
+  at: 2
+  text: >-
+    {كفيل|kafīl} guarantor: the person who signs to pay if the borrower cannot.
+- line: 9
+  at: 4
+  text: >-
+    {بِفايْدِة|b-fēydi} at an interest (rate) of: {فايْدِة|fēydi} interest (P16); the plural fawēyid, interest payments.
+    {قُسُط|ʔúsuʈ} instalment (P16). {حَوالي|ɧawēli} about, roughly.
+- line: 10
+  at: 7
+  text: >-
+    {بِيِبْقى معي|byíbʔa má3i} I'm left with, "it stays with me": {بِقي|bíʔi} he stayed, remained (lesson 65).
+- line: 16
+  at: 4
+  text: >-
+    {إِضْراب|iɖrāb} a strike: 3ámal iɖrāb, to go on strike; {عامْلين إِضْراب|3āmlīn iɖrāb} on strike, going on
+    strike. {لَمِدِّة|la-míddi} for a period: {مِدِّة|míddi} a period of time.
+- line: 20
+  at: 3
+  text: >-
+    {وافقوا|wēfaʔu} they approved, agreed: {وافق|wēfaʔ} he agreed (to), approved.
+boxes:
+- title: "Words of the theme: business"
+  text: >-
+    {أعْمال، بيزْنِس|a3mēl, bíznis} business · {تِجارة|tijāra} trade, commerce · {تِجاري|tijāri} commercial ·
+    {تاجِر، تُجّار|tējir, tujjār} merchant, merchants · {متْجر|mádjar} store · {رِجّال أعْمال|rijjēl a3mēl}
+    businessman · {سيِّدِة أعْمال|sáyyidit a3mēl} businesswoman · {بلّش شِغْلو الخاصّ|bállaš šíɣlu lxāʂʂ} he started
+    his own business · {شِرْكِة|širki} company · {مجْلِس|májlis} board, council · {رئيس|raʔīs} chairman · {إدارة|idāra}
+    management · {قابل|ʔābal} he met (formally) · {اِجْتِماع|ijtimē3} meeting · {مَوْعد|máw3ad} appointment ·
+    {لغى|láɣa} he cancelled · {أجّل|ʔájjal} he postponed · {مُؤْتمر|múʔtamar} conference · {عرض|3áriɖ} offer ·
+    {مكْتب، مكاتِب|máktab, makētib} office, offices · {مصْنع|máʂna3} factory · {صِناعة|ʂinā3a} industry ·
+    {صنّع|ʂánna3} he manufactured · {إمْضاء|imɖāʔ} signature.
+culture: >-
+  Strikes are a familiar part of Lebanese working life: bank employees, teachers, public servants and drivers stop
+  work, sometimes for a day, sometimes for weeks, to protest about pay or conditions. People plan around them,
+  queueing at the bank the day before, and everyone has a cousin who knows when it will end.
+words:
+- {ar: "رسْمِيّات", tr: "rasmiyyēt", en: "formalities"}
+- {ar: "قْزاز", tr: "ʔzēz", en: "glass"}
+- {ar: "قبض", tr: "ʔábaɖ", en: "he received (his pay)"}
+- {ar: "كفيل", tr: "kafīl", en: "guarantor"}
+- {ar: "حَوالي", tr: "ɧawēli", en: "about, roughly"}
+- {ar: "إِضْراب", tr: "iɖrāb", en: "strike"}
+- {ar: "مِدِّة", tr: "míddi", en: "period (of time)"}
+- {ar: "وافق", tr: "wēfaʔ", en: "he agreed, approved"}
+exercise1:
+- {ar: "قدّيْ بْتِقْبض بِالشّهِر؟", tr: "ʔaddē btíʔbaɖ bi-ššáhir?", en: "How much do you earn a month?"}
+- {ar: "المدارِس مسكّرة بِسبب الإِضْراب.", tr: "ilmadēris msákkra b-sábab iliɖrāb.", en: "The schools are closed because of the strike."}
+- {ar: "بقي معي عشْرين دوْلار بسّ.", tr: "bíʔi má3i 3išrīn dōlār bass.", en: "I've only got twenty dollars left."}
+- {ar: "المُدير وافق عالفِكْرة.", tr: "ilmudīr wēfaʔ 3a-lfíkra.", en: "The manager agreed to the idea."}
+- {ar: "بْيِكلِّف حَوالي ألْف دوْلار.", tr: "bikállif ɧawēli alf dōlār.", en: "It costs about a thousand dollars."}
+exercise2:
+- {en: "What can we do for you?", ar: "شو فينا نْقدِّمْلْكُن؟", tr: "šū fīna nʔaddímlkun?", gaps: [3]}
+- {en: "Who's your guarantor?", ar: "مين كفيلك؟", tr: "mīn kafīlak?", gaps: [2]}
+- {en: "At twelve per cent interest.", ar: "بِفايْدِة تْناعْشِر بِالمِيِّة.", tr: "b-fēydi tna3šar bi-lmíyyi.", gaps: [1]}
+- {en: "They're going on strike.", ar: "عامْلين إِضْراب.", tr: "3āmlīn iɖrāb.", gaps: [2]}
+- {en: "They approved the loan.", ar: "وافقوا عالقرُض.", tr: "wēfaʔu 3a-lqáruɖ.", gaps: [1]}
