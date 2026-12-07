@@ -1,0 +1,96 @@
+n: 156
+review: true
+title: {en: "Revision 8", ar: "مُراجعة", tr: "murāja3a"}
+intro: >-
+  A week of songs, poems, plays, records, a match and a "theft". The language of the week was the body: the heart,
+  the head, the tongue, the eye and the hand, and two Lebanese habits, exaggeration and irony. Read the recap,
+  then go back to the six theme boxes: music, language, free time, earth and sky, sports, crime and justice.
+setting: >-
+  Sunday 9 July, evening. Adam writes in his diary. The wedding is in seven weeks.
+dialogue:
+- who: adam
+  ar: مِن شهِر، تيْتة قالِت إنّو صوْت فَيْروز بْيِفْتح القلْب. وبابا قال إنّو قلْبو بقي هوْن تلاتين سِنِة.
+  tr: min šáhir, tēta ʔālit ínnu ʂōt fayrūz byíftaɧ ilʔálb. w bāba ʔāl ínnu ʔálbu bíʔi hōn tlētīn síni.
+  en: A month ago, Grandma said Fairuz's voice opens the heart. And Dad said his heart stayed here for thirty years.
+- who: adam
+  ar: بِسهْرِة الزّجل، أبو علي وأبو نبيل طِلْعوا راسْهُن بِراسْهُن. وأنا قِلْت لَأبو نبيل إنّو قلْبو أكْبر مِن بيْتو.
+  tr: b-sáhrit izzájal, ábu 3áli w ábu nabīl ʈíl3u rāshun b-rāshun. w ána ʔílit la-ábu nabīl ínnu ʔálbu ákbar min bētu.
+  en: At the zajal night, Abu Ali and Abu Nabīl came out neck and neck. And I told Abu Nabīl his heart was bigger than his house.
+- who: adam
+  ar: بِالمسْرح، رامي قال إنّو عيْنو عَوِحْدِة… وما بدّو يْقول مين. لِسّا ما حدا بْيَعْرِف.
+  tr: bi-lmásraɧ, rāmi ʔāl ínnu 3ēnu 3a-wíɧdi… w ma báddu yʔūl mīn. líssa ma ɧáda byá3rif.
+  en: At the theatre, Rāmi said he had his eye on a girl… and he won't say who. Nobody knows yet.
+- who: adam
+  ar: عالسّطِح، أبو علي صلّح البيكاب بِإيدو، وبعْد خمِس دقايِق خِرِب. بسّ تيْتة اِخْتارِت أُغْنِيِتا لَلعِرِس.
+  tr: 3a-ssáʈiɧ, ábu 3áli ʂállaɧ ilpikáp b-īdu, w ba3d xams dʔāyiʔ xírib. bass tēta xtārit uɣníyita la-l3íris.
+  en: On the roof, Abu Ali fixed the record player with his own hands, and five minutes later it broke. But Grandma chose her song for the wedding.
+- who: adam
+  ar: ورْبِحْت ماتْش العصِر بِثانْيِة وِحْدِة… وأبو علي صار حرامي رسْمي. شهِر مِن ألْف شهِر.
+  tr: w rbíɧit mātš il3áʂir b-sēnyi wíɧdi… w ábu 3áli ʂār ɧarāmi rásmi. šáhir min alf šáhir.
+  en: And I won the match of the century with one second left… and Abu Ali became an official thief. A month in a thousand.
+notes:
+- line: 3
+  at: 11
+  text: >-
+    {لِسّا|líssa} still, yet: líssa ma ɧáda byá3rif, nobody knows yet.
+- line: 4
+  at: 10
+  text: >-
+    {خِرِب|xírib} it broke down: the verb of xirbēn, broken (P53).
+- line: 5
+  at: 14
+  text: >-
+    {شهِر مِن ألْف شهِر|šáhir min alf šáhir} a month in a thousand: one more exaggeration.
+review_sections:
+- title: "1 The heart"
+  rows:
+  - ["مِن كِلّ قلْبي", "min kill ʔálbi", "with all my heart (P50)"]
+  - ["قلْبي وِقِع – قلْبك قَوي", "ʔálbi wíʔi3 – ʔálbak ʔáwi", "my heart sank – you're brave"]
+  - ["قلْبو كْبير", "ʔálbu kbīr", "he's generous"]
+  - ["قلْبي طِلِع مِن تِمّي", "ʔálbi ʈíli3 min tímmi", "my heart's in my mouth (P54)"]
+- title: "2 The head and the tongue"
+  rows:
+  - ["عَراسي", "3a-rāsi", "with pleasure (P50)"]
+  - ["مِن راسو – راسو يابِس", "min rāsu – rāsu yēbis", "off the top of his head – he's stubborn (P51)"]
+  - ["راسْهُن بِراسْهُن", "rāshun b-rāshun", "neck and neck"]
+  - ["لْسانو أسْرع مِن عقْلو", "lsēnu ásra3 min 3áʔlu", "he speaks before he thinks"]
+  - ["خُطِر عَبالي", "xúʈir 3a-bēli", "it crossed my mind"]
+- title: "3 The eye"
+  rows:
+  - ["عَعيْني", "3a-3áyni", "with pleasure (P52)"]
+  - ["عيْني عليْك – عيْنو عَوِحْدِة", "3áyni 3alēk – 3ēnu 3a-wíɧdi", "I'm watching you – he's got his eye on a girl"]
+  - ["شايِف حالو", "šēyif ɧālu", "full of himself"]
+  - ["بْعيونّا", "b-3yūnna", "with our own eyes"]
+- title: "4 The hand"
+  rows:
+  - ["مِن إيدو لَإيدي", "min īdu la-īdi", "from his hand to mine (P53)"]
+  - ["إيدو خفيفِة – يِسْلمو إيدَيْك", "īdu xafīfi – yíslamu idēk", "he's good with his hands – well done"]
+  - ["إيد وِحْدِة ما بْتْصفِّق", "īd wíɧdi ma btʂáffiʔ", "one hand can't clap"]
+  - ["إيدي بِإيدْكُن", "īdi b-īdkun", "I'm in your hands"]
+- title: "5 Exaggeration"
+  rows:
+  - ["مِيت ألْف واحد", "mīt alf wāɧad", "a hundred thousand people (P54)"]
+  - ["ميِّت مِن التّعب – صرْلي مِيت سِنِة", "máyyit min ittá3ab – ʂárli mīt síni", "dead tired – for ages"]
+  - ["قامِت الدِّنْيِا وما قعْدِت", "ʔāmit iddínyi w ma ʔá3adit", "all hell broke loose"]
+- title: "6 Irony"
+  rows:
+  - ["يا سلام!", "ya salēm!", "oh, wonderful! (P55)"]
+  - ["برافو عليْك!", "brāvo 3alēk!", "well done! (ironic)"]
+  - ["قدّيْ مبْسوط أنا!", "ʔaddē mabsūʈ ána!", "how happy I am! (meaning the opposite)"]
+closing: >-
+  Eight weeks of the Perfectionnement: you now understand Lebanese when it speaks with its body, when it
+  exaggerates and when it says the opposite of what it means. Next week, modern life and its breakdowns: phones,
+  cars, the hospital, the internet and the generator.
+words: []
+exercise1:
+- {ar: "عَراسي، بْساعْدك.", tr: "3a-rāsi, bsē3dak.", en: "With pleasure, I'll help you."}
+- {ar: "خيّي راسو يابِس.", tr: "xáyyi rāsu yēbis.", en: "My brother is stubborn."}
+- {ar: "شِفْتا بْعيوني.", tr: "šífta b-3yūni.", en: "I saw it with my own eyes."}
+- {ar: "يِسْلمو إيدَيْكي، الأكِل طيِّب.", tr: "yíslamu idáyki, ilʔákil ʈáyyib.", en: "Thank you (f), the food is good."}
+- {ar: "يا سلام! هلّق جيت؟", tr: "ya salēm! hállaʔ jīt?", en: "Oh, wonderful! You've only just come?"}
+exercise2:
+- {en: "With all my heart.", ar: "مِن كِلّ قلْبي.", tr: "min kill ʔálbi.", gaps: [3]}
+- {en: "Neck and neck.", ar: "راسْهُن بِراسْهُن.", tr: "rāshun b-rāshun.", gaps: [1, 2]}
+- {en: "I've got my eye on you.", ar: "عيْني عليْك.", tr: "3áyni 3alēk.", gaps: [1]}
+- {en: "One hand can't clap.", ar: "إيد وِحْدِة ما بْتْصفِّق.", tr: "īd wíɧdi ma btʂáffiʔ.", gaps: [1]}
+- {en: "I'm dead tired.", ar: "أنا ميِّت مِن التّعب.", tr: "ána máyyit min ittá3ab.", gaps: [2]}

@@ -1,0 +1,177 @@
+n: 154
+title: {en: "The match of the century", ar: "ماتْش العصِر", tr: "mātš il3áʂir"}
+setting: >-
+  Saturday 1 July, six in the evening, a school gym in Ashrafieh. A friendly basketball match: Rāmi's bank team
+  against the teachers of Adam's language school. In the stands: Rīm, Tēta, Imm Rāmi and twenty-odd spectators. Abu
+  Ali has appointed himself commentator.
+dialogue:
+- who: driver
+  stage: standing, with a rolled-up newspaper as a microphone
+  ar: أهْلا وسهْلا بِماتْش العصِر! مِيت ألْف واحد بِالملْعب!
+  tr: áhla w sáhla b-mātš il3áʂir! mīt alf wāɧad bi-lmál3ab!
+  en: Welcome to the match of the century! A hundred thousand people in the stadium!
+- who: rim
+  ar: أبو علي، نِحْنا عِشْرين.
+  tr: ábu 3áli, níɧna 3išrīn.
+  en: Abu Ali, there are twenty of us.
+- who: driver
+  ar: عِشْرين، بسّ صوْتْكُن صوْت مِيت ألْف! وهيْ رامي، أسْرع لاعِب بِالدِّنْيِا… أسْرع مِن الخبر بِالحيّ!
+  tr: 3išrīn, bass ʂōtkun ʂōt mīt alf! w hē rāmi, ásra3 lē3ib bi-ddínyi… ásra3 min ilxábar bi-lɧayy!
+  en: Twenty, but you sound like a hundred thousand! And here's Rāmi, the fastest player in the world… faster than news in the neighbourhood!
+- who: teta
+  ar: يَلّا رامي! يَلّا آدم! يَلّا الإتْنيْن!
+  tr: yálla rāmi! yálla ādam! yálla littnēn!
+  en: Come on, Rāmi! Come on, Adam! Come on, both of you!
+- who: imm_rami
+  ar: يا إمّي، لازِم تْشجّْعي فريق واحد.
+  tr: ya ímmi, lēzim tšajj3i farīʔ wāɧad.
+  en: Mother, you have to support one team.
+- who: teta
+  ar: حفيد بِالبنْك، وحفيد بِالمدْرسِة. أنا مع الكِلّ وضِدّ الحكم.
+  tr: ɧafīd bi-lbank, w ɧafīd bi-lmádrasi. ána ma3 ilkill w ɖidd ilɧákam.
+  en: One grandson's at the bank, the other at the school. I'm with everybody and against the referee.
+- who: driver
+  stage: at half-time
+  ar: 'النّتيجِة: البنْك عِشْرين، المدْرسِة تِسْعتاعِش. قامِت الدِّنْيِا وما قعْدِت!'
+  tr: 'innatīji: ilbank 3išrīn, ilmádrasi tís3ata3iš. ʔāmit iddínyi w ma ʔá3adit!'
+  en: 'The score: the bank twenty, the school nineteen. The whole world is on its feet!'
+  lit: … the world stood up and didn't sit down
+- who: rami
+  stage: on the bench, red and soaked
+  ar: أنا ميِّت مِن التّعب. صرْلي مِيت سِنِة عم بِرْكُض.
+  tr: ána máyyit min ittá3ab. ʂárli mīt síni 3am bírkuɖ.
+  en: I'm dead tired. I've been running for a hundred years.
+- who: adam
+  ar: عِشْرين دقيقة يا رامي، مِش مِيت سِنِة.
+  tr: 3išrīn daʔīʔa ya rāmi, miš mīt síni.
+  en: Twenty minutes, Rāmi, not a hundred years.
+- who: rami
+  ar: عِشْرين دقيقة إلك… مِيت سِنِة لَواحد قاعِد عالمكْتب كِلّ النّهار.
+  tr: 3išrīn daʔīʔa ílak… mīt síni la-wāɧad ʔā3id 3a-lmáktab kill innhār.
+  en: Twenty minutes for you… a hundred years for a man who sits at a desk all day.
+- who: driver
+  stage: last second of the match, the ball in Adam's hands
+  ar: ثانْيِة وِحْدِة! آدم معو الطّابِة… رمى… قلْبي طِلِع مِن تِمّي!
+  tr: sēnyi wíɧdi! ādam má3u -ʈʈābi… ráma… ʔálbi ʈíli3 min tímmi!
+  en: One second left! Adam has the ball… he shoots… my heart's in my mouth!
+  lit: … my heart came out of my mouth
+- who: rim
+  stage: jumping up
+  ar: دخْلِت! آدم رِبِح الماتْش!
+  tr: dáxlit! ādam ríbiɧ ilmātš!
+  en: It went in! Adam has won the match!
+- who: driver
+  ar: المدْرسِة إتْنيْن وأرْبْعين، البنْك واحد وأرْبْعين! هيْك شي ما صار مِن ألْف سِنِة!
+  tr: ilmádrasi tnēn w arb3īn, ilbank wāɧad w arb3īn! hēk šī ma ʂār min alf síni!
+  en: The school forty-two, the bank forty-one! Nothing like this has happened for a thousand years!
+- who: rami
+  stage: shaking Adam's hand
+  ar: 'مبْروك يا إبِن عمّي. بسّ لا تِفْرح كْتير: الماتْش الجّايِة بِتْكون إلي.'
+  tr: 'mabrūk ya íbin 3ámmi. bass la tífraɧ ktīr: ilmātš ijjēyi btkūn íli.'
+  en: 'Congratulations, cousin. But don''t celebrate too much: the next match is mine.'
+- who: adam
+  ar: إذا ما مِتّ مِن التّعب قبِل.
+  tr: íza ma mitt min ittá3ab ʔábil.
+  en: If you don't die of exhaustion first.
+- who: teta
+  ar: تْنيْنْكُن أبْطال. والحكم… الله يْسامْحو.
+  tr: tnēnkun abʈāl. w ilɧákam… álla ysēmɧu.
+  en: You're both champions. And the referee… may God forgive him.
+- who: driver
+  stage: to the twenty spectators
+  ar: بُكْرا كِلّ الجرايِد رح تِكْتُب عن هالماتْش!
+  tr: búkra kill ijjarāyid raɧ tíktub 3an ha-lmātš!
+  en: Tomorrow every newspaper will write about this match!
+- who: imm_rami
+  ar: أيّا جريدِة يا أبو علي؟
+  tr: áyya jarīdi ya ábu 3áli?
+  en: Which newspaper, Abu Ali?
+- who: driver
+  ar: 'جريدِة الحيّ: أنا.'
+  tr: 'jarīdit ilɧayy: ána.'
+  en: 'The neighbourhood paper: me.'
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {مِيت ألْف واحد|mīt alf wāɧad} a hundred thousand people: Lebanese loves round, enormous numbers. Exaggeration,
+    {مُبالغة|mubālaɣa}, is this lesson's theme.
+- line: 3
+  at: 9
+  text: >-
+    {أسْرع مِن الخبر بِالحيّ|ásra3 min ilxábar bi-lɧayy} faster than news in the neighbourhood: X ásra3 min…,
+    the comparisons of exaggeration.
+- line: 6
+  at: 8
+  text: >-
+    {ضِدّ الحكم|ɖidd ilɧákam} against the referee: {حكم|ɧákam} referee. Tēta's real team.
+- line: 7
+  at: 6
+  text: >-
+    {قامِت الدِّنْيِا وما قعْدِت|ʔāmit iddínyi w ma ʔá3adit} "the world stood up and didn't sit down": there was a
+    huge fuss, all hell broke loose.
+- line: 8
+  at: 2
+  text: >-
+    {ميِّت مِن التّعب|máyyit min ittá3ab} dead tired, "dead of tiredness": máyyit min ijjū3, starving; máyyit min
+    iɖɖíɧik, dying of laughter.
+- line: 11
+  at: 7
+  text: >-
+    {قلْبي طِلِع مِن تِمّي|ʔálbi ʈíli3 min tímmi} "my heart came out of my mouth": my heart's in my mouth.
+    {تِمّ|timm} mouth.
+- line: 12
+  at: 1
+  text: >-
+    {دخْلِت|dáxlit} it (f) went in: of a ball, a basket, a goal.
+- line: 13
+  at: 11
+  text: >-
+    {مِن ألْف سِنِة|min alf síni} for a thousand years, for ages.
+- line: 16
+  at: 4
+  text: >-
+    {الله يْسامْحو|álla ysēmɧu} may God forgive him: the polite way to say someone has behaved badly.
+boxes:
+- title: "Words of the theme: games and sports"
+  text: >-
+    {لِعْبِة|lí3bi} game; toy · {دوْر|dōr} turn · {شطرنْج|šaʈaránj} chess · {نرْد|nard} backgammon ·
+    {زهِر|záhir} dice · {رِياضة|riyāɖa} sport · {طابِة|ʈābi} ball · {فوتْبوْل|fūtbōl} football · {غوْل|gōl} goal ·
+    {باسْكِتْبول|bāskitbōl} basketball · {تنِس|ténis} tennis · {ملْعب|mál3ab} pitch, court, stadium · {شاط|šāʈ}
+    he kicked · {رمى|ráma} he threw · {مِسِك|mísik} he caught · {رِبِح على|ríbiɧ 3ála} he beat · {خِسِر|xísir}
+    he lost · {لاعِب|lē3ib} player · {فريق|farīʔ} team · {بطل، أبْطال|báʈal, abʈāl} champion, champions ·
+    {نتيجِة|natīji} result, score · {حكم|ɧákam} referee · {شجّع|šájja3} he supported, cheered · {تدْريب|tadrīb}
+    training · {مُدرِّب|mudárrib} coach.
+culture: >-
+  Basketball is Lebanon's great passion: club rivalries split families, and national-team matches empty the
+  streets. Exaggeration is part of every sports conversation, and of Lebanese speech in general: "a hundred
+  thousand people", "I've been waiting a hundred years", "dead of hunger". Nobody takes it literally, and nobody is
+  expected to.
+words:
+- {ar: "ماتْش", tr: "mātš", en: "match"}
+- {ar: "عصِر", tr: "3áʂir", en: "age, era; afternoon"}
+- {ar: "مُبالغة", tr: "mubālaɣa", en: "exaggeration"}
+- {ar: "ملْعب", tr: "mál3ab", en: "pitch, court, stadium"}
+- {ar: "لاعِب", tr: "lē3ib", en: "player"}
+- {ar: "شجّع", tr: "šájja3", en: "he supported, cheered on"}
+- {ar: "فريق", tr: "farīʔ", en: "team"}
+- {ar: "حكم", tr: "ɧákam", en: "referee"}
+- {ar: "نتيجِة", tr: "natīji", en: "result, score"}
+- {ar: "تعب", tr: "tá3ab", en: "tiredness"}
+- {ar: "طابِة", tr: "ʈābi", en: "ball"}
+- {ar: "رمى", tr: "ráma", en: "he threw"}
+- {ar: "تِمّ", tr: "timm", en: "mouth"}
+- {ar: "بطل، أبْطال", tr: "báʈal, abʈāl", en: "champion, hero"}
+- {ar: "جريدِة، جرايِد", tr: "jarīdi, jarāyid", en: "newspaper, newspapers"}
+exercise1:
+- {ar: "أنا ميِّت مِن الجّوع!", tr: "ána máyyit min ijjū3!", en: "I'm starving!"}
+- {ar: "صرْلي مِيت سِنِة ما شِفْتك!", tr: "ʂárli mīt síni ma šíftak!", en: "I haven't seen you for ages!"}
+- {ar: "مين بْتْشجِّع؟", tr: "mīn bitšájji3?", en: "Who do you support?"}
+- {ar: "شو كانِت النّتيجِة؟", tr: "šū kēnit innatīji?", en: "What was the score?"}
+- {ar: "لمّا عِرْفو، قامِت الدِّنْيِا وما قعْدِت.", tr: "lámma 3írfu, ʔāmit iddínyi w ma ʔá3adit.", en: "When they found out, all hell broke loose."}
+exercise2:
+- {en: "I'm dead tired.", ar: "أنا ميِّت مِن التّعب.", tr: "ána máyyit min ittá3ab.", gaps: [2]}
+- {en: "My heart's in my mouth.", ar: "قلْبي طِلِع مِن تِمّي.", tr: "ʔálbi ʈíli3 min tímmi.", gaps: [4]}
+- {en: "The match of the century.", ar: "ماتْش العصِر.", tr: "mātš il3áʂir.", gaps: [2]}
+- {en: "Against the referee.", ar: "ضِدّ الحكم.", tr: "ɖidd ilɧákam.", gaps: [2]}
+- {en: "May God forgive him.", ar: "الله يْسامْحو.", tr: "álla ysēmɧu.", gaps: [2]}

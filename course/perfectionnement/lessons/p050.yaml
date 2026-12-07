@@ -1,0 +1,162 @@
+n: 150
+title: {en: "Fairuz in the morning", ar: "فَيْروز الصُّبُح", tr: "fayrūz iʂʂúbuɧ"}
+intro: >-
+  Week 8: songs, stage and poets. The songs are described, never quoted: listen to them yourself. The language of
+  the week is the language of the body: the heart, the eye, the head and the hand, in the idioms Lebanese use every
+  day.
+setting: >-
+  Saturday 10 June, seven in the morning, Tēta's balcony. The old radio is on. Karīm has come down with his coffee,
+  Adam with the manʔūshes. Rīm is on her way with news about the wedding, set for Saturday 26 August.
+dialogue:
+- who: teta
+  stage: turning up the radio
+  ar: سْمعوا! فَيْروز. هلّق النّهار بِيِبْلُش مْنيح.
+  tr: smá3u! fayrūz. hállaʔ innhār bibálliš mnīɧ.
+  en: Listen! Fairuz. Now the day can start properly.
+- who: adam
+  ar: تيْتة، ليْش كِلّ القهاوي وكِلّ التّكْسِيّات بْيِحُطّوا فَيْروز الصُّبُح، وبِاللّيْل لأ؟
+  tr: tēta, lēš kill ilʔahāwi w kill ittaksiyyēt biɧúʈʈu fayrūz iʂʂúbuɧ, w bi-llēl laʔ?
+  en: Grandma, why do all the cafés and all the taxis play Fairuz in the morning, and not at night?
+- who: teta
+  ar: 'هيْك العادة: فَيْروز لَلصُّبُح، وأُمّ كلْثوم لَلّيْل. صوْت فَيْروز بْيِفْتح القلْب قبِل القهْوِة.'
+  tr: 'hēk il3ādi: fayrūz la-ʂʂúbuɧ, w umm kalsūm la-llēl. ʂōt fayrūz byíftaɧ ilʔálb ʔábl ilʔáhwi.'
+  en: 'That''s the custom: Fairuz for the morning, Umm Kulthum for the night. Fairuz''s voice opens the heart before the coffee.'
+- who: father
+  ar: بِباريس، كِلّ ما كِنِت إسْمع صوْتا، كان قلْبي يِرْجع عالجمّيْزِة. تلاتين سِنِة، وقلْبي هوْن.
+  tr: b-bārīs, kill ma kínit ísma3 ʂōta, kēn ʔálbi yírja3 3a-ljimmēzi. tlētīn síni, w ʔálbi hōn.
+  en: In Paris, every time I heard her voice, my heart went back to Gemmayzeh. Thirty years, and my heart was here.
+- who: adam
+  ar: وأنا كِنِت قِلّك إنّو صوْتا حزين.
+  tr: w ána kínit ʔíllak ínnu ʂōta ɧazīn.
+  en: And I used to tell you her voice was sad.
+- who: father
+  ar: مِش حزين. فيه حنين. في فرِق.
+  tr: miš ɧazīn. fī ɧanīn. fī fáriʔ.
+  en: Not sad. It has longing in it. There's a difference.
+- who: teta
+  ar: هلّق فْهِمْت يا آدم ليْش بَيّك رِجِع؟ القلْب ما بْيِنْسى.
+  tr: hállaʔ fhímit ya ādam lēš báyyak ríji3? ilʔálb ma byínsa.
+  en: Now do you understand, Adam, why your father came back? The heart doesn't forget.
+- who: rim
+  stage: arriving out of breath
+  ar: 'صباح الخيْر! جِبْتِلْكُن خبر: الفِرْقة يَلّي بدّْنا ياها لَلعِرِس قالِت أيْه!'
+  tr: 'ʂabāɧ ilxēr! jibtílkun xábar: ilfírʔa yálli báddna yēha la-l3íris ʔālit ē!'
+  en: 'Good morning! I''ve brought you news: the band we wanted for the wedding said yes!'
+- who: teta
+  ar: مِن كِلّ قلْبي، مبْروك! وشو بْيِعْزْفوا؟
+  tr: min kill ʔálbi, mabrūk! w šū byí3zfu?
+  en: Congratulations, with all my heart! And what do they play?
+- who: rim
+  ar: عود، وطبُل، وكمانْجة… ودبْكِة لَلصُّبُح.
+  tr: 3ūd, w ʈábul, w kamānja… w dábki la-ʂʂúbuɧ.
+  en: Oud, drums, violin… and dabke until morning.
+- who: adam
+  ar: دبْكِة؟ أنا ما بعْرِف إرْقُص دبْكِة! قلْبي وِقِع.
+  tr: dábki? ána ma bá3rif úrʔuʂ dábki! ʔálbi wíʔi3.
+  en: Dabke? I don't know how to dance dabke! My heart sank.
+  lit: … my heart fell
+- who: father
+  ar: ما تْخاف. قلْبك قَوي، وإجْريْك بْيِتْعلّموا. أنا بْعلّْمك.
+  tr: ma txāf. ʔálbak ʔáwi, w ijrēk byit3államu. ána b3allmak.
+  en: Don't be afraid. Your heart is strong, and your legs will learn. I'll teach you.
+- who: teta
+  ar: وأنا بدّي غنّي بِالعِرِس. أُغْنِيِة وِحْدِة بسّ.
+  tr: w ána báddi ɣánni bi-l3íris. uɣníyyi wíɧdi bass.
+  en: And I want to sing at the wedding. Just one song.
+- who: rim
+  stage: after a short silence
+  ar: أكيد يا تيْتة… عَراسي.
+  tr: akīd ya tēta… 3a-rāsi.
+  en: Of course, Grandma… with pleasure.
+  lit: … on my head
+- who: teta
+  ar: كان صوْتي حِلو قبِل خمْسين سِنِة. كِلّ الحيّ كان يِسْمعْني مِن الشِّبّاك.
+  tr: kēn ʂōti ɧílu ʔábil xamsīn síni. kill ilɧayy kēn yisma3ni min iššibbēk.
+  en: My voice was lovely fifty years ago. The whole neighbourhood used to listen to me from the window.
+- who: father
+  ar: وهلّق كمان، يا إمّي. بسّ… خلّي الفِرْقة تِعْزف عالي شْوَيّ.
+  tr: w hállaʔ kamēn, ya ímmi. bass… xálli -lfírʔa tí3zif 3āli šwayy.
+  en: And now too, Mum. Just… let the band play a bit loud.
+- who: teta
+  ar: سْمِعْت هَيْدي يا كريم. أنا عُمْري تْمانين سِنِة… مِش طرْشا.
+  tr: smí3it háydi ya karīm. ána 3úmri tmēnīn síni… miš ʈárša.
+  en: I heard that, Karīm. I'm eighty… not deaf.
+notes:
+- line: 3
+  at: 10
+  text: >-
+    {بْيِفْتح القلْب|byíftaɧ ilʔálb} it opens the heart: it cheers you up. The heart, {قلْب|ʔalb}, is in dozens of
+    Lebanese phrases; this week collects them.
+- line: 4
+  at: 8
+  text: >-
+    {قلْبي يِرْجع|ʔálbi yírja3} my heart went back: in Lebanese the heart travels, longs, falls, and is given away.
+    w ʔálbi hōn, and my heart was here.
+- line: 6
+  at: 4
+  text: >-
+    {حنين|ɧanīn} longing, nostalgia: fī ɧanīn, there's longing in it. {حزين|ɧazīn} sad.
+- line: 8
+  at: 5
+  text: >-
+    {الفِرْقة|ilfírʔa} the band, the group (of musicians or dancers).
+- line: 9
+  at: 1
+  text: >-
+    {مِن كِلّ قلْبي|min kill ʔálbi} with all my heart, wholeheartedly.
+- line: 11
+  at: 7
+  text: >-
+    {قلْبي وِقِع|ʔálbi wíʔi3} "my heart fell": I got a fright, my heart sank.
+- line: 12
+  at: 3
+  text: >-
+    {قلْبك قَوي|ʔálbak ʔáwi} "your heart is strong": you're brave, you can face it.
+- line: 14
+  at: 4
+  text: >-
+    {عَراسي|3a-rāsi} "on my head": with pleasure, at your service. To a woman one may also say {عَعيْني|3a-3áyni}, "on
+    my eye".
+- line: 17
+  at: 10
+  text: >-
+    {طرْشا|ʈárša} deaf (f): áʈraš (m). {قلْبو كْبير|ʔálbu kbīr} "his heart is big": he's generous (P51).
+boxes:
+- title: "Words of the theme: music"
+  text: >-
+    {موسيقى|mūsīʔa} music · {غِنِّيِّة، أغاني|ɣiníyyi, aɣāni} song, songs · {مُغنّي|muɣánni} singer · {غنّى|ɣánna}
+    he sang · {غِنا|ɣína} singing · {فِرْقة|fírʔa} band · {الموسيقى الشّعْبِيِّة|ilmūsīʔa ššá3bíyyi} folk music ·
+    {موسيقار|mūsīqār} musician · {آلِة موسيقِيِّة|ēli mūsīʔíyyi} musical instrument · {عزِف|3ázif} he played (an
+    instrument) · {غيتار|gītār} guitar · {بِيانو|piyānō} piano · {كمانْجة|kamānja} violin · {طبُل|ʈábul} drum ·
+    {عود|3ūd} oud · {ناي|nāy} reed flute · {مِزْمار|mizmār} pipe · {لحّن|láɧɧan} he composed (music) ·
+    {نشاز|našēz} out of tune · {أوْرْكِسْترا|ōrkéstra} orchestra · {رقص|ráʔaʂ} he danced · {رقْصة|ráʔʂa} a dance ·
+    {رقّاص|raʔʔāʂ} dancer · {دبْكِة|dábki} dabke, the line dance.
+culture: >-
+  Fairuz, born in 1934, is the voice of Lebanese mornings: cafés, taxis, shops and kitchens play her songs from
+  dawn, while the long evening songs of the Egyptian Umm Kulthum belong to the night. Her songs, mostly written by
+  the Rahbani brothers, sing of villages, love, Beirut and longing. At weddings, the dabke, a line dance with
+  stamping feet, goes on until dawn.
+words:
+- {ar: "قهْوِة، قهاوي", tr: "ʔáhwi, ʔahāwi", en: "café, cafés (also coffee)"}
+- {ar: "حنين", tr: "ɧanīn", en: "longing, nostalgia"}
+- {ar: "حزين", tr: "ɧazīn", en: "sad"}
+- {ar: "فِرْقة", tr: "fírʔa", en: "band, group"}
+- {ar: "عزِف", tr: "3ázif", en: "he played (music)"}
+- {ar: "عود", tr: "3ūd", en: "oud"}
+- {ar: "طبُل", tr: "ʈábul", en: "drum"}
+- {ar: "دبْكِة", tr: "dábki", en: "dabke (line dance)"}
+- {ar: "أُغْنِيِة", tr: "uɣníyyi", en: "song"}
+- {ar: "إدِن", tr: "ídin", en: "ear"}
+- {ar: "عَراسي", tr: "3a-rāsi", en: "with pleasure (\"on my head\")"}
+exercise1:
+- {ar: "مِن كِلّ قلْبي، مبْروك!", tr: "min kill ʔálbi, mabrūk!", en: "Congratulations, with all my heart!"}
+- {ar: "لمّا شِفْت السّيّارة جايِة، قلْبي وِقِع.", tr: "lámma šífit issayyāra jēyi, ʔálbi wíʔi3.", en: "When I saw the car coming, my heart sank."}
+- {ar: "بْتِعْرْفي تُرْقْصي دبْكِة؟", tr: "btá3rfi túrʔuʂi dábki?", en: "Do you (f) know how to dance dabke?"}
+- {ar: "صوْتا حِلو، بسّ فيه حنين.", tr: "ʂōta ɧílu, bass fī ɧanīn.", en: "Her voice is lovely, but there's longing in it."}
+- {ar: "بِتْساعِدْني؟ – عَراسي!", tr: "bitsē3ídni? – 3a-rāsi!", en: "Will you help me? – With pleasure!"}
+exercise2:
+- {en: "With all my heart.", ar: "مِن كِلّ قلْبي.", tr: "min kill ʔálbi.", gaps: [3]}
+- {en: "My heart sank.", ar: "قلْبي وِقِع.", tr: "ʔálbi wíʔi3.", gaps: [2]}
+- {en: "Your heart is strong.", ar: "قلْبك قَوي.", tr: "ʔálbak ʔáwi.", gaps: [2]}
+- {en: "The heart doesn't forget.", ar: "القلْب ما بْيِنْسى.", tr: "ilʔálb ma byínsa.", gaps: [3]}
+- {en: "With pleasure!", ar: "عَراسي!", tr: "3a-rāsi!", gaps: [1]}

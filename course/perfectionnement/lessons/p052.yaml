@@ -1,0 +1,168 @@
+n: 152
+title: {en: "At the theatre", ar: "بِالمسْرح", tr: "bi-lmásraɧ"}
+setting: >-
+  Thursday 22 June, half past eight in the evening, a small theatre in Hamra. Rāmi has bought three tickets for a
+  comedy everyone is talking about: a family preparing a wedding. Adam and Rīm are in the front row, Rāmi between
+  them.
+dialogue:
+- who: rami
+  ar: شِفْتو؟ الصّفّ الأوّل! جِبْت التّذاكِر قبِل جِمِعْتيْن، وكِلّ المسْرح كان مْبيوع.
+  tr: šíftu? iʂʂaff ilʔáwwal! jíbit ittazēkir ʔábil jimi3tēn, w kill ilmásraɧ kēn mabyū3.
+  en: See? The front row! I got the tickets two weeks ago, and the whole theatre was sold out.
+- who: rim
+  ar: عَعيْني يا رامي. بسّ ليْش الصّفّ الأوّل؟ الممثّلين بْيِحْكوا مع الناس يَلّي قِدّام.
+  tr: 3a-3áyni ya rāmi. bass lēš iʂʂaff ilʔáwwal? ilmumassilīn byíɧku ma3 innēs yálli ʔiddēm.
+  en: Thank you so much, Rāmi. But why the front row? The actors talk to the people at the front.
+  lit: on my eye …
+- who: rami
+  ar: أحْسن! هيْك مْنِشوف كِلّ شي بْعيونّا.
+  tr: áɧsan! hēk minšūf kill šī b-3yūnna.
+  en: All the better! That way we see everything with our own eyes.
+- who: adam
+  stage: the play begins; on stage a mother is shouting at her son about his wedding
+  ar: شوف! الإمّ عم تْقول لَإبْنا "عيْني عليْك"… متِل تيْتة بِالزّبْط.
+  tr: šūf! ilʔimm 3am tʔūl la-íbna "3áyni 3alēk"… mítil tēta bi-zzábʈ.
+  en: Look! The mother is telling her son "I've got my eye on you"… exactly like Grandma.
+- who: rim
+  ar: 'وشوف البيّ: شايِف حالو، بْيِفْتِكِر إنّو هُوِّ يَلّي عم يِعْمِل العِرِس.'
+  tr: 'w šūf ilbayy: šēyif ɧālu, byiftíkir ínnu húwwi yálli 3am yá3mil il3íris.'
+  en: 'And look at the father: full of himself, he thinks he''s the one organising the wedding.'
+- who: adam
+  ar: هَيْدا عمّي أبو رامي!
+  tr: háyda 3ámmi ábu rāmi!
+  en: That's Uncle Abu Rāmi!
+- who: rami
+  ar: إيْ! هَيْدا بَيّي!
+  tr: ē! háyda báyyi!
+  en: Hey! That's my dad!
+- who: adam
+  stage: an actor comes down to the front row, looks straight at Rāmi
+  ar: عم يِتْطلّع فيك يا رامي.
+  tr: 3am yiʈʈálla3 fīk ya rāmi.
+  en: He's looking at you, Rāmi.
+- who: rami
+  ar: ولا يْهِمّك. عيْني ما بْتِرْمُش.
+  tr: wála yhímmak. 3áyni ma btírmuš.
+  en: Never mind. I won't even blink.
+- who: actor
+  stage: speaking to the audience, pointing at Rāmi
+  ar: '"هَيْدا الشّبّ؟ مِتْجوّز؟ لأ؟ عَقْبالو! بسّ مين بِتْرْضى فيه، بِهالشّعِر؟"'
+  tr: '"háyda iššább? mitjáwwiz? laʔ? 3a-ʔbēlu! bass mīn bitírɖa fī, b-ha-ššá3ir?"'
+  en: '"This young man? Married? No? May his turn come! But who''d have him, with that hair?"'
+- who: rim
+  stage: laughing
+  ar: عيْنو عليْك يا رامي! كِلّ المسْرح عم يِضْحك.
+  tr: 3ēnu 3alēk ya rāmi! kill ilmásraɧ 3am yíɖɧak.
+  en: He's got his eye on you, Rāmi! The whole theatre is laughing.
+- who: adam
+  ar: 'ريم قالِتْلك: الصّفّ الأوّل خطير.'
+  tr: 'rīm ʔalítlak: iʂʂaff ilʔáwwal xaʈīr.'
+  en: 'Rīm told you: the front row is dangerous.'
+- who: rami
+  stage: standing up, to the actor
+  ar: شُكْراً عالنّصيحة! بسّ أنا عيْني عَوِحْدِة، وهِيِّ… لأ، مِش رح قول!
+  tr: šúkran 3a-nnaʂīɧa! bass ána 3áyni 3a-wíɧdi, w híyyi… laʔ, miš raɧ ʔūl!
+  en: Thanks for the advice! But I've got my eye on a girl, and she's… no, I'm not telling!
+- who: rim
+  stage: as the audience applauds
+  ar: رامي! عِنْدك وِحْدِة؟ وما قِلْتِلْنا؟!
+  tr: rāmi! 3índak wíɧdi? w ma ʔiltílna?!
+  en: Rāmi! You've got someone? And you didn't tell us?!
+- who: rami
+  ar: لِسانْي أسْرع مِن عقْلي… متِل أبو علي.
+  tr: lsēni ásra3 min 3áʔli… mítil ábu 3áli.
+  en: My tongue is quicker than my mind… like Abu Ali's.
+- who: adam
+  stage: after the play, outside
+  ar: المسْرحِيِّة كانِت حِلْوِة. بسّ الأحْلى إنّو عرفْنا سِرّ رامي بِعيونّا.
+  tr: ilmasraɧíyyi kēnit ɧílwi. bass ilʔáɧla ínnu 3rífna sirr rāmi b-3yūnna.
+  en: The play was good. But the best part is that we saw Rāmi's secret with our own eyes.
+- who: rami
+  ar: ما عرفْتوا شي! وإذا تيْتة عِرْفِت… الله يِحْميني مِن عيْنا.
+  tr: ma 3ríftu šī! w íza tēta 3írfit… álla yiɧmīni min 3ēna.
+  en: You haven't found out anything! And if Grandma finds out… God protect me from her eye.
+- who: rim
+  ar: قول لَأبو علي ما يْعْرِف، وبعْد ساعة تيْتة بْتَعْرِف.
+  tr: ʔūl la-ábu 3áli ma yá3rif, w ba3d sē3a tēta btá3rif.
+  en: Make sure Abu Ali doesn't know, or within an hour Grandma will.
+notes:
+- line: 1
+  at: 5
+  text: >-
+    {التّذاكِر|ittazēkir} the tickets: {تذْكرة|tázkara} ticket. {مْبيوع|mabyū3} sold, sold out: the passive participle
+    of bē3.
+- line: 2
+  at: 1
+  text: >-
+    {عَعيْني|3a-3áyni} "on my eye": with pleasure; here, thank you, you're too kind. The eye, {عيْن|3ēn}, plural
+    {عْيون|3yūn}, is the theme of today's idioms.
+- line: 3
+  at: 6
+  text: >-
+    {بْعيونّا|b-3yūnna} with our (own) eyes.
+- line: 4
+  at: 6
+  text: >-
+    {عيْني عليْك|3áyni 3alēk} "my eye is on you": I'm watching you, behave.
+- line: 5
+  at: 3
+  text: >-
+    {شايِف حالو|šēyif ɧālu} "seeing himself": full of himself, arrogant.
+- line: 9
+  at: 3
+  text: >-
+    {عيْني ما بْتِرْمُش|3áyni ma btírmuš} "my eye doesn't blink": I'm not bothered, I won't flinch.
+- line: 10
+  at: 8
+  text: >-
+    {بِتْرْضى فيه|bitírɖa fī} (she) would accept him, settle for him: {رِضي|ríɖi} he was satisfied, he accepted.
+- line: 13
+  at: 5
+  text: >-
+    {عيْني عَوِحْدِة|3áyni 3a-wíɧdi} "my eye is on someone": I've got my eye on a girl. {نصيحة|naʂīɧa} advice.
+- line: 17
+  at: 7
+  text: >-
+    {الله يِحْميني مِن عيْنا|álla yiɧmīni min 3ēna} God protect me from her eye: she sees everything. The evil eye,
+    {العيْن|il3ēn}, is feared, and blue beads are hung against it.
+boxes:
+- title: "Words of the theme: free time"
+  text: >-
+    {رْتاح|rtēɧ} he rested · {تْمشّى|tmášša} he went for a walk · {يوْم عُطْلِة|yōm 3úʈli} day off · {بِسلّي|bisálli}
+    fun, entertaining · {طِلِع مع رْفاقو|ʈíli3 ma3 rfēʔu} he went out with his friends · {جريدِة|jarīdi} newspaper ·
+    {مجلِّة|majálli} magazine · {رِوايِة|riwēyi} novel · {تْفرّج على|tfárraj 3ála} he watched · {بِرْنامج|birnēmij}
+    programme · {مُسلْسل|musálsal} series · {حلْقة|ɧálʔa} episode · {فيلْم، أفْلام|film, aflām} film, films ·
+    {كرْتون|kartūn} cartoons · {مسْرح|másraɧ} theatre · {مسْرحِيِّة|masraɧíyyi} a play · {مُمثِّل|mumássil}
+    actor · {اِسْطْوانِة|isʈwāni} record · {شغّل|šáɣɣal} he switched on, played · {زار|zār} he visited ·
+    {زْيارة|zyāra} visit · {عِنْدو ضْيوف|3índu ɖyūf} he has guests · {خيّط|xáyyaʈ} he sewed · {طرّز|ʈárraz} he
+    embroidered.
+culture: >-
+  Beirut has a lively theatre tradition, from the political comedies of the 1970s and 80s to small modern stages
+  in Hamra and Mar Mikhael. Lebanese comedy loves family scenes, mothers, weddings and politicians, and actors
+  often talk to the front rows. The fear of "the eye", envy, is real for many: compliments are followed by mašāllah,
+  and blue beads hang in cars and on babies' clothes.
+words:
+- {ar: "مسْرح", tr: "másraɧ", en: "theatre"}
+- {ar: "مسْرحِيِّة", tr: "masraɧíyyi", en: "a play"}
+- {ar: "تذْكرة، تذاكِر", tr: "tázkara, tazēkir", en: "ticket, tickets"}
+- {ar: "مْبيوع", tr: "mabyū3", en: "sold"}
+- {ar: "مُمثِّل", tr: "mumássil", en: "actor"}
+- {ar: "عَعيْني", tr: "3a-3áyni", en: "with pleasure (\"on my eye\")"}
+- {ar: "عيْني عليْك", tr: "3áyni 3alēk", en: "I've got my eye on you"}
+- {ar: "شايِف حالو", tr: "šēyif ɧālu", en: "full of himself"}
+- {ar: "رِمِش", tr: "rímiš", en: "he blinked"}
+- {ar: "رِضي", tr: "ríɖi", en: "he accepted, was satisfied"}
+- {ar: "نصيحة", tr: "naʂīɧa", en: "advice"}
+- {ar: "حما", tr: "ɧáma", en: "he protected"}
+exercise1:
+- {ar: "التّذاكِر كِلّا مْبيوعة.", tr: "ittazēkir kílla mabyū3a.", en: "The tickets are all sold."}
+- {ar: "بِتْجيبْلي كبّايِة مَيّ؟ – عَعيْني!", tr: "bitjíbli kibbēyit mayy? – 3a-3áyni!", en: "Will you bring me a glass of water? – With pleasure!"}
+- {ar: "شِفْتا بْعيوني.", tr: "šífta b-3yūni.", en: "I saw it with my own eyes."}
+- {ar: "ما بْحِبّو، شايِف حالو كْتير.", tr: "ma bɧíbbu, šēyif ɧālu ktīr.", en: "I don't like him, he's very full of himself."}
+- {ar: "عِنْدي نصيحة إلك: ما تْقول لَحدا.", tr: "3índi naʂīɧa ílak: ma tʔūl la-ɧáda.", en: "I've got some advice for you: don't tell anyone."}
+exercise2:
+- {en: "With pleasure (on my eye)!", ar: "عَعيْني!", tr: "3a-3áyni!", gaps: [1]}
+- {en: "I've got my eye on you.", ar: "عيْني عليْك.", tr: "3áyni 3alēk.", gaps: [1]}
+- {en: "He's full of himself.", ar: "شايِف حالو.", tr: "šēyif ɧālu.", gaps: [1]}
+- {en: "With our own eyes.", ar: "بْعيونّا.", tr: "b-3yūnna.", gaps: [1]}
+- {en: "The theatre was sold out.", ar: "المسْرح كان مْبيوع.", tr: "ilmásraɧ kēn mabyū3.", gaps: [3]}

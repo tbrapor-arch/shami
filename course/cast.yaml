@@ -36,3 +36,5 @@ restaurant: {en: "The owner of the Cedar restaurant"}
 shopowner: {en: "The owner of the shop in Mar Mikhael"}
 zeina: {ar: زينة, tr: zēna, en: "Zēna, Abu Ali's granddaughter, a student"}
 visitor: {en: "A visitor from Brazil, granddaughter of Lebanese emigrants"}
+actor: {en: "An actor"}
+policeman: {en: "A policeman"}

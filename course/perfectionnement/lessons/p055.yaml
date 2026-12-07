@@ -1,0 +1,168 @@
+n: 155
+title: {en: "The zaatar thief", ar: "حرامي الزّعْتر", tr: "ɧarāmi izzá3tar"}
+setting: >-
+  Wednesday 5 July, half past six in the morning, Samīr's bakery in Mar Mikhael. Samīr has just arrived from his night
+  shift at Abu Rīm's: the big jar of zaatar, ten kilos, has disappeared. Nothing else is missing. Samīr has called a
+  policeman and Zēna; Adam and Abu Ali, on their way to the bakery, follow.
+dialogue:
+- who: samir
+  ar: عشْرة كيلو زعْتر! والمصاري بِالصّنْدوق ما حدا لمسا.
+  tr: 3ášra kīlu zá3tar! w ilmaʂāri bi-ʂʂandūʔ ma ɧáda lámasa.
+  en: Ten kilos of zaatar! And nobody touched the money in the till.
+- who: policeman
+  stage: writing in a notebook
+  ar: يَعْني الحرامي سرق الزّعْتر وترك المصاري. حرامي صاحِب ذوْق.
+  tr: yá3ni -lɧarāmi sáraʔ izzá3tar w tárak ilmaʂāri. ɧarāmi ʂāɧib zōʔ.
+  en: So the thief stole the zaatar and left the money. A thief with taste.
+- who: zeina
+  ar: أكيد. لِأنّو زعْترْنا أطْيب زعْتر بِبيْروت.
+  tr: akīd. li-ánnu za3tárna áʈyab zá3tar b-bērūt.
+  en: Of course. Because our zaatar is the best zaatar in Beirut.
+- who: policeman
+  ar: في حدا عِنْدو مِفْتاح غيْرك؟
+  tr: fī ɧáda 3índu miftēɧ ɣáyrak?
+  en: Does anyone else have a key?
+- who: samir
+  ar: زينة، وأنا… والمالِك. بسّ المالِك ما بْيِجي إلّا كِلّ أوّل شهِر.
+  tr: zēna, w ána… w ilmālik. bass ilmālik ma byíji ílla kill áwwal šáhir.
+  en: Zēna, and me… and the owner. But the owner only comes at the start of every month.
+- who: policeman
+  ar: وفي حدا بْيِحِبّ الزّعْتر كْتير، بْتِشُكّ فيه؟
+  tr: w fī ɧáda byɧibb izzá3tar ktīr, bitšúkk fī?
+  en: And is there anyone who loves zaatar a lot, whom you suspect?
+- who: adam
+  stage: all eyes turn slowly to Abu Ali
+  ar: يَعْني… في واحد.
+  tr: yá3ni… fī wāɧad.
+  en: Well… there's one.
+- who: driver
+  ar: أنا؟! يا سلام! حفْنِة زعْتر بِاليوْم صارِت جريمِة؟ برافو عليْكُن!
+  tr: ána?! ya salēm! ɧáfnit zá3tar bi-lyōm ʂārit jarīmi? brāvo 3láykun!
+  en: Me?! Oh, wonderful! A handful of zaatar a day is a crime now? Well done, all of you!
+- who: zeina
+  ar: جدّي، ما حدا قال شي.
+  tr: jáddi, ma ɧáda ʔāl šī.
+  en: Grandpa, nobody said anything.
+- who: driver
+  ar: صحّ، ما حدا قال. بسّ العيون حكِت. قدّيْ مبْسوط أنا اليوْم!
+  tr: ʂaɧɧ, ma ɧáda ʔāl. bass il3yūn ɧákit. ʔaddē mabsūʈ ána ilyōm!
+  en: Right, nobody said it. But the eyes spoke. How happy I am today!
+- who: policeman
+  ar: وَيْن كِنْت مْبارِح بِاللّيْل يا حاجّ؟
+  tr: wēn kínit mbēriɧ bi-llēl ya ɧājj?
+  en: Where were you last night, sir?
+- who: driver
+  ar: نايِم. متِل كِلّ النّاس العاقْلين. وإنْتَ؟
+  tr: nēyim. mítil kill innēs il3ēʔlīn. w ínta?
+  en: Asleep. Like all sensible people. And you?
+- who: shopowner
+  stage: coming in at that moment, carrying the jar
+  ar: صباح الخيْر! جيت مْبارِح بِاللّيْل صلِّح الباب، متِل ما اِتّفقْنا. القِفِل ما سكّر، فَأخدْت الزّعْتر لَعِنْدي تا يِبْقى بِالأمان.
+  tr: ʂabāɧ ilxēr! jīt mbēriɧ bi-llēl ʂálliɧ ilbēb, mítil ma ttafáʔna. ilʔífil ma sákkar, fa-ʔaxádt izzá3tar la-3índi ta yíbʔa bi-lʔamēn.
+  en: Good morning! I came by last night to fix the door, as we agreed. The lock wouldn't close, so I took the zaatar home to keep it safe.
+- who: samir
+  ar: عشْرة كيلو؟ تا يِبْقى بِالأمان؟
+  tr: 3ášra kīlu? ta yíbʔa bi-lʔamēn?
+  en: Ten kilos? To keep it safe?
+- who: shopowner
+  ar: 'ومنْقوشْتي لَليوْم… حسب الاِتّفاق: منْقوشِة كِلّ يوْم بِبلاش.'
+  tr: 'w manʔūšti la-lyōm… ɧásab ilʔittifāʔ: manʔūši kill yōm bi-balēš.'
+  en: 'And my manʔūshe for today… as per the agreement: one a day, free.'
+- who: driver
+  ar: آه… يَعْني الحرامي كان معو مِفْتاح، ومعو اِتّفاق، ومعو ذوْق. وأنا المُتّهم.
+  tr: ah… yá3ni -lɧarāmi kēn má3u miftēɧ, w má3u ittifāʔ, w má3u zōʔ. w ána ilmuttáham.
+  en: Ah… so the thief had a key, an agreement and taste. And I'm the accused.
+- who: policeman
+  stage: closing his notebook
+  ar: ما في سِرْقة، ما في محْضر. نْهار سعيد.
+  tr: ma fī sírʔa, ma fī máɧɖar. nhār sa3īd.
+  en: No theft, no report. Have a nice day.
+- who: samir
+  stage: to Abu Ali, holding out a full bag of zaatar
+  ar: أبو علي، سامِحْنا. هَيْدا إلك… بِبلاش.
+  tr: ábu 3áli, sēmíɧna. háyda ílak… bi-balēš.
+  en: Abu Ali, forgive us. This is for you… free.
+- who: driver
+  ar: شُكْراً. هلّق صِرِت حرامي رسْمي.
+  tr: šúkran. hállaʔ ʂírit ɧarāmi rásmi.
+  en: Thank you. Now I'm an official thief.
+notes:
+- line: 2
+  at: 7
+  text: >-
+    {حرامي صاحِب ذوْق|ɧarāmi ʂāɧib zōʔ} a thief with taste: {ذوْق|zōʔ} taste; also good manners. The policeman's
+    irony: the theme of the lesson.
+- line: 6
+  at: 6
+  text: >-
+    {بْتِشُكّ فيه|bitšúkk fī} you suspect him: {شكّ بْـ|šakk bi-} he doubted, suspected.
+- line: 8
+  at: 2
+  text: >-
+    {يا سلام!|ya salēm!} "oh, peace!": wonderful!, often ironic, as here; {برافو عليْكُن|brāvo 3láykun} well done
+    (to you all), from the Italian, ironic too.
+- line: 8
+  at: 8
+  text: >-
+    {جريمِة|jarīmi} a crime.
+- line: 10
+  at: 8
+  text: >-
+    {قدّيْ مبْسوط أنا اليوْم!|ʔaddē mabsūʈ ána ilyōm!} how happy I am today!: irony, said the opposite way, with the
+    tone doing the work.
+- line: 11
+  at: 5
+  text: >-
+    {يا حاجّ|ya ɧājj} sir: a respectful way to address an older man, from ɧajj, the pilgrimage.
+- line: 16
+  at: 12
+  text: >-
+    {المُتّهم|ilmuttáham} the accused, the suspect: muttáham bi-, accused of.
+- line: 17
+  at: 6
+  text: >-
+    {محْضر|máɧɖar} a (police) report (P6). {سِرْقة|sírʔa} theft.
+- line: 18
+  at: 3
+  text: >-
+    {سامِحْنا|sēmíɧna} forgive us: sēmaɧ, he forgave (álla ysēmɧu, P54).
+boxes:
+- title: "Words of the theme: crime and justice"
+  text: >-
+    {جريمِة، جرايِم|jarīmi, jarāyim} crime, crimes · {مُجْرِم|mújrim} criminal · {سِرْقة|sírʔa} theft · {سرق|sáraʔ}
+    he stole · {حرامي|ɧarāmi} thief · {قتل|ʔátal} he killed · {قاتِل|ʔātil} murderer · {خرّب|xárrab} he damaged ·
+    {قبض على|ʔábaɖ 3ála} he arrested · {محْكمِة|máɧkami} court · {عدالِة|3adēli} justice · {قاضي|ʔāɖi} judge ·
+    {مُحامي|muɧāmi} lawyer · {قانون، قوانين|ʔānūn, ʔawānīn} law, laws · {قانوني|ʔānūni} legal · {غيْر
+    قانوني|ɣēr ʔānūni} illegal · {حُكُم|ɧúkum} sentence · {سِجِن|síjin} prison · {مسْجون|masjūn} in prison ·
+    {مُتّهم بْـ|muttáham bi-} accused of · {تِهْمِة|tíhmi} charge · {دِفاع|difē3} defence · {شُرْطي|šúrʈi}
+    policeman · {بوْليس|bōlīs} police · {محْضر|máɧɖar} report.
+culture: >-
+  Irony is everywhere in Lebanese conversation: ya salēm!, brāvo 3alēk!, "how happy I am!", all said with a straight
+  face and meant the other way round. Petty theft is usually settled on the spot, among neighbours, long before
+  any report is written; the police are called when nobody can agree, and often leave with a coffee.
+words:
+- {ar: "حرامي", tr: "ɧarāmi", en: "thief"}
+- {ar: "سرق", tr: "sáraʔ", en: "he stole"}
+- {ar: "ذوْق", tr: "zōʔ", en: "taste; good manners"}
+- {ar: "شكّ بْـ", tr: "šakk bi-", en: "he suspected, doubted"}
+- {ar: "يا سلام!", tr: "ya salēm!", en: "wonderful! (often ironic)"}
+- {ar: "جريمِة", tr: "jarīmi", en: "crime"}
+- {ar: "يا حاجّ", tr: "ya ɧājj", en: "sir (to an older man)"}
+- {ar: "عاقِل", tr: "3ēʔil", en: "sensible, wise"}
+- {ar: "قِفِل", tr: "ʔífil", en: "lock"}
+- {ar: "بِالأمان", tr: "bi-lʔamēn", en: "safe, in safety"}
+- {ar: "اِتّفاق", tr: "ittifāʔ", en: "agreement"}
+- {ar: "مُتّهم", tr: "muttáham", en: "accused, suspect"}
+- {ar: "سِرْقة", tr: "sírʔa", en: "theft"}
+exercise1:
+- {ar: "حدا سرق شنْطْتي!", tr: "ɧáda sáraʔ šánʈti!", en: "Someone stole my bag!"}
+- {ar: "ترك المفاتيح عالطّاوْلِة.", tr: "tárak ilmafatīɧ 3a-ʈʈāwli.", en: "He left the keys on the table."}
+- {ar: "يا سلام! هلّق تْذكّرْت؟", tr: "ya salēm! hállaʔ tzakkárit?", en: "Oh, wonderful! Now you remember?"}
+- {ar: "هَيْدا الشّبّ عِنْدو ذوْق.", tr: "háyda iššább 3índu zōʔ.", en: "This young man has good manners."}
+- {ar: "بْشُكّ إنّو هُوِّ أخد المِفْتاح.", tr: "bšukk ínnu húwwi ʔáxad ilmiftēɧ.", en: "I suspect he took the key."}
+exercise2:
+- {en: "A thief with taste.", ar: "حرامي صاحِب ذوْق.", tr: "ɧarāmi ʂāɧib zōʔ.", gaps: [3]}
+- {en: "Does anyone else have a key?", ar: "في حدا عِنْدو مِفْتاح غيْرك؟", tr: "fī ɧáda 3índu miftēɧ ɣáyrak?", gaps: [4]}
+- {en: "Oh, wonderful!", ar: "يا سلام!", tr: "ya salēm!", gaps: [2]}
+- {en: "Nobody said anything.", ar: "ما حدا قال شي.", tr: "ma ɧáda ʔāl šī.", gaps: [3]}
+- {en: "No theft, no report.", ar: "ما في سِرْقة، ما في محْضر.", tr: "ma fī sírʔa, ma fī máɧɖar.", gaps: [3, 6]}

@@ -1,0 +1,165 @@
+n: 151
+title: {en: "A night of zajal", ar: "سهْرِة زجل", tr: "sáhrit zájal"}
+setting: >-
+  Saturday 17 June, ten at night, the courtyard of Abu Nabīl's house in the village, under a vine. Two zajal poets sit
+  at a table with arak and mezze, the guests around them: Tēta, Karīm, Adam, Rīm and Abu Ali. It is the first time
+  Abu Nabīl has opened his door since Imm Nabīl died.
+dialogue:
+- who: villager
+  ar: أهْلا وسهْلا! أوّل مرّة بِفْتح بيْتي مِن وَقْت إمّ نبيل، الله يِرْحما. هي كانِت تْحِبّ الزّجل.
+  tr: áhla w sáhla! áwwal márra bíftaɧ bēti min wáʔt imm nabīl, álla yírɧama. híyyi kēnit tɧibb izzájal.
+  en: Welcome! It's the first time I've opened my house since Imm Nabīl, God rest her soul. She loved zajal.
+- who: adam
+  ar: زجل؟ شو يَعْني؟
+  tr: zájal? šū yá3ni?
+  en: Zajal? What does that mean?
+- who: father
+  ar: شِعِر لِبْناني، بِالعامّية. شاعْريْن، واحد بْيِقول بيْت والتّاني بْيِجاوْبو، والنّاس بْتِعيد وَراهُن.
+  tr: ší3ir libnēni, bi-l3ammíyyi. šē3rēn, wāɧad biʔūl bēt w ittēni bijēwbu, w innēs bit3īd warāhun.
+  en: 'Lebanese poetry, in the spoken language. Two poets: one says a verse and the other answers him, and the people repeat after them.'
+- who: teta
+  ar: والحِلو إنّو ما حدا بْيِكْتُب شي قبِل. كِلّو مِن راس الشّاعِر.
+  tr: w ilɧílu ínnu ma ɧáda byíktub šī ʔábil. kíllu min rās iššē3ir.
+  en: And the best part is that nobody writes anything beforehand. It all comes out of the poet's head.
+- who: rim
+  ar: مِن راسو؟ بِلا وَرق؟
+  tr: min rāsu? bála wáraʔ?
+  en: Out of his head? With no paper?
+- who: villager
+  ar: بِلا وَرق. الشّاعِر المْنيح لْسانو أسْرع مِن أيّ قلم.
+  tr: bála wáraʔ. iššē3ir ilmnīɧ lsēnu ásra3 min ayy ʔálam.
+  en: No paper. A good poet's tongue is quicker than any pen.
+- who: driver
+  stage: at midnight, after an hour of verses, standing up with his glass
+  ar: وأنا كمان عِنْدي بيْت!
+  tr: w ána kamēn 3índi bēt!
+  en: And I've got a verse too!
+- who: teta
+  ar: يا الله… أبو علي صار شاعِر.
+  tr: ya álla… ábu 3áli ʂār šē3ir.
+  en: Oh dear… Abu Ali's become a poet.
+- who: driver
+  stage: singing, very loud
+  ar: '"يا آدم يَلّي جيت مِن باريس، بِالعِرِس لازِم تِدْبُك متِل العريس!"'
+  tr: '"ya ādam yálli jīt min bārīs, bi-l3íris lēzim tídbuk mítil il3arīs!"'
+  en: '"O Adam who came from Paris, at the wedding you must dance the dabke like the groom!"'
+- who: rim
+  stage: with all the guests, clapping
+  ar: '"متِل العريس! متِل العريس!"'
+  tr: '"mítil il3arīs! mítil il3arīs!"'
+  en: '"Like the groom! Like the groom!"'
+- who: adam
+  ar: بسّ أنا العريس!
+  tr: bass ána il3arīs!
+  en: But I am the groom!
+- who: villager
+  stage: standing up in his turn
+  ar: '"يا أبو علي، صوْتك عالي، وخبرك سريع: بْتَعْرِف شو بدّي قول… قبِل ما تُخْطُر عَبالي!"'
+  tr: '"ya ábu 3áli, ʂōtak 3āli, w xábarak sarī3: btá3rif šū báddi ʔūl… ʔábil ma túxʈur 3a-bēli!"'
+  en: '"O Abu Ali, your voice is loud and your news is fast: you know what I''ll say… before it even crosses my mind!"'
+- who: teta
+  stage: while everyone laughs
+  ar: راسْهُن بِراسْهُن! تْنيْنْتُن شُعَرا.
+  tr: rāshun b-rāshun! tnēntun šú3ara.
+  en: Neck and neck! They're both poets.
+  lit: their head in their head …
+- who: rim
+  ar: وإنْتَ يا آدم؟ قول شي!
+  tr: w ínta ya ādam? ʔūl šī!
+  en: And you, Adam? Say something!
+- who: adam
+  stage: standing up, red in the face
+  ar: 'أنا ما بعْرِف قول شِعِر. بسّ بعْرِف قول: شُكْراً يا أبو نبيل. بيْتك كْبير، وقلْبك أكْبر.'
+  tr: 'ána ma bá3rif ʔūl ší3ir. bass bá3rif ʔūl: šúkran ya ábu nabīl. bētak kbīr, w ʔálbak ákbar.'
+  en: 'I can''t recite poetry. But I can say: thank you, Abu Nabīl. Your house is big, and your heart is bigger.'
+- who: villager
+  stage: moved, after a silence
+  ar: هَيْدا أحْلى بيْت اللّيْلِة.
+  tr: háyda áɧla bēt illēli.
+  en: That's the best verse of the night.
+- who: driver
+  ar: حِلو… بسّ أنا قِلْت أوّل.
+  tr: ɧílu… bass ána ʔílit áwwal.
+  en: Nice… but I spoke first.
+- who: teta
+  ar: راسو يابِس، أبو علي. خلّيه.
+  tr: rāsu yēbis, ábu 3áli. xallī.
+  en: Abu Ali's a stubborn one. Leave him be.
+  lit: his head is dry …
+notes:
+- line: 3
+  at: 3
+  text: >-
+    {بِالعامّية|bi-l3ammíyyi} in the spoken language (P25). {بيْت|bēt} a verse, a line of poetry, as well as a house:
+    Abu Nabīl plays on it at the end.
+- line: 3
+  at: 11
+  text: >-
+    {بْتِعيد وَراهُن|bit3īd warāhun} repeat after them: {عاد|3ād} he repeated.
+- line: 4
+  at: 9
+  text: >-
+    {مِن راس الشّاعِر|min rās iššē3ir} out of the poet's head: off the cuff, improvised. {شاعِر|šē3ir} poet, plural
+    {شُعَرا|šú3ara}.
+- line: 6
+  at: 5
+  text: >-
+    {لْسانو أسْرع مِن أيّ قلم|lsēnu ásra3 min ayy ʔálam} his tongue is quicker than any pen. {لْسان|lsēn} tongue.
+    lsēnu ásra3 min 3áʔlu, his tongue is quicker than his mind, is said of someone who speaks before he thinks.
+- line: 9
+  at: 9
+  text: >-
+    {تِدْبُك|tídbuk} you dance the dabke: dábak, he danced the dabke.
+- line: 12
+  at: 14
+  text: >-
+    {تُخْطُر عَبالي|túxʈur 3a-bēli} it crosses my mind: {خُطِر|xúʈir} it occurred (to me), {بال|bēl} mind (lesson 96).
+- line: 13
+  at: 1
+  text: >-
+    {راسْهُن بِراسْهُن|rāshun b-rāshun} neck and neck, a draw: "their head in their head".
+- line: 15
+  at: 15
+  text: >-
+    {قلْبك أكْبر|ʔálbak ákbar} your heart is bigger: ʔálbu kbīr, he's generous (P50).
+- line: 18
+  at: 1
+  text: >-
+    {راسو يابِس|rāsu yēbis} "his head is dry": he's stubborn, he never gives in.
+boxes:
+- title: "Words of the theme: language"
+  text: >-
+    {لُغة|lúɣa} language · {لُغِة أُمّ|lúɣit umm} mother tongue · {لهْجِة|láhji} dialect · {لكْنِة|lákni}
+    accent · {الفُصْحى|ilfúʂɧa} standard Arabic · {العامّية|il3ammíyyi} the spoken language · {حرِف، حْروف|ɧárif,
+    ɧrūf} letter, letters · {كِلْمِة، كلِمات|kílmi, kalimēt} word, words · {جِمْلِة|jímli} sentence ·
+    {مُفْردات|mufradēt} vocabulary · {كِتابِة|kitēbi} writing · {قْراية|ʔrāyi} reading · {حكي|ɧáki} speech ·
+    {لفظ|láfaʐ} he pronounced · {هجّى|hájja} he spelt · {خطّ|xaʈʈ} handwriting · {بْطلاقة|b-ʈalāʔa} fluently ·
+    {عربي مْكسّر|3árabi mkássar} broken Arabic · {تْرجم|tárjam} he translated · {شِعِر|ší3ir} poetry ·
+    {شاعِر|šē3ir} poet · {قصيدِة|ʔaʂīdi} poem · {مثل|másal} saying · {زجل|zájal} sung folk poetry.
+culture: >-
+  Zajal is Lebanon's own poetry: improvised verses in the spoken language, sung in duels between poets who answer
+  each other, with a chorus repeating the best lines and a crowd around tables of arak and mezze. Great zajal
+  nights once filled stadiums; today they live on in villages and at family celebrations, where any uncle may
+  stand up with a verse.
+words:
+- {ar: "زجل", tr: "zájal", en: "zajal, sung folk poetry"}
+- {ar: "سهْرة", tr: "sáhra", en: "evening, evening party"}
+- {ar: "شاعِر، شُعَرا", tr: "šē3ir, šú3ara", en: "poet, poets"}
+- {ar: "عاد", tr: "3ād", en: "he repeated"}
+- {ar: "لْسان", tr: "lsēn", en: "tongue"}
+- {ar: "عقِل", tr: "3áʔil", en: "mind"}
+- {ar: "دبك", tr: "dábak", en: "he danced the dabke"}
+- {ar: "خُطِر عَبالو", tr: "xúʈir 3a-bēlu", en: "it crossed his mind"}
+- {ar: "يابِس", tr: "yēbis", en: "dry; stubborn (of a head)"}
+exercise1:
+- {ar: "هَيْدا الشّاعِر بْيِقول شِعِر مِن راسو.", tr: "háyda -ššē3ir biʔūl ší3ir min rāsu.", en: "This poet makes up poetry off the top of his head."}
+- {ar: "لْسانو أسْرع مِن عقْلو.", tr: "lsēnu ásra3 min 3áʔlu.", en: "He speaks before he thinks."}
+- {ar: "ما خُطِر عَبالي.", tr: "ma xúʈir 3a-bēli.", en: "It didn't cross my mind."}
+- {ar: "خيّي راسو يابِس، ما بْيِسْمع مِن حدا.", tr: "xáyyi rāsu yēbis, ma byísma3 min ɧáda.", en: "My brother's stubborn, he doesn't listen to anyone."}
+- {ar: "اللّعْبِة خِلْصِت راس بِراس.", tr: "illí3bi xílʂit rās b-rās.", en: "The game ended in a draw."}
+exercise2:
+- {en: "Out of his head.", ar: "مِن راسو.", tr: "min rāsu.", gaps: [2]}
+- {en: "Your heart is bigger.", ar: "قلْبك أكْبر.", tr: "ʔálbak ákbar.", gaps: [2]}
+- {en: "It crosses my mind.", ar: "بْيُخْطُر عَبالي.", tr: "byúxʈur 3a-bēli.", gaps: [1]}
+- {en: "Neck and neck.", ar: "راسْهُن بِراسْهُن.", tr: "rāshun b-rāshun.", gaps: [2]}
+- {en: "He's stubborn.", ar: "راسو يابِس.", tr: "rāsu yēbis.", gaps: [2]}

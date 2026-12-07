@@ -1,0 +1,166 @@
+n: 153
+title: {en: "Tēta's records", ar: "إسْطْوانات تيْتة", tr: "isʈwānēt tēta"}
+setting: >-
+  Sunday 25 June, ten at night, on the flat roof of the yellow house. A thin new moon over the port. Tēta has brought up a
+  box of old records and a record player that has not worked for twenty years: she must choose her song for the
+  wedding. Karīm, Adam, Rīm and Abu Ali are there.
+dialogue:
+- who: teta
+  ar: هَيْدي الإسْطْوانات جابْلي ياهُن جدّك، واحْدِة واحْدِة، مِن إيدو لَإيدي.
+  tr: háydi -lʔisʈwānēt jēbli yēhun jáddak, wāɧdi wāɧdi, min īdu la-īdi.
+  en: Your grandfather brought me these records, one by one, from his hand to mine.
+- who: adam
+  ar: بسّ البيكاب خِرْبان، تيْتة. ما في حدا بْيِعْرِف يْصلّْحو؟
+  tr: bass ilpikáp xirbēn, tēta. ma fī ɧáda byá3rif yʂallíɧu?
+  en: But the record player's broken, Grandma. Is there no one who knows how to fix it?
+- who: driver
+  stage: rolling up his sleeves
+  ar: أنا! إيدي خفيفِة.
+  tr: ána! īdi xafīfi.
+  en: Me! I'm good with my hands.
+  lit: my hand is light
+- who: teta
+  ar: لأ! ما تْحُطّ إيدك! آخِر مرّة حطّيْت إيدك عالكهْربا، البِنايِة كِلّا قعْدِت بِالعتْمِة.
+  tr: laʔ! ma tɧuʈʈ īdak! ēxir márra ɧaʈʈēt īdak 3a-lkáhraba, ilbinēyi kílla ʔá3adit bi-l3átmi.
+  en: No! Don't touch it! The last time you put your hand to the electrics, the whole building sat in the dark.
+- who: driver
+  ar: هَيْدا بيكاب، مِش تابْلو. وما في شي بْيِصْعب عَإيدي.
+  tr: háyda pikáp, miš tāblō. w ma fī šī byíʂ3ab 3a-īdi.
+  en: This is a record player, not a fuse box. And there's nothing my hands can't do.
+- who: father
+  stage: after ten minutes, the record starts to turn
+  ar: اِشْتغل! يِسْلمو إيدَيْك، يا أبو علي.
+  tr: štáɣal! yíslamu idēk, ya ábu 3áli.
+  en: It works! Well done, Abu Ali.
+  lit: … may your hands be safe …
+- who: rim
+  ar: شوفوا القمر! رفيع كْتير اللّيْلِة، وفي نُجوم كْتير فوْق البحِر.
+  tr: šūfu -lʔámar! rfī3 ktīr illēli, w fī nujūm ktīr fōʔ ilbáɧir.
+  en: Look at the moon! It's so thin tonight, and there are so many stars over the sea.
+- who: driver
+  ar: قبِل البِنايات العالْيِة، القمر كان قريب أكْتر. كِنّا نْمِدّ إيدْنا ونِلْمُسو.
+  tr: ʔábl ilbinēyēt il3ālyi, ilʔámar kēn ʔarīb áktar. kínna nmidd īdna w nílmusu.
+  en: Before the tall buildings, the moon was closer. We used to stretch out our hands and touch it.
+- who: teta
+  ar: أبو علي، إيدك عالقمر وراسك بِالغيْم.
+  tr: ábu 3áli, īdak 3a-lʔámar w rāsak bi-lɣēm.
+  en: Abu Ali, your hand's on the moon and your head's in the clouds.
+- who: teta
+  stage: taking out one record, carefully
+  ar: هَيْدي. أُغْنِيِة عن القمر، كان جدّك يْغنّيلي ياها عَهالسّطِح، قبِل ما نِتْجوّز.
+  tr: háydi. uɣníyyi 3an ilʔámar, kēn jáddak yɣannīli yēha 3a-ha-ssáʈiɧ, ʔábil ma nitjáwwaz.
+  en: This one. A song about the moon; your grandfather used to sing it to me on this roof, before we married.
+- who: adam
+  ar: وهَيْدي رح تْغنّيها بِالعِرِس؟
+  tr: w háydi raɧ tɣannīha bi-l3íris?
+  en: And you're going to sing this one at the wedding?
+- who: teta
+  ar: أيْه. بسّ لِوَحْدي بْخاف. صوْتي مِش متِل قبِل.
+  tr: ē. bass la-waɧdi bxāf. ʂōti miš mítil ʔábil.
+  en: Yes. But on my own I'm afraid. My voice isn't what it used to be.
+- who: rim
+  ar: مين قال لِوَحْدِك؟ إيد وِحْدِة ما بْتْصفِّق. كِلّْنا مْنِغْني معِك.
+  tr: mīn ʔāl la-wáɧdik? īd wíɧdi ma btʂáffiʔ. kíllna mnɣánni má3ik.
+  en: Who said on your own? One hand can't clap. We'll all sing with you.
+- who: father
+  ar: وأنا بِمْسُك إيدِك، متِل ما كان بيّي يِعْمِل.
+  tr: w ána bímsuk īdik, mítil ma kēn báyyi yá3mil.
+  en: And I'll hold your hand, the way my father used to.
+- who: teta
+  stage: her eyes shining
+  ar: إيدي بِإيدْكُن. يَلّا، شغّلوا الإسْطْوانِة… مِن الأوّل.
+  tr: īdi b-īdkun. yálla, šaɣɣlu -lʔisʈwāni… min ilʔáwwal.
+  en: I'm in your hands. Come on, play the record… from the beginning.
+  lit: my hand in your hand …
+- who: driver
+  stage: the record player stops dead
+  ar: آه… هَيْدا شي تاني. هَيْدا شي بِدّو إيد مُعلِّم.
+  tr: ah… háyda šī tēni. háyda šī báddu īd m3állim.
+  en: Ah… that's another matter. That needs an expert's hand.
+- who: teta
+  ar: يَعْني؟
+  tr: yá3ni?
+  en: Meaning?
+- who: driver
+  ar: يَعْني بُكْرا مِنْجيب إبِن خالْتي.
+  tr: yá3ni búkra minjīb íbin xālti.
+  en: Meaning tomorrow we fetch my cousin.
+notes:
+- line: 1
+  at: 8
+  text: >-
+    {مِن إيدو لَإيدي|min īdu la-īdi} from his hand to mine, in person. The hand, {إيد|īd}, plural {إيدَيْن|idēn}
+    (dual), is the theme of today's idioms.
+- line: 2
+  at: 2
+  text: >-
+    {البيكاب|ilpikáp} the record player, from the old English "pick-up". {خِرْبان|xirbēn} broken, out of order.
+- line: 3
+  at: 2
+  text: >-
+    {إيدي خفيفِة|īdi xafīfi} "my hand is light": I'm good with my hands, skilful (also, of a pickpocket!).
+- line: 6
+  at: 2
+  text: >-
+    {يِسْلمو إيدَيْك|yíslamu idēk} "may your hands be safe" (lesson 50): thank you, well done, for any work done
+    with the hands, a meal, a repair.
+- line: 8
+  at: 9
+  text: >-
+    {نْمِدّ إيدْنا|nmidd īdna} we stretch out our hands: madd, he stretched out. {نِلْمُسو|nílmusu} we touch it:
+    lámas, he touched.
+- line: 9
+  at: 3
+  text: >-
+    {إيدك عالقمر وراسك بِالغيْم|īdak 3a-lʔámar w rāsak bi-lɣēm} your hand on the moon and your head in the clouds:
+    Tēta's way of saying "you exaggerate", "you're dreaming".
+- line: 13
+  at: 4
+  text: >-
+    {إيد وِحْدِة ما بْتْصفِّق|īd wíɧdi ma btʂáffiʔ} one hand can't clap: you need others to succeed.
+- line: 14
+  at: 2
+  text: >-
+    {بِمْسُك إيدِك|bímsuk īdik} I'll hold your hand: {مِسِك|mísik} he held.
+- line: 15
+  at: 1
+  text: >-
+    {إيدي بِإيدْكُن|īdi b-īdkun} "my hand in your hand": I trust you, I'm in your hands.
+boxes:
+- title: "Words of the theme: earth and sky"
+  text: >-
+    {أرِض|áriɖ} earth, land · {جبل، جْبال|jábal, jbēl} mountain, mountains · {تلّ|tall} hill · {وادي|wēdi} valley ·
+    {جزيرة|jazīra} island · {بحِر|báɧir} sea · {نهِر|náhir} river · {بُحيْرة|buɧēra} lake · {شِلال|šilāl} waterfall ·
+    {مُحيط|muɧīʈ} ocean · {صحْرا|ʂáɧra} desert · {غابِة|ɣābi} forest · {بُرْكان|burkēn} volcano · {زِلْزال|zilzēl}
+    earthquake · {سما|sáma} sky · {قمر|ʔámar} moon · {شمِس|šámis} sun · {نِجْمِة، نُجوم|níjmi, nujūm} star, stars ·
+    {كَوْكب|káwkab} planet · {الفضاء|ilfaɖāʔ} space · {شُروق|šurūʔ} sunrise · {غُروب|ɣurūb} sunset · {شْمال،
+    جْنوب|šmēl, jnūb} north, south · {شرِق، غرِب|šáriʔ, ɣárib} east, west · {خريطة|xarīʈa} map.
+culture: >-
+  Before air conditioning, Beirut families spent summer nights on the flat roofs of their houses:
+  mattresses, a radio or a record player, watermelon, and the whole sky. Old vinyl records of Fairuz, Sabah and
+  Wadih El Safi still turn up in family boxes and in the flea markets of Basta, and young people collect them again.
+words:
+- {ar: "إسْطْوانِة، إسْطْوانات", tr: "isʈwāni, isʈwānēt", en: "record, records"}
+- {ar: "بيكاب", tr: "pikáp", en: "record player"}
+- {ar: "خِرْبان", tr: "xirbēn", en: "broken, out of order"}
+- {ar: "خفيف", tr: "xafīf", en: "light"}
+- {ar: "قمر", tr: "ʔámar", en: "moon"}
+- {ar: "نُجوم", tr: "nujūm", en: "stars"}
+- {ar: "مدّ", tr: "madd", en: "he stretched out"}
+- {ar: "لمس", tr: "lámas", en: "he touched"}
+- {ar: "غيْم", tr: "ɣēm", en: "clouds"}
+- {ar: "سطِح", tr: "sáʈiɧ", en: "flat roof"}
+- {ar: "صفّق", tr: "ʂáffaʔ", en: "he clapped"}
+- {ar: "مِسِك", tr: "mísik", en: "he held"}
+exercise1:
+- {ar: "يِسْلمو إيدَيْكي، الأكِل كْتير طيِّب!", tr: "yíslamu idáyki, ilʔákil ktīr ʈáyyib!", en: "Thank you (f), the food is delicious!"}
+- {ar: "مِسْكِتْني مِن إيدي وما خلّتْني روح.", tr: "masakítni min īdi w ma xallítni rūɧ.", en: "She held me by the hand and didn't let me go."}
+- {ar: "إيد وِحْدِة ما بْتْصفِّق، تعا ساعِدْني.", tr: "īd wíɧdi ma btʂáffiʔ, tá3a sē3ídni.", en: "One hand can't clap, come and help me."}
+- {ar: "القمر رفيع اللّيْلِة.", tr: "ilʔámar rfī3 illēli.", en: "The moon is thin tonight."}
+- {ar: "التِّلِفوْن خِرْبان، بدّو حدا يْصلّْحو.", tr: "ittelefōn xirbēn, báddu ɧáda yʂallíɧu.", en: "The phone is broken, it needs someone to fix it."}
+exercise2:
+- {en: "From his hand to mine.", ar: "مِن إيدو لَإيدي.", tr: "min īdu la-īdi.", gaps: [2]}
+- {en: "Well done (to a man).", ar: "يِسْلمو إيدَيْك.", tr: "yíslamu idēk.", gaps: [1]}
+- {en: "I'm good with my hands.", ar: "إيدي خفيفِة.", tr: "īdi xafīfi.", gaps: [2]}
+- {en: "One hand can't clap.", ar: "إيد وِحْدِة ما بْتْصفِّق.", tr: "īd wíɧdi ma btʂáffiʔ.", gaps: [4]}
+- {en: "I'm in your hands.", ar: "إيدي بِإيدْكُن.", tr: "īdi b-īdkun.", gaps: [2]}

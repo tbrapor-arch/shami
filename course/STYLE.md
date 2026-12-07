@@ -173,4 +173,10 @@ a month) two days before a bank strike, the manager a customer of the bakery; Sa
 Rīm's; Tēta bargains the rent down to 1,000 (door at the owner's expense, half the first month); Samīr hires Zēna,
 Abu Ali's granddaughter, for weekends; the opening on Sun 30 Apr: Abu Ali first customer, a Brazilian visitor whose
 grandfather was Abu Ali's father's cousin, the girl Samīr's mother chose is called Hāla; first month's profit 2,500,
-and Abu Ali takes a handful of zaatar a day "for Tēta's breakfast". Next: week 8 (P50–P56), songs, stage, poets.
+and Abu Ali takes a handful of zaatar a day "for Tēta's breakfast".
+P50–P56 (10 Jun–9 Jul 2028, idioms of the body, exaggeration, irony): Fairuz on Tēta's radio, the band for the
+wedding (Sat 26 Aug 2028) says yes, Tēta will sing one song; a zajal night at Abu Nabīl's, Abu Ali and Abu Nabīl
+neck and neck; at a comedy in Hamra Rāmi lets slip he has his eye on a girl (nobody knows who yet); Tēta's records
+on the roof, the old record player fixed by Abu Ali and broken again, Tēta chooses a moon song her husband sang to
+her; Adam's school team beats Rāmi's bank team 42–41; the "zaatar thief" turns out to be the shop owner keeping it
+safe. Next: week 9 (P57–P63), modern life and its breakdowns.
