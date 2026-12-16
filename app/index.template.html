@@ -85,6 +85,10 @@ h2.sec{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--m
 .hide-tr .wd .t{display:none}
 .nm{font-family:var(--ui);font-size:11px;font-weight:700;color:#fff;background:var(--clay);border-radius:9px;min-width:17px;height:17px;
   display:inline-flex;align-items:center;justify-content:center;padding:0 4px;margin-right:2px;vertical-align:super;cursor:pointer;line-height:1}
+/* tapping a word or a note number must reach the app, not Android's tap-to-search text selection; the number gets a
+   bigger touch area than its 17 px badge */
+.wd,.nm{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.nm{position:relative}.nm::after{content:"";position:absolute;inset:-12px -8px}
 .en{font-size:15px;color:var(--ink);margin-top:6px;direction:ltr}
 .hide-en .en{display:none}
 .blk{margin:28px 0 8px}
