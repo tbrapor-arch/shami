@@ -432,7 +432,7 @@ const Priv={REPO:"tbrapor-arch/shami-private",DIR:"module/",CACHE:"shami-private
   async check(){if(!Sync.token){ls.set("privOn",false);return false}
     try{const r=await fetch(`https://api.github.com/repos/${this.REPO}`,{headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+Sync.token},cache:"no-store"});
       if(r.ok||[401,403,404].includes(r.status))ls.set("privOn",r.ok)}catch(e){}return this.on},
-  async raw(path){const r=await fetch(`https://api.github.com/repos/${this.REPO}/contents/${path.split("/").map(encodeURIComponent).join("/")}?ref=main`,{headers:{Accept:"application/vnd.github.raw",Authorization:"Bearer "+Sync.token},cache:"no-store"});
+  async raw(path,ref="main"){const r=await fetch(`https://api.github.com/repos/${this.REPO}/contents/${path.split("/").map(encodeURIComponent).join("/")}?ref=${encodeURIComponent(ref)}`,{headers:{Accept:"application/vnd.github.raw",Authorization:"Bearer "+Sync.token},cache:"no-store"});
     if(!r.ok)throw new Error(r.status===404?"not found: "+path:"GitHub error "+r.status);return r},
   // a file of the module, kept in the browser cache under its content hash (module/index.json), so it works offline
   async file(path){const sha=this.index&&this.index.files&&this.index.files[path],key=`https://priv.invalid/${path}?${sha||"x"}`;
