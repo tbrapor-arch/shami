@@ -19,7 +19,7 @@ rules = {
     "script-src": " ".join(hashes) + " blob:",
     "style-src": "'self' 'unsafe-inline'",
     "font-src": "'self' data:",
-    "img-src": "'self' data: blob:",
+    "img-src": "'self' data: blob: https://cdn.shopify.com",
     "media-src": "'self' blob:",
     "connect-src": "'self' https://api.github.com https://gist.githubusercontent.com",
     "worker-src": "'self'",
