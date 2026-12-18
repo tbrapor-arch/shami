@@ -4,9 +4,9 @@ setting: >-
   Lunch at Tēta's, at the kitchen table.
 dialogue:
 - who: teta
-  ar: كيف المُجدّرة؟ بِتْحِبّ المُجدّرة؟
-  tr: kīf ilmujáddara? bitɧíbb ilmujáddara?
-  en: How's the mujaddara? Do you like mujaddara?
+  ar: كيف المُجدّرة؟ بِتْحِبّا؟
+  tr: kīf ilmujáddara? bitɧíbba?
+  en: How's the mujaddara? Do you like it?
 - who: adam
   ar: أيْه، بْحِبّ المُجدّرة كْتير!
   tr: ē, bɧibb ilmujáddara ktīr!
@@ -15,7 +15,7 @@ dialogue:
 - who: teta
   ar: وشو بْتِشْرَب؟ قهْوِة؟ شاي؟
   tr: w šū btíšrab? ʔáhwi? šāy?
-  en: And what do you drink? Coffee? Tea?
+  en: And what would you like to drink? Coffee? Tea?
 - who: adam
   ar: بِشْرَب شاي، لَوْ سمحْتي.
   tr: bíšrab šāy, law samáɧti.
@@ -38,7 +38,8 @@ notes:
 - line: 1
   at: 3
   text: >-
-    {بِتْحِبّ|bitɧíbb} you like (to a man). This is the b- form of the verb, for what you do usually, what you like,
+    {بِتْحِبّا|bitɧíbba} do you like it? The ending -a refers back to the mujaddara, a feminine noun.
+    Without that ending, {بِتْحِبّ|bitɧíbb} means "you like" (to a man). This is the b- form of the verb, for what you do usually, what you like,
     what is generally true: {بْحِبّ|bɧibb} I like (line 2), bitɧíbb you like (m), {بِتْحِبّي|bitɧíbbi} (f),
     {بيحِبّ|biɧíbb} he likes (line 5). Compare with báddi šūf (lesson 9), where the verb has no b-.
 - line: 2
@@ -48,7 +49,8 @@ notes:
 - line: 3
   at: 2
   text: >-
-    {بْتِشْرَب|btíšrab} you drink (m). With this verb the b- sits in front of a vowel: {بِشْرَب|bíšrab} I drink
+    {بْتِشْرَب|btíšrab} you drink (m). Here Tēta is offering Adam a drink. Compare the forms below.
+    {بِشْرَب|bíšrab} I drink
     (line 4), btíšrab you drink, and he drinks byíšrab. You'll meet many verbs of this kind.
 - line: 3
   at: 4
