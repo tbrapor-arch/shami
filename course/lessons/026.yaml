@@ -36,7 +36,7 @@ dialogue:
   en: I set it. Now your watch is on Beirut time, not on Paris time!
 - who: adam
   ar: تيْتة… بْحِبِّك!
-  tr: tēta… bɧibbik!
+  tr: tēta… bɧíbbik!
   en: Grandma… I love you!
 notes:
 - line: 1
@@ -73,7 +73,7 @@ notes:
 - line: 8
   at: 2
   text: >-
-    {بْحِبِّك|bɧibbik} I love you (to a woman): bɧibb "I love" + -ik "you" (f). To a man {بْحِبّك|bɧibbak}.
+    {بْحِبِّك|bɧíbbik} I love you (to a woman): bɧibb "I love" + -ik "you" (f). To a man {بْحِبّك|bɧíbbak}.
 boxes:
 - title: '"Me, you, him…" after a verb'
   text: >-
@@ -86,7 +86,7 @@ words:
 - {ar: "أخد", tr: "ʔáxad", en: "he took (ʔaxádit: I took)"}
 - {ar: "ليْش", tr: "lēš", en: "why"}
 - {ar: "ظبّط", tr: "ʐábbaʈ", en: "to set, to fix"}
-- {ar: "بْحِبّك", tr: "bɧibbak", en: "I love you (to a man)"}
+- {ar: "بْحِبّك", tr: "bɧíbbak", en: "I love you (to a man)"}
 exercise1:
 - {ar: "رامي؟ ما شِفْتو اليوْم.", tr: "rāmi? ma šíftu ilyōm.", en: "Rāmi? I haven't seen him today."}
 - {ar: "بْشوفك بُكْرا!", tr: "bšūfak búkra!", en: "See you tomorrow!"}

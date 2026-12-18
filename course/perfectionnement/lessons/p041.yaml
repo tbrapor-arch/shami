@@ -56,7 +56,7 @@ dialogue:
 - who: restaurant
   stage: after a long silence
   ar: طيِّب، طيِّب. مع إنّو الحفْلِة كانِت ناجْحة… بعْطيكُن خصِم عِشْرين بِالمِيِّة.
-  tr: ʈáyyib, ʈáyyib. ma3 ínnu ilɧáfli kēnit nēj3a… b3ʈīkun xáʂim 3išrīn bi-lmíyyi.
+  tr: ʈáyyib, ʈáyyib. ma3 ínnu ilɧáfli kēnit nējɧa… b3ʈīkun xáʂim 3išrīn bi-lmíyyi.
   en: All right, all right. Even though the party was a success… I'll give you a twenty per cent discount.
 - who: abu_rim
   ar: عِشْرين؟ تلاتين واحد ما إجوا، يَعْني رِبِع الفاتورة… وبْلا كِبِّة كمان!
@@ -107,7 +107,7 @@ notes:
 - line: 13
   at: 9
   text: >-
-    {خصِم|xáʂim} discount: xáʂim tlētīn bi-lmíyyi, a thirty per cent discount. {ناجْحة|nēj3a} successful (f).
+    {خصِم|xáʂim} discount: xáʂim tlētīn bi-lmíyyi, a thirty per cent discount. {ناجْحة|nējɧa} successful (f).
 - line: 15
   at: 2
   text: >-
