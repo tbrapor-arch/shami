@@ -21,7 +21,7 @@ dialogue:
   tr: samīr byištíɣil má3na hállaʔ. w byá3mil áʈyab manʔūši bi-lɧayy!
   en: Samīr works with us now. And he makes the best manʔūshe in the neighbourhood!
 - who: adam
-  ar: ليْش بْتْقول "بِدّك" ومِش "بدّك"؟
+  ar: ليْش بْتْقول "بِدّك" ومِش "بَدّك"؟
   tr: lēš btʔūl "bíddak" w miš "báddak"?
   en: Why do you say "bíddak" and not "báddak"?
 - who: samir
@@ -67,17 +67,16 @@ notes:
 - line: 1
   at: 3
   text: >-
-    {بِدّك|bíddak} you want: the Syrian form of {بدّك|báddak}. Lebanese has a for the Syrian i in many words.
+    {بِدّك|bíddak} you want. Samīr says bíddak where Adam says {بَدّك|báddak}. Listen for the first vowel.
 - line: 3
   at: 5
   text: >-
     {الشّام|iššām} Damascus, as Syrians say it. In Beirut: {الشّام|iššēm}, with the Lebanese ē where Syrian keeps ā.
-    The same ā/ē swap gives kamān/kamēn (line 6).
+    In line 6 both pronunciations of “also” are written كمان. Turn on the transcription to compare kamān and kamēn.
 - line: 6
   at: 6
   text: >-
-    {هادا|hāda} this (m), Syrian for háyda; {هاي|hayy} this (f), Syrian for háydi (line 8). Lebanese and Syrians
-    understand each other without effort: these are the differences that tell you where someone is from.
+    {هادا|hāda} this (m), Syrian for háyda; {هاي|hayy} this (f), Syrian for háydi (line 8). These are clues to the way the two characters speak. Usage varies within both Lebanon and Syria.
 - line: 8
   at: 4
   text: >-

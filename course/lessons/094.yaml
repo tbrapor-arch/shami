@@ -9,8 +9,8 @@ dialogue:
   tr: ínta hōn? 3a-ʂʂúbuɧ?
   en: You're here? This early?
 - who: adam
-  ar: ريم، سامِحْني. ما كان لازِم تِسْمعي هالشّي مِن ندى.
-  tr: rīm, sēmíɧni. ma kēn lēzim tísma3i ha-ššī min náda.
+  ar: ريم، سامْحيني. ما كان لازِم تِسْمعي هالشّي مِن ندى.
+  tr: rīm, sēmɧīni. ma kēn lēzim tísma3i ha-ššī min náda.
   en: Rīm, forgive me. You shouldn't have heard that from Náda.
 - who: rim
   ar: كمِّل.
@@ -76,8 +76,8 @@ notes:
 - line: 2
   at: 2
   text: >-
-    {سامِحْني|sēmíɧni} forgive me, I'm sorry: the imperative of {سامح|sēmaɧ} he forgave, + -ni. The same to a man or
-    a woman in everyday speech.
+    {سامْحيني|sēmɧīni} forgive me, said to a woman. Rīm replies with {سامِحْني|sēmíɧni} to Adam in line 5.
+    Both use an imperative of {سامح|sēmaɧ} he forgave, with -ni “me”.
 - line: 3
   at: 1
   text: >-
@@ -116,14 +116,14 @@ words:
 - {ar: "الواحد", tr: "ilwāɧad", en: "one, you (in general)"}
 - {ar: "حريق", tr: "ɧarīʔ", en: "fire"}
 exercise1:
-- {ar: "سامِحْني، ما كان قصْدي.", tr: "sēmíɧni, ma kēn ʔáʂdi.", en: "Forgive me, I didn't mean it."}
+- {ar: "سامِحْني، ما كان قصْدي.", tr: "sēmíɧni, ma kēn ʔáʂdi.", en: "Forgive me, I didn't mean it (to a man)."}
 - {ar: "كمِّل، عم إسْمعك.", tr: "kámmil, 3am ísma3ak.", en: "Go on, I'm listening."}
 - {ar: "ساكِن لَحالو.", tr: "sēkin la-ɧālu.", en: "He lives on his own."}
 - {ar: "خلّينا نْروح سوا.", tr: "xallīna nrūɧ sáwa.", en: "Let's go together."}
 - {ar: "في ريحة قهْوِة طيّْبة.", tr: "fī rīɧit ʔáhwi ʈáyybi.", en: "There's a nice smell of coffee."}
 - {ar: "بَيّي ما خلّاني روح.", tr: "báyyi ma xallēni rūɧ.", en: "My dad didn't let me go."}
 exercise2:
-- {en: "Forgive me.", ar: "سامِحْني.", tr: "sēmíɧni.", gaps: [1]}
+- {en: "Forgive me (to a woman).", ar: "سامْحيني.", tr: "sēmɧīni.", gaps: [1]}
 - {en: "Everything, together.", ar: "كِلّ شي، سوا.", tr: "kill šī, sáwa.", gaps: [3]}
 - {en: "I made it myself.", ar: "عْمِلْتا أنا.", tr: "3mílta ána.", gaps: [1]}
 - {en: "That's how you learn.", ar: "هيك بْيِتْعلّم الواحد.", tr: "hēk byit3állam ilwāɧad.", gaps: [3]}

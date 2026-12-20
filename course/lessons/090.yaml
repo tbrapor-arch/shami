@@ -49,9 +49,9 @@ dialogue:
   en: Where's Rāmi? It's already one o'clock!
 - who: rami
   stage: in the doorway, in his gym clothes
-  ar: وْصِلِت! كِنِت بِالنّادي. شو فيي ساعِد؟
-  tr: wʂílit! kínit bi-nnēdi. šū fíyi sē3id?
-  en: I'm here! I was at the gym. What can I do to help?
+  ar: وْصِلِت! كِنِت بِالنّادي. كيْف فيي ساعِد؟
+  tr: wʂílit! kínit bi-nnēdi. kīf fíyi sē3id?
+  en: I'm here! I was at the gym. How can I help?
 - who: adam
   ar: ولا شي. خْلِصْنا كِلّ شي.
   tr: wála šī. xlíʂna kill šī.

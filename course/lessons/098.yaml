@@ -12,9 +12,9 @@ dialogue:
   tr: b-nīsēn, ʂāɧib ilmádrasi ʔálli "ɧáɖirtak"… la-ɧádd ma 3írif mīn báyyi.
   en: In April, the owner of the school called me "ɧáɖirtak"… until he found out who my father was.
 - who: adam
-  ar: بِأيّار، ريم وأنا تْخانقْنا بِنُصّ الشّارِع. وتاني يوْم، قِلْنا "سامِحْني"… مع منْقوشِة محْروقة.
-  tr: b-ayyār, rīm w ána txēnaʔna b-nuʂʂ iššēri3. w tēni yōm, ʔílna "sēmíɧni"… ma3 manʔūši maɧrūʔa.
-  en: In May, Rīm and I quarrelled in the middle of the street. And the next day we said "forgive me"… with a burnt manʔūshe.
+  ar: بِأيّار، ريم وأنا تْخانقْنا بِنُصّ الشّارِع. وتاني يوْم، قِلْتِلّا "سامْحيني"… مع منْقوشِة محْروقة.
+  tr: b-ayyār, rīm w ána txēnaʔna b-nuʂʂ iššēri3. w tēni yōm, ʔiltílla "sēmɧīni"… ma3 manʔūši maɧrūʔa.
+  en: In May, Rīm and I quarrelled in the middle of the street. And the next day I told her "forgive me"… with a burnt manʔūshe.
 - who: adam
   ar: 'بِحْزيْران، آخِر صفّ: أبو علي قال تْلات كلِمات فْرِنْساوي، وتيْتة سجّلِت لَأيْلول.'
   tr: 'b-ɧzērān, ēxir ʂaff: ábu 3áli ʔāl tlēt kalimēt frinsēwi, w tēta sajjálit la-aylūl.'
@@ -49,7 +49,8 @@ review_sections:
   - ["تِصْبح عَلى خيْر", "tíʂbaɧ 3ála xēr", "good night"]
 - title: "3 Making up"
   rows:
-  - ["سامِحْني", "sēmíɧni", "forgive me (lesson 94)"]
+  - ["سامِحْني", "sēmíɧni", "forgive me (to a man, lesson 94)"]
+  - ["سامْحيني", "sēmɧīni", "forgive me (to a woman)"]
   - ["ما بدّي قرِّر لَحالي", "ma báddi ʔárrir la-ɧāli", "I don't want to decide on my own"]
   - ["كِلّ شي، سوا", "kill šī, sáwa", "everything, together"]
 - title: "4 Last and so that"
@@ -84,6 +85,6 @@ exercise1:
 - {ar: "حمْدِالله عالسّلامِة يا ندى!", tr: "ɧamdílla 3a-ssalēmi ya náda!", en: "Welcome back, Náda!"}
 exercise2:
 - {en: "Until he found out.", ar: "لَحدّ ما عِرِف.", tr: "la-ɧádd ma 3írif.", gaps: [1, 2]}
-- {en: "Forgive me.", ar: "سامِحْني.", tr: "sēmíɧni.", gaps: [1]}
+- {en: "Forgive me (to a man).", ar: "سامِحْني.", tr: "sēmíɧni.", gaps: [1]}
 - {en: "Come back safely.", ar: "ارْجعي بِالسّلامِة.", tr: "írja3i bi-ssalēmi.", gaps: [2]}
 - {en: "Welcome back.", ar: "حمْدِالله عالسّلامِة.", tr: "ɧamdílla 3a-ssalēmi.", gaps: [1]}
