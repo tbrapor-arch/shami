@@ -165,6 +165,7 @@ bdi.ca{unicode-bidi:isolate}
 .set label span{flex:1}
 .muted{color:var(--mut);font-size:14px}
 .empty{color:var(--mut);text-align:center;padding:40px 10px}
+.word-open{font:inherit;color:inherit;padding:0;background:none;border:0;text-align:inherit;cursor:pointer}
 </style>
 </head>
 <body>
@@ -245,6 +246,14 @@ function wordSheet(a,t){
    <div class="big">${esc(arTxt(a.replace(/[،؛؟.!]/g,"")))}</div><div class="bigt">${trHtml(t.replace(/[,;?.!]+$/,""))}</div>
    ${g?`<div class="gl"><span class="ca">${esc(arTxt(g.ar))}</span> <span class="ct">${trHtml(g.tr)}</span> — ${esc(g.en)}</div><div class="src">New word of lesson ${lab(g.lesson)}</div>`
       :`<div class="src">Explained in the notes of the lesson.</div>`}`);
+  if(Priv.on){
+    const mount=document.createElement("div");
+    $("#sheetIn").append(mount);
+    Priv.load().then(()=>{
+      if(Priv.on && mount.isConnected && $("#sheet").classList.contains("open"))
+        window.ShamiPrivate?.related?.(mount,a,g?.ar);
+    }).catch(()=>{if(mount.isConnected)mount.textContent="Private library unavailable."});
+  }
 }
 /* ---------- views ---------- */
 const view=$("#app");
@@ -280,7 +289,7 @@ function lesson(n){
     return `<div class="line"><div class="who">${trHtml(c.tr||ln.who)}<span class="ar">${esc(c.ar||"")}</span></div>${ln.stage?`<div class="stage">${esc(ln.stage)}</div>`:""}
       ${sentHtml(ln,l,li)}<div class="en">${esc(ln.en)}${ln.lit?`<div class="lit">literally: ${esc(ln.lit)}</div>`:""}</div></div>`}).join("");
   const notes=(l.notes||[]).map((n,k)=>`<div class="note"><span class="nm">${k+1}</span>${rich(n.text)}</div>`).join("");
-  const words=`<table class="words">${(l.words||[]).map(w=>`<tr><td class="a">${esc(arTxt(w.ar))}</td><td class="t">${trHtml(w.tr)}</td><td class="e">${esc(w.en)}</td></tr>`).join("")}</table>`;
+  const words=`<table class="words">${(l.words||[]).map(w=>`<tr><td class="a"><button class="word-open" data-ar="${esc(w.ar)}" data-tr="${esc(w.tr)}">${esc(arTxt(w.ar))}</button></td><td class="t">${trHtml(w.tr)}</td><td class="e">${esc(w.en)}</td></tr>`).join("")}</table>`;
   // exercise 1: read the Arabic, translate; exercise 2: fill in the missing words (one dot per letter, as in Assimil)
   const exSent=(x,gaps)=>`<div class="exa">${x.w.map((w,i)=>gaps&&gaps.includes(i+1)?`<span class="wd gap"><span class="a">${"·".repeat(Math.max(2,w[0].replace(MARKS,"").replace(/[،؛؟.!…:]/g,"").length))}</span><span class="t">${"·".repeat(Math.max(2,w[1].replace(/[,;?.!…:]/g,"").length))}</span></span>`:`<span class="wd"><span class="a">${esc(arTxt(w[0]))}</span><span class="t">${trHtml(w[1])}</span></span>`).join("")}</div>`;
   const ex1=(l.exercise1||[]).map((x,k)=>`<div class="pr"><div class="q">${k+1}.</div>${exSent(x)}
@@ -317,6 +326,10 @@ function lesson(n){
   window.scrollTo(0,0);
   view.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.go);if(t.querySelector("details"))t.querySelector("details").open=true;window.scrollTo({top:t.getBoundingClientRect().top+scrollY-110,behavior:"smooth"})});
   view.querySelectorAll(".tg").forEach(b=>b.onclick=()=>{S.prefs[b.dataset.p]=!S.prefs[b.dataset.p];save();const y=scrollY;lesson(n);window.scrollTo(0,y)});
+  $("#s-wds").onclick=e=>{
+    const button=e.target.closest(".word-open");
+    if(button)wordSheet(button.dataset.ar,button.dataset.tr);
+  };
   $("#s-dlg").onclick=e=>{const m=e.target.closest(".nm");if(m){noteSheet(l,+m.dataset.k);return}const w=e.target.closest(".wd");if(w)wordSheet(w.dataset.a,w.dataset.t)};
   if($("#mk"))$("#mk").onclick=()=>{S.done[n]=today();S.marks[n]=Date.now();(l.words||[]).forEach(w=>{const k=n+"|"+w.ar;if(!S.deck[k])S.deck[k]={box:0,due:today(),t:Date.now()}});S.journal.unshift([today(),n]);save();lesson(n)};
   if($("#undo"))$("#undo").onclick=()=>{delete S.done[n];S.marks[n]=Date.now();save();lesson(n)};
@@ -357,7 +370,13 @@ function words(){
   const plain=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
   const draw=()=>{const q=$("#q").value.trim(),qa=bare(q),ql=plain(q);
     const f=rows.filter(w=>!q||plain(w.en).includes(ql)||plain(w.tr).includes(ql)||(qa&&bare(w.ar).includes(qa)));
-    $("#wl").innerHTML=f.map(w=>`<div class="wl"><div class="a">${esc(arTxt(w.ar))}</div><div class="t">${trHtml(w.tr)}</div><div class="e">${esc(w.en)}</div><div class="l">L${lab(w.lesson)}</div></div>`).join("")||`<div class="empty">No word found.</div>`};
+    $("#wl").innerHTML=f.map(w=>`<div class="wl" role="button" tabindex="0" data-ar="${esc(w.ar)}" data-tr="${esc(w.tr)}"><div class="a">${esc(arTxt(w.ar))}</div><div class="t">${trHtml(w.tr)}</div><div class="e">${esc(w.en)}</div><div class="l">L${lab(w.lesson)}</div></div>`).join("")||`<div class="empty">No word found.</div>`};
+  const pick=e=>{
+    const row=e.target.closest("[data-ar]");
+    if(row){e.preventDefault();wordSheet(row.dataset.ar,row.dataset.tr)}
+  };
+  $("#wl").onclick=pick;
+  $("#wl").onkeydown=e=>{if(e.key==="Enter"||e.key===" ")pick(e)};
   $("#q").oninput=draw;draw();
 }
 function settings(){
