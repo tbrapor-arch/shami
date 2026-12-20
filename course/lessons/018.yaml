@@ -27,7 +27,7 @@ dialogue:
 - who: adam
   ar: عشْرة ونُصّ؟! بسّ تيْتة… السّاعة عشْرة!
   tr: 3ášra w nuʂʂ?! bass tēta… -ssē3a 3ášra!
-  en: Half past ten?! But Grandma… at ten!
+  en: Half past ten?! But I was supposed to be at Grandma's at ten!
 - who: imm_rami
   ar: ما في مِشْكْلِة. تيْتة عم تِحْكي مع أبو علي!
   tr: ma fī míškli. tēta 3am tíɧki ma3 ábu 3áli!
@@ -75,8 +75,8 @@ boxes:
     nuʂʂ 3:30 · أرْبْعة إلّا رِبِع árb3a ílla ríbi3 3:45 (four less a quarter) · الصُّبُح ʂʂúbuɧ in the morning ·
     الضُّهُر ɖɖúhur at noon · بِاللّيْل b-illēl at night.
 culture: >-
-  Lebanese time can be flexible: "ten o'clock" often means some time after ten, especially among family. A
-  grandmother with a neighbour and a pot of coffee is never really waiting.
+  Adam has left his watch on Paris time. His aunt reassures him that Tēta has company. Notice how she uses
+  3am to describe what Tēta is doing right now.
 words:
 - {ar: "فيق", tr: "fīʔ", en: "wake up! (to a man)"}
 - {ar: "ليْش", tr: "lēš", en: "why"}

@@ -10,8 +10,8 @@ dialogue:
   en: Hello! How much is a kilo, please?
   lit: hello! how-much the-kilo, if you-allowed
 - who: seller
-  ar: عشْرة دوْلار.
-  tr: 3ášra dólar.
+  ar: عشِر دوْلار.
+  tr: 3ášir dólar.
   en: Ten dollars.
 - who: adam
   ar: عشْرة؟! كْتير!
@@ -56,7 +56,7 @@ notes:
   at: 4
   text: >-
     {تْلات دوْلار|tlēt dólar} three dollars. Before a noun, numbers from 3 to 10 lose their ending: tlēti → tlēt,
-    sítti → sitt (line 8), 3ášra → 3ášir. Said alone, they keep it: 3ášra (line 2).
+    sítti → sitt (line 8), 3ášra → 3ášir (line 2). Adam repeats just the number in line 3, so he says 3ášra.
 - line: 6
   at: 6
   text: >-
@@ -65,8 +65,8 @@ notes:
 - line: 8
   at: 2
   text: >-
-    {تْنيْن كيلو|tnēn kīlu} two kilos: tnēn before the noun, which stays singular here. You will meet the other
-    way of saying "two" (an ending) in lesson 47.
+    {تْنيْن كيلو|tnēn kīlu} two kilos: tnēn before the noun, which stays singular here. Compare the endings for two in
+    lesson 42 (time) and lesson 47 (at the bakery).
 boxes:
 - title: "The numbers 11 to 100"
   text: >-
@@ -76,8 +76,8 @@ boxes:
     سبْعين sab3īn 70 · تْمانين tmēnīn 80 · تِسْعين tis3īn 90 · مية míyyi 100. Read them once; they come back in every
     shop and taxi.
 culture: >-
-  In Lebanese shops a little bargaining is normal, and a vendor's first price often depends on who is asking. A few
-  words of Arabic, and a Beirut accent even more, can change it quickly.
+  The seller drops the price from ten dollars to three as soon as Adam says he is Lebanese. The sudden change
+  is the joke. At a stall, listen for the price per kilo before you say how much you want.
 words:
 - {ar: "قدّيْ", tr: "ʔaddē", en: "how much"}
 - {ar: "كيلو", tr: "kīlu", en: "kilo"}

@@ -73,6 +73,11 @@ notes:
   text: >-
     {عالشّْمال|3a-ššmēl} to the left, on the left: {شْمال|šmēl} left.
 - line: 6
+  at: 2
+  text: >-
+    {تاخُدْني|tēxudni} take me. The ending -ni means “me”. Compare {فيك تْروح|fīk trūɧ} can you go
+    (lesson 19) with {فيك تاخُدْني|fīk tēxudni} can you take me.
+- line: 6
   at: 3
   text: >-
     {لهونيك|la-hunīk} (to) there: hunīk "over there" (lesson 5) with la "to", as in la-hōn (lesson 20).
@@ -85,9 +90,8 @@ notes:
   text: >-
     {وَقِّف|wáʔʔif} stop! (to a man); to a woman {وَقّْفي|wáʔʔfi}.
 culture: >-
-  The service costs a little more than the bus and much less than a taxi, because it stays on its route and you
-  share it. Wave at any car with a red licence plate and say where you are going: the driver nods (get in) or
-  drives on (not his way). Ask him to leave his route, or say "taksi", and you pay for the whole car.
+  Adam asks for a shared ride to Hamra. Once there, he wants the driver to take him all the way to the
+  university. The driver's reply means that the detour would cost him a private taxi fare. Adam gets out instead.
 words:
 - {ar: "سرْڤيس", tr: "^Fservice", en: "shared taxi"}
 - {ar: "رِكِب", tr: "ríkib", en: "he got in, rode (rkāb: get in!)"}

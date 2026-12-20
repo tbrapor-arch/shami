@@ -73,7 +73,8 @@ review_sections:
   - ["أحْلى شي", "áɧla šī", "the best thing"]
 - title: "4 Mine, yours"
   rows:
-  - ["الِحْساب تبعي", "liɧsēb tába3i", "my bill, the bill is mine (lesson 34)"]
+  - ["الِحْساب عليّي", "liɧsēb 3láyyi", "it's on me (lesson 34)"]
+  - ["الِحْساب تبعي", "liɧsēb tába3i", "my bill (the one for my table)"]
   - ["تبعِك، تبعْكُن", "tába3ik, tabá3kun", "yours (f), yours (pl)"]
   - ["قنينِةْ ميّ", "ʔanīnit mayy", "a bottle of water: -it before a second noun"]
   - ["ساعْتي، قهوتي", "sē3ti, ʔáhūti", "my watch, my coffee: the same t"]
@@ -83,7 +84,7 @@ words:
 - {ar: "وَلد", tr: "wálad", en: "boy, child"}
 exercise1:
 - {ar: "لمّا كِنّا بِالجبل، كان في شمِس.", tr: "lámma kínna bi-ljábal, kēn fī šámis.", en: "When we were in the mountains, it was sunny."}
-- {ar: "بِفْتِكِر إنّو الِحْساب تبعي.", tr: "bíftikir ínnu liɧsēb tába3i.", en: "I think the bill is mine."}
+- {ar: "بِفْتِكِر إنّو هَيْدا الِحْساب تبعي.", tr: "bíftikir ínnu háyda liɧsēb tába3i.", en: "I think this is my bill."}
 - {ar: "هَيْدا الرِّجّال يَلّي دفع.", tr: "háyda -rrijjēl yálli dáfa3.", en: "This is the man who paid."}
 - {ar: "إذا بدّك، مِنْروح بُكْرا.", tr: "íza báddak, minrūɧ búkra.", en: "If you want, we'll go tomorrow."}
 exercise2:
