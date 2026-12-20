@@ -42,7 +42,7 @@ dialogue:
 - who: rami
   stage: typing
   ar: طيِّب. القرُض عَسِنْتيْن، بِفايْدِة تْناعْشِر بِالمِيِّة. يَعْني بْتِدْفع كِلّ شهِر قُسُط حَوالي مِيتيْن وخمْسة وتْلاتين دوْلار.
-  tr: ʈáyyib. ilqáruɖ 3a-sintēn, b-fēydi tna3šar bi-lmíyyi. yá3ni btídfa3 kill šáhir ʔúsuʈ ɧawēli mītēn w xámsa w tlētīn dōlār.
+  tr: ʈáyyib. ilqáruɖ 3a-sintēn, b-fēydi tná3šir bi-lmíyyi. yá3ni btídfa3 kill šáhir ʔúsuʈ ɧawēli mītēn w xámsa w tlētīn dōlār.
   en: All right. The loan is over two years, at twelve per cent interest. So you pay a monthly instalment of about two hundred and thirty-five dollars.
 - who: samir
   ar: مِيتيْن وخمْسة وتْلاتين مِن تْمنْمِيِّة… يَعْني بِيِبْقى معي خمْسْمِيِّة وخمْسة وسِتّين.
@@ -169,6 +169,6 @@ exercise1:
 exercise2:
 - {en: "What can we do for you?", ar: "شو فينا نْقدِّمْلْكُن؟", tr: "šū fīna nʔaddímlkun?", gaps: [3]}
 - {en: "Who's your guarantor?", ar: "مين كفيلك؟", tr: "mīn kafīlak?", gaps: [2]}
-- {en: "At twelve per cent interest.", ar: "بِفايْدِة تْناعْشِر بِالمِيِّة.", tr: "b-fēydi tna3šar bi-lmíyyi.", gaps: [1]}
+- {en: "At twelve per cent interest.", ar: "بِفايْدِة تْناعْشِر بِالمِيِّة.", tr: "b-fēydi tná3šir bi-lmíyyi.", gaps: [1]}
 - {en: "They're going on strike.", ar: "عامْلين إِضْراب.", tr: "3āmlīn iɖrāb.", gaps: [2]}
 - {en: "They approved the loan.", ar: "وافقوا عالقرُض.", tr: "wēfaʔu 3a-lqáruɖ.", gaps: [1]}

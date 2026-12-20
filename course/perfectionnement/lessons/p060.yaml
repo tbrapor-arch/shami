@@ -28,11 +28,11 @@ dialogue:
 - who: adam
   stage: typing on his phone
   ar: 'طيِّب: سبْع ليالي، لَتْنيْن، غُرْفِة عالبحِر، مع الترْويقة… حجزْت! لأ، اِسْتنّي: "خطأ بِالدّفِع".'
-  tr: 'ʈáyyib: sab3 layēli, la-tnēn, ɣúrfi 3a-lbáɧir, ma3 ittirwīʔa… ɧájazit! laʔ, stánni: "xaʈaʔ bi-ddáfi3".'
+  tr: 'ʈáyyib: sab3 layēli, la-tnēn, ɣúrfi 3a-lbáɧir, ma3 ittirwīʔa… ɧájazit! laʔ, stánni: "xáʈaʔ bi-ddáfi3".'
   en: 'Right: seven nights, for two, a sea-view room, with breakfast… booked! No, wait: "Payment error".'
 - who: rim
   ar: خطأ بِالدّفِع؟ يَعْني ما اِنْحجز؟
-  tr: xaʈaʔ bi-ddáfi3? yá3ni ma nɧájaz?
+  tr: xáʈaʔ bi-ddáfi3? yá3ni ma nɧájaz?
   en: Payment error? So it wasn't booked?
 - who: adam
   ar: الكرْت الفْرِنْساوي تبعي خِلِص، والكرْت اللِّبْناني… الفِنْدُق ما بْيِقْبلو.
@@ -95,7 +95,7 @@ notes:
 - line: 6
   at: 9
   text: >-
-    {حجزْت|ɧájazit} I booked: {حجز|ɧájaz} he booked (P7). {خطأ بِالدّفِع|xaʈaʔ bi-ddáfi3} payment error: the fuṣḥa of
+    {حجزْت|ɧájazit} I booked: {حجز|ɧájaz} he booked. {خطأ بِالدّفِع|xáʈaʔ bi-ddáfi3} payment error: the fuṣḥa of
     screens and machines.
 - line: 7
   at: 4
@@ -134,7 +134,7 @@ words:
 - {ar: "بْطيء", tr: "baʈīʔ", en: "slow"}
 - {ar: "راوْتر", tr: "rāwtir", en: "router (^E)"}
 - {ar: "عِلِق", tr: "3íliʔ", en: "it got stuck"}
-- {ar: "خطأ", tr: "xaʈaʔ", en: "error"}
+- {ar: "خطأ", tr: "xáʈaʔ", en: "error"}
 - {ar: "كرْت", tr: "kart", en: "card"}
 - {ar: "مكْتب السّفر", tr: "máktab issáfar", en: "travel agency"}
 - {ar: "محْجوز", tr: "maɧjūz", en: "booked, reserved"}

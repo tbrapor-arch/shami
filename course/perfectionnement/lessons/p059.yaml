@@ -11,7 +11,7 @@ dialogue:
   en: Doctor, my boss has burnt his hand in the oven!
 - who: doctor
   ar: طيِّب، ما تِقْلقوا. خلّيني شوف… هَيْدا حرِق مِن الدّرجِة التّانْيِة.
-  tr: ʈáyyib, ma tíʔlaʔu. xallīni šūf… háyda ɧiriʔ min iddáraji -ttēnyi.
+  tr: ʈáyyib, ma tíʔlaʔu. xallīni šūf… háyda ɧíriʔ min iddáraji -ttēnyi.
   en: All right, don't worry. Let me see… this is a second-degree burn.
 - who: abu_rim
   ar: الدّرجِة التّانْيِة؟ شو يَعْني؟ قِلّي بِاللِّبْناني، يا حكيم!
@@ -48,7 +48,7 @@ dialogue:
   en: Nothing, Lēli. I burnt my fingers a bit.
 - who: doctor
   ar: جَوْزِك قال "شْوَيّ". الحرِق على كفّ الإيد وعلى تْلات أصابيع.
-  tr: jáwzik ʔāl "šwayy". ilɧiriʔ 3ála kaff ilʔīd w 3ála tlēt aʂābī3.
+  tr: jáwzik ʔāl "šwayy". ilɧíriʔ 3ála kaff ilʔīd w 3ála tlēt aʂābī3.
   en: Your husband said "a bit". The burn is on the palm of his hand and on three fingers.
 - who: imm_rim
   ar: تْلات أصابيع؟! وبْتْقول شْوَيّ؟
@@ -84,7 +84,7 @@ notes:
 - line: 2
   at: 2
   text: >-
-    {ما تِقْلقوا|ma tíʔlaʔu} don't worry (pl): ʔíliʔ, he worried. {حرِق مِن الدّرجِة التّانْيِة|ɧiriʔ min iddáraji
+    {ما تِقْلقوا|ma tíʔlaʔu} don't worry (pl): ʔíliʔ, he worried. {حرِق مِن الدّرجِة التّانْيِة|ɧíriʔ min iddáraji
     -ttēnyi} a second-degree burn: the doctor's formal register.
 - line: 3
   at: 6
@@ -154,7 +154,7 @@ exercise1:
 - {ar: "قِلّي بِاللِّبْناني!", tr: "ʔílli bi-llibnēni!", en: "Tell me in plain Lebanese!"}
 exercise2:
 - {en: "Don't worry (pl).", ar: "ما تِقْلقوا.", tr: "ma tíʔlaʔu.", gaps: [2]}
-- {en: "A second-degree burn.", ar: "حرِق مِن الدّرجِة التّانْيِة.", tr: "ɧiriʔ min iddáraji -ttēnyi.", gaps: [1]}
+- {en: "A second-degree burn.", ar: "حرِق مِن الدّرجِة التّانْيِة.", tr: "ɧíriʔ min iddáraji -ttēnyi.", gaps: [1]}
 - {en: "Complete rest.", ar: "الرّاحة التّامّة.", tr: "irrāɧa ittāmmi.", gaps: [1]}
 - {en: "I burnt my fingers.", ar: "حرقْت أصابيعي.", tr: "ɧaráʔt aʂābī3i.", gaps: [2]}
 - {en: "The palm of the hand.", ar: "كفّ الإيد.", tr: "kaff ilʔīd.", gaps: [1]}
