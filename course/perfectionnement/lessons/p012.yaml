@@ -18,7 +18,7 @@ dialogue:
   en: This morning?! You should have told me yesterday, as soon as he said yes!
 - who: rami
   ar: كان عمّي كريم عالتِّلِفوْن… قِلْنا هُوِّ بْيِخْبّرِك!
-  tr: kēn 3ámmi karīm 3a-ttelefōn… ʔílna húwwi bixabbrik!
+  tr: kēn 3ámmi karīm 3a-ttelefōn… ʔílna húwwi bixábbrik!
   en: Uncle Karīm was on the phone… we thought he'd tell you!
 - who: nada
   ar: كان فيكُن تْصوّْروا! حدا صوّر؟
@@ -51,7 +51,7 @@ dialogue:
 - who: nada
   ar: اليوْم الصُّبُح، صاحِب الفُرُن هوْن قلّي "مبْروك لَإبِن عمِّك"… قبِل ما شوف رِسالِة رامي!
   tr: ilyōm iʂʂúbuɧ, ʂāɧib ilfúrun hōn ʔálli "mabrūk la-íbn 3ámmik"… ʔábil ma šūf risēlit rāmi!
-  en: This morning the owner of the bakery here said to me "congratulations on your cousin"… before I'd seen Rāmi's message!
+  en: This morning the owner of the bakery here said to me "congratulations to your cousin"… before I'd seen Rāmi's message!
 - who: rami
   ar: كيف عِرِف؟!
   tr: kīf 3írif?!
@@ -89,7 +89,7 @@ notes:
 - line: 12
   at: 7
   text: >-
-    {مبْروك لَـ|mabrūk la-} congratulations on, for: mabrūk (lesson 85) + la- + the person.
+    {مبْروك لَـ|mabrūk la-} congratulations to someone. Here the baker is sending his congratulations to Adam through Náda (lesson 64).
 - line: 15
   at: 3
   text: >-

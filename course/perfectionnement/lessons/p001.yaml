@@ -73,8 +73,8 @@ dialogue:
   tr: yá3ni… bá3dkun ma nxaʈábtu?
   en: So… you're not engaged yet?
 - who: adam
-  ar: بعْد. وبْتَعْرِف شو رح يْقول أبو ريم… "مْنِحْكي"!
-  tr: ba3d. w btá3rif šū raɧ yʔūl ábu rīm… "mníɧki"!
+  ar: لأ، بعْدْنا. وبْتَعْرِف شو رح يْقول أبو ريم… "مْنِحْكي"!
+  tr: laʔ, bá3dna. w btá3rif šū raɧ yʔūl ábu rīm… "mníɧki"!
   en: Not yet. And you know what Abu Rīm will say… "we'll talk"!
 notes:
 - line: 1
@@ -104,12 +104,11 @@ notes:
   at: 4
   text: >-
     {نْخطبْتو|nxaʈábtu} you got engaged (pl): {نْخطب|nxáʈab} he got engaged. The engagement: {خُطْبِة|xúʈbi}.
-    bá3dkun ma nxaʈábtu: you still haven't got engaged.
+    bá3dkun ma nxaʈábtu: you still haven't got engaged. Adam answers with {بعْدْنا|bá3dna}, “we haven't yet”.
 culture: >-
-  In Lebanon, a marriage proposal between two people is only the beginning: the real request is made by the young
-  man's family to the young woman's, at a formal visit, over coffee. Many couples today decide together first and
-  then follow the custom, half out of tradition, half out of love for their parents. Rīm's answer is a very
-  Lebanese "yes, but".
+  Adam has proposed in Paris. Rīm wants him to speak to her father before they announce an engagement.
+  In their families, the next step is a formal visit over coffee. Listen for the word mníɧki, “we'll talk”,
+  and think back to Abu Rīm's answer about Paris in lesson 88.
 words:
 - {ar: "نظْرة", tr: "náʐra", en: "a look, a glance"}
 - {ar: "واصِل", tr: "wāʂil", en: "arrived, here (wāʂli f, wāʂlīn pl)"}

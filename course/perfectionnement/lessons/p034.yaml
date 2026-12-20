@@ -77,7 +77,7 @@ dialogue:
   en: So we have to plant a tree too, Adam and I?
 - who: villager
   ar: أكيد. يوْم عِرِسْكُن بْتِزْرعوا زيْتونِة، وبعْد خمْسين سِنِة وْلادْكُن بْيِقْعْدوا تحْتا.
-  tr: akīd. yōm 3iriskun btízra3u zētūni, w ba3d xamsīn síni wlēdkun byíʔ3du táɧta.
+  tr: akīd. yōm 3irískun btízra3u zētūni, w ba3d xamsīn síni wlēdkun byíʔ3du táɧta.
   en: Of course. On your wedding day you plant an olive tree, and in fifty years your children will sit under it.
 - who: adam
   ar: ومين بْيُقُصّ الفْروع؟
@@ -128,7 +128,7 @@ notes:
 - line: 17
   at: 3
   text: >-
-    {عِرِسْكُن|3iriskun} your (pl) wedding: {عِرِس|3íris} a wedding (lesson 59).
+    {عِرِسْكُن|3irískun} your (pl) wedding: {عِرِس|3íris} a wedding (lesson 59).
 boxes:
 - title: "Words of the theme: the land and plants"
   text: >-
@@ -165,4 +165,4 @@ exercise2:
 - {en: "The tree we used to play under.", ar: "الشّجْرة يَلّي كِنّا نِلْعب تحْتا.", tr: "iššájra yálli kínna níl3ab táɧta.", gaps: [5]}
 - {en: "The branches that have no olives.", ar: "الفْروع يَلّي ما فيها زيْتون.", tr: "ilfrū3 yálli ma fīha zētūn.", gaps: [4]}
 - {en: "The land behind it is mine.", ar: "الأرُض يَلّي وَراها إلي.", tr: "ilʔáruɖ yálli warāha íli.", gaps: [3]}
-- {en: "On your wedding day.", ar: "يوْم عِرِسْكُن.", tr: "yōm 3iriskun.", gaps: [2]}
+- {en: "On your wedding day.", ar: "يوْم عِرِسْكُن.", tr: "yōm 3irískun.", gaps: [2]}

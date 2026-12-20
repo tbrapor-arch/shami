@@ -47,7 +47,7 @@ dialogue:
   en: Of course… my uncle, Abu Rāmi…
 - who: abu_rim
   ar: معْلوم. الأحد بِتِستاعِش، السّاعة سِتّة. تيْتك مْرتّْبِة كِلّ شي.
-  tr: ma3lūm. ilʔáɧad b-tisatā3iš, issē3a sítti. tētak mrattbi kill šī.
+  tr: ma3lūm. ilʔáɧad b-tisatā3iš, issē3a sítti. tētak mráttbi kill šī.
   en: Naturally. Sunday the 19th, at six. Your grandmother has arranged everything.
 - who: adam
   ar: تيْتة؟! ما قالِتْلي شي!
@@ -87,7 +87,7 @@ notes:
 - line: 11
   at: 7
   text: >-
-    {مْرتّْبِة|mrattbi} having arranged (f): the participle of {رتّب|ráttab} he arranged, tidied. The passive
+    {مْرتّْبِة|mráttbi} having arranged (f): the participle of {رتّب|ráttab} he arranged, tidied. The passive
     participle is mráttab, tidy: ilbēt mráttab, the house is tidy.
 - line: 13
   at: 4
@@ -113,7 +113,7 @@ words:
 exercise1:
 - {ar: "إنْتَ فايِق؟ السّاعة أرْبعة!", tr: "ínta fēyiʔ? issē3a árb3a!", en: "You're awake? It's four o'clock!"}
 - {ar: "ما فيي إحْكي هلّق، أنا مِسْتعْجِل.", tr: "ma fíyi íɧki hállaʔ, ána mistá3jil.", en: "I can't talk now, I'm in a hurry."}
-- {ar: "إمّي مْحضّْرِة العشا.", tr: "ímmi mɧaɖɖri -l3áša.", en: "My mum has made dinner."}
+- {ar: "إمّي مْحضّْرِة العشا.", tr: "ímmi mɧáɖɖri -l3áša.", en: "My mum has made dinner."}
 - {ar: "البيْت مْرتّب كْتير اليوْم.", tr: "ilbēt mráttab ktīr ilyōm.", en: "The house is very tidy today."}
 - {ar: "خُد قهوتك، سِخْنِة.", tr: "xud ʔáhūtak, síxni.", en: "Take your coffee, it's hot."}
 exercise2:
@@ -121,4 +121,4 @@ exercise2:
 - {en: "Careful, it's hot!", ar: "انْتِبِه، سِخْنِة!", tr: "ntíbih, síxni!", gaps: [1]}
 - {en: "I'm in a hurry.", ar: "أنا مِسْتعْجِل.", tr: "ána mistá3jil.", gaps: [2]}
 - {en: "I haven't got anything ready.", ar: "مِش مْحضِّر شي.", tr: "miš mɧáɖɖir šī.", gaps: [2]}
-- {en: "Grandma has arranged everything.", ar: "تيْتة مْرتّْبِة كِلّ شي.", tr: "tēta mrattbi kill šī.", gaps: [2]}
+- {en: "Grandma has arranged everything.", ar: "تيْتة مْرتّْبِة كِلّ شي.", tr: "tēta mráttbi kill šī.", gaps: [2]}
