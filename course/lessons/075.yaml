@@ -51,8 +51,8 @@ dialogue:
   tr: w min ilyōm, híyyi ílak.
   en: And from today, it's yours.
 - who: adam
-  ar: إلي؟! بسّ أنا ما بَعْرِف شي عالزّيْتون!
-  tr: íli?! bass ána ma bá3rif šī 3a-zzētūn!
+  ar: إلي؟! بسّ أنا ما بَعْرِف شي عن الزّيْتون!
+  tr: íli?! bass ána ma bá3rif šī 3an izzētūn!
   en: Mine?! But I don't know anything about olives!
 - who: rami
   ar: ما تْخاف. الزّيْتون ما بْيِطْلُب شي… إلّا إنّك تِرْجع كِلّ سِنِة.
@@ -94,10 +94,8 @@ notes:
   text: >-
     {بْيِطْلُب|byíʈlub} it asks for: {طلب|ʈálab} (lesson 62).
 culture: >-
-  Almost every Lebanese family has its ɖē3a, the mountain village it came from before moving to Beirut. Families go
-  back on Sundays, in summer, for weddings and funerals, and they are buried there. The olive trees, often very old,
-  are shared out between the children, and the olive harvest in October brings the family back together. Your
-  official records even name your village, wherever you were born.
+  For Tēta, the village is part of Adam's story even though he grew up in Paris. His grandfather planted the
+  olive tree on the day Karīm was born. Looking after it gives Adam a reason to return.
 words:
 - {ar: "ضيْعة", tr: "ɖē3a", en: "village"}
 - {ar: "خِلِق", tr: "xíliʔ", en: "he was born"}
