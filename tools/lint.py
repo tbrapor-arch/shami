@@ -94,7 +94,33 @@ def check(root):
         lessons.append(d)
     return errors, lessons
 
+def check_books(root):
+    """The public books (course/books/<id>/book.yaml and chNN.yaml): old texts free of rights, in the lesson line format."""
+    errors, books = [], []
+    for bf in sorted(glob.glob(os.path.join(root, "course", "books", "*", "book.yaml"))):
+        b = yaml.safe_load(open(bf))
+        b["ch"] = []
+        for f in sorted(glob.glob(os.path.join(os.path.dirname(bf), "ch*.yaml"))):
+            d, name = yaml.safe_load(open(f)), f"{b['id']}/{os.path.basename(f)}"
+            for i, ln in enumerate(d["dialogue"], 1):
+                if ln.get("who") not in b["cast"]:
+                    errors.append(f"{name}: line {i}: unknown speaker {ln.get('who')!r}")
+                a, t = words(ln["ar"], ln["tr"])
+                if len(a) != len(t):
+                    errors.append(f"{name}: line {i}: {len(a)} Arabic words but {len(t)} in the transcription: {ln['tr']}")
+                ln["w"] = [[x, y] for x, y in zip(a, t)]
+            for k, n in enumerate(d["notes"], 1):
+                if not 1 <= n["line"] <= len(d["dialogue"]) or not 1 <= n["at"] <= len(d["dialogue"][n["line"] - 1]["w"]):
+                    errors.append(f"{name}: note {k}: no word {n['at']} in line {n['line']}")
+                if any("|" not in c for c in re.findall(r"\{([^{}]*)\}", n["text"])):
+                    errors.append(f"{name}: note {k}: cited word without transcription")
+            b["ch"].append(d)
+        books.append(b)
+    return errors, books
+
 if __name__ == "__main__":
-    errors, lessons = check(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    errors, lessons = check(root)
+    errors += check_books(root)[0]
     print("\n".join(errors) or f"{len(lessons)} lessons, no problem")
     sys.exit(1 if errors else 0)

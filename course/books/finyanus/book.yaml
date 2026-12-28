@@ -1,0 +1,15 @@
+id: finyanus
+title: {en: "The Story of Finyānūs", ar: "قصّة فِنْيانوس", tr: "ʔíʂʂit finyānūs"}
+author: Shukri al-Khuri (1870–1937)
+year: 1902
+chapters: 30
+about: >-
+  A comic story in the spoken Arabic of Mount Lebanon, first printed in São Paulo in 1902. Finyānūs comes back to
+  Brazil and tells his friend Abu l-Ajrān how his trip home to find a bride went wrong.
+source: >-
+  Original title: التحفة العامية في قصة فنيانوس. The Arabic text is in the public domain (its author died in 1937).
+  Words as in the digital edition of the Hindawi Foundation (2021), safahat.org/books/42486196. The vowel marks,
+  transcription, translation and notes were made for Shami (CC BY-SA 4.0).
+cast:
+  fin: {ar: "فِنْيانوس", tr: "finyānūs"}
+  abu: {ar: "أبو الأجْران", tr: "ábu -lajrān"}

@@ -235,7 +235,7 @@ $("#veil").onclick=closeSheet;
   sh.addEventListener("touchend",e=>{if(y0===null)return;const d=(e.changedTouches[0].clientY-y0);sh.style.transform="";if(d>90)closeSheet();y0=null});})();
 function noteSheet(l,k){
   const n=l.notes[k];sheetNav={l,k};
-  openSheet(`<div class="hd"><span class="nm">${k+1}</span><span class="muted">Lesson ${lab(l.n)} · line ${n.line}</span><span class="sp"></span>
+  openSheet(`<div class="hd"><span class="nm">${k+1}</span><span class="muted">${l.label||"Lesson "+lab(l.n)} · line ${n.line}</span><span class="sp"></span>
     <button class="ib" id="np" ${k?"":"disabled"} aria-label="Previous note">‹</button><button class="ib" id="nn" ${k<l.notes.length-1?"":"disabled"} aria-label="Next note">›</button>
     <button class="ib" data-close aria-label="Close">✕</button></div><div class="body">${rich(n.text)}</div>`);
   $("#np").onclick=()=>noteSheet(l,k-1);$("#nn").onclick=()=>noteSheet(l,k+1);
@@ -243,9 +243,9 @@ function noteSheet(l,k){
 function wordSheet(a,t){
   const g=gloss(a);
   openSheet(`<div class="hd"><span class="sp"></span><button class="ib" data-close aria-label="Close">✕</button></div>
-   <div class="big">${esc(arTxt(a.replace(/[،؛؟.!]/g,"")))}</div><div class="bigt">${trHtml(t.replace(/[,;?.!]+$/,""))}</div>
+   <div class="big">${esc(arTxt(a.replace(/[،؛؟.!()]/g,"")))}</div><div class="bigt">${trHtml(t.replace(/^\(|[,;?.!()]+$/g,""))}</div>
    ${g?`<div class="gl"><span class="ca">${esc(arTxt(g.ar))}</span> <span class="ct">${trHtml(g.tr)}</span> — ${esc(g.en)}</div><div class="src">New word of lesson ${lab(g.lesson)}</div>`
-      :`<div class="src">Explained in the notes of the lesson.</div>`}`);
+      :`<div class="src">${location.hash.startsWith("#book-")?"Not a word of the lessons; see the translation and the notes.":"Explained in the notes of the lesson."}</div>`}`);
   if(Priv.on){
     const mount=document.createElement("div");
     $("#sheetIn").append(mount);
@@ -271,7 +271,7 @@ function home(){
     <p>Lebanese Arabic, one lesson a day</p></header>
     <div class="next"><div><div class="k">${S.done[nx]?"Last lesson":"Next lesson"} · ${lab(nx)}</div><div class="t">${esc(l.title.en)}</div><div class="a">${esc(arTxt(l.title.ar))}</div></div>
     <button data-href="#lesson-${nx}">${S.last===nx&&!S.done[nx]?"Resume":"Start"}</button></div>
-    <div class="tools" id="crs">${[1,2].map(k=>`<button class="tg ${k===c?"on":""}" data-c="${k}">${COURSES[k].name}</button>`).join("")}</div>
+    <div class="tools" id="crs">${[1,2].map(k=>`<button class="tg ${k===c?"on":""}" data-c="${k}">${COURSES[k].name}</button>`).join("")}${(DATA.books||[]).length?`<button class="tg" data-href="#books">Books</button>`:""}</div>
     <h2 class="sec">${c===2?"The Perfectionnement · P1–P70":"The 100 lessons"}</h2><p class="muted">${cw} of ${COURSES[c].of} lessons written${c===2?" · B1 → B2, one year later in Beirut":""}</p><div class="grid">${g}</div><p class="muted" style="margin:24px 0">Every 7th lesson is a revision. Greyed lessons are planned, not written yet.</p></div>`;
   $("#crs").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;S.course=+b.dataset.c;save();S.homeY=0;home();window.scrollTo(0,0)};
   if(S.homeY)window.scrollTo(0,S.homeY);
@@ -335,6 +335,38 @@ function lesson(n){
   if($("#undo"))$("#undo").onclick=()=>{delete S.done[n];S.marks[n]=Date.now();save();lesson(n)};
   // the owner's private module may add a block (what to read in the books with this lesson)
   if(Priv.on)Priv.load().then(()=>{const x=$("#privx");if(x&&location.hash==="#lesson-"+n&&window.ShamiPrivate&&window.ShamiPrivate.lessonBlock)x.innerHTML=window.ShamiPrivate.lessonBlock(n)}).catch(()=>{});
+}
+/* ---------- books: old texts free of rights, read with the lessons' word-by-word layout ---------- */
+const BK={};(DATA.books||[]).forEach(b=>BK[b.id]=b);
+function books(){
+  tabsOn("home");
+  view.innerHTML=`<div class="wrap"><header class="top"><h1>Books</h1><p>Old Lebanese texts, free of rights</p></header>
+    ${DATA.books.map(b=>`<div class="lhead"><div class="a">${esc(arTxt(b.title.ar))}</div><div class="t">${trHtml(b.title.tr)}</div><div class="e">${esc(b.title.en)} · ${esc(b.author)}, ${b.year}</div></div>
+    <div class="intro">${rich(b.about)}</div><p class="muted">${b.ch.length} of ${b.chapters} chapters ready</p>
+    <div class="grid">${b.ch.map(c=>`<button class="tile" data-href="#book-${b.id}-${c.n}"><span class="n">${c.n}</span><span class="tt">${esc(c.title.en)}</span></button>`).join("")}</div>
+    <p class="muted" style="margin:24px 0">${rich(b.source)}</p>`).join("")}<p><button class="btn light" data-href="#home">← Lessons</button></p></div>`;
+  window.scrollTo(0,0);
+}
+function chapter(id,n){
+  const b=BK[id],c=b&&b.ch.find(x=>x.n===n);if(!c){location.hash="#books";return}
+  tabsOn("home");c.label="Chapter "+n;const P=S.prefs,has=k=>b.ch.some(x=>x.n===k);
+  let prev="";const dlg=c.dialogue.map((ln,li)=>{const w=b.cast[ln.who],h=ln.who!==prev;prev=ln.who;
+    return `<div class="line">${h?`<div class="who">${trHtml(w.tr)}<span class="ar">${esc(arTxt(w.ar))}</span></div>`:""}${ln.stage?`<div class="stage">${esc(ln.stage)}</div>`:""}
+      ${sentHtml(ln,c,li)}<div class="en">${esc(ln.en)}${ln.lit?`<div class="lit">literally: ${esc(ln.lit)}</div>`:""}</div></div>`}).join("");
+  view.innerHTML=`<div class="bar"><div class="wrap"><div class="in"><button class="ib" data-href="#books" aria-label="Books">←</button>
+      <div class="ttl">${esc(b.title.en)} · ${n}</div>
+      <button class="ib" ${has(n-1)?"":"disabled"} data-href="#book-${id}-${n-1}" aria-label="Previous chapter">‹</button>
+      <button class="ib" ${has(n+1)?"":"disabled"} data-href="#book-${id}-${n+1}" aria-label="Next chapter">›</button></div></div></div>
+    <div class="wrap ${P.tr?"":"hide-tr"} ${P.en?"":"hide-en"}">
+    <div class="lhead"><div class="num">Chapter ${n}</div><div class="a">${esc(arTxt(c.title.ar))}</div><div class="t">${trHtml(c.title.tr)}</div><div class="e">${esc(c.title.en)}</div></div>
+    ${c.setting?`<div class="setting">${esc(c.setting)}</div>`:""}
+    <div class="tools"><button class="tg ${P.tr?"on":""}" data-p="tr">Transcription</button><button class="tg ${P.vowels?"on":""}" data-p="vowels">Vowel marks</button><button class="tg ${P.en?"on":""}" data-p="en">English</button></div>
+    <div id="s-dlg">${dlg}</div>
+    <div class="blk"><h3>Notes</h3><details class="notes"><summary>All ${c.notes.length} notes</summary>${c.notes.map((x,k)=>`<div class="note"><span class="nm">${k+1}</span>${rich(x.text)}</div>`).join("")}</details></div>
+    <p class="muted">${rich(b.source)}</p></div>`;
+  window.scrollTo(0,0);
+  view.querySelectorAll(".tg").forEach(x=>x.onclick=()=>{S.prefs[x.dataset.p]=!S.prefs[x.dataset.p];save();const y=scrollY;chapter(id,n);window.scrollTo(0,y)});
+  $("#s-dlg").onclick=e=>{const m=e.target.closest(".nm");if(m){noteSheet(c,+m.dataset.k);return}const w=e.target.closest(".wd");if(w)wordSheet(w.dataset.a,w.dataset.t)};
 }
 function deckCards(){const out=[];DATA.lessons.forEach(l=>(l.words||[]).forEach(w=>{const k=l.n+"|"+w.ar;if(S.deck[k])out.push(Object.assign({k,lesson:l.n},w,S.deck[k]))}));return out}
 function updateDue(){const d=deckCards().filter(c=>c.due<=today()).length,b=$("#due");b.hidden=!d;b.textContent=d}
@@ -491,6 +523,8 @@ function route(){
   closeSheet();const h=location.hash||"#home";
   if(location.hash!=="#review")RV=null;
   if(h.startsWith("#lesson-"))lesson(+h.slice(8));
+  else if(h==="#books")books();
+  else if(h.startsWith("#book-")){const m=h.match(/^#book-(.+)-(\d+)$/);m?chapter(m[1],+m[2]):books()}
   else if(h.startsWith("#lib"))Priv.show(h);
   else if(h==="#words")words();else if(h==="#review")review();else if(h==="#settings")settings();else home();
 }

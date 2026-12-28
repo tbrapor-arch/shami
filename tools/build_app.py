@@ -35,12 +35,14 @@ def font_css():
 
 def main():
     errors, lessons = lint.check(ROOT)
+    book_errors, books = lint.check_books(ROOT)
+    errors += book_errors
     if errors:
         print("\n".join(errors))
         sys.exit("lint failed: fix the lessons first")
     plan = lint.load_plan(ROOT)
     cast = yaml.safe_load(open(os.path.join(ROOT, "course", "cast.yaml")))
-    data = {"plan": plan, "cast": cast, "lessons": lessons}
+    data = {"plan": plan, "cast": cast, "lessons": lessons, "books": books}
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = open(os.path.join(ROOT, "app", "index.template.html")).read()
     page = page.replace("/*FONTS*/", font_css()).replace("/*DATA*/null", js)

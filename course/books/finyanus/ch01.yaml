@@ -1,0 +1,134 @@
+n: 1
+title: {en: "Finyānūs meets Abu l-Ajrān", ar: "مْلاقاة فِنْيانوس مع أبو الأجْران", tr: "mlēʔāt finyānūs ma3 ábu -lajrān"}
+setting: Brazil, around 1900. Two emigrants from Mount Lebanon run into each other in the street.
+dialogue:
+- who: abu
+  ar: فِنْيانوس وَلّا غلْطان؟
+  tr: finyānūs wálla ɣalʈān?
+  en: Finyānūs, or am I mistaken?
+- who: fin
+  ar: لا موش غلْطان، فِنْيانوس وشقْفِة،
+  tr: la mūš ɣalʈān, finyānūs w šáʔfi,
+  en: No, you're not mistaken. Finyānūs and then some!
+  lit: Finyānūs and-a-piece
+- who: fin
+  ar: وانْتَ؟ موش ابو الاجْران وَلّا أنا عمْيان؟
+  tr: w ínta? mūš ábu -lajrān wálla ána 3amyān?
+  en: And you? Aren't you Abu l-Ajrān, or am I blind?
+- who: abu
+  ar: أبو الاجْران ونكْعة.
+  tr: ábu -lajrān w nák3a.
+  en: Abu l-Ajrān and a bit more!
+- who: abu
+  ar: أهْلًا وسهْلًا، أهْلًا بْفِنْيانوس، كيف حالك؟ كيف خاطْرك؟ كيف صُحّْتك؟
+  tr: áhlan w sáhlan, áhlan b-finyānūs, kīf ɧālak? kīf xāʈrak? kīf ʂúɧɧtak?
+  en: Welcome, welcome, Finyānūs! How are you? How are your spirits? How's your health?
+- who: abu
+  ar: إنْشالله مْريَّض! كيف حال مِن فارقْت؟
+  tr: nšálla mráyyaɖ! kīf ɧāl min fāráʔt?
+  en: In good shape, I hope! How are the folks you left behind?
+  lit: how state-of whom you-left
+- who: abu
+  stage: out of breath
+  ar: (صْبُور تا آخُذ نفس.)
+  tr: (ʂbūr ta ēxud náfas.)
+  en: (Wait, let me catch my breath.)
+- who: abu
+  ar: وَرَك يا مقْصوف الدَّيْنِة، كيف كيفك؟ قول لي؟ وشو هالرّجْعة؟
+  tr: wárak ya maʔʂūf iddēni, kīf kēfak? ʔúl li? w šū ha-rráj3a?
+  en: Hey you, you rascal, how's life? Tell me! And what's this coming back?
+  lit: O cut-off-of the-ear
+- who: abu
+  ar: بْعِلْمي قُلْت ما بْقيت تِرْجع عالبْرازيل. إنْشالله ما صار لك دَوْخة بِالبحْر!
+  tr: b-3ílmi ʔílit ma bʔīt tírja3 3a-lbrāzīl. nšálla ma ʂār lak dáwxa bi-lbáɧir!
+  en: As far as I knew, you said you weren't coming back to Brazil. I hope you weren't seasick!
+- who: fin
+  ar: الحمْد لله، مع تْوَجُّهات أنْظارك، بْكل صحّة.
+  tr: ilɧámd illa, ma3 twajjuhāt anʐārak, b-kill ʂáɧɧa.
+  en: Thank God, and thanks to your kind attention, in perfect health.
+  lit: with the-turnings-of your-glances
+- who: fin
+  ar: وانْتَ كيف حالك؟ كيف صُحّْتك؟ مِشْتاقين يا ابو الاجْران.
+  tr: w ínta kīf ɧālak? kīf ʂúɧɧtak? mištēʔīn ya ábu -lajrān.
+  en: And how are you? How's your health? We've missed you, Abu l-Ajrān.
+- who: fin
+  ar: وَيْن كل هالمِدّة؟ ما حدا سامِع لك حِسّ ولا حسيس.
+  tr: wēn kill ha-lmíddi? ma ɧáda sēmi3 lak ɧiss wála ɧasīs.
+  en: Where have you been all this time? Nobody's heard a peep out of you.
+  lit: not anyone having-heard of-you sound nor rustle
+- who: abu
+  ar: مِن وَقْت اللي سافرْت يا فِنْيانوس عالبْلاد وأنا ما لي نفْس لا اكْتب ولا اعْمِل شي،
+  tr: min wáʔt -lli sēfárit ya finyānūs 3a-liblēd w ána ma li nífis la íktub wála á3mil šī,
+  en: Ever since you left for the old country, Finyānūs, I haven't felt like writing or doing anything,
+- who: abu
+  ar: بْحَيْث هالملْعون اللاوُص بعْده بْيِحْكمْني.
+  tr: b-ɧēs ha-lmal3ūn illāwuʂ bá3du byiɧkímni.
+  en: because this cursed lumbago still has hold of me.
+- who: abu
+  ar: وكمان جريدة الأصْمعي ما عادِت طِلْعِت.
+  tr: w kamēn jarīdit ilʔáʂma3i ma 3ādit ʈíl3it.
+  en: And the newspaper al-Asmaʿi doesn't come out any more, either.
+- who: abu
+  ar: وانْتَ شو كان مانعك عن الكْتيبة؟
+  tr: w ínta šū kēn mēn3ak 3an liktībi?
+  en: And you, what kept you from writing?
+- who: abu
+  ar: وَيْن وَعْدك لي إن عِنْد وصولك عابَيْروت بْتِكْتب لي وتْطمِنّي عن وصولك؟
+  tr: wēn wá3dak li inn 3ind wuʂūlak 3a-bērūt btíktub li w tʈammínni 3an wuʂūlak?
+  en: What about your promise to write to me when you got to Beirut, and let me know you'd arrived safely?
+- who: fin
+  ar: شو بدّي طمِّنك وشو بدّي قول لك؟
+  tr: šū báddi ʈámmnak w šū báddi ʔúl lak?
+  en: What good news could I give you? What could I tell you?
+- who: fin
+  ar: مِن يَوْم اللي سافرْت فيه مِن السّنْط (كانِت ساعة سوْدا)،
+  tr: min yōm -lli sēfárit fī min issánʈ (kēnit sē3a sáwda),
+  en: Since the day I left Santos (a black hour that was),
+- who: fin
+  ar: لحدّ هالسّاعة ما شِفْت ولا يَوْم مِتْل الخلْق، ولا فِضي فِكْري ولا دقيقة،
+  tr: la-ɧádd ha-ssē3a ma šífit wála yōm mítl ilxálʔ, wála fíɖi fíkri wála daʔīʔa,
+  en: up to this very hour, I haven't had one decent day, and my mind hasn't been at rest for a minute.
+  lit: not I-saw not-even a-day like the-people
+- who: fin
+  ar: مصْرِيّاتي راحوا، الله لا يْريَّحك،
+  tr: maʂriyyēti rāɧu, álla la yráyyɧak,
+  en: My money's gone, God give you no rest,
+- who: fin
+  ar: ورْجِعْت هلَّق مِتْل مانَّك شايِف، إيد لخلْف وايد لقِدّام.
+  tr: w rjí3it hállaʔ mítl mánnak šēyif, īd la-xálf w īd la-ʔiddēm.
+  en: and now I've come back, as you can see, without a penny.
+  lit: a-hand to-behind and-a-hand to-in-front
+- who: abu
+  ar: لَيْش؟ خبِّرْني شو جرا لك؟ شو صابك؟
+  tr: lēš? xabbírni šū jára lak? šū ʂābak?
+  en: Why? Tell me, what happened to you? What went wrong?
+notes:
+- {line: 2, at: 2, text: "{موش|mūš} not: the old form of today's {مِش|miš}. You will see it all through the book; say miš yourself."}
+- {line: 2, at: 5, text: "{شقْفِة|šáʔfi} a piece, a bit. \"Finyānūs and a piece\": it's me, and more than me."}
+- {line: 3, at: 7, text: "{عمْيان|3amyān} blind. The usual word in the course's Lebanese is {أعْمى|á3ma}."}
+- {line: 4, at: 3, text: "{نكْعة|nák3a} answers {شقْفِة|šáʔfi} in the same joking way. The exact word is not certain; the sense comes from the exchange."}
+- {line: 5, at: 8, text: "{خاطِر|xāʈir} mind, feelings, mood. {كيف خاطْرك|kīf xāʈrak} is one more way of asking how someone is."}
+- {line: 6, at: 2, text: "{مْريَّض|mráyyaɖ} is read here as \"in good shape, rested\". It is an old word, and its look-alike {مريض|marīɖ} \"ill\" may well be part of the joke."}
+- {line: 7, at: 2, text: "{تا|ta} so that, let me: {تا آخُذ نفس|ta ēxud náfas} so I can take a breath. Mind the pair {نفس|náfas} breath and {نفْس|nífis} appetite, wish."}
+- {line: 8, at: 1, text: "{وَرَك|wárak} hey you! Rough and friendly, between men; today you hear {وْلَك|wlak}."}
+- {line: 8, at: 3, text: "{مقْصوف الدَّيْنِة|maʔʂūf iddēni} \"with your ear cut off\": a mock curse between friends. {دَيْنِة|dēni} ear."}
+- {line: 9, at: 1, text: "{بْعِلْمي|b-3ílmi} as far as I know, literally \"in my knowledge\", from {عِلِم|3ílim} knowledge."}
+- {line: 9, at: 4, text: "{ما بْقيت|ma bʔīt} + present: no longer. {ما بْقيت تِرْجع|ma bʔīt tírja3} you're not coming back any more."}
+- {line: 10, at: 4, text: "{تْوَجُّهات أنْظارك|twajjuhāt anʐārak} is written Arabic, solemn and flowery: Finyānūs is putting on airs."}
+- {line: 12, at: 8, text: "{حِسّ|ɧiss} sound, voice. {لا حِسّ ولا حسيس|la ɧiss wála ɧasīs} not a sound: the second word is there for the rhyme."}
+- {line: 13, at: 3, text: "{اللي|-lli} which, that. After a time word: {مِن وَقْت اللي|min wáʔt -lli} ever since."}
+- {line: 13, at: 7, text: "{البْلاد|liblēd} \"the country\": for the emigrants, always Lebanon."}
+- {line: 13, at: 11, text: "{ما لي نفْس|ma li nífis} I have no wish to, I don't feel like it."}
+- {line: 14, at: 1, text: "{بْحَيْث|b-ɧēs} here: because, seeing that. Today you would say {لأنّو|laʔánnu}."}
+- {line: 14, at: 3, text: "{اللاوُص|illāwuʂ} an old word for a pain in the back: lumbago. The transcription is a guess from the spelling."}
+- {line: 14, at: 5, text: "{بْيِحْكمْني|byiɧkímni} it seizes me, it has hold of me; the verb {حكم|ɧákam} is \"to rule\"."}
+- {line: 15, at: 4, text: "{ما عادِت|ma 3ādit} + verb: no longer (she). {ما عادِت طِلْعِت|ma 3ādit ʈíl3it} it no longer came out."}
+- {line: 16, at: 6, text: "{الكْتيبة|liktībi} the act of writing. Today {كْتابة|ktēbi}."}
+- {line: 17, at: 10, text: "{طمّن|ʈámman} to reassure: {تْطمِنّي|tʈammínni} set my mind at rest."}
+- {line: 19, at: 7, text: "{السّنْط|issánʈ} Santos, the port of São Paulo, where emigrants boarded and landed."}
+- {line: 20, at: 7, text: "{مِتْل الخلْق|mítl ilxálʔ} \"like people\": proper, decent, as it should be."}
+- {line: 20, at: 10, text: "{فِضي فِكْري|fíɖi fíkri} my mind was free. Compare {فاضي|fāɖi} empty, free."}
+- {line: 21, at: 1, text: "{مصْرِيّات|maʂriyyēt} an old word for money, from {مصْري|máʂri} Egyptian (coin). Today {مصاري|maʂāri}."}
+- {line: 22, at: 4, text: "{مانَّك|mánnak} here with \"like\": {مِتْل مانَّك شايِف|mítl mánnak šēyif} as you see. Elsewhere mánnak means \"you are not\"."}
+- {line: 22, at: 6, text: "{إيد لخلْف وايد لقِدّام|īd la-xálf w īd la-ʔiddēm} one hand behind and one in front: flat broke, with nothing left to cover himself but his hands."}
+- {line: 23, at: 4, text: "{جرا لك|jára lak} happened to you: {شو جرا لك|šū jára lak} is the same as {شو صار لك|šū ʂār lak}."}
