@@ -1,0 +1,262 @@
+n: 12
+title:
+  en: Finyānūs falls ill, and the old women's cures
+  ar: مرض فِنْيانوس ووَصْفات العجايِز
+  tr: máraɖ finyānūs w waʂfēt il3ajēyiz
+setting: Too much arak has put Finyānūs to bed. The old women of the village come to the rescue.
+dialogue:
+- who: fin
+  ar: أخيرًا مِن كُتْر ما كِنْت كرِّع عرق بركْت بِالفرْشة، لا بْأيْدي ولا بْاجْري،
+  tr: axīran min kítr ma kínit kárri3 3áraʔ barákt bi-lfárši, la b-áydi wála b-íjri,
+  en: In the end I'd swilled so much arak that I collapsed into bed, unable to move hand or foot.
+- who: fin
+  ar: ومين بعْد بْيِقْدر يِتْحمَّل دِوايات عمْتي؟
+  tr: w mīn bá3d byíʔdar yitɧámmal dwēyēt 3ámmti?
+  en: And who could bear my aunt's remedies on top of that?
+- who: fin
+  ar: ساعة تْجيب لي حشيشة القْزاز عن حيطان الكْنيسة وتِغْليها،
+  tr: sē3a tjīb li ɧašīšit liʔzēz 3an ɧīʈān liknīsi w tiɣlīya,
+  en: One time she'd bring me wall-pellitory from the walls of the church and boil it;
+- who: fin
+  ar: وساعة ترْكُد حافْية عالكْنيسة وتْلَوِّت لي قُطْنة مِن زَيْت القنْديل،
+  tr: w sē3a tírkud ɧāfyi 3a-liknīsi w tláwwit li ʔúʈni min zēt ilʔandīl,
+  en: another time she'd run barefoot to the church and dip me a piece of cotton in the lamp oil;
+- who: fin
+  ar: وساعة تْجيب لي طَوْق قزْحيّا وتْلبِّسْني ياه بْرقِبْتي مِتْل وْلاد الصّْغار،
+  tr: w sē3a tjīb li ʈáwʔ ʔazɧáyya w tlabbísni yē b-raʔíbti mítl wlēd liʂʂɣār,
+  en: another time she'd bring the collar of Qozhaya and put it round my neck, as they do with children;
+- who: fin
+  ar: وساعة تْبخَّرْني بِالشّعْنينة، وساعة تْجيب لي محْدِلة مار نُهْرا تْمحْدِلْني فيها،
+  tr: w sē3a tbaxxírni bi-šša3nīni, w sē3a tjīb li máɧdali mār núhra tmaɧdílni fīya,
+  en: another time she'd smoke me with the Palm Sunday branch, or bring Saint Nuhra's roller and roll me with it.
+- who: fin
+  ar: ويارَيْت المسْألة وِقْفِت عِنْد هالحدّ! بل بْيِجوا لك هالعجايِز قال تا يْشقّوا عليَّ،
+  tr: w yarēt ilmásʔali wíʔfit 3ind ha-lɧádd! bal byíju lak ha-l3ajēyiz ʔāl ta yšíʔʔu 3láyyi,
+  en: If only it had stopped there! But then the old women would come, to visit the sick, so they said,
+- who: fin
+  ar: 'ويْبلّْشوا بِالوَصْفات كأنّهُم مجْمع حُكما: واحْدة بْتوصِف لزق بِزْر كِتّان عالمِعْدة،'
+  tr: 'w ybállšu bi-lwaʂfēt kaʔánnhum májma3 ɧúkama: wáɧdi btūʂif lázaʔ bízr kittēn 3a-lmí3di,'
+  en: and start prescribing like a council of doctors. One prescribed a linseed poultice on the stomach,
+- who: fin
+  ar: 'والتّانْية بِتْشور بْرْغيف سُخْن، واللي مَوَّتِتْني أكْتر مِن الكل: أمّ زخْيا، قال: مِعِدْتي نازْلة!'
+  tr: 'w ittēnyi bitšūr b-rɣīf súxn, w -lli mawwatítni áktar min ilkíll: ímm záxya, ʔāl: mi3ídti nēzli!'
+  en: another suggested a hot loaf, and the one who really finished me off was Imm Zakhya. My stomach, it seems,
+    had "dropped"!
+- who: fin
+  ar: وحطَّت هالكِلْمة بْدَيْنة عمْتي وأكَّدِت لها إن ما لْها إلّا دَوا الشَّيْل،
+  tr: w ɧáʈʈit ha-lkílmi b-dēnit 3ámmti w akkádit la inn ma lá ílla dáwa iššáyl,
+  en: She put this word in my aunt's ear and assured her that the only cure was "lifting".
+- who: fin
+  ar: وعمْتي (اسْم الله علَيْها)، ناطْرة كِلْمة، وما عادِت فكِّت بدّْها تْشيل لي مِعِدْتي،
+  tr: w 3ámmti (ísm álla 3láya), nāʈra kílmi, w ma 3ādit fákkit báddha tšíl li mi3ídti,
+  en: 'My aunt, God bless her, only needed a word, and she wouldn''t let go: she had to have my stomach lifted.'
+- who: fin
+  ar: قامِت جابِت هَوْني واحْدة قال إنّْها شاطْرة بْشَيْل المِعْدة،
+  tr: ʔāmit jēbit háwni wáɧdi ʔāl ínna šāʈra b-šáyl ilmí3di,
+  en: She went and fetched a woman who was, they said, good at lifting stomachs.
+- who: fin
+  ar: وجابوا قِدْرة صْغيرة وحطّوا فيها وَرق، وعطوها النّار وحطّوها عامِعِدْتي، رَيْتُه ما حدا يْدوق!
+  tr: w jēbu ʔídri zɣīri w ɧáʈʈu fīya wáraʔ, w 3aʈūwa innār w ɧaʈʈūwa 3a-mi3ídti, ráytu ma ɧáda ydūʔ!
+  en: They brought a small pot, put paper in it, set it alight and clapped it on my stomach. May nobody ever taste
+    that!
+- who: fin
+  ar: حسَّيْت روحي طِلْعِت وصِرْت أصْرُخ الصَّوْت بِالصَّوْت،
+  tr: ɧassēt rūɧi ʈíl3it w ʂírit áʂrux iʂʂáwt bi-ʂʂáwt,
+  en: I felt my soul leaving my body and began to scream and scream,
+- who: fin
+  ar: 'والمقْصوفة العُمْر شيّالِة المِعْدة تْقول لها لعمْتي: “شِدّي عابطْنُه تا أقول لك، بدّي طلِّعْها إيد بْايد.”'
+  tr: 'w ilmaʔʂūfit il3úmir šayyēlit ilmí3di tʔúl la la-3ámmti: "šíddi 3a-báʈnu ta ʔúl lak, báddi ʈallí3a īd b-īd."'
+  en: and that wretched stomach-lifter kept saying to my aunt, "Press on his belly till I tell you; I want to bring
+    it up hand over hand."
+- who: fin
+  ar: 'لمّن شدّوا على بطْني تِنْتَيْنُن سَوا، قُلْت: “طِلْعِت روحي إيد بْيد.” وغمّ عاقلْبي،'
+  tr: 'lámman šáddu 3ála báʈni tintēnun sáwa, ʔílit: "ʈíl3it rūɧi īd b-īd." w ɣámm 3a-ʔálbi,'
+  en: When the two of them pressed on my belly together, I said, "It's my soul that's coming up hand over hand!"
+    And I passed out.
+- who: fin
+  ar: لمّن شافوني على هالحالة شالوا القِدْرة وافْتكروا إنّهُم قضوا غرض وشالوا المِعْدة وصحَّيْت.
+  tr: lámman šēfūni 3ála ha-lɧāli šēlu ilʔídri w ftákaru ínnhum ʔáɖu ɣáraɖ w šēlu ilmí3di w ʂaɧɧēt.
+  en: 'When they saw me in that state they took the pot off, and thought they''d done the job: the stomach was lifted
+    and I was cured.'
+- who: fin
+  ar: مضت الأيّام والليالي وخيَّك فِنْيانوس على حالُه، لا بل زاد الألم في مِعِدْتُه على جِهة اليمين،
+  tr: máɖat ilʔiyyēm w illayēli w xáyyak finyānūs 3ála ɧālu, la bal zēd ilʔálam fi mi3ídtu 3ála jíhat ilyamīn,
+  en: Days and nights went by, and your brother Finyānūs was no better. In fact the pain in his stomach got worse,
+    on the right side.
+- who: fin
+  ar: 'صِرْت قول: “يا ناس، يا هو، انْدهوا لنا حكيم، انْدهوا لنا طبيب نْشوف شو الحْكاية!'
+  tr: 'ʂírit ʔūl: "ya nēs, ya hū, índahu lána ɧakīm, índahu lána ʈabīb nšūf šū liɧkēyi!'
+  en: I kept saying, "People! Hey! Call us a doctor, call us a physician, let's see what this is!
+- who: fin
+  ar: حاجة بقى تعْمْلوا لي وَصْفات وضرْبات سُخْنة، مَوَّتّوني!”
+  tr: ɧēji báʔa tá3mlu li waʂfēt w ɖarbēt súxni, mawwattūni!"
+  en: Enough of your remedies and your plagues, you've killed me!"
+- who: fin
+  ar: 'قامِت واحْدة مِن المحْروسين العجايِز قالِت: شو! كأن الحُكما بْيَعْرْفوا أكْتر مِن غَيْرْهُم؟'
+  tr: 'ʔāmit wáɧdi min ilmaɧrūsīn il3ajēyiz ʔālit: šū! kaʔánn ilɧúkama bya3írfu áktar min ɣáyrhum?'
+  en: Then one of those precious old women said, "What! As if doctors knew more than anyone else!
+- who: fin
+  ar: مسْألِتك عَيْن، ما بْيِلْزمْها لا حُكْمة ولا شي، بدّْها نِتْفة رقْوة تانعْرِف مين اللي صابك بِالعَيْن.
+  tr: masʔáltak 3áyn, ma byilzáma la ɧúkmi wála šī, báddha nítfit ráʔwi ta-ná3rif mīn -lli ʂābak bi-l3áyn.
+  en: It's the evil eye with you. It needs no medicine or anything, just a little incantation, so we know who put
+    the eye on you."
+- who: fin
+  ar: حالًا يا أفنْدُم قاموا جابوا شقْفة رْصاص ودَوَّبوها وصبّوها بْصحْن، وصاروا يْلِتّوا ويعِجْنوا،
+  tr: ɧālan ya afándim ʔāmu jēbu šáʔfit rʂāʂ w dawwabūwa w ʂabbūwa b-ʂáɧn, w ʂāru yálittu w yá3ijnu,
+  en: Straight away, sir, they brought a piece of lead, melted it and poured it into a dish, and talked it over
+    and over.
+- who: fin
+  ar: أخيرًا تمّ قرار المجْلِس إن اللي صابِتْني بِالعَيْن مرة عَوْرا. مين عَوْرا؟ ما مين عَوْرا؟
+  tr: axīran támm ʔarār ilmájlis inn -lli ʂābítni bi-l3áyn mára 3áwra. mīn 3áwra? ma mīn 3áwra?
+  en: At last the council ruled that whoever put the eye on me was a one-eyed woman. Which one-eyed woman? Yes,
+    which one-eyed woman?
+- who: fin
+  ar: 'صاروا يِتْحزَّروا، أخيرًا قالوا: هِي سارة أمّ لُبُّه! شو بدّْنا نعْمِل هلَّق؟ ما شو بدّْنا نعْمِل؟'
+  tr: 'ʂāru yitɧázzaru, axīran ʔālu: híyyi sāra ímm lúbbu! šū báddna ná3mil hállaʔ? ma šū báddna ná3mil?'
+  en: They started guessing, and finally said, "It's Sāra, Imm Lubbu! What do we do now? Yes, what do we do?"
+- who: fin
+  ar: أخيرًا تمّ الرّأي على إنُّه يْجيبوا شي مِن أترْها تا أتْبخَّر فيه.
+  tr: axīran támm irráʔi 3ála ínnu yjību šī min átara ta atbáxxar fī.
+  en: At last it was decided to fetch something of hers for me to be smoked with.
+- who: fin
+  ar: حالًا أسْرع مِن لمْح البصر ركْدِت عمْتي (اللي الله سُبْحانُه وتعالى يُجْبُرْني فيها)
+  tr: ɧālan ásra3 min lámɧ ilbáʂar rákdit 3ámmti (-lli álla subɧānu w ta3āla yijbírni fīya)
+  en: Quicker than the blink of an eye, my aunt (may God, praised and exalted, keep her for me) ran off
+- who: fin
+  ar: وبْيدْها مقصّ مِن اللي بيقُصّوا فيهُم الحْمير، وبْوِجّْها لعِنْد أمّ لُبّة،
+  tr: w b-īda mʔáʂʂ min -lli biʔúʂʂu fīhum liɧmīr, w b-wíjja la-3índ ímm lúbbi,
+  en: with a pair of the shears they clip donkeys with, straight to Imm Lubbi's.
+- who: fin
+  ar: ولقْطِتْها وقصِّت شقْفة مِن فِسْطانْها ورِجْعِت ركْد كأنّْها جايْبة راس كْلَيْب،
+  tr: w laʔʈíta w ʔáʂʂit šáʔfi min fisʈāna w ríj3it rákd kaʔánna jēybi rās kláyb,
+  en: She grabbed her, cut a piece off her dress and came running back as if she were carrying the head of Kulayb.
+- who: fin
+  ar: 'وقامِت لك الصّرْخة خلْف عمْتي وإجوا العالم: شو في؟ شو في؟'
+  tr: 'w ʔāmit lak iʂʂárxa xálf 3ámmti w íju il3ālam: šū fī? šū fī?'
+  en: 'An outcry went up behind my aunt and people came running: "What''s the matter? What''s the matter?"'
+- who: fin
+  ar: 'قُلْنا لهُم: ما في شي! المسْألة شقْفة فِسْطان، ما بدّْها كل هالضّجّة.'
+  tr: 'ʔílna lúhum: ma fī šī! ilmásʔali šáʔfit fisʈān, ma báddha kill ha-ɖɖájji.'
+  en: '"Nothing!" we told them. "It''s only a piece of a dress, no need for all this fuss."'
+- who: fin
+  ar: الخُلاصة قاموا حطّوا شْوَيّة جمْر بِالصّحْن، وحطّوا شقْفة الفِسْطان، وقرَّبوا صَوْبي تا يْبخّْروني،
+  tr: ilxulāʂa ʔāmu ɧáʈʈu šwáyyit jámr bi-ʂʂáɧn, w ɧáʈʈu šáʔfit ilfisʈān, w ʔárrabu ʂáwbi ta ybaxxrūni,
+  en: In short, they put some embers in the dish, put on the piece of dress and came towards me to smoke me.
+- who: fin
+  ar: 'يا لطيف يا ستّار! وهفِّت الرّيحة والعْياذ بِالله! سدَّيْت مناخيري وصْرخْت:'
+  tr: 'ya laʈīf ya sattār! w háffit irrīɧa w li3yēz bi-llēh! saddēt manēxīri w ʂráxit:'
+  en: 'Lord have mercy! The smell that rose, God help us! I held my nose and shouted:'
+- who: fin
+  ar: عيفوني يا عالم مِن هالرّيحة! دخْل الله ودخْلْكُن راح يْغِبّ عا قلْبي.
+  tr: 3īfūni ya 3ālam min ha-rrīɧa! dáxl álla w dáxlkun rāɧ yɣíbb 3a ʔálbi.
+  en: '"Spare me that smell, good people! For God''s sake and your own, I''m going to faint!"'
+- who: fin
+  ar: قول، شالوا البْخور وانْتهت المسْألة على سلامة.
+  tr: ʔūl, šēlu libxūr w ntáhat ilmásʔali 3ála salēmi.
+  en: So, they took the smoke away, and it all ended well.
+- who: abu
+  ar: مْنيح اللي ما صار لك شي، هذا قْطوع وفاتك.
+  tr: mnīɧ -lli ma ʂār lak šī, háza ʔʈū3 w fētak.
+  en: It's a good thing nothing happened to you. That was a close shave, and it's behind you.
+- who: fin
+  ar: بْخمِّن لك هذا القْطوع اللي قال لي عنُّه بو مرْعي.
+  tr: bxámmin lak háza liʔʈū3 -lli ʔál li 3ánnu bu már3i.
+  en: I suppose that was the danger Abu Marʿi told me about.
+- who: abu
+  ar: مِن كل بُدّ شو! مْخمِّن المسْألة هَيِّنة؟ الله بْيَعْرِف مِن أيّا وَقْت ما تْغسَّل فِسْطانْها.
+  tr: min kill bídd šū! mxámmin ilmásʔali háyyni? álla byá3rif min áyya wáʔt ma tɣással fisʈāna.
+  en: Without a doubt! Did you think it was a small matter? God knows how long it was since that dress had been
+    washed.
+notes:
+- line: 1
+  at: 8
+  text: '{برك|bárak} he knelt down, as a camel does, and stayed there.'
+- line: 1
+  at: 13
+  text: '{إجِر|íjir} foot, leg.'
+- line: 2
+  at: 5
+  text: '{دَوا|dáwa} medicine, remedy.'
+- line: 3
+  at: 5
+  text: '{حشيشة القْزاز|ɧašīšit liʔzēz} "glass herb": probably pellitory-of-the-wall, which grows on old walls and
+    was used to clean glass.'
+- line: 4
+  at: 2
+  text: '{ركد|rákad} he ran: the mountain form of {ركض|rákaɖ}.'
+- line: 5
+  at: 5
+  text: '{قزْحيّا|ʔazɧáyya} the monastery of Saint Anthony of Qozhaya, in the Qadisha valley, famous for its cures.'
+- line: 6
+  at: 3
+  text: '{شعْنينة|ša3nīni} the olive or palm branch blessed on Palm Sunday, {أحد الشّعانين|áɧad išša3ānīn}.'
+- line: 6
+  at: 7
+  text: '{محْدِلة|máɧdali} the stone roller used to pack down the earth of flat roofs. {مار نُهْرا|mār núhra} is
+    the saint invoked for the eyes.'
+- line: 7
+  at: 12
+  text: '{شقّ على|šáʔʔ 3ála} he paid a visit to (a sick person).'
+- line: 8
+  at: 5
+  text: '{حكيم|ɧakīm}, plural {حُكما|ɧúkama}: doctor, literally "wise man". Still used by older people.'
+- line: 9
+  at: 4
+  text: '{سُخْن|súxn} hot. {رْغيف|rɣīf} a round loaf.'
+- line: 11
+  at: 2
+  text: '{اسْم الله علَيْها|ísm álla 3láya} "the name of God upon her": said to protect someone, here with a sigh.'
+- line: 13
+  at: 2
+  text: '{قِدْرة|ʔídri} small pot. This is cupping: the fire uses up the air and the pot sucks on the skin.'
+- line: 15
+  at: 3
+  text: '{شيّالِة|šayyēlit} the (woman) lifter, from {شال|šēl} he took away, he lifted.'
+- line: 16
+  at: 5
+  text: '{تِنْتَيْنُن|tintēnun} the two (f) of them.'
+- line: 16
+  at: 12
+  text: '{غمّ عا قلْبي|ɣámm 3a ʔálbi} I fainted; in the last lines, {غبّ|ɣább} in the same sense.'
+- line: 18
+  at: 16
+  text: 'A pain that settles on the right side: today''s reader will think of something other than the evil eye.'
+- line: 20
+  at: 1
+  text: '{حاجة بقى|ɧēji báʔa} enough now! Today {حاج|ɧēj}.'
+- line: 22
+  at: 10
+  text: '{نِتْفة|nítfi} a tiny bit. Still common.'
+- line: 22
+  at: 11
+  text: '{رقْوة|ráʔwi} a spell or prayer against the evil eye.'
+- line: 23
+  at: 7
+  text: '{رْصاص|rʂāʂ} lead. Molten lead is poured into water and its shape shows who cast the eye: a custom not
+    quite forgotten.'
+- line: 23
+  at: 12
+  text: '{لتّ وعجن|látt w 3ájan} "he kneaded and kneaded": he talked endlessly about the same thing.'
+- line: 24
+  at: 10
+  text: '{أعْوَر|á3war}, feminine {عَوْرا|3áwra}: blind in one eye.'
+- line: 26
+  at: 9
+  text: '{أتر|átar} trace: something belonging to a person, used in magic.'
+- line: 29
+  at: 11
+  text: '{كْلَيْب|kláyb} Kulayb, the king murdered in the epic of al-Zīr, one of the booklets Finyānūs had in his
+    trunk in chapter 5.'
+- line: 32
+  at: 11
+  text: '{صَوْب|ʂawb} towards: {صَوْبي|ʂáwbi} towards me.'
+- line: 34
+  at: 1
+  text: '{عاف|3ēf} he left alone: {عيفوني|3īfūni} let me be.'
+- line: 36
+  at: 8
+  text: '{قْطوع وفاتك|ʔʈū3 w fētak} a fated danger that has passed you by: exactly what the fortune teller announced
+    in chapter 9.'
+- line: 38
+  at: 3
+  text: '{مِن كل بُدّ|min kill bídd} certainly, no doubt about it.'

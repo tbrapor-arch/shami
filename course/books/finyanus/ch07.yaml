@@ -1,0 +1,131 @@
+n: 7
+title:
+  en: The long candle
+  ar: الشّمْعة الطّْويلة
+  tr: iššám3a liʈʈwīli
+setting: Everything is packed and the muleteers are waiting. Then Aunt Imm Sakḥa remembers a vow.
+dialogue:
+- who: fin
+  ar: وحتّى لا يْطول الشّرْح، قول يا أفنْدُم، تْحوَّجْنا كل لَوازِمْنا وضبْضبْنا حالْنا واسْتعدَّيْنا،
+  tr: w ɧátta la yʈūl iššárɧ, ʔūl ya afándim, tɧawwájna kill lawēzímna w ɖabɖábna ɧālna w sta3addáyna,
+  en: 'Not to drag it out: we bought all we needed, sir, packed our things and got ready.'
+- who: fin
+  ar: وتاني يَوْم بكِّير إجو المْكارية،
+  tr: w tēni yōm bakkīr íju limkēriyyi,
+  en: Early next day the muleteers came,
+- who: fin
+  ar: 'وما لْحِقْنا نْحمِّل ونِرْكب إلّا وأسْمع لك عمْتي بِتْقول: يا فِنْيانوس، نْسينا.'
+  tr: 'w ma lɧíʔna nɧámmil w nírkab ílla w ísma3 lak 3ámmti bitʔūl: ya finyānūs, nsīna.'
+  en: and we'd barely loaded up and mounted when I hear my aunt say, "Finyānūs, we've forgotten."
+- who: fin
+  ar: وَرِك شو نْسينا؟
+  tr: wárik šū nsīna?
+  en: Forgotten what?
+- who: aunt
+  ar: نْسينا الشّمْعة.
+  tr: nsīna iššám3a.
+  en: We've forgotten the candle.
+- who: fin
+  ar: شو الشّمْعة؟
+  tr: šū iššám3a?
+  en: What candle?
+- who: fin
+  ar: 'قالِت: شمْعة طولك، نادْرِتْها لمار عيدا المْشمَّر لمّا بْتِرْجع بِالسّلامة، وهلَّق الحمْد لله رْجِعْت بْخَيْر.'
+  tr: 'ʔālit: šám3it ʈūlak, nēdríta la-mār 3áyda limšámmar lámma btírja3 bi-ssalēmi, w hállaʔ ilɧámd illa rjí3it
+    b-xēr.'
+  en: She said, "A candle as tall as you. I vowed it to Saint ʿAbda al-Mushammar for when you came back safe, and
+    now, thank God, you're back."
+- who: fin
+  ar: 'قُلْت الَّها: هلَّق ما بقى في وَقْت، خطْرة التّانْية مْنِشْتْريها.'
+  tr: 'ʔílt ílla: hállaʔ ma báʔa fī wáʔit, xáʈrit ittēnyi mništrīya.'
+  en: '"There''s no time now," I told her. "We''ll buy it next time."'
+- who: fin
+  ar: 'قالِت: ما بيصير إلّا تا ناخذْها معْنا.'
+  tr: 'ʔālit: ma biʂīr ílla ta nēxída má3na.'
+  en: '"Out of the question," she said. "We''re taking it with us."'
+- who: fin
+  ar: قْشعي، اسْمعي، يا بِنْت الحلال، مِنَيْن بدّْنا نْلاقي هلَّق شمْعة طولي؟
+  tr: ʔšá3i, smá3i, ya bínt ilɧalēl, mnēn báddna nlēʔi hállaʔ šám3a ʈūli?
+  en: Look, listen, good woman, where are we going to find a candle my height now?
+- who: fin
+  ar: في اسْطمْبول موش راح نْلاقي مِتْر وسبْعين سانْتو.
+  tr: fi sʈambūl mūš rāɧ nlēʔi mítr w sab3īn sānto.
+  en: Not even in Istanbul will we find one of a metre seventy!
+- who: fin
+  ar: أبدًا! وحْياتك وَقَّفِت المْكارية وعطَّلِتْنا عن السّفر وسحْبِتْني لعِنْد بيّاع الشّمْع.
+  tr: ábadan! w ɧyētak wáʔʔafit limkēriyyi w 3aʈʈalítna 3an issáfar w saɧbítni la-3índ bayyē3 iššámi3.
+  en: Not a bit of it! I swear, she stopped the muleteers, held up the journey and dragged me to the candle seller.
+- who: fin
+  ar: 'سألْناه: عِنْدك يا عمّي شمْعة طول محْسوبك؟'
+  tr: 'saʔalnē: 3índak ya 3ámmi šám3a ʈūl maɧsūbak?'
+  en: We asked him, "Have you got a candle, uncle, the height of yours truly?"
+- who: fin
+  ar: قام بْسلامْتُه ووِقِف على كِرْسي لأنُّه كان قصير كْتير، وجاب الدّْراع وصار يْقيس طولي.
+  tr: ʔām b-salēmtu w wíʔif 3ála kírsi laʔánnu kēn ʔaʂīr ktīr, w jēb liddrā3 w ʂār yʔīs ʈūli.
+  en: The good man climbed on a chair, because he was very short, took his yardstick and started measuring me.
+- who: fin
+  ar: 'أخيرًا قال: ما في بْوَقْت الحاضِر، لكِن بعْمِل واحْدة خُصوصية وبعْد يَوْمَيْن بْتِخْلص.'
+  tr: 'axīran ʔāl: ma fī b-wáʔt ilɧāɖir, lēkin bá3mil wáɧdi xuʂūʂíyyi w bá3d yawmēn btíxlaʂ.'
+  en: At last he said, "There's none at the moment, but I'll make a special one. It'll be ready in two days."
+- who: fin
+  ar: الخُلاصة قضَيْناها ودْفعْنا حقّْها مْقدَّم رْيال مجيدي، فضْلِة ديّاتك،
+  tr: ilxulāʂa ʔaɖaynēha w dfá3na ɧáʔʔa mʔáddam ryēl majīdi, fáɖlit dayyētak,
+  en: In short, we settled it and paid a majīdi in advance, God bless your hands,
+- who: fin
+  ar: على بِنا بعْد يَوْمَيْن نِبْعت مَن ياخذْها،
+  tr: 3ála bína bá3d yawmēn níb3at man yēxída,
+  en: on the understanding that we'd send someone for it in two days.
+- who: fin
+  ar: قول بخْتك الله، رْجِعْنا عالحارِك ورْكِبْنا الدّْواب ومْشينا.
+  tr: ʔūl báxtak álla, rjí3na 3a-lɧārik w rkíbna liddwēb w mšīna.
+  en: So, by the grace of God, we hurried back, mounted the animals and set off.
+notes:
+- line: 1
+  at: 11
+  text: '{ضبْضب|ɖábɖab} he packed up, he tidied away.'
+- line: 2
+  at: 5
+  text: '{مْكاري|mkēri} muleteer: he hires out his mules and walks beside them. Before the roads, there was no other
+    transport in the mountains.'
+- line: 4
+  at: 1
+  text: '{وَرِك|wárik} the feminine of {وَرَك|wárak}, met in chapter 1.'
+- line: 7
+  at: 4
+  text: '{ندر|nádar} he made a vow. {نادْرِتْها|nēdríta} I (f) have vowed it. A candle as tall as the person saved
+    was a customary vow.'
+- line: 7
+  at: 6
+  text: The text prints {عيدا|3áyda} here and {عبْدا|3ábda} in chapter 16. The saint is Mār ʿAbda, much venerated
+    in Mount Lebanon; the dot is probably a misprint.
+- line: 8
+  at: 8
+  text: '{خطْرة|xáʈra} time, occasion: a mountain word for {مرّة|márra}.'
+- line: 9
+  at: 6
+  text: '{ما بيصير إلّا تا|ma biʂīr ílla ta} "it can''t be unless": it absolutely must.'
+- line: 10
+  at: 5
+  text: '{بِنْت الحلال|bínt ilɧalēl} "daughter of what is lawful": my good woman. The opposite of {ابن الحرام|ibn
+    ilɧarām} in chapter 4.'
+- line: 11
+  at: 8
+  text: '{سانْتو|sānto} centimetre, from French.'
+- line: 12
+  at: 1
+  text: '{أبدًا|ábadan} not at all, never.'
+- line: 14
+  at: 11
+  text: '{دْراع|drā3} arm; also the cloth merchant''s measure, about 70 centimetres.'
+- line: 16
+  at: 4
+  text: '{حقّ|ɧaʔʔ} price: {حقّْها|ɧáʔʔa} its price.'
+- line: 16
+  at: 9
+  text: '{ديّاتك|dayyētak} your hands. The phrase is a politeness to the listener; its exact sense here is not certain.'
+- line: 17
+  at: 2
+  text: '{على بِنا|3ála bína} on the basis that, on the understanding that.'
+- line: 18
+  at: 5
+  text: '{عالحارِك|3a-lɧārik} quickly, without delay: read from the context.'

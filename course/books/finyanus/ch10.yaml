@@ -1,0 +1,102 @@
+n: 10
+title:
+  en: Arriving in the village
+  ar: الوُصول إلى الضَّيْعة
+  tr: ilwuʂūl íla -ɖɖáy3a
+setting: The whole village comes to greet the man from America.
+dialogue:
+- who: fin
+  ar: وما لْحِقْت حُطّ رِجْلي عالأرْض إلّا اجْتمعِت كل الضَّيْعة للسّلام على داعيك،
+  tr: w ma lɧíʔt ɧúʈʈ ríjli 3a-lʔárɖ ílla jtáma3it kill iɖɖáy3a la-ssalēm 3ála dē3īk,
+  en: 'I''d barely set foot on the ground when the whole village gathered to greet your humble servant:'
+- who: fin
+  ar: شي كْبير وشي صْغير وشي مْقمّط بِالسّْرير وشي بْروس وشي مِن غَيْر روس،
+  tr: šī kbīr w šī zɣīr w šī mʔámmaʈ bi-ssrīr w šī b-rūs w šī min ɣēr rūs,
+  en: big ones, small ones, babies swaddled in the cradle, some with heads and some without,
+- who: fin
+  ar: وخْلايِق الله واسْتغْفِر الله، وبلَّش طعْق البَوْس،
+  tr: w xlēyiʔ álla w stáɣfir álla, w bállaš ʈá3ʔ ilbáws,
+  en: 'God''s creatures of every kind, God forgive me. And the smack of kisses began:'
+- who: fin
+  ar: اللي يْشَوِّكوني بْشَوارْبُن، واللي يْلَوِّتوني بْزاق،
+  tr: -lli yšawwkūni b-šawērbun, w -lli ylawwtūni bzāʔ,
+  en: some pricked me with their moustaches, some smeared me with spit,
+- who: fin
+  ar: واللي يْبوسوني بْنُقْرْتي، والوْلاد يْبوسوا لي إيدي،
+  tr: w -lli ybūsūni b-núʔrti, w liwlēd ybūsu li īdi,
+  en: some kissed me on the nape of the neck, and the children kissed my hand,
+- who: fin
+  ar: 'والجميع بْصَوْت حيّ: إنْشالله مْوَفّق يا فِنْيانوس، إنْشالله التَّوْفيق خادْمك، عسى تَوْفيقك مْنيح.'
+  tr: 'w iljamī3 b-ʂáwt ɧáyy: nšálla mwáffaʔ ya finyānūs, nšálla ittawfīʔ xādmak, 3ása tawfīʔak mnīɧ.'
+  en: 'and all at the top of their voices: "Successful, I hope, Finyānūs! May success be your servant! Has your
+    success been good?"'
+- who: fin
+  ar: وما كان حدا يِسْتعْلِم عن الصّحّة والعافْية والانْشِراح والرّفاهية،
+  tr: w ma kēn ɧáda yistá3lim 3an iʂʂáɧɧa w il3āfyi w ilʔinširāɧ w irrafēhíyyi,
+  en: Nobody asked about my health, my well-being, my happiness or my comfort;
+- who: fin
+  ar: هذا ما لُه ذِكْر ولا حدّ بيعرْفُه، التَّوْفيق بْصَوْت واحد.
+  tr: háza ma lu zíkr wála ɧádd bya3írfu, ittawfīʔ b-ʂáwt wāɧad.
+  en: that wasn't mentioned, no one had heard of it. "Success", with one voice.
+- who: fin
+  ar: وضلَّت النّاس تِجي وتْروح وتْروح وتِجي للسّلام على محْسوبك
+  tr: w ɖállit innēs tíji w trūɧ w trūɧ w tíji la-ssalēm 3ála maɧsūbak
+  en: And people kept coming and going, going and coming, to greet yours truly,
+- who: fin
+  ar: أكْثر مِن تْلات أرْبعة أيّام بْدون انْقِطاع، تا هْلِكْت مِن التّعب
+  tr: áktar min tlēt árb3a iyyēm bdūn inʔiʈā3, ta hlíkit min ittá3ab
+  en: for more than three or four days without a break, until I was dead tired
+- who: fin
+  ar: ووِرْموا شْفافي وصاروا مِتْل شْفاتير العْبيد مِن كُتْر التّبْويس،
+  tr: w wírmu šfēfi w ʂāru mítl šfētīr li3bīd min kítr ittabwīs,
+  en: and my lips were swollen like a slave's lips from so much kissing.
+- who: fin
+  ar: 'ويارَيْت فَوْق هالتّعب في تشْكيل، كان الواحد يْقول: ما بيسايِل!'
+  tr: 'w yarēt fáwʔ ha-ttá3ab fī taškīl, kēn ilwāɧad yʔūl: ma bisēyil!'
+  en: If only, on top of all that trouble, there'd been some choice, one might have said "Never mind!"
+- who: fin
+  ar: لكِن شي لا بْيِنْقْبل لا بِالآب ولا بِالابن.
+  tr: lēkin šī la byinʔábal la bi-lʔāb wála bi-libn.
+  en: But it was more than the Father or the Son could accept.
+notes:
+- line: 1
+  at: 12
+  text: '{داعيك|dē3īk} "the one who prays for you": your humble servant, like {محْسوبك|maɧsūbak}.'
+- line: 2
+  at: 6
+  text: '{قمّط|ʔámmaʈ} he swaddled a baby.'
+- line: 2
+  at: 13
+  text: '{روس|rūs} heads, plural of {راس|rās}. "Some without heads" is only there for the rhyme with the cradle:
+    {سْرير|srīr}.'
+- line: 3
+  at: 6
+  text: '{طعْق|ʈá3ʔ} a cracking noise.'
+- line: 4
+  at: 6
+  text: '{بْزاق|bzāʔ} spit. {لَوَّت|láwwat} he smeared, he dirtied.'
+- line: 5
+  at: 3
+  text: '{نُقْرة|núʔra} the nape of the neck.'
+- line: 6
+  at: 5
+  text: '{مْوَفّق|mwáffaʔ} successful: that is, rich. The villagers want to know one thing only.'
+- line: 8
+  at: 6
+  text: '{حدّ|ɧadd} here for {حدا|ɧáda} anyone.'
+- line: 10
+  at: 9
+  text: '{هِلِك|hílik} he perished: {هْلِكْت مِن التّعب|hlíkit min ittá3ab} I was worn out.'
+- line: 11
+  at: 6
+  text: '{عبْد|3abd}, plural {عْبيد|3bīd}, literally "slave": an offensive old word for Black people, still heard
+    and still hurtful. It is left here because the text is of 1902; do not use it.'
+- line: 12
+  at: 1
+  text: '{يا رَيْت|ya rēt} if only.'
+- line: 12
+  at: 5
+  text: '{تشْكيل|taškīl} variety, assortment.'
+- line: 13
+  at: 6
+  text: '{الآب والابن|ilʔāb w libn} the Father and the Son, as in the sign of the cross.'

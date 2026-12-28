@@ -1,0 +1,181 @@
+n: 9
+title:
+  en: Telling fortunes
+  ar: كشْف البخْت
+  tr: kášf ilbáxt
+setting: Abu Marʿi has a hidden talent. It would have been better hidden.
+dialogue:
+- who: fin
+  ar: 'ما تاري لك عِنْدُه إلْمام بْضرْب الرّمْل وكشْف البخْت، قُلْت الُّه: شوف لي بخْتي تا نْشوف.'
+  tr: 'ma tēri lak 3índu ilmēm b-ɖárb irrámil w kášf ilbáxt, ʔílt íllu: šúf li báxti ta nšūf.'
+  en: It turned out he knew about reading sand and telling fortunes. "Go on, tell me my fortune," I said.
+- who: fin
+  ar: 'قال: مُدّ إيدك. مدَّيْت إيدي،'
+  tr: 'ʔāl: mídd īdak. maddēt īdi,'
+  en: '"Hold out your hand," he said. I held it out,'
+- who: fin
+  ar: صار يْبقْبِش ويِرْفع حْواجْبُه ويِقْلُب شْفافُه ويعْمِل حركات ملْعونة،
+  tr: ʂār ybáʔbiš w yírfa3 ɧwējbu w yíʔlub šfēfu w yá3mil ɧarakēt mal3ūni,
+  en: and he started poking about, raising his eyebrows, turning down his lips and making devilish faces.
+- who: fin
+  ar: 'بِحْكي لك إنّي خْفْت، قُلْت الُّه: حْكي خلِّصْنا.'
+  tr: 'bíɧki lak ínni xíft, ʔílt íllu: ɧkī xallíʂna.'
+  en: I tell you, I was scared. "Speak, get it over with," I said.
+- who: fin
+  ar: 'قال: علَيْك قْطوع.'
+  tr: 'ʔāl: 3láyk ʔʈū3.'
+  en: '"There''s a danger hanging over you," he said.'
+- who: fin
+  ar: 'قُلْت الُّه: مْنيح، وغَيْرُه؟'
+  tr: 'ʔílt íllu: mnīɧ, w ɣáyru?'
+  en: '"Fine," I said. "What else?"'
+- who: mar3i
+  ar: واللي بْيِبْغْضوك أكْثر مِن اللي بيحِبّوك.
+  tr: w -lli byibɣɖūk áktar min -lli biɧibbūk.
+  en: There are more people who hate you than people who love you.
+- who: fin
+  ar: عظيم.
+  tr: 3aʐīm.
+  en: Splendid.
+- who: mar3i
+  ar: ورح تِعْشق واحْدة عُشْق حمّاري، ولكِن هِي قِلّة ما بِتْحبَّك.
+  tr: w raɧ tí3šaʔ wáɧdi 3íšʔ ɧammāri, wa-lēkin híyyi ʔílli ma bitɧíbbak.
+  en: You're going to fall for a girl, hopelessly, like a donkey, but she won't care for you one bit.
+- who: fin
+  ar: يعْطيك العافْية، يا عمّي بو مرْعي.
+  tr: ya3ʈīk il3āfyi, ya 3ámmi bu már3i.
+  en: Many thanks, Abu Marʿi.
+- who: mar3i
+  ar: وعلَيْك خطْرة مِن أصْعب الخطْرات، ورح تِتْعذَّب فيها عذاب الحرامية، ولكِن سليمة.
+  tr: w 3láyk xáʈra min áʂ3ab ilxaʈrāt, w raɧ tit3ázzab fīya 3azēb ilɧarāmíyyi, wa-lēkin salīmi.
+  en: You have a journey ahead, one of the hardest; you'll suffer on it like a thief, but you'll come out alive.
+- who: fin
+  ar: كْتير مْنيح!
+  tr: ktīr mnīɧ!
+  en: Very good!
+- who: mar3i
+  ar: ورح يْصير لك تعْبة فِكْر شْوَيّة، وأخيرًا بْتِزْعل وبْتِرْجع عا أميرْكا.
+  tr: w raɧ yʂír lak tá3bit fíkr šwáyyi, w axīran btíz3al w btírja3 3a amērka.
+  en: You'll have a bit of worry on your mind, and in the end you'll be upset and go back to America.
+- who: fin
+  ar: 'ما لحَّق كفّى كِلْمة بدّي أرْجع عا أميرْكا إلّا ولقْطِتُه عمْتي عا زْلاعيمُه وبلَّشِت لك فيه:'
+  tr: 'ma láɧɧaʔ káffa kílmit báddi írja3 3a amērka ílla w laʔʈítu 3ámmti 3a zlē3īmu w bállašit lak fī:'
+  en: 'He''d hardly finished the word "America" when my aunt had him by the throat and laid into him:'
+- who: fin
+  ar: لا يِرْحم بيِّ اللي علّمك ضرْب الرّمْل، يا صِفْتك، يا نعْتك، بدَّك ترجِّع لي ايَّاه عا أميرْكا؟
+  tr: la yírɧam báyyi -lli 3államak ɖárb irrámil, ya ʂíftak, ya ná3tak, báddak trájji3 li iyyē 3a amērka?
+  en: '"Damn the father of whoever taught you to read sand, you so-and-so! You want to send him back to America
+    on me?'
+- who: fin
+  ar: ما صدَّقْت أيّا ساعة شِفْتُه!
+  tr: ma ʂaddáʔt áyya sē3a šíftu!
+  en: I couldn't wait for the hour I'd see him!"
+- who: fin
+  ar: ما تاري لك طبْعات عمَّك بو مرْعي لا تْهِزُّه واقِف عاشْوار،
+  tr: ma tēri lak ʈab3āt 3ámmak bu már3i la thízzu wēʔif 3a-šwār,
+  en: 'Now it turned out old Abu Marʿi had a temper: don''t nudge him, he''s standing on the edge.'
+- who: fin
+  ar: 'لقطْها بْشوشِتْها، وصرخِت: وِلي! وعَيْنك ما تْشوف فِنْيانوس كيف هُو عامِل بَيْناتُن،'
+  tr: 'láʔaʈa b-šūšíta, w ʂáraxit: wíli! w 3áynak ma tšūf finyānūs kīf húwwi 3āmil baynētun,'
+  en: He grabbed her by the hair, and she screamed "Help!" You should have seen Finyānūs between the two of them.
+- who: fin
+  ar: مُصيبة إن جيت مع عمْتي لأنْها هِي المحْقوقة، ومُصيبة إن جيت مع بو مرْعي،
+  tr: muʂībi in jīt ma3 3ámmti laʔánna híyyi ilmaɧʔūʔa, w muʂībi in jīt ma3 bu már3i,
+  en: Trouble if I sided with my aunt, because she was in the wrong; trouble if I sided with Abu Marʿi.
+- who: fin
+  ar: وْقِفْت بَيْن التّْنَيْن وبعّدْتْهُم عن بعْضْهُم بِالجهْد الجهيد،
+  tr: wʔíft bēn littnēn w ba33ádthum 3an bá3ɖhum bi-ljáhd iljahīd,
+  en: I stood between them and managed, with the greatest difficulty, to pull them apart.
+- who: fin
+  ar: 'قُلْت الْها لعمْتي: شو؟ رح تعْمْلي لنا بلْشة هَوْن؟ فِضّيها بقى وخلّْصينا،'
+  tr: 'ʔílt íla la-3ámmti: šū? raɧ tá3mli lána bálši hawn? fiɖɖīya báʔa w xallʂīna,'
+  en: '"What''s this?" I said to my aunt. "Are you going to make a scene here? Drop it and have done.'
+- who: fin
+  ar: صدَّقْتي إنّي بدِّي أرْجع عا أميرْكا
+  tr: ʂaddáʔti ínni báddi írja3 3a amērka
+  en: Did you really believe I'm going back to America?"
+- who: fin
+  ar: 'وانْدرْت لعمّي أبو مرْعي قُلْت الُّه: ما بيسايِل يا عمّي بو مرْعي!'
+  tr: 'w ndárt la-3ámmi ábu már3i ʔílt íllu: ma bisēyil ya 3ámmi bu már3i!'
+  en: 'And I turned to old Abu Marʿi: "Never mind, Abu Marʿi!'
+- who: fin
+  ar: أنْت بِتْقيَّد عقْلك عالنِّسْوان؟ وَالَوْ! المسْألة موش حِرْزانة!
+  tr: ínta bitʔáyyad 3áʔlak 3a-nniswēn? wa-láw! ilmásʔali mūš ɧirzēni!
+  en: You take women seriously? Come on! It's not worth it!"
+- who: fin
+  ar: صالحْناهُم وفضَّيْنا المسْألة وركِبْنا الرّْكايِب ومْشينا،
+  tr: ʂālaɧnēhum w faɖɖáyna ilmásʔali w rkíbna lirrkēyib w mšīna,
+  en: We made peace between them, settled the matter, mounted and moved on.
+- who: fin
+  ar: وصِرْنا نِقْطع الغلْوات ونِطْوي الطّلْعات والنّزْلات والسّهْلات والصّليخات
+  tr: w ʂírna níʔʈa3 ilɣalwēt w níʈwi iʈʈal3āt w innazlēt w issahlēt w iʂʂalīxāt
+  en: We covered mile after mile, uphill, downhill, over plains and bare rock,
+- who: fin
+  ar: تا وْصِلْنا للمعْمورة كفْر شلَّح.
+  tr: ta wʂílna la-lma3mūra káfr šállaɧ.
+  en: until we reached the noble city of Kfar Shallaḥ.
+notes:
+- line: 1
+  at: 2
+  text: '{ما تاري|ma tēri} it turned out that…, and I had no idea! Today {تاري|tēri} or {أتاري|atēri}.'
+- line: 1
+  at: 7
+  text: '{ضرْب الرّمْل|ɖárb irrámil} divination by lines traced in the sand.'
+- line: 5
+  at: 3
+  text: '{قْطوع|ʔʈū3} a danger written in your destiny, which you must get past. When it is over: {قطع القْطوع|ʔáʈa3
+    liʔʈū3}. Remember it for chapter 12.'
+- line: 9
+  at: 5
+  text: '{حمّاري|ɧammāri} donkey-like: total and stupid.'
+- line: 10
+  at: 2
+  text: '{يعْطيك العافْية|ya3ʈīk il3āfyi} "may He give you health", to someone who is working. Pure irony here.'
+- line: 11
+  at: 10
+  text: '{حرامي|ɧarāmi} thief, plural {حرامية|ɧarāmíyyi}.'
+- line: 14
+  at: 13
+  text: '{زلْعوم|zal3ūm} throat, plural {زْلاعيم|zlē3īm}.'
+- line: 15
+  at: 3
+  text: '{بيّ|bayy} father. {لا يِرْحم بيّ|la yírɧam bayy}…: may God have no mercy on the father of…'
+- line: 15
+  at: 9
+  text: '{يا صِفْتك، يا نعْتك|ya ʂíftak, ya ná3tak} "O your description, O your epithet": the narrator politely
+    leaves out the insults.'
+- line: 16
+  at: 2
+  text: '{ما صدَّقْت أيّا ساعة|ma ʂaddáʔt áyya sē3a} I couldn''t wait for the moment when: the pattern of chapter
+    8 again.'
+- line: 17
+  at: 11
+  text: '{شْوار|šwār} edge of a precipice: he needs only a nudge to explode.'
+- line: 18
+  at: 2
+  text: '{شوشة|šūši} the hair on top of the head.'
+- line: 18
+  at: 12
+  text: '{بَيْناتُن|baynētun} between them.'
+- line: 19
+  at: 8
+  text: '{محْقوق|maɧʔūʔ} in the wrong.'
+- line: 21
+  at: 8
+  text: '{بلْشة|bálši} trouble, a nuisance you are stuck with.'
+- line: 24
+  at: 3
+  text: '{قيَّد عقْلُه|ʔáyyad 3áʔlu} he paid attention to, he took seriously.'
+- line: 24
+  at: 5
+  text: '{وَلَوْ|waláw} come on!, how can you! One of the most Lebanese words there are.'
+- line: 24
+  at: 8
+  text: '{حِرْزان|ɧirzēn} worth it. {موش حِرْزانة|mūš ɧirzēni}: today {مِش حِرْزانة|miš ɧirzēni}.'
+- line: 26
+  at: 8
+  text: '{صليخ|ʂalīx} bare, rocky land where nothing grows.'
+- line: 27
+  at: 3
+  text: '{المعْمورة|ilma3mūra} "the flourishing (city)", a title for capitals, given to a village with an invented,
+    comic name: {شلَّح|šállaɧ} means "he stripped, he robbed".'

@@ -1,0 +1,126 @@
+n: 11
+title:
+  en: Finyānūs looks for a bride
+  ar: فِنْيانوس يْفتِّش على عروس عِنْدما يْرِدّ الزِّيارات
+  tr: finyānūs yfáttiš 3ála 3arūs 3índama yrídd izzyārāt
+setting: Custom says every visit must be returned. For a bachelor, that is a fine chance to look around.
+dialogue:
+- who: fin
+  ar: وبعْدُه يا أفنْدُم جا دَوْري بْردّ السّلامات، ومعْلومك هِي فِرْصة مْناسْبة كْتير للواحد مِنْشان تا يْنقّي
+    عروس،
+  tr: w bá3du ya afándim jē dáwri b-rádd issalēmēt, w ma3lūmak híyyi fírʂa mnēsbi ktīr la-lwāɧad minšēn ta ynáʔʔi
+    3arūs,
+  en: Then, sir, it was my turn to return the greetings, which, as you know, is a very good opportunity for a man
+    to pick out a bride.
+- who: fin
+  ar: وصار عمَّك فِنْيانوس يِتْنقَّل ويِتْفتَّل مِن بَيْت لبَيْت،
+  tr: w ʂār 3ámmak finyānūs yitnáʔʔal w yitfáttal min bēt la-bēt,
+  en: 'And your friend Finyānūs went wandering from house to house:'
+- who: fin
+  ar: هَوْن كاس عرق، وهَوْن كبّاية نْبيد، وهَوْن عزيمة، وهَوْن أكْلة كِبّة نية،
+  tr: hawn kēs 3áraʔ, w hawn kibbēyit nbīd, w hawn 3azīmi, w hawn ákli kíbbi náyyi,
+  en: here a glass of arak, there a glass of wine, here an invitation, there a dish of raw kibbeh,
+- who: fin
+  ar: وهَوْنيك محْشاية، وهَوْن مِعْلاق، وهَوْن قَوْمة، وهَوْن قعْدة تا اسْتَوَيْت.
+  tr: w hawnīk maɧšēyi, w hawn mi3lēʔ, w hawn ʔáwmi, w hawn ʔá3di ta stawēt.
+  en: there stuffed vegetables, here liver, here getting up, there sitting down, until I was well done.
+- who: fin
+  ar: ومِن بعْد ما انْهَيْت مِن هالواجِب حطَّيْت عَيْني على هَوْنيك قرْقورة،
+  tr: w min bá3d ma nhēt min ha-lwējib ɧaʈʈēt 3áyni 3ála hawnīk ʔarʔūra,
+  en: And when I'd finished with that duty, I set my eye on a certain little lamb.
+- who: fin
+  ar: لكِن شو بدِّي قول لك؟ الله يْطعْم كل مُحِبّ!
+  tr: lēkin šū báddi ʔúl lak? álla yʈá3m kill mɧíbb!
+  en: But what can I tell you? May God grant every lover the like!
+- who: fin
+  ar: حِلْوة وعيّوقة وقامِتْها ممْشوقة وخْدودْها مِتْل محْليسة بو طعّوقة.
+  tr: ɧílwi w 3ayyūʔa w ʔāmíta mamšūʔa w xdūda mítl maɧlīsit bu ʈa33ūʔa.
+  en: Pretty, elegant and slender, with cheeks like Bu Ṭaʿʿūqa's sweets.
+- who: abu
+  ar: يِفْضح سِنْتك يا فِنْيانوس! شو هالوَصْف والتّغزُّل البديع! والله فُقْت على شُعرا العرب!
+  tr: yífɖaɧ síntak ya finyānūs! šū ha-lwáʂf w ittaɣázzul ilbadī3! wálla fíʔt 3ála šú3ara il3árab!
+  en: Confound you, Finyānūs! What a description, what splendid love poetry! You've outdone the poets of the Arabs!
+- who: fin
+  ar: 'خلّينا نْكفّي الحديث بلا تقْريق: وانْشغل لك فِكْري فيها مشْغولية، الله لا يْدَوِّق مخْلوق،'
+  tr: 'xallīna nkáffi ilɧadīs bála taʔrīʔ: w nšáɣal lak fíkri fīya mašɣūlíyyi, álla la ydáwwiʔ maxlūʔ,'
+  en: Let me get on with the story, and don't tease. My mind was so full of her, God spare anyone the like.
+- who: fin
+  ar: النَّوْم ما عِدْت شِفْتُه بْعَيْني،
+  tr: innáwm ma 3ídt šíftu b-3áyni,
+  en: I didn't sleep a wink any more.
+- who: fin
+  ar: والعِلّة إنّي ما كِنْت أفْضى تا أتْردَّد على بَيْتْها لأن الكَيْفيات عمّالة ها، وكل يَوْم مطْرح،
+  tr: w il3ílli ínni ma kínit áfɖa ta atráddad 3ála báyta laʔánn ilkayfiyyēt 3ammēli ha, w kill yōm máʈraɧ,
+  en: 'And the trouble was that I had no time to call at her house, because the parties never stopped: every day
+    somewhere else.'
+- who: fin
+  ar: يَوْم عانبْع الصّفْصاف، ويَوْم على عَيْن أمّ موسى، ويَوْم في الكْروم، ويَوْم هَوْن ويَوْم هَوْنيك،
+  tr: yōm 3a-náb3 iʂʂafʂāf, w yōm 3ála 3áyn imm mūsa, w yōm fi likrūm, w yōm hawn w yōm hawnīk,
+  en: One day at the Willow Spring, one day at Imm Mūsa's spring, one day in the vineyards, one day here, one day
+    there.
+- who: fin
+  ar: نْقضّي يَوْمْنا بْشِرْب العرق والنّْبيد تا نِرْجع آخِر النّْهار عالضَّيْعة مْحمَّلين.
+  tr: nʔáɖɖi yáwmna b-šírb il3áraʔ w linnbīd ta nírja3 ēxir linnhār 3a-ɖɖáy3a mɧammalīn.
+  en: We'd spend the day drinking arak and wine, and come back to the village in the evening well loaded.
+- who: fin
+  ar: هَيْدي حالِتْنا يا أفنْدُم، وبْقيت على هالمشْية مُدّة طْويلة،
+  tr: háydi ɧālítna ya afándim, w bʔīt 3ála ha-lmíšyi míddi ʈwīli,
+  en: That's how things were, sir, and I went on that way for a long time.
+- who: fin
+  ar: وهالشّبّات بدّْهُن غرض لفِنْيانوس، معْلومك جايي مِن أميرْكا ومِتْوَفِّق.
+  tr: w ha-ššabbēt báddhun ɣáraɖ la-finyānūs, ma3lūmak jēyi min amērka w mitwáffiʔ.
+  en: 'And all these girls had their eye on Finyānūs: back from America, you know, and successful!'
+notes:
+- line: 1
+  at: 7
+  text: '{ردّ السّلامات|rádd issalēmēt} to return the greetings: whoever visited you must be visited in turn.'
+- line: 1
+  at: 16
+  text: '{نقّى|náʔʔa} he picked, he chose, as one picks fruit.'
+- line: 3
+  at: 12
+  text: '{كِبّة نية|kíbbi náyyi} raw minced meat pounded with bulgur, still served on feast days.'
+- line: 4
+  at: 4
+  text: '{مِعْلاق|mi3lēʔ} the liver, lungs and heart of a sheep or goat; raw liver goes with arak.'
+- line: 4
+  at: 10
+  text: '{اسْتَوى|stáwa} it was cooked, it was ripe; of a drinker: he was "done".'
+- line: 5
+  at: 11
+  text: '{قرْقور|ʔarʔūr} a lamb; {قرْقورة|ʔarʔūra} for a sweet young girl.'
+- line: 7
+  at: 2
+  text: '{عيّوق|3ayyūʔ} elegant, smart.'
+- line: 7
+  at: 4
+  text: '{ممْشوق|mamšūʔ} slim and tall.'
+- line: 7
+  at: 7
+  text: '{محْليسة|maɧlīsi}: the word and the person are not certain; the translation follows the rhyme and the picture
+    of red cheeks.'
+- line: 8
+  at: 2
+  text: '{يِفْضح سِنْتك|yífɖaɧ síntak} a mock curse: {سِنة|síni} year.'
+- line: 8
+  at: 7
+  text: '{تغزُّل|taɣázzul} singing the beauty of a woman, a whole genre of Arabic poetry ({غزل|ɣázal}).'
+- line: 9
+  at: 5
+  text: '{تقْريق|taʔrīʔ} teasing, mockery: read from the context.'
+- line: 11
+  at: 1
+  text: '{عِلّة|3ílli} the trouble, the cause of it all.'
+- line: 11
+  at: 11
+  text: '{كَيْف|kayf}, plural {كَيْفيات|kayfiyyēt}: pleasure, a merry outing with food and drink.'
+- line: 12
+  at: 6
+  text: '{عَيْن|3ayn} eye, and also a spring of water; {نبْع|nábi3} is a bigger spring. Many villages are named
+    after one.'
+- line: 13
+  at: 11
+  text: '{مْحمَّل|mɧámmal} loaded, like a mule: drunk.'
+- line: 15
+  at: 3
+  text: '{غرض|ɣáraɖ} thing, aim: they "wanted something" of him, that is, marriage.'

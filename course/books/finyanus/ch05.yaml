@@ -1,0 +1,147 @@
+n: 5
+title:
+  en: In the customs hall
+  ar: في صالِيّة التّفْتيش
+  tr: fi ʂāliyyit ittaftīš
+setting: The port of Beirut. Finyānūs has ten kilos of smuggled tobacco, wound round his mattress as a rope.
+dialogue:
+- who: fin
+  ar: 'خُلاصْتُه: أخدونا لصالِيّة التّفْتيش، وهَوْن المُصيبة الكْبيرة،'
+  tr: 'xulāʂtu: axadūna la-ʂāliyyit ittaftīš, w hawn ilmuʂībi likbīri,'
+  en: To cut it short, they took us to the customs hall, and that's where the real trouble began.
+- who: fin
+  ar: فْتحْنا الصّناديق وصاروا يْقلّْبوا وينبّْشوا بْها الأواعي،
+  tr: ftáɧna iʂʂanādīʔ w ʂāru yʔállbu w ynábbšu b-ha ilʔawē3i,
+  en: We opened the trunks and they started turning over the clothes and digging through them.
+- who: fin
+  ar: وكل ما وِقْعِت إيدْهُم على وَرْقة أو كْتاب ينبّْشوه ويْبقّْبْشوا وبخْتك الله،
+  tr: w kill ma wíʔ3it īdhum 3ála wárʔa aw ktēb ynabbšū w ybáʔbšu w báxtak álla,
+  en: Every time they laid hands on a paper or a book they went through it, poking and prying, and Lord help you!
+- who: fin
+  ar: 'ما كان معي إلّا شْوَيّة قِصص مِتْل: رِحْلة بني هْلال، وعلي الزَّيْبق، والزّير، ودِياب،'
+  tr: 'ma kēn má3i ílla šwáyyit ʔíʂaʂ mítl: ríɧlit báni hlēl, w 3áli zzáybaʔ, w izzīr, w diyēb,'
+  en: 'All I had was a few stories: the Journey of the Banu Hilal, Ali Zaybaq, al-Zīr, Diyāb,'
+- who: fin
+  ar: والسّتّ بْدور، والسُّلْطان حسن، وغَيْرُه مِن القِصص اللي بْعِلْمك مِنْها.
+  tr: w issítt bdūr, w issulʈān ɧásan, w ɣáyru min ilʔíʂaʂ -lli b-3ílmak mínna.
+  en: Lady Budūr, Sultan Hasan, and others of the kind you know.
+- who: fin
+  ar: 'أخيرًا قالوا: “فِكّ الفرْشة.” ساعِتْها هبط قلْبي وقُلْت:'
+  tr: 'axīran ʔālu: "fíkk ilfárši." sē3íta hábaʈ ʔálbi w ʔílit:'
+  en: 'At last they said, "Undo the mattress." My heart sank, and I thought:'
+- who: fin
+  ar: “لقطوا الدُّخّان لا محال وانْحبس خيَّك فِنْيانوس”
+  tr: '"láʔaʈu iddixxān la maɧāl w nɧábas xáyyak finyānūs"'
+  en: '"They''ve got the tobacco for sure, and your brother Finyānūs is going to jail."'
+- who: fin
+  ar: فكَّيْتْها وصاروا ينبّْشوا، ما لْقِيوا شي،
+  tr: fakkáyta w ʂāru ynábbšu, ma lʔíyu šī,
+  en: I undid it and they started digging. They found nothing.
+- who: fin
+  ar: 'لكِن واحد مِن المْفتّْشين ريَّح وشمّ ريحة دُخّان وتْطلَّع فييَّ وقال: الفرْشة فيها دُخّان.'
+  tr: 'lēkin wāɧad min limfattšīn ráyyaɧ w šámm rīɧit dixxān w tʈálla3 fíyyi w ʔāl: ilfárši fīya dixxān.'
+  en: But one of the inspectors stopped, smelt tobacco, looked at me and said, "There's tobacco in the mattress."
+- who: fin
+  ar: 'قُلْت الُّه: يْطوّل عُمْر الأفنْدي! مِنَيْن يِجي الدُّخّان؟'
+  tr: 'ʔílt íllu: yʈáwwil 3úmr ilʔafándi! mnēn yíji iddixxān?'
+  en: '"Long life to you, sir!" I said. "Where would tobacco come from?"'
+- who: fin
+  ar: 'قال: “في، مُأكَّد! ياللّه فتِّق الفرْشة، أنْتَ حاشي الدُّخّان مع القُطْن.”'
+  tr: 'ʔāl: "fī, muʔákkad! yálla fáttiʔ ilfárši, ínta ɧēši iddixxān ma3 ilʔúʈin."'
+  en: '"There is some, definitely! Come on, unstitch the mattress. You''ve stuffed the tobacco in with the cotton."'
+- who: fin
+  ar: فتّقْت كم قُطْبة وصار يْفتِّش ويْشمْشِم، ما كان يِحْضى بْشي،
+  tr: fattáʔt kám ʔúʈbi w ʂār yfáttiš w yšámšim, ma kēn yíɧɖa b-šī,
+  en: I undid a few stitches and he searched and sniffed, but got nowhere.
+- who: fin
+  ar: حار الرِّجّال بْأمْرُه؛ ريحة دُخّان وما شايِف دُخّان،
+  tr: ɧār irrijjēl b-ámru; rīɧit dixxān w ma šēyif dixxān,
+  en: 'The man was baffled: a smell of tobacco, and no tobacco to be seen.'
+- who: fin
+  ar: “اللمْس لمْس عيسى والصّوْت صوْت يعْقوب.”
+  tr: '"illáms láms 3īsa w iʂʂáwt ʂáwt ya3ʔūb."'
+  en: '"The touch is Esau''s touch, but the voice is Jacob''s voice."'
+- who: fin
+  ar: 'أخيرًا قال: أنْتَ معك دُخّان! فإذا كِنْت ما بِتْقول فَيْن حاططُه باخْدك عالسّرايا.'
+  tr: 'axīran ʔāl: ínta má3ak dixxān! fa-íza kínit ma bitʔūl fēn ɧāʈʈu bēxdak 3a-ssarāya.'
+  en: Finally he said, "You have tobacco! If you don't tell me where you've put it, I'll take you to the Serail."
+- who: fin
+  ar: 'قُلْت لُه: يا أفنْدي سْماع! قْشاع! أنا ما معي دُخّان شِدْراخ ومِدْراخ.'
+  tr: 'ʔílt lu: ya afándi smē3! ʔšē3! ána ma má3i dixxān šidrāx w midrāx.'
+  en: '"Listen, sir! Look!" I told him. "I''ve no tobacco, nor shmobacco!"'
+- who: fin
+  ar: وبلَّشْت أحْلِف لُه على هالقِدّيسين العْتاق،
+  tr: w ballášt íɧlif lu 3ála ha-lʔiddīsīn li3tēʔ,
+  en: And I started swearing to him by all the old saints.
+- who: fin
+  ar: الرِّجّال وَجد المسْألة منْحوسة، شو بدُّه يعْمِل؟
+  tr: irrijjēl wájad ilmásʔali manɧūsi, šū báddu yá3mil?
+  en: The man saw he was out of luck. What could he do?
+- who: fin
+  ar: شامِم ريحة دُخّان ودُخّان ما في وموش عارِف المْعتَّر
+  tr: šēmim rīɧit dixxān w dixxān ma fī w mūš 3ārif lim3áttar
+  en: He could smell tobacco, there was no tobacco, and the poor fellow had no idea
+- who: fin
+  ar: إنُّه معي عشْرة كيلو دُخّان حازِم فيها الفرْشة على عَيْنك يا تاجِر!
+  tr: ínnu má3i 3ášra kīlu dixxān ɧāzim fīya ilfárši 3ála 3áynak ya tējir!
+  en: that I had ten kilos of it tied round the mattress, right under his nose!
+  lit: on your-eye O merchant
+- who: fin
+  ar: 'أخيرًا قال: ضُبّوا أواعيكُم!'
+  tr: 'axīran ʔāl: ɖúbbu awē3īkum!'
+  en: In the end he said, "Pack up your things!"
+- who: fin
+  ar: ضبَّيْنا الأواعي وحْزمْت الفرْشة كالأوَّل، وهُو واقِف يِتْفرَّج عليَّ ويْشمْشِم،
+  tr: ɖabbáyna ilʔawē3i w ɧzámit ilfárši ka-lʔáwwal, w húwwi wēʔif yitfárraj 3láyyi w yšámšim,
+  en: We packed up, and I tied the mattress as before, while he stood there watching me and sniffing.
+- who: fin
+  ar: وحْملْنا الحْوايِج على خان الصّيفي.
+  tr: w ɧmálna liɧwēyij 3ála xān iʂʂáyfi.
+  en: And we carried our things to the Saifi inn.
+notes:
+- line: 2
+  at: 7
+  text: '{أواعي|awē3i} clothes, things: always plural.'
+- line: 3
+  at: 10
+  text: '{بقْبش|báʔbaš} he rummaged. {بخْتك الله|báxtak álla} "your luck is God''s": anything may happen.'
+- line: 4
+  at: 10
+  text: These are the popular tales told in cafés and sold as cheap booklets. The {زير|zīr} and {دِياب|diyēb} are
+    heroes of the Arab epics.
+- line: 6
+  at: 6
+  text: '{هبط قلْبي|hábaʈ ʔálbi} my heart sank: the same picture as in English.'
+- line: 7
+  at: 1
+  text: '{لقط|láʔaʈ} he caught, he seized.'
+- line: 7
+  at: 6
+  text: '{خيَّك|xáyyak} "your brother": your friend here, me. The {خيّ|xáyy} of the mountain, for {أخ|axx}.'
+- line: 11
+  at: 5
+  text: '{فتّق|fáttaʔ} he unstitched; {قُطْبة|ʔúʈbi} (next line) a stitch.'
+- line: 12
+  at: 6
+  text: '{شمْشم|šámšam} he sniffed about, from {شمّ|šamm} he smelt: doubling the root repeats the action.'
+- line: 14
+  at: 3
+  text: Jacob, dressed in goatskins, deceived his blind father Isaac by passing for his brother Esau (Genesis 27).
+    Finyānūs says {عيسى|3īsa}, Jesus, instead of {عيسو|3īsu}, Esau.
+- line: 15
+  at: 13
+  text: '{السّرايا|issarāya} the Serail: the seat of government, and the police.'
+- line: 16
+  at: 11
+  text: '{شِدْراخ ومِدْراخ|šidrāx w midrāx} Shadrach and Meshach, from the Book of Daniel, used as a comic rhyme:
+    "no tobacco of any kind".'
+- line: 19
+  at: 9
+  text: '{مْعتَّر|m3áttar} poor, unlucky fellow. Very much alive today.'
+- line: 20
+  at: 10
+  text: '{على عَيْنك يا تاجِر|3ála 3áynak ya tējir} "before your eyes, merchant": openly, in broad daylight. Still
+    a common saying.'
+- line: 23
+  at: 2
+  text: '{حْوايِج|ɧwēyij} belongings.'

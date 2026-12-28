@@ -1,0 +1,175 @@
+n: 8
+title:
+  en: 'The road to the village: at Abu Marʿi''s shop'
+  ar: الرَّوْحة إلى الضَّيْعة، في دِكّان بو مرْعي
+  tr: irráwɧa íla -ɖɖáy3a, fi dikkēn bu már3i
+setting: Up into the mountains by mule. The air is sharp, and Finyānūs is starving.
+dialogue:
+- who: fin
+  ar: ولمّا شمَّيْت ريحة الجبل وتْنشَّقْت هَوا الصّْخور يا ابو الاجْران انْتعش بدني وفرْفح قلْبي،
+  tr: w lámma šammēt rīɧit iljábal w tnaššáʔt háwa liʂʂxūr ya ábu -lajrān ntá3aš bádani w fárfaɧ ʔálbi,
+  en: When I smelt the mountain and breathed the air of the rocks, Abu l-Ajrān, my body revived and my heart rejoiced.
+- who: fin
+  ar: وجاء عابالي كاس عرق مِن المْثلَّث اللي بيحِبُّه قلْبك،
+  tr: w jē 3a-bēli kēs 3áraʔ min limsállas -lli biɧíbbu ʔálbak,
+  en: And I longed for a glass of arak, the triple-distilled kind you love.
+- who: fin
+  ar: وما لْحِقْنا قْطعْنا مسافة قْصيرة إلّا وصارِت مِعِدْتي تْفرْفِك،
+  tr: w ma lɧíʔna ʔʈá3na masēfi ʔʂīri ílla w ʂārit mi3ídti tfárfik,
+  en: We'd gone only a short way when my stomach started rumbling,
+- who: fin
+  ar: وما عُدْت مْصدِّق أَيْمْتِن مْنوصل لشي دِكّان على طريقْنا،
+  tr: w ma 3ídt mʂáddiʔ áymtin mnūʂal la-šī dikkēn 3ála ʈarīʔna,
+  en: and I couldn't wait to reach some shop on our road.
+- who: fin
+  ar: 'وما مضى علَيْنا شْوَيّة إلّا ووْصِلْنا لدِكّان عمّي ابو مرْعي، نْزِلْنا: عْوافي عمّي بو مرْعي.'
+  tr: 'w ma máɖa 3láyna šwáyyi ílla w wʂílna la-dikkēn 3ámmi ábu már3i, nzílna: 3wēfi 3ámmi bu már3i.'
+  en: 'Before long we came to old Abu Marʿi''s shop. We got down: "Good health to you, Abu Marʿi!"'
+- who: mar3i
+  ar: أهْلًا وسهْلًا، السّلامة. كيف التَّوْفيق؟
+  tr: áhlan w sáhlan, issalēmi. kīf ittawfīʔ?
+  en: Welcome, welcome, safe and sound! How's success?
+- who: fin
+  ar: 'قُلْت الُّه: قبْل كل شي شوف شو في عِنْدك للأكْل. جونْية خرْبانة!'
+  tr: 'ʔílt íllu: ʔábl kill šī šūf šū fī 3índak la-lʔákl. jūnyi xarbēni!'
+  en: '"First of all," I told him, "see what you have to eat. Jounieh''s in ruins!"'
+- who: fin
+  ar: 'قال: في يا سيِّدْنا ملّا إنْت، عِنْدي بَيْضات مِقْليِّين، وجِبْن،'
+  tr: 'ʔāl: fī ya sáyyidna mílla ínta, 3índi bayɖāt miʔliyyīn, w jíbin,'
+  en: '"There is, my dear sir," he said. "I have fried eggs, cheese,'
+- who: fin
+  ar: وبنادورا ملوَّحة تلْويح خرْج السّلاطة، ولبن، وقْريشة، وعِنب، وتين سكْعان!
+  tr: w banadūra mláwwaɧa talwīɧ xárj issalāʈa, w lában, w ʔrīši, w 3ínab, w tīn sak3ān!
+  en: half-ripe tomatoes just right for a salad, yoghurt, curd cheese, grapes, and chilled figs!"
+- who: fin
+  ar: آخ، آخ، هذا المطْلوب!
+  tr: āx, āx, háza ilmaʈlūb!
+  en: Ah, ah, the very thing!
+- who: abu
+  ar: يُخْرب بَيْتك يا فِنْيانوس! شطَّط لي ريقي. دخْلْكُن، مَوِّتْني شَوْق هالمقْصوف العُمْر.
+  tr: yíxrab bētak ya finyānūs! šáʈʈaʈ li rīʔi. dáxlkun, mawwítni šáwʔ ha-lmaʔʂūf il3úmir.
+  en: Damn you, Finyānūs, you're making my mouth water! Oh, he's killing me with longing, the wretch.
+- who: fin
+  ar: 'قول يا أفنْدُم، قُلْت الُّه: هات تنْشوف ترْويجة، وقْلي لنا شْوَيّة بَيْضات.'
+  tr: 'ʔūl ya afándim, ʔílt íllu: hēt ta-nšūf tirwīji, w ʔlī lána šwáyyit bayɖāt.'
+  en: So, sir, I told him, "Let's have something quick, and fry us a few eggs."
+- who: fin
+  ar: جاب لبن وجِبْن وتين وخِبْز مرْقوق، وبلَّشْنا إيد طالْعة وإيد نازْلة، ويا بلْع سلِّم عالزّلْع
+  tr: jēb lában w jíbin w tīn w xíbiz marʔūʔ, w ballášna īd ʈāl3a w īd nēzli, w ya bál3 sállim 3a-zzál3
+  en: He brought yoghurt, cheese, figs and mountain bread, and we set to, one hand up, one hand down, gulp after
+    gulp,
+- who: fin
+  ar: ها ها ها ها، تا اسْتَوَوا البَيْضات وعِمْلوا قِشْرة،
+  tr: ha ha ha ha, ta stáwu ilbayɖāt w 3ímlu ʔíšra,
+  en: ha ha ha ha, until the eggs were done and had made a crust.
+- who: fin
+  ar: شو بدِّي أحْكي لك وشو بدِّي أوْصِف لك عن هَدَيك الطّعْمة واللذّة، خُصوصًا القِشْرة،
+  tr: šū báddi íɧki lak w šū báddi ūʂif lak 3an hadīk iʈʈá3mi w illázzi, xuʂūʂan ilʔíšra,
+  en: How can I tell you, how can I describe that taste, that delight, especially the crust?
+- who: fin
+  ar: يا دِلِّي يا دِلِّي، بعْد الطّعْمة تحْت أضْراسي.
+  tr: ya dílli ya dílli, bá3d iʈʈá3mi táɧt aɖrāsi.
+  en: Oh my, oh my, I still have the taste between my teeth.
+- who: fin
+  ar: وكمان ما عُدْت خْلُصْت مِن عمْتي (الله يْخلّي لي ياها ويُجْبُرْني فيها)،
+  tr: w kamēn ma 3ídt xlíʂt min 3ámmti (álla yxálli li yēha w yijbírni fīya),
+  en: 'And there was no escaping my aunt (God keep her for me):'
+- who: fin
+  ar: 'كل شْوَيّة تِدْعق لي لُقْمة قدّ مُخَّك وتْقول لي: كول يا روحي، رَيْتُن يْمِرّوا عا زُكْرْتك.'
+  tr: 'kill šwáyyi tíd3aʔ li líʔmi ʔádd múxxak w tʔúl li: kūl ya rūɧi, ráytun ymírru 3a zúkrtak.'
+  en: every minute she stuffed a mouthful the size of your brain into me and said, "Eat, darling, may it do your
+    belly good!"
+- who: fin
+  ar: 'والمُصيبة ما كِنّا نعْرِف نِشْبع، صلَّبْت إيدي عا وِجِّي وقُلْت لبو مرْعي: قدَّيْش الحِسْبة؟'
+  tr: 'w ilmuʂībi ma kínna ná3rif níšba3, ʂallábt īdi 3a wíjji w ʔílt la-bu már3i: ʔaddēš ilɧísbi?'
+  en: The trouble was, we couldn't get enough. I crossed myself and said to Abu Marʿi, "How much is the bill?"
+- who: fin
+  ar: 'قال: بِشْلْكَيْن وتْلات نْحاسات.'
+  tr: 'ʔāl: bišlkēn w tlēt nɧēsēt.'
+  en: '"Two bishliks and three coppers," he said.'
+- who: fin
+  ar: بسّ؟ الله يْعمّْرِك يا بْلادْنا، ما أرْخصِك!
+  tr: báss? álla y3ámmrik ya blēdna, ma arxáʂik!
+  en: Is that all? God make you prosper, our homeland, how cheap you are!
+- who: fin
+  ar: ثُم دْفعْنا المبْلغ المرْقوم أعْلاه وحبِّة مِسْك بْدقْن عمّي بو مرْعي،
+  tr: súmma dfá3na ilmáblaɣ ilmarʔūm a3lēh w ɧábbit mísk b-dáʔn 3ámmi bu már3i,
+  en: We then paid the above-mentioned sum, and all honour to old Abu Marʿi's beard.
+- who: fin
+  ar: ومعْلومك الواحد بعْد الأكْل بيقيِّل وبْيِتْحدَّث لُه شْوَيّة، مِنْشان الهضْم كقَوْلك،
+  tr: w ma3lūmak ilwāɧad bá3d ilʔákl biʔáyyil w byitɧáddas lu šwáyyi, minšēn ilháɖim ka-ʔáwlak,
+  en: 'You know how it is: after eating, one has a rest and a little chat, for the digestion, as you say.'
+- who: fin
+  ar: 'وما في حدا غَيْر عمّك بو مرْعي. ندهْتُه: تعا تا نْشوف شو في عِنْدك مِن الحَوادِث والحْكايات.'
+  tr: 'w ma fī ɧáda ɣēr 3ámmak bu már3i. nadáhtu: tá3a ta nšūf šū fī 3índak min ilɧawēdis w liɧkēyēt.'
+  en: 'And there was no one there but old Abu Marʿi. I called him: "Come and tell us your news and your stories."'
+- who: fin
+  ar: قعد، وبلِّش يا أفنْدُم حكي ولقْش.
+  tr: ʔá3ad, w bálliš ya afándim ɧáki w láʔš.
+  en: He sat down, and off we went, sir, chatting and gossiping.
+notes:
+- line: 1
+  at: 13
+  text: '{فرْفح قلْبي|fárfaɧ ʔálbi} my heart leapt with joy. Still said.'
+- line: 2
+  at: 6
+  text: '{مْثلَّث|msállas} "tripled": arak distilled three times, the best.'
+- line: 3
+  at: 9
+  text: '{فرْفك|fárfak} here: it rumbled.'
+- line: 4
+  at: 3
+  text: '{ما عُدْت مْصدِّق أَيْمْتِن|ma 3ídt mʂáddiʔ áymtin} "I no longer believed when": I couldn''t wait for.
+    {أَيْمْتِن|áymtin} is an old form of {أيْمتى|áymta} when.'
+- line: 5
+  at: 12
+  text: '{عْوافي|3wēfi} "healths": what you say to someone at work or at table. Today, more often {يعْطيك العافْية|ya3ʈīk
+    il3āfyi}.'
+- line: 6
+  at: 5
+  text: '{تَوْفيق|tawfīʔ} success: did you make money? This is the first question for anyone back from America,
+    and it returns in chapter 10.'
+- line: 7
+  at: 11
+  text: '{جونْية خرْبانة|jūnyi xarbēni} "Jounieh is in ruins": a comic way of saying I''m famished. Jounieh is the
+    town below, on the coast.'
+- line: 9
+  at: 2
+  text: '{مْلوَّح|mláwwaɧ} just beginning to ripen, touched by the sun.'
+- line: 9
+  at: 4
+  text: '{خرْج|xárj} fit for, just right for.'
+- line: 9
+  at: 10
+  text: '{سكْعان|sak3ān} frozen, very cold: figs picked in the cool of the night.'
+- line: 11
+  at: 5
+  text: '{شطَّط لي ريقي|šáʈʈaʈ li rīʔi} he made my mouth water. {ريق|rīʔ} saliva.'
+- line: 12
+  at: 8
+  text: '{ترْويجة|tirwīji} something ready fast, from {رَوَّج|ráwwaj} he hurried.'
+- line: 13
+  at: 6
+  text: '{خِبْز مرْقوق|xíbiz marʔūʔ} the paper-thin mountain bread, baked on a domed iron.'
+- line: 13
+  at: 13
+  text: '{بلْع|bál3} swallowing, {زلْع|zál3} gullet: a rhyme for eating greedily.'
+- line: 16
+  at: 2
+  text: '{يا دِلِّي|ya dílli} oh dear me!, a mountain exclamation of delight or grief.'
+- line: 18
+  at: 16
+  text: '{زُكْرة|zúkra} literally a small wineskin: the belly.'
+- line: 20
+  at: 2
+  text: '{بِشْلِك|bíšlik} an Ottoman coin; {نْحاسة|nɧēsi} a copper, small change.'
+- line: 22
+  at: 4
+  text: '{المبْلغ المرْقوم أعْلاه|ilmáblaɣ ilmarʔūm a3lēh} "the sum written above": the language of contracts, used
+    for fun.'
+- line: 22
+  at: 6
+  text: '{حبِّة مِسْك|ɧábbit mísk} a grain of musk: a compliment to go with the money. The exact sense is not certain.'
+- line: 25
+  at: 6
+  text: '{لقْش|láʔš} chatter; {لقش|láʔaš} he chatted.'

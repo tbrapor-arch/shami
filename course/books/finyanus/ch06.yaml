@@ -1,0 +1,131 @@
+n: 6
+title:
+  en: The shopping
+  ar: التّحْويج
+  tr: ittaɧwīj
+setting: At the gate of the inn, somebody is waiting for Finyānūs. No emigrant goes back to his village empty-handed.
+dialogue:
+- who: fin
+  ar: وبوَصْلِتْنا لباب الخان لْقيت لك عمْتي أمّ سكْحا ناطْرِتْني، يا حرام الشّوم!
+  tr: w b-waʂlítna la-bēb ilxān lʔīt lak 3ámmti imm sákɧa nāʈrítni, ya ɧarām iššūm!
+  en: When we got to the gate of the inn, there was my aunt Imm Sakḥa waiting for me, bless her!
+- who: fin
+  ar: 'ما وِقِع نظرْها عليَّ إلّا وهجمِت مِتْل ديب الكاسِر، وبلَّشِت تْقول:'
+  tr: 'ma wíʔi3 naʐára 3láyyi ílla w hájamit mítl dīb ilkēsir, w bállašit tʔūl:'
+  en: 'No sooner had she set eyes on me than she pounced like a ravening wolf, and started saying:'
+- who: fin
+  ar: وَلدي فِنْيانوس، الله سِمِع مِنّي وشِفْتك!
+  tr: wáladi finyānūs, álla sími3 mínni w šíftak!
+  en: '"Finyānūs, my boy! God has heard me and I''ve seen you again!"'
+- who: fin
+  ar: 'وتِغْمُرْني وتْبوسْني وتْشقّلْني عن الأرْض وتِبْرُم حوالَيَّ وتْقول:'
+  tr: 'w tiɣmírni w tbūsni w tšaʔʔílni 3an ilʔárɖ w tíbrum ɧawēláyyi w tʔūl:'
+  en: 'She hugged me, kissed me, lifted me off the ground and walked all round me, saying:'
+- who: fin
+  ar: “أهْلًا أهْلًا بْهالكسْم الحِلو، أهْلًا بْفِنْيانوس!”
+  tr: '"áhlan áhlan b-ha-lkísim ilɧílu, áhlan b-finyānūs!"'
+  en: '"Welcome, welcome to this handsome figure! Welcome, Finyānūs!"'
+- who: fin
+  ar: قول يا أفنْدُم، بعْد ما اسْترحْنا يَوْمَيْن تْلاتة قُمْنا عالتّحْويج؛
+  tr: ʔūl ya afándim, bá3d ma staráɧna yawmēn tlēti ʔímna 3a-ttaɧwīj;
+  en: So, sir, after two or three days' rest we set about the shopping,
+- who: fin
+  ar: لإنُّه معْلومك لمّا بيكون الواحد جايي مِن أميرْكا جْديد قدَّيْش بدُّه أغْراض وهْدايا،
+  tr: la-ínnu ma3lūmak lámma bikūn ilwāɧad jēyi min amērka jdīd ʔaddēš báddu aɣrāɖ w hdēya,
+  en: 'for you know how many things and presents a man needs when he''s just come from America:'
+- who: fin
+  ar: مِتْل أساتيك المولاد أجلَّك، لعّوبات ومعّوبات ودرْبكّات وزمِّيرات،
+  tr: mítl asētīk ilmūlēd ajállak, la33ūbēt w ma33ūbēt w darbakkēt w zammīrāt,
+  en: like elastics for the boys, if you'll excuse me; toys and knick-knacks, hand drums and whistles;
+- who: fin
+  ar: وكعْك ومعْك وقْضامي وفِسْتُق ومْلبَّس وحْلاوة ومْلاوة،
+  tr: w ká3k w má3k w ʔɖāmi w fístuʔ w mlábbas w ɧlēwi w mlēwi,
+  en: biscuits and such, roasted chickpeas, pistachios, sugared almonds, halva and the rest;
+- who: fin
+  ar: وحلق وخْواتِم للقرايِب والجيران، وساعة لخورينا، وشْماعْدين للكْنيسة،
+  tr: w ɧálaʔ w xwētim la-lʔarāyib w iljīrān, w sē3a la-xūrīna, w šmē3dīn la-liknīsi,
+  en: earrings and rings for relatives and neighbours, a watch for our priest, candlesticks for the church,
+- who: fin
+  ar: وخاتِم حجر دمّ لشَيْخ الضَّيْعة، ومشْلح للنّاطور.
+  tr: w xētim ɧájar dámm la-šēx iɖɖáy3a, w mášlaɧ la-nnāʈūr.
+  en: a bloodstone ring for the village sheikh and a cloak for the watchman.
+- who: fin
+  ar: هدا عدا عن الرِّزّ والمِلْح والطّْحين والكراسي وصْياخ الشّكّ
+  tr: háda 3áda 3an irrízz w ilmíliɧ w liʈɧīn w ilkarāsi w ʂyēx iššákk
+  en: Not to mention the rice, salt, flour, chairs, skewers,
+- who: fin
+  ar: ومْشاكيك قْراص للأرْكيلة ونْباريش، واشْكال لا تُحْصى ولا تُعدّ.
+  tr: w mšēkīk ʔrāʂ la-lʔargīli w nbērīš, w aškēl la túɧʂa wála tu3ádd.
+  en: strings of discs for the water pipe, pipe hoses, and countless other things.
+- who: abu
+  ar: شو! كأن هالأشْيا موش مَوْجود مِنْها في الضَّيْعة.
+  tr: šū! kaʔánn ha-lʔášya mūš mawjūd mínna fi -ɖɖáy3a.
+  en: What? You'd think there were none of these things in the village!
+- who: fin
+  ar: مِنَيْن التّعْتير؟ ما في إلّا مُوَي طيبة وهَوا جَيّد.
+  tr: mnēn itta3tīr? ma fī ílla muwáy ʈáybi w háwa jáyyid.
+  en: Where would they come from? There's nothing but misery there. Just good water and clean air.
+- who: abu
+  ar: لكِن كيف بيقولوا إن لِبْنان صار فيه كل شيء، حتّى إن حلْتا صار فيها درْب كرّوسة؟
+  tr: lēkin kīf biʔūlu inn libnēn ʂār fī kill šī, ɧátta inn ɧálta ʂār fīya dárb karrūsa?
+  en: Then why do they say that Lebanon has everything now, that even Ḥalta has a carriage road?
+- who: fin
+  ar: شو بدَّك بالحكي؟ والله نِحْن لَوْلا وارِد البحْر مدْري شو كان صار فينا.
+  tr: šū báddak bi-lɧáki? wálla níɧn láwla wērid ilbáɧr mádri šū kēn ʂār fīna.
+  en: Why talk about it? By God, without what comes from over the sea, I don't know what would have become of us.
+notes:
+- line: 1
+  at: 9
+  text: '{نطر|náʈar} he waited for: {ناطْرِتْني|nāʈrítni} waiting (f) for me.'
+- line: 1
+  at: 12
+  text: '{يا حرام الشّوم|ya ɧarām iššūm} poor dear!, an old exclamation of pity and affection.'
+- line: 2
+  at: 9
+  text: '{ديب الكاسِر|dīb ilkēsir} the wolf that tears its prey.'
+- line: 4
+  at: 3
+  text: '{شقّل|šáʔʔal} he lifted up.'
+- line: 5
+  at: 3
+  text: '{كسْم|kísim} cut, figure: from the tailor''s trade.'
+- line: 6
+  at: 10
+  text: '{تْحوَّج|tɧáwwaj} he did his shopping, he bought what was needed.'
+- line: 7
+  at: 2
+  text: '{معْلومك|ma3lūmak} "your known": as you know.'
+- line: 8
+  at: 2
+  text: '{أساتيك|asētīk} is not certain: perhaps elastics, garters.'
+- line: 8
+  at: 4
+  text: '{أجلَّك|ajállak} "may He keep you above it": excuse the expression.'
+- line: 8
+  at: 6
+  text: '{ومعّوبات|w ma33ūbēt} means nothing: the word is echoed with m-, as in {كِدا ومِدا|kída w mída}. {كعْك
+    ومعْك|ká3k w má3k} and {حْلاوة ومْلاوة|ɧlēwi w mlēwi} follow in the next line: "and all that sort of thing".'
+- line: 10
+  at: 6
+  text: '{خوري|xūri} parish priest, for the Christians of Lebanon.'
+- line: 11
+  at: 7
+  text: '{ناطور|nāʈūr} the village watchman, who guards the fields. Today, also the caretaker of a building.'
+- line: 13
+  at: 1
+  text: '{مْشاكيك قْراص|mšēkīk ʔrāʂ} "strings of discs" for the pipe: what exactly they were is not certain.'
+- line: 13
+  at: 4
+  text: '{نبْريش|nabrīš} the hose of a water pipe.'
+- line: 15
+  at: 2
+  text: '{تعْتير|ta3tīr} misery, from the same family as {مْعتَّر|m3áttar}.'
+- line: 15
+  at: 6
+  text: '{مُوَي|muwáy} water, the mountain form of {ميّ|mayy}.'
+- line: 17
+  at: 7
+  text: '{وارِد البحْر|wērid ilbáɧr} what comes in by sea: the goods, and above all the money of the emigrants.'
+- line: 17
+  at: 9
+  text: '{مدْري|mádri} I don''t know, who knows: {ما بدْري|ma bídri}, shortened. Still used.'
