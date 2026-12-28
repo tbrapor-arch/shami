@@ -1,0 +1,203 @@
+n: 22
+title:
+  en: Bu Mūsa's mulberry tree
+  ar: توتِة بو موسى
+  tr: tūtit bu mūsa
+setting: The lime pit dug in chapter 17 has killed a neighbour's mulberry tree. A small matter, until the governor
+  hears of it.
+dialogue:
+- who: fin
+  ar: 'نِهايْتُه يا افنْدُم تا نْكفّي لك: ومِن بعْد ما هِدْيِت الأُمور هَيْك واسْترحْت شْوَيّة،'
+  tr: 'nihēytu ya afándim ta nkáffi lak: w min bá3d ma hídyit ilʔumūr hēk w stráɧt šwáyyi,'
+  en: 'Well, sir, to go on: when things had calmed down and I''d had a little rest,'
+- who: fin
+  ar: نبزِت لها نبْزة ما كانِت عالبال ولا عالخاطِر، هدا لمَّن نبشْنا محْقان الكِلْس حدّ دُوّارة جارْنا بو موسى وصَوَّلْنا
+    الكِلْسات،
+  tr: nábazit la nábzi ma kēnit 3a-lbēl wála 3a-lxāʈir, háda lámman nabášna maɧʔān ilkíls ɧádd duwwārit jārna bu
+    mūsa w ʂawwálna ilkilsēt,
+  en: something cropped up that had never crossed my mind. When we dug the lime pit by our neighbour Bu Mūsa's yard
+    and slaked the lime,
+- who: fin
+  ar: تاري لك لحِق الكِلْس شْلوش نصْبة توت مِن توتاتُه ويِبْسِت،
+  tr: tēri lak líɧiʔ ilkíls šlūš náʂbit tūt min tūtētu w yíbsit,
+  en: it turned out that the lime had reached the roots of one of his mulberry trees, and it dried up.
+- who: fin
+  ar: 'ولمَّن شاف حضِرْتُه النّصْبة يابْسة جاني بْهَيْئة، يا لطيف، وبلَّش مِن بْعيد: فِنْيانوس، يا فِنْيانوس!'
+  tr: 'w lámman šēf ɧaɖírtu innáʂbi yēbsi jēni b-háyʔa, ya laʈīf, w bállaš min b3īd: finyānūs, ya finyānūs!'
+  en: 'When His Honour saw the tree withered, he came to me in a state, Lord! And he began from a distance: "Finyānūs,
+    Finyānūs!'
+- who: fin
+  ar: 'عْرِف مع مين واقِع، موش كل اللُّحوم بْتِتّاكل! أنا: يا غافِل لك الله. قُلْت الُّه: شو السّيرة؟'
+  tr: '3rif ma3 mīn wēʔi3, mūš kill illuɧūm btittēkal! ána: ya ɣāfil lak álla. ʔílt íllu: šū issīri?'
+  en: Know who you're dealing with! Not every meat can be eaten!" I had no idea, God help me. "What's this about?"
+    I asked.
+- who: fin
+  ar: 'قال: كمان بِتْقول شو السّيرة؟ يبَّسْت لي نصْبة التّوت اللي حدّ مْصَوَّل الكِلْس!'
+  tr: 'ʔāl: kamēn bitʔūl šū issīri? yabbást li náʂbit ittūt -lli ɧádd mʂáwwal ilkíls!'
+  en: '"And you ask what it''s about?" he said. "You''ve killed my mulberry tree by the lime pit!"'
+- who: fin
+  ar: 'قُلْت الُّه: مْنيح، يا عمّي شوف قدَّيْش بِتْريد حقّْها؟'
+  tr: 'ʔílt íllu: mnīɧ, ya 3ámmi šūf ʔaddēš bitrīd ɧáʔʔa?'
+  en: '"All right, uncle," I said. "Tell me how much you want for it."'
+- who: fin
+  ar: 'قال: شوه؟ هَذِهْ ساقيها مِن دِمّاتي، والله والله بْراس كْلَيْب ما بِقْبل.'
+  tr: 'ʔāl: šūh? házih sēʔīya min dimmēti, wálla wálla b-rās kláyb ma bíʔbal.'
+  en: '"What?" he said. "I''ve watered it with my blood! By God, I wouldn''t take Kulayb''s head for it!"'
+- who: fin
+  ar: 'وصار يْفجِّر ويْكبِّر بْكلامُه، الْتكَيْت مِنُّه أنا وصِرْت قول بْفِكْري:'
+  tr: 'w ʂār yfájjir w ykábbir b-kalēmu, ltakáyt mínnu ána w ʂírit ʔūl b-fíkri:'
+  en: 'He began ranting and talking big. I grew uneasy, and thought to myself:'
+- who: fin
+  ar: بْتُطْرُد الشَّيْطان يا صبي وبْتِسْكُت، وَلّا بْتعْمِل لك شي خبْصة توصِّل خْبارْها لآخِر الدّنْيا؟
+  tr: btíʈrud iššayʈān ya ʂábi w btískut, wálla btá3mil lak šī xábʂa twáʂʂil xbāra la-ēxir iddíni?
+  en: '"Will you drive the Devil away, my boy, and keep quiet, or make some mess that the ends of the earth will
+    hear about?"'
+- who: fin
+  ar: صِرْت رَوِّق معُه في الحديث ما كان يِسْكُت. أخيرًا كبسْت الُّه مِن كعْب الدِّسْت،
+  tr: ʂírit ráwwiʔ má3u fi -lɧadīs ma kēn yískut. axīran kabást íllu min ká3b iddíst,
+  en: I tried talking calmly to him; he wouldn't be quiet. In the end I let him have it from the bottom of the pot.
+- who: fin
+  ar: كِبْرِت المسْألة، وصار هُو يْهِدّ وأنا قُدّ، أخيرًا راح اشْتكى للمْدير، وتاني يَوْم جاني طلب،
+  tr: kíbrit ilmásʔali, w ʂār húwwi yhídd w ána ʔídd, axīran rāɧ štáka la-limdīr, w tēni yōm jēni ʈálab,
+  en: The quarrel grew, he storming and I ranting. Finally he went and complained to the district governor, and
+    the next day I got a summons.
+- who: fin
+  ar: 'رُحْنا: أُمُر يا سيدْنا المير. قال: بو موسى مِدّعي عليْك أنّك يبَّسْت الُّه التّوتة قصْدًا.'
+  tr: 'rɧína: úʔmur ya sīdna ilmīr. ʔāl: bu mūsa middá3i 3láyk ánnak yabbást íllu ittūti ʔáʂdan.'
+  en: 'I went: "At your orders, my lord the Emir." "Bu Mūsa charges you with drying up his mulberry tree on purpose,"
+    he said.'
+- who: fin
+  ar: 'قُلْت الُّه: الله يْطوِّل عُمْر أفنْدينا، أنا لنِّي قاصِد ولنِّي مِتْعمِّد،'
+  tr: 'ʔílt íllu: álla yʈáwwil 3úmr afandīna, ána línni ʔāʂid w línni mit3ámmid,'
+  en: '"God lengthen our master''s life!" I said. "I neither meant it nor planned it.'
+- who: fin
+  ar: المسْألة صارِت بْدون قصْد، وبعْد كل ذلِك عْرضْت عليْه حقَّها، ما قِبِل، وصار يْكبِّر بْكلامُه ويْهينْني.
+  tr: ilmásʔali ʂārit bdūn ʔáʂd, w bá3d kill zēlik 3ráɖt 3láy ɧáʔʔa, ma ʔíbil, w ʂār ykábbir b-kalēmu w yhīnni.
+  en: It happened by accident, and even so I offered him its price. He refused, talked big and insulted me."
+- who: fin
+  ar: 'قال: عِنْدُه شهادات عليْك بأنّك مِتْقصِّد بْعملك.'
+  tr: 'ʔāl: 3índu šahēdēt 3láyk bi-ánnak mitʔáʂʂid b-3ámalak.'
+  en: '"He has testimonies against you that you did it deliberately," he said.'
+- who: fin
+  ar: 'أنا ساعِتْها فار دمّي لأنّي ما فيي طيق الزّور، قُمْت صِرْت فلِّت بِالحكي وقول:'
+  tr: 'ána sē3íta fār dámmi laʔánni ma fíyyi ʈīʔ izzūr, ʔímt ʂírit fállit bi-lɧáki w ʔūl:'
+  en: 'At that my blood boiled, for I can''t stand false witness, and I started letting my tongue go:'
+- who: fin
+  ar: شو هدا يا هو؟ شو هالحُكْم اللي صايِر كلُّه مرامات؟
+  tr: šū háda ya hū? šū ha-lɧúkum -lli ʂāyir kíllu marāmēt?
+  en: '"What is this? What kind of government is it that''s become nothing but personal favours?'
+- who: fin
+  ar: رِجّال مِتْل بو موسى خِرْفان بدّْهُن يْنفّدوا لُه مراماتُه ويْخرّْبوا بَيْتي! مِنْشان توتة!
+  tr: rijjēl mítl bu mūsa xirfēn báddhun ynáffdu lu marāmētu w yxárrbu bēti! minšēn tūti!
+  en: A senile old man like Bu Mūsa, and they want to do his will for him and ruin my house! For a mulberry tree!
+- who: fin
+  ar: ما بقى في عدْل ولا دِمّة ولا دين بْهالكَوْن! يا محْلى بْلاد الغُرْبة!
+  tr: ma báʔa fī 3ádl wála dímmi wála dīn b-ha-lkáwn! ya máɧla blēd ilɣírbi!
+  en: There's no justice, no conscience, no religion left in this world! How sweet foreign lands are!
+- who: fin
+  ar: مِنْشان نصْبة توت ما بْتِسْوا قِرْش بدّْهُن يْجُرّونا عالمحاكِم!
+  tr: minšēn náʂbit tūt ma btíswa ʔírš báddhun yjirrūna 3a-lmaɧākim!
+  en: Over a mulberry tree not worth a piastre, they want to drag us through the courts!"
+- who: fin
+  ar: لمَّن سِمِع كلامي عمَّك المْدير صار يِبْلع بْريقُه؛ لأنُّه عُمْرُه ما سِمِع مِتْلُه مِن وَقْت اللي خِلِق،
+  tr: lámman sími3 kalēmi 3ámmak limdīr ʂār yíbla3 b-rīʔu; laʔánnu 3úmru ma sími3 mítlu min wáʔt -lli xíliʔ,
+  en: When our friend the governor heard my words he started swallowing hard, for he'd never heard the like since
+    he was born.
+- who: fin
+  ar: وغَيْر كِلْمة سيدْنا وأفنْدينا وعبْد سعادِتْكُم ما كان يِسْمع.
+  tr: w ɣēr kílmit sīdna w afandīna w 3ábd sa3ādítkum ma kēn yísma3.
+  en: All he ever heard was "my lord", "our master" and "Your Excellency's slave".
+- who: fin
+  ar: كِبْرِت المسْألة معُه، وحالًا طِلِع مضْبطة وقال إنّي هِنْتُه وهِنْت الحْكومة والمُتْصرِّف،
+  tr: kíbrit ilmásʔali má3u, w ɧālan ʈíli3 máɖbaʈa w ʔāl ínni híntu w hínt liɧkūmi w ilmutʂárrif,
+  en: He took it very badly. At once a report was drawn up, saying that I had insulted him, the government and the
+    Mutasarrif.
+- who: fin
+  ar: وكبّر المسْألة قدّ ما بيريد، وما مضى يَوْمَيْن إلّا وجاني الطّلب مِن بْتِدّين راْسًا.
+  tr: w kábbar ilmásʔali ʔádd ma birīd, w ma máɖa yawmēn ílla w jēni iʈʈálab min btiddīn ráʔsan.
+  en: He blew it up as much as he liked, and within two days I got a summons straight from Beiteddine.
+- who: fin
+  ar: 'قُلْت: وا لَوْ! مِن بْتِدّين الطّلب! قَوام وَصّلوه لبْتِدّين!'
+  tr: 'ʔílit: wa láw! min btiddīn iʈʈálab! ʔawēm waʂʂlū la-btiddīn!'
+  en: '"Come now!" I said. "A summons from Beiteddine! They were quick to take it to Beiteddine!"'
+- who: fin
+  ar: أنا كِنْت مْفكِّر بْتِنْقضي المسْألة عِنْد القايمْقام، وشوف وَيْن بْتِدّين ووَيْن كفْر شلَّح.
+  tr: ána kínit mfákkir btinʔáɖi ilmásʔali 3ind ilʔāymʔām, w šūf wēn btiddīn w wēn káfr šállaɧ.
+  en: I'd thought the matter would be settled at the sub-governor's. And look how far Beiteddine is from Kfar Shallaḥ!
+- who: fin
+  ar: هدّي، كان بِتْهدّي يا فِنْيانوس، والمسْألة ما مِنْها مهْرب. “حاكْمك وربّك؟”
+  tr: háddi, kēn bitháddi ya finyānūs, w ilmásʔali ma mínna máhrab. "ɧākmak w rábbak?"
+  en: Calm down? You should have calmed down before, Finyānūs. There was no way out. "Your ruler or your Lord?"
+    as they say.
+- who: abu
+  ar: الله يْخلّيك يا فِنْيانوس، لا بقى تِلْفُظ هاللفْظة تاني خطْرة قِدّامي لأنّي بِتْظنْطر مِنْها. شو حاكْمك وربّك؟
+  tr: álla yxallīk ya finyānūs, la báʔa tílfuʐ ha-lláfʐa tēni xáʈra ʔiddēmi laʔánni bitʐánʈar mínna. šū ɧākmak w
+    rábbak?
+  en: Please, Finyānūs, never say that phrase in front of me again, it makes me shudder. What do you mean, "your
+    ruler or your Lord"?
+notes:
+- line: 2
+  at: 1
+  text: '{نبز|nábaz} it cropped up, it sprouted.'
+- line: 3
+  at: 5
+  text: '{شِلْش|šílš}, plural {شْلوش|šlūš}: root.'
+- line: 3
+  at: 7
+  text: '{توت|tūt} mulberry. Its leaves fed the silkworms: it was the wealth of Mount Lebanon, so the matter is
+    not so small.'
+- line: 5
+  at: 7
+  text: '"Not every meat can be eaten": I am a tough morsel.'
+- line: 5
+  at: 11
+  text: '{يا غافِل لك الله|ya ɣāfil lak álla} "you who know nothing, God is with you": I suspected nothing. Still
+    said.'
+- line: 8
+  at: 10
+  text: '{راس كْلَيْب|rās kláyb}: the old epic again (chapter 12). No price on earth is enough.'
+- line: 10
+  at: 10
+  text: '{خبْصة|xábʂa} a mess, a mix-up; {خبّص|xábbaʂ} he made a mess of things.'
+- line: 11
+  at: 14
+  text: '{دِسْت|díst} a big copper cauldron. "From the bottom of the pot": the thickest part, with nothing held
+    back.'
+- line: 13
+  at: 5
+  text: '{المير|ilmīr} the emir: the title of the governor. The {مْدير|mdīr} was the head of a small district.'
+- line: 14
+  at: 8
+  text: '{لنِّي… ولنِّي|línni… w línni} neither am I… nor am I: an old mountain form for {ماني|mēni}.'
+- line: 18
+  at: 10
+  text: '{مرام|marām} wish, aim: government by favours.'
+- line: 19
+  at: 5
+  text: '{خِرْفان|xirfēn} senile: the word used for his aunt in the last chapter.'
+- line: 20
+  at: 6
+  text: '{دِمّة|dímmi} conscience, honour.'
+- line: 20
+  at: 13
+  text: '{غُرْبة|ɣírbi} living far from home. For once he calls it sweet.'
+- line: 23
+  at: 1
+  text: '{ما… غَيْر|ma… ɣēr} nothing but: here, turned round.'
+- line: 24
+  at: 6
+  text: '{مضْبطة|máɖbaʈa} official report, record.'
+- line: 24
+  at: 12
+  text: '{المُتْصرِّف|ilmutʂárrif} the governor of Mount Lebanon, a Christian appointed by the Sultan (1861–1915).
+    His summer seat was the palace of Beiteddine, {بْتِدّين|btiddīn}.'
+- line: 26
+  at: 2
+  text: '{وا لَوْ|wa láw}: here the origin of {وَلَوْ|waláw} can still be seen, in two words.'
+- line: 27
+  at: 7
+  text: '{قايمْقام|ʔāymʔām} the head of a larger district. A title still used in Lebanon.'
+- line: 28
+  at: 10
+  text: '{حاكْمك وربّك|ɧākmak w rábbak}: the powerful man acts as your god. Abu l-Ajrān hates the saying, and the
+    next chapters explain why.'

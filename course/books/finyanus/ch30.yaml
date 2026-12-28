@@ -1,0 +1,163 @@
+n: 30
+title:
+  en: Finyānūs and Imm Mūsa mourn Abu l-Ajrān
+  ar: ندْب فِنْيانوس وأمّ موسى لأبو الأجْران
+  tr: nádb finyānūs w imm mūsa la-ábu -lajrān
+setting: The last chapter. The lament begins for one man, and ends up being for another.
+dialogue:
+- who: fin
+  ar: آه يا أمّ موسى، هلَّق كان عمَّال يْحاكينا، ما قاوي قدّ سْكفّة بْقرْية.
+  tr: āh ya imm mūsa, hállaʔ kēn 3ammēl yɧēkīna, ma ʔāwi ʔádd skáffi b-ʔáryi.
+  en: Oh, Imm Mūsa, just now he was talking to us, as solid as a doorstep in a village!
+- who: fin
+  ar: آه، لا تْحاسْبي عليَّ بدِّي حَوْرِب لُه شْوَيّة.
+  tr: āh, la tɧēsbi 3láyyi báddi ɧáwrib lu šwáyyi.
+  en: Oh, don't hold it against me, I want to chant for him a little.
+- who: fin
+  ar: وَيْن صنْدك وَيْن نَيْرك؟ وَيْن جْرابك للبْدار؟ وحِسّ معْدورك يِخْبُط تحْت في كعْب الكْسار!
+  tr: wēn ʂándak wēn náyrak? wēn jrābak la-libdār? w ɧíss ma3dūrak yíxbuʈ táɧt fi ká3b likšār!
+  en: '"Where is your plough-pole, where is your yoke? Where is your bag of seed? And the sound of your hoe striking,
+    down at the foot of the terraces!"'
+- who: fin
+  ar: باطِل عليْك يا ابو الاجْران، يا حُرْقِة قلْبي عليْك يا روحي. يا دِلّ النّزالة مِن بعْدك! يا مْسلّينا يا مُؤانِسْنا!
+  tr: bāʈil 3láyk ya ábu -lajrān, ya ɧírʔit ʔálbi 3láyk ya rūɧi. ya díll innzēli min bá3dak! ya msallīna ya muʔēnísna!
+  en: It's not right, Abu l-Ajrān! How my heart burns for you, my dear! Woe to the colony without you, you who amused
+    us, you who kept us company!
+- who: imm
+  ar: حاج تفْحش كافِنْيانوس بُكْرة بْتُبْرُك، يْعوِّضْنا بْسلامْتك.
+  tr: ɧēj táfɧaš ka-finyānūs búkra btíbruk, y3awwíɖna b-salēmtak.
+  en: Stop sobbing, Finyānūs, you'll collapse. May God make it up to us by keeping you well.
+- who: fin
+  ar: دخْلِك يا أمّ موسى، اعْمْلي مِن قيمْتُه ونْدبي لك شي ندْبة تْكون عا خاطْرِك، تْكون تْبكّي الصّْخور.
+  tr: dáxlik ya imm mūsa, á3mli min ʔīmtu w ndíbi lak šī nádbi tkūn 3a xāʈrik, tkūn tbákki liʂʂxūr.
+  en: 'Please, Imm Mūsa, do him honour: chant some lament to your own liking, one to make the rocks weep.'
+- who: imm
+  ar: واجْبة. ناوِلْني نِقْطة مُوَيّ تا بِلّ ريقي!
+  tr: wējbi. nēwílni níʔʈit muwáyy ta bíll rīʔi!
+  en: It's my duty. Hand me a drop of water to wet my throat!
+- who: imm
+  ar: “يا سيدي ويا ابن السّيد، مْسافِر والبْلاد بْعيد، بنْطلون ما أخدْتوا، وإيْش بْتِلْبْسوا عالعيد؟”
+  tr: '"ya sīdi w ya bn issīd, msēfir w liblēd b3īd, banʈalōn ma axádtu, w ēš btílbsu 3a-l3īd?"'
+  en: '"My lord, O son of my lord, you''re travelling, and the land is far. You''ve taken no trousers. What will
+    you wear for the feast?"'
+- who: imm
+  ar: رِدّ عليَّ يا فِنْيانوس رِدّ!
+  tr: rídd 3láyyi ya finyānūs rídd!
+  en: Answer me, Finyānūs, answer!
+- who: fin
+  ar: يا سيدي ويا ابن السّيد، مْسافِر والبْلاد بْعيد، محْشي ما خدْتوا معْكُم، وإيْش بْتاكْلوا عالعيد؟
+  tr: ya sīdi w ya bn issīd, msēfir w liblēd b3īd, máɧši ma xádtu má3kum, w ēš btēklu 3a-l3īd?
+  en: My lord, O son of my lord, you're travelling, and the land is far. You've taken no stuffed vegetables. What
+    will you eat for the feast?
+- who: imm
+  ar: قوم مشّي وتْمشّى، وحَيِّد صَوْبْنا تْمسّى، سلِّم لي عا بو موسى، وسلِّم دخْلك لا تِنْسى!
+  tr: ʔūm mášši w tmášša, w ɧáyyid ʂáwbna tmássa, sállim li 3a bu mūsa, w sállim dáxlak la tínsa!
+  en: Rise, walk and stroll along, turn our way at evensong. Greet Bu Mūsa for me there, greet him, please, and
+    don't forget!
+- who: imm
+  ar: آه يا حسِرْتي عليْك يا بو موسى، يا مْدلِّلْني يا بو موسى، ويا مْنيِّظْني يا بو مُوّوس!
+  tr: āh ya ɧasírti 3láyk ya bu mūsa, ya mdallílni ya bu mūsa, w ya mnayyíʐni ya bu muwwūs!
+  en: Oh, how I grieve for you, Bu Mūsa! You who spoiled me, Bu Mūsa, you who cherished me, Bu Muwwūs!
+- who: fin
+  ar: هُو هُو! كِنّا بْواحد صِرْنا بِتْنَيْن. شو جابُه عا بالِك؟ هلَّق المرْحوم صار لُه عِشْرين سِنة مَيِّت.
+  tr: hū hū! kínna b-wāɧad ʂírna b-tnēn. šū jēbu 3a bēlik? hállaʔ ilmarɧūm ʂár lu 3išrīn síni máyyit.
+  en: Hey, hey! We had one, now we have two! What made you think of him? The poor man's been dead for twenty years.
+- who: imm
+  ar: آه، كيف ما بدُّه يِجي عا بالي؟ بْزمانُه ما قال لي كِلْمة تِكْسُر بْخاطْري، ولا يَوْم رافِع إيدُه عليَّ، يا
+    حسِرْتي على هاك الشَّوارِب.
+  tr: āh, kīf ma báddu yíji 3a bēli? b-zamēnu ma ʔál li kílmi tíksur b-xāʈri, wála yōm rāfi3 īdu 3láyyi, ya ɧasírti
+    3ála hāk iššawērib.
+  en: Oh, how could I not think of him? In all his life he never said a word to hurt me, and never once raised his
+    hand to me. Oh, how I miss that moustache!
+- who: fin
+  ar: الله يِرْحمُه! حاجة بقى، بُكْرة تِسْخني، شو بيعود يِنْفعِك بو موسى وبو قوسى؟
+  tr: álla yírɧamu! ɧēji báʔa, búkra tísxani, šū bi3ūd yínfa3ik bu mūsa w bu ʔūsa?
+  en: God rest him! Enough now, you'll make yourself ill, and then what good will Bu Mūsa or Bu Qūsa do you?
+- who: imm
+  ar: آه يا دِلّي، لَوْ بْتَعْرِف كيف كانِت مَوْتْتُه، يا حُرْقِة قلْبي عليْه، مات عا درْب مار موسى،
+  tr: āh ya dílli, law btá3rif kīf kēnit mawtítu, ya ɧírʔit ʔálbi 3láy, mēt 3a dárb mār mūsa,
+  en: Oh, woe is me, if you knew how he died! How my heart burns for him! He died on the road to Saint Moses,
+- who: imm
+  ar: 'ولمَّن رُحْنا تا نْجيبُه صِرْنا نِنْدُبُه ونْقول لُه:'
+  tr: 'w lámman rɧína ta njību ʂírna níndubu w nʔúl lu:'
+  en: 'and when we went to bring him back, we chanted for him, saying:'
+- who: imm
+  ar: “يا درْب مار موسى، ويا قْليلِة الهيْبة! خدْتي أبو موسى، هالكامِل الشّيْبة.”
+  tr: '"ya dárb mār mūsa, w ya ʔlīlit ilháybi! xádti ábu mūsa, ha-lkēmil iššáybi."'
+  en: '"O road of Saint Moses, O road without shame! You''ve taken Abu Mūsa, white-haired and without blame."'
+- who: fin
+  ar: يا وَيْلاه! يا حالاه! ما بْقاش تْبطِّل أمّ موسى. هلَّق جا عا بالِك بْهالحشْرة؟ حاجة ندْب وبِكي،
+  tr: ya waylēh! ya ɧālēh! ma bʔāš tbáʈʈil imm mūsa. hállaʔ jē 3a bēlik b-ha-lɧášra? ɧēji nádb w bíki,
+  en: Oh dear, oh dear! Imm Mūsa isn't going to stop. You had to think of him now, at a time like this? Enough lamenting
+    and weeping!
+- who: fin
+  ar: قومي تا نْشوف شو بدّْنا نعْمِل، هلَّق بْيِجوا النّاس. ياللّه يا عَيْني ياللّه،
+  tr: ʔūmi ta nšūf šū báddna ná3mil, hállaʔ byíju innēs. yálla ya 3áyni yálla,
+  en: Get up, let's see what we have to do. People will be here any moment. Come on, dear, come on,
+- who: fin
+  ar: سلّْمي أمْرِك لله، وإنْتي ما بدِّك مَن يِكْسُر عليْكِ، تُقْبُري اللي خلَّفوك! هلَّق كِنْتي عن تِكْسْري عليَّ.
+  tr: sállmi ámrik la-llēh, w ínti ma báddik man yíksur 3láyki, tíʔburi -lli xallafūk! hállaʔ kínti 3an tíksri 3láyyi.
+  en: put yourself in God's hands. You don't need anyone to comfort you, bless you! Just now it was you comforting
+    me.
+- who: fin
+  ar: وَالَوْ، قومي غسّْلي وِجِّك، كلّْنا ماشْيين عا درْب مار موسى. ياللّه تا نْشوف المرْحوم شو قايِل بْوَصيّْتُه.
+  tr: waláw, ʔūmi ɣássli wíjjik, kíllna mēšyīn 3a dárb mār mūsa. yálla ta nšūf ilmarɧūm šū ʔāyil b-waʂíyytu.
+  en: Come now, get up and wash your face. We're all walking on the road to Saint Moses. Come, let's see what the
+    dear departed says in his will.
+notes:
+- line: 1
+  at: 12
+  text: '{سْكفّة|skáffi} a doorstep or lintel: the picture is of something solid. The whole line is not certain.'
+- line: 2
+  at: 6
+  text: '{حَوْرب|ɧáwrab} he sang a {حورابة|ɧōrāba}, a rhythmic chant led by one voice for weddings, battles and
+    funerals.'
+- line: 3
+  at: 2
+  text: '{صِنْد|ʂind} and {نير|nīr} are parts of the ox-plough, {جْراب|jrāb} the seed bag, {معْدور|ma3dūr} a big
+    hoe: he mourns the emigrant as a farmer of the mountain.'
+- line: 4
+  at: 14
+  text: '{نزالة|nzēli} the colony: what the emigrants called their community in Brazil.'
+- line: 5
+  at: 6
+  text: '{يْعوِّضْنا بْسلامْتك|y3awwíɖna b-salēmtak}: a formula of condolence: may your health be our compensation.'
+- line: 8
+  at: 9
+  text: '{بنْطلون|banʈalōn} trousers, European dress: a Lebanese of 1900 travelled in {شِرْوال|širwēl}.'
+- line: 10
+  at: 9
+  text: 'To the trousers of Imm Mūsa, Finyānūs answers with stuffed vegetables: his aunt has left her mark.'
+- line: 11
+  at: 6
+  text: '{حَيِّد|ɧáyyid} turn aside, come round our way. The lament has quietly become a message to her own husband.'
+- line: 12
+  at: 14
+  text: '{مْدلِّلْني|mdallílni} who spoiled me. The next verb is rare, and {مُوّوس|muwwūs} is a pet form of Mūsa,
+    for the rhyme.'
+- line: 13
+  at: 4
+  text: 'The words of the hen-coop quarrel in chapter 19: we had one trouble, and now we have two.'
+- line: 14
+  at: 14
+  text: '{كسر بْخاطْرُه|kásar b-xāʈru} he hurt his feelings.'
+- line: 15
+  at: 13
+  text: '{بو موسى وبو قوسى|bu mūsa w bu ʔūsa}: a rhyme to say "that sort of person", like the echo with m-.'
+- line: 18
+  at: 12
+  text: '{هَيْبة|háybi} awe, respect; {شَيْبة|šáybi} white hair. {يا قْليلِة الهيْبة|ya ʔlīlit ilháybi} "you who
+    have little respect", to the road.'
+- line: 19
+  at: 6
+  text: '{ما بْقاش|ma bʔāš} no longer, with the {ـش|-š} of negation, still heard in the south and in the mountains.'
+- line: 19
+  at: 14
+  text: '{حشْرة|ɧášra} a tight corner, a rush.'
+- line: 21
+  at: 16
+  text: '{كسر على|kásar 3ála}: here "to comfort": read from the context.'
+- line: 22
+  at: 8
+  text: '"The road of Saint Moses": where her husband died, and where we are all going. The book ends without telling
+    us what is in the will.'

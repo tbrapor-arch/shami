@@ -1,0 +1,191 @@
+n: 25
+title:
+  en: The laments, and the burial of Imm Sakḥa
+  ar: ندْب النِّسْوان وفِنْيانوس لأمّ سكْحا ودفْن المرْحومة
+  tr: nádb inniswēn w finyānūs la-ímm sákɧa w dáfn ilmarɧūmi
+setting: A village funeral. Even now, nothing about Imm Sakḥa is simple.
+dialogue:
+- who: fin
+  ar: 'واللي زادْني بِكي وعْياط ندْب النِّسْوان، كان في هَوْني واحْدة صَوْتْها طيِّب وبلَّشِت:'
+  tr: 'w -lli zēdni bíki w 3yāʈ nádb inniswēn, kēn fī háwni wáɧdi ʂáwta ʈáyyib w bállašit:'
+  en: 'What made me cry and wail even more was the women''s lament. There was one there with a fine voice, and she
+    began:'
+- who: fin
+  ar: وَيْنِك رايْحة يا لابْسة الموضة، ووَيْنِك رايْحة واليَوْم ممْروضة!
+  tr: wēnik rāyɧa ya lēbsi -lmūɖa, w wēnik rāyɧa w ilyōm mamrūɖa!
+  en: '"Where are you going, you who wear the fashion? Where are you going, and today you''re ill?"'
+- who: fin
+  ar: شْوَيّة إجِت الرّْجال وطلَّعوني لبرّا، واجْتمعِت أهْل الضَّيْعة تا تاخُد بْخاطِري،
+  tr: šwáyyi íjit lirjēl w ʈalla3ūni la-bárra, w jtáma3it áhl iɖɖáy3a ta tēxud b-xāʈiri,
+  en: Presently the men came and took me outside. The villagers gathered to offer me their condolences;
+- who: fin
+  ar: واسْطفِّت هالعالم وقَوْقزوا عالحْجار قِدّام البَيْت،
+  tr: w sʈáffit ha-l3ālam w ʔawʔázu 3a-liɧjār ʔiddēm ilbēt,
+  en: people lined up and squatted on the stones in front of the house.
+- who: fin
+  ar: والعادة كل ساعْتَيْن تْلاتة بيقوموا أهْل الميِّت بيعدّْدوه، قُمْت أنا وصِرْت أتْلَوّى، وقام كام واحد معي،
+  tr: w il3ādi kill sē3tēn tlēti biʔūmu áhl ilmáyyit bi3áddidū, ʔímt ána w ʂírit atláwwa, w ʔām kām wāɧad má3i,
+  en: It's the custom that every two or three hours the family of the dead get up and mourn aloud. I got up, writhing
+    with grief, and a few others got up with me.
+- who: fin
+  ar: 'ووْصِلْت لقِدّام عمْتي وبلَّشْت: يا أمّ سكْحة العتّ ويا مَوْتة السّتّ ويا عمْتي!'
+  tr: 'w wʂílt la-ʔiddēm 3ámmti w ballášt: ya ímm sákɧit il3átt w ya máwtit issítt w ya 3ámmti!'
+  en: 'I came before my aunt and began: "O Imm Sakḥa, O death of a lady, O my aunt!'
+- who: fin
+  ar: يا دِلِّي مِن بعْدِك يا عمْتي! مين بدُّه يِجْلي لي الصّْحون مِن بعْدِك يا روحي؟!
+  tr: ya dílli min bá3dik ya 3ámmti! mīn báddu yíjli li liʂʂɧūn min bá3dik ya rūɧi?!
+  en: Woe is me without you, aunt! Who will wash my plates for me now, darling?
+- who: fin
+  ar: مين بعْد بيشيل لي الوَتّاب مِن بعْدِك يا خَيْتي؟! مين بعْد بدُّه يْسِدّ لي القِنّ مِن بعْدِك يا عمْتي؟!
+  tr: mīn bá3d bišíl li ilwattēb min bá3dik ya xáyti?! mīn bá3d báddu ysídd li lʔínn min bá3dik ya 3ámmti?!
+  en: Who will clear up the mattresses for me now, my dear? Who will close the hen-coop for me now, aunt?!"
+- who: fin
+  ar: والخُلاصة مِن هالتّعْديد المُهِمّ، قول أخدوني لبرّا مْهدّْييني على الجنْبَيْن،
+  tr: w ilxulāʂa min ha-tta3dīd ilmuhímm, ʔūl axadūni la-bárra mhaddyīni 3ála -ljanbēn,
+  en: To make a long and important lament short, they led me outside, calming me on both sides,
+- who: fin
+  ar: وأنا أرْتمي كلّْني سَوا على هالنّاس وهِنّ يِسْنُدوني تا بكيت الصّْخور.
+  tr: w ána irtími kíllni sáwa 3ála ha-nnēs w hínn yisnudūni ta bakkēt liʂʂxūr.
+  en: while I threw myself bodily on people and they held me up, until the very rocks wept.
+- who: fin
+  ar: ما إجا العصْر إلّا واسْتعدّوا النّاس للدّفْن، وجات الخَوارْنة والقُسُس، وجابوا النّعْش وحطّوها فيه ومْشينا،
+  tr: ma íja il3áʂr ílla w sta3áddu innēs la-ddáfn, w jēt ilxawērni w ilʔúsus, w jēbu inná3š w ɧaʈʈūwa fī w mšīna,
+  en: By mid-afternoon people were ready for the burial. The parish priests and the clergy came, the coffin was
+    brought, she was put in it, and we set out.
+- who: fin
+  ar: 'وإجوا الشّباب حملوها عالرّاحات، ما مِشْيوا شْوَي إلّا وصاروا يْطحّْلوا: عمّي! ليْش تْقيل النّعْش؟ أمّ سكْحا
+    موش ناصْحة!'
+  tr: 'w íju iššabēb ɧamalūwa 3a-rrāɧāt, ma míšyu šwáyy ílla w ʂāru yʈáɧɧlu: 3ámmi! lēš tʔīl inná3š? imm sákɧa mūš
+    nāʂɧa!'
+  en: 'The young men came and carried her high on their palms. They''d gone only a little way when they began to
+    gasp: "Man! Why is the coffin so heavy? Imm Sakḥa isn''t fat!"'
+- who: fin
+  ar: يِمْشوا شْوَي ويْقصّْروا، احْتارِت العالم بْها الأمْر!
+  tr: yímšu šwáyy w yʔáʂʂru, ɧtārit il3ālam b-ha ilʔámr!
+  en: They'd go a bit and stop. Everyone was puzzled.
+- who: fin
+  ar: قول بعْد الجهْد الجهيد وْصِلْنا عالمقْبرة، نزّلوا النّعْش وفتحوه،
+  tr: ʔūl bá3d iljáhd iljahīd wʂílna 3a-lmáʔbara, názzalu inná3š w fataɧū,
+  en: So, after the greatest effort we got to the graveyard. They put the coffin down and opened it,
+- who: fin
+  ar: وكانوا يْلاقوا أرْبع خمْس حْجار مِن الجْحار الكْبار اللي ما بْيِنْقُص الواحد عن العِشْرين رِطْل،
+  tr: w kēnu ylēʔu árba3 xáms ɧjār min lijɧār likbār -lli ma byínʔuʂ ilwāɧad 3an il3išrīn ríʈl,
+  en: and there they found four or five stones, big ones, none less than twenty raṭls!
+- who: fin
+  ar: مين حطّ الحْجار، ما مين؟ صارِت الشّباب تْشقِّع وتْسِبّ مدْري أيّا ابن قدّيسة عِمِل هالعمْلة،
+  tr: mīn ɧáʈʈ liɧjār, ma mīn? ʂārit iššabēb tšáʔʔi3 w tsíbb mádri áyya ibn ʔaddīsi 3ímil ha-l3ámli,
+  en: Who had put the stones in? Who indeed? The young men started cursing whichever son of a saint had done such
+    a thing,
+- who: fin
+  ar: ولَوْلا ما تْدخّل الخَوارْنة بِالنّصّ كانِت عِلْقِت مْنيح.
+  tr: w láwla ma tdáxxal ilxawērni bi-nnúʂʂ kēnit 3ílʔit mnīɧ.
+  en: and if the priests hadn't stepped in, there'd have been a fine fight.
+- who: fin
+  ar: الله يِرْحمْها، بْحَياتْها وبْمماتْها بِتْعلِّق الخبيط.
+  tr: álla yirɧáma, b-ɧayēta w b-mamēta bit3álliʔ ilxabīʈ.
+  en: 'God rest her: in life and in death, she started brawls.'
+- who: fin
+  ar: قول يا أفنْدُم دفنوها ورِجِع كل مَن عا بَيْتُه، وإجوا الخَوارْنة شالوا البْخور، وحْياتك الباقْية!
+  tr: ʔūl ya afándim dafanūwa w ríji3 kill man 3a bētu, w íju ilxawērni šēlu libxūr, w ɧyētak ilbēʔyi!
+  en: So, sir, they buried her and everyone went home. The priests came and burnt the incense, and may you live
+    long!
+- who: fin
+  ar: وانْتهِت الحَوادِث بْمَوْتِتْها؛ لإن النّاس دخْلِت بَيْني وبَيْن بو موسى ونهوا الخِلاف اللي بَيْنْنا.
+  tr: w ntáhit ilɧawēdis b-mawtíta; la-ínn innēs dáxlit báyni w bēn bu mūsa w náhu ilxilēf -lli baynna.
+  en: With her death, the troubles ended too, because people stepped in between me and Bu Mūsa and settled the dispute
+    between us.
+- who: abu
+  ar: صحّ الباقي، شو وَرّْتِت لك المرْحومة؟
+  tr: ʂáɧɧ ilbēʔi, šū wárratit lak ilmarɧūmi?
+  en: My condolences. What did the dear departed leave you?
+- who: fin
+  ar: الله لا يِكْسُر حدا. وَرّْتِت بابوج جْديد بعْدُه ما تْغبّر، وكارة اللي بيخِبْزوا فيها عالتّنّور،
+  tr: álla la yíksur ɧáda. wárratit bēbūj jdīd bá3du ma tɣábbar, w kāra -lli bixíbzu fīya 3a-ttannūr,
+  en: God ruin nobody! She left a new pair of slippers, not yet dusty, a pad for baking bread at the oven,
+- who: fin
+  ar: ومسْبحة، وطْواق، ومحْدِلة مار نُهْرا، وكم قِرْش حاطِّتْهُن عِنْد شَيْخ الضَّيْعة،
+  tr: w másbaɧa, w ʈwāʔ, w máɧdalit mār núhra, w kám ʔírš ɧāʈʈíthun 3ind šēx iɖɖáy3a,
+  en: a rosary, some necklaces, Saint Nuhra's roller, and a few piastres she'd left with the village sheikh,
+- who: fin
+  ar: قال مِنْشان طلْعِتْها، وبسّ.
+  tr: ʔāl minšēn ʈal3íta, w báss.
+  en: for her funeral, she said. And that's all.
+- who: abu
+  ar: عيش بْهالنِّعْمة يا فِنْيانوس!
+  tr: 3īš b-ha-nní3mi ya finyānūs!
+  en: Enjoy your fortune, Finyānūs!
+- who: fin
+  ar: أخيرُه عُدْنا رْجِعْنا عا بْتِدّين، وأظْهرْنا للحْكومة الصُّلْحة، صاروا يِمْحكوا فينا،
+  tr: axīru 3ídna rjí3na 3a btiddīn, w aʐhárna la-liɧkūmi iʂʂúlɧa, ʂāru yímɧaku fīna,
+  en: In the end we went back to Beiteddine and showed the authorities that we were reconciled. They started making
+    difficulties;
+- who: fin
+  ar: مابْتِدّين، وأظْهرْنا للحْكومة بدّْهُن يِنْهوا. ليْش؟ في مَن وَراها فتّ، وما كفاهُن اللي حطَّيْناه؟
+  tr: ma-btiddīn, w aʐhárna la-liɧkūmi báddhun yínhu. lēš? fī man warāha fátt, w ma kafēhun -lli ɧaʈʈaynē?
+  en: in Beiteddine they weren't for ending it. Why? Because there was money to be made behind it. Wasn't what we'd
+    paid enough for them?
+- who: abu
+  ar: يعْني حطَّيْت كْتير؟
+  tr: yá3ni ɧaʈʈēt ktīr?
+  en: So you paid a lot?
+notes:
+- line: 1
+  at: 5
+  text: '{ندْب|nádb} the lament for the dead, improvised in rhyme by the women.'
+- line: 2
+  at: 9
+  text: '{الموضة|ilmūɖa} and {ممْروضة|mamrūɖa}: the word "fashion", after all that was said about it in chapter
+    19, comes in for the rhyme.'
+- line: 3
+  at: 11
+  text: '{أخد بْخاطْرُه|áxad b-xāʈru} he offered him condolences; also, he comforted him.'
+- line: 4
+  at: 3
+  text: '{قَوْقز|ʔáwʔaz} he squatted. Still said.'
+- line: 5
+  at: 8
+  text: '{عدّد|3áddad} he enumerated: he lamented the dead by counting their qualities.'
+- line: 6
+  at: 7
+  text: The aunt's name is spelt here with ـة and a rhyme-word, {العتّ|il3átt}, that has no clear sense.
+- line: 8
+  at: 5
+  text: '{وَتّاب|wattēb}: the pile of mattresses folded away by day; read from the context.'
+- line: 11
+  at: 10
+  text: '{قسّيس|ʔassīs}, plural {قُسُس|ʔúsus}: clergymen. {خوري|xūri}, plural {خَوارْنة|xawērni}: parish priests.'
+- line: 12
+  at: 4
+  text: '{راحة|rāɧa} the palm of the hand. The coffin is held up at arm''s length, an honour still given in Lebanon.'
+- line: 12
+  at: 18
+  text: '{ناصِح|nāʂiɧ} fat, plump. In Egypt the same word means clever.'
+- line: 15
+  at: 7
+  text: '{حْجار|ɧjār} and {جْحار|jɧār}, "stones", in the same line: the letters change places in the mountains,
+    and in the text too.'
+- line: 16
+  at: 13
+  text: '{ابن قدّيسة|ibn ʔaddīsi} "son of a saint": politely, for the exact opposite.'
+- line: 17
+  at: 7
+  text: '{عِلْقِت|3ílʔit} "it caught": the fight broke out.'
+- line: 19
+  at: 15
+  text: '{حْياتك الباقْية|ɧyētak ilbēʔyi} "yours is the life that remains": said when announcing a death. Abu l-Ajrān
+    answers {صحّ الباقي|ʂáɧɧ ilbēʔi}.'
+- line: 22
+  at: 6
+  text: '{بابوج|bēbūj} slippers, from Persian through Turkish: French took "babouche" from the same word.'
+- line: 22
+  at: 11
+  text: '{كارة|kāra} the round cushion on which the dough is stretched before it is slapped onto the oven wall.'
+- line: 24
+  at: 3
+  text: '{طلْعة|ʈál3a} "going out": the funeral.'
+- line: 26
+  at: 10
+  text: '{محك|máɧak} he quibbled, he made difficulties.'
+- line: 27
+  at: 1
+  text: The printed text seems to be damaged in this line; the translation goes by the sense.

@@ -1,0 +1,88 @@
+n: 23
+title:
+  en: In the prison of Beiteddine
+  ar: في حبْس بْتِدّين
+  tr: fi ɧábs btiddīn
+setting: Two soldiers take Finyānūs to the governor's seat. The governor of his district has recommended him, in
+  his own way.
+dialogue:
+- who: fin
+  ar: والله الحقّ معك يا ابو الاجْران. الخُلاصة قُمْنا تاني يَوْم ومْشينا مع تْنَيْن عسْكرية.
+  tr: wálla ilɧáʔʔ má3ak ya ábu -lajrān. ilxulāʂa ʔímna tēni yōm w mšīna ma3 tnēn 3askaríyyi.
+  en: By God, you're right, Abu l-Ajrān. In short, we set off next day with two soldiers.
+- who: fin
+  ar: بْقينا يَوْم وشْوَيّة تا وْصِلْنا، وبْوَصِلْتي دخَّلوني عالحبْس
+  tr: bʔīna yōm w šwáyyi ta wʂílna, w b-waʂílti daxxalūni 3a-lɧábs
+  en: It took us a day and a bit to get there, and as soon as I arrived they put me in prison,
+- who: fin
+  ar: لأن حضْرِة مْديرْنا (الله يْطوّل لنا عُمْرُه) باعِت تَوْصية فيّي مِنْشان يْوَجّْبوني.
+  tr: laʔánn ɧáɖrit mdīrna (álla yʈáwwil lána 3úmru) bē3it tawʂíyyi fíyyi minšēn ywajjbūni.
+  en: because our esteemed governor (God prolong his life for us) had sent a recommendation, so that I'd be treated
+    with all honours.
+- who: fin
+  ar: قول، دْخلْنا ونِمْنا هاك الليْلة، وتاني يَوْم قُمْت صِرْت بدّي أعْرِف كيف انْحبسْت هَيْك مِن غَيْر داعي؟
+  tr: ʔūl, dxálna w nímna hāk illáyli, w tēni yōm ʔímt ʂírit báddi á3rif kīf nɧabást hēk min ɣēr dē3i?
+  en: So we went in and slept there that night. Next day I wanted to know how I'd been locked up like that for no
+    reason.
+- who: fin
+  ar: 'ما كان حدا يْقول لي شي. صِرْت قول للسّجّان: يا أفنْدي، اسْتعْلِم لنا عن مسْألِتْنا. ما يْرِدّ.'
+  tr: 'ma kēn ɧáda yʔúl li šī. ʂírit ʔūl la-ssajjēn: ya afándi, stá3lim lána 3an masʔalítna. ma yrídd.'
+  en: Nobody would tell me anything. I said to the jailer, "Sir, find out about our case." No answer.
+- who: fin
+  ar: يا فْلان، يا ناس، كيف العمل؟ صاروا المحابيس يْفهّْموني إنُّه ما في شي بْيِنْقضي مِن غَيْر مصاري.
+  tr: ya flēn, ya nēs, kīf il3ámal? ʂāru ilmaɧābīs yfahhmūni ínnu ma fī šī byinʔáɖi min ɣēr maʂāri.
+  en: '"Mister! People! What''s to be done?" The prisoners explained to me that nothing gets done without money.'
+- who: fin
+  ar: صِرْت كل ما كان أنا بدّي غرض أقْضيه بِالمصاري، وقاعِد بْهالحبْس فِتّ بْهالخيّالة،
+  tr: ʂírit kill ma kēn ána báddi ɣáraɖ iʔɖī bi-lmaʂāri, w ʔā3id b-ha-lɧábs fítt b-ha-lxayyēli,
+  en: So whenever I wanted something, I got it with money, and sat in that prison handing out coins,
+- who: fin
+  ar: وما بْتِقْدر شِرْب نِقْطة مُوَيّ بْدون بُرْطيل، ومتى دفعْت الدّراهِم كل شي حاضِر.
+  tr: w ma btíʔdar šírb níʔʈit muwáyy bdūn birʈīl, w máta dafá3t iddarāhim kill šī ɧāɖir.
+  en: for you can't drink a drop of water without a bribe, and once you've paid, everything is ready.
+- who: fin
+  ar: وتْعوَّدِت النّاس على هالمسائِل كأنّْها لا شي، وبِتْلاقي البُرْطيل مِشْتِغِل مع كل الطّبقات،
+  tr: w t3áwwadit innēs 3ála ha-lmasēʔil kaʔánna la šī, w bitlēʔi ilbirʈīl mištíɣil ma3 kill iʈʈabaʔāt,
+  en: People have got used to it as if it were nothing. You find bribery at work in every class,
+- who: fin
+  ar: بْتِبْتدي مِن العسْكري اللي طرْبوشُه مِن غَيْر شِرّابِه، لحدّ أكْبرْها منْصِب.
+  tr: btibtídi min il3áskari -lli ʈarbūšu min ɣēr širrābi, la-ɧádd akbára mánʂib.
+  en: from the soldier whose tarboosh has no tassel up to the highest office.
+- who: fin
+  ar: 'الخُلاصة: عْمِلْت واسْطة تاطْلِعْت مِن الحبْس،'
+  tr: 'ilxulāʂa: 3mílt wāsʈa ta-ʈlí3t min ilɧábs,'
+  en: In short, I found somebody with influence and got out of prison,
+- who: fin
+  ar: ولكِن بْقيت تحْت المُراقبة مِنْتِظِر ميعاد الدّعْوى، اللي الله بْيَعْرِف أَيْمْتِن بِتْكون.
+  tr: wa-lēkin bʔīt táɧt ilmurāʔabi mintíʐir mī3ād iddá3wa, -lli álla byá3rif áymtin bitkūn.
+  en: but I remained under surveillance, waiting for the date of the trial, and God only knew when that would be.
+notes:
+- line: 1
+  at: 14
+  text: '{عسْكري|3áskari} soldier, plural {عسْكرية|3askaríyyi}. There were no separate police in the countryside.'
+- line: 3
+  at: 9
+  text: '{تَوْصية|tawʂíyyi} a recommendation; {وَجّب|wájjab} he honoured a guest as is due. All ironic.'
+- line: 4
+  at: 4
+  text: '{هاك|hāk} that: the old form of {هَيْداك|haydēk}.'
+- line: 6
+  at: 14
+  text: '{انْقضى|nʔáɖa} it was settled, it got done.'
+- line: 7
+  at: 13
+  text: '{خيّال|xayyēl} horseman. {الخيّالة|ilxayyēli} may be the English sovereign, with Saint George on horseback:
+    the exact sense is not certain. {فتّ|fatt} he scattered (money).'
+- line: 8
+  at: 7
+  text: '{بُرْطيل|birʈīl} a bribe. Still the everyday word, unfortunately.'
+- line: 10
+  at: 8
+  text: '{شِرّابة|širrābi} tassel. A soldier too poor to have one on his tarboosh.'
+- line: 11
+  at: 3
+  text: '{واسْطة|wāsʈa} connections, string-pulling: "the means" to get anything done. If you learn one word from
+    this chapter…'
+- line: 12
+  at: 11
+  text: '{أَيْمْتِن|áymtin} when, as in chapter 8. Now {أيْمتى|áymta}.'

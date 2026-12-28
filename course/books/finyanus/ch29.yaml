@@ -1,0 +1,126 @@
+n: 29
+title:
+  en: The death of Abu l-Ajrān
+  ar: مَوْت أبو الأجْران
+  tr: máwt ábu -lajrān
+setting: The will is written.
+dialogue:
+- who: fin
+  ar: عْوافي! كيفك هلَّق؟ إنْشالله مِرْتاح؟
+  tr: 3wēfi! kīfak hállaʔ? nšálla mirtāɧ?
+  en: Good health to you! How are you now? Better, I hope?
+- who: abu
+  ar: شو بدّي أرْتاح؟ قرِّب تا بوسك ووَدّْعك. وخود يا فِنْيانوس، هَيْدي وَصيّْتي،
+  tr: šū báddi irtāɧ? ʔárrib ta būsak w wádd3ak. w xūd ya finyānūs, háydi waʂíyyti,
+  en: Better? Come close, so I can kiss you and say goodbye. And take this, Finyānūs, this is my will.
+- who: abu
+  ar: بعْد مَوْتي بْنُصّ ساعة افْتحْها واقْراها واعْمِل بْموجِبْها مِن غَيْر زْيادة ولا نِقْصان.
+  tr: bá3d máwti b-núʂʂ sē3a ftáɧa w ʔrāya w í3mil b-mūjíba min ɣēr zyēdi wála niʔʂān.
+  en: Half an hour after my death, open it, read it, and do as it says, nothing more and nothing less.
+- who: fin
+  ar: أمْرك.
+  tr: ámrak.
+  en: As you wish.
+- who: abu
+  ar: آه يا عدْرا دخْلِك! يا مار شعْيا تْضرَّع لأجْلي، آه يا أمّ موسى ويا فِنْيانوس صلّوا مِنْشاني
+  tr: āh ya 3ádra dáxlik! ya mār šá3ya tɖárra3 la-ájli, āh ya imm mūsa w ya finyānūs ʂállu minšēni
+  en: O Virgin, help me! Saint Isaiah, plead for me! Oh, Imm Mūsa, oh, Finyānūs, pray for me,
+- who: abu
+  ar: وغْفُروا لي وسامْحوني واسْتُروا على ما شِفْتوا مِنّي. خاطِرْكُم! إنْشالله مْنِتْقابل في ديار النّعيم!
+  tr: w ɣfíru li w sēmɧūni w stúru 3ála ma šíftu mínni. xāʈírkum! nšálla mnitʔēbal fi diyār inna3īm!
+  en: forgive me, pardon me, and draw a veil over what you've seen of me. Farewell! God willing, we shall meet in
+    Paradise!
+- who: fin
+  ar: العَوَض بِالله والصّبْر بِالله، يا ابو الاجْران! بعْدْها بكِّرية يا خيّي.
+  tr: il3áwaɖ bi-llēh w iʂʂábr bi-llēh, ya ábu -lajrān! bá3da bakkiríyyi ya xáyyi.
+  en: God console us, God give us patience, Abu l-Ajrān! It's still too early, brother.
+- who: fin
+  ar: دخْلِك يا أمّ موسى دِسّي لُه نبْطُه، برْكي يْكون بعْدُه طيِّب.
+  tr: dáxlik ya imm mūsa díssi lu nábʈu, bárki ykūn bá3du ʈáyyib.
+  en: Please, Imm Mūsa, feel his pulse, maybe he's still alive.
+- who: imm
+  ar: عطاك عُمْرُه، إنْشالله بيكون فداك. الله يِرْحمُه.
+  tr: 3aʈāk 3úmru, nšálla bikūn fidēk. álla yírɧamu.
+  en: He has given you his years. May he have gone in your place. God rest his soul.
+- who: fin
+  ar: بعْدْها بكِّرية يا خيّي، سلِّم عا جِدّي بو روحانا، قدَّيْش راح نِسْتفْقد لك يا ابو الاجْران،
+  tr: bá3da bakkiríyyi ya xáyyi, sállim 3a jíddi bu rūɧāna, ʔaddēš rāɧ nistáfʔid lak ya ábu -lajrān,
+  en: It's too early, brother! Greet my grandfather Bu Rūḥāna for me. How we'll miss you, Abu l-Ajrān!
+- who: fin
+  ar: يا دِلّْنا مِن بعْدك يا روحي، يا قْليل الشّاكْية يا عمّي، ياللي مالك مُبْغِض يا تُقْبُرْني!
+  tr: ya díllna min bá3dak ya rūɧi, ya ʔlīl iššēkyi ya 3ámmi, yalli mālak múbɣiɖ ya tiʔbírni!
+  en: Woe to us without you, my dear, you who never complained, you who had no enemies, dear heart!
+- who: imm
+  ar: حاج كافِنْيانوس. بُكْرة بْتِسْخن، شو بيعود يِنْفعك؟ راح يْقوم إذا بْكيت؟ الله يِرْحمُه، عالسّما بِتْيابُه.
+  tr: ɧēj ka-finyānūs. búkra btísxan, šū bi3ūd yínfa3ak? rāɧ yʔūm íza bkīt? álla yírɧamu, 3a-ssáma b-tyēbu.
+  en: Enough, Finyānūs. You'll make yourself ill tomorrow, and what good will that do you? Will he get up if you
+    cry? God rest him, he went to Heaven in his clothes.
+- who: fin
+  ar: دخْلِك طمّْنيني، قام بْواجْباتُه الدّينية؟
+  tr: dáxlik ʈammnīni, ʔām b-wējbētu iddīníyyi?
+  en: 'Please, set my mind at rest: did he fulfil his religious duties?'
+- who: imm
+  ar: 'معْلوم، دعْوة هَيْك. أبو الاجْران ما كان في مِتْلُه، كان الله يِرْحمُه يْقول لي: ما في شي بيعزّي الواحد مِتْل
+    الدّين والأمانة.'
+  tr: 'ma3lūm, dá3wi hēk. ábu -lajrān ma kēn fī mítlu, kēn álla yírɧamu yʔúl li: ma fī šī bi3ázzi ilwāɧad mítl iddīn
+    w ilʔamēni.'
+  en: Of course, naturally. There was no one like Abu l-Ajrān. He used to tell me, God rest him, "Nothing comforts
+    a man like religion and honesty."
+- who: fin
+  ar: نِشْكُرك ونِحْمدك يا ربّي، طمّنْتيني يا أمّ موسى، الله يْطمِّن لِك قلْبِك. آه، آه، الله يُخْرب بَيْتك يا عِزْرايل!
+  tr: níškurak w níɧmadak ya rábbi, ʈammantīni ya imm mūsa, álla yʈámmin lik ʔálbik. āh, āh, álla yíxrab bētak ya
+    3izrāyil!
+  en: We thank You and praise You, Lord! You've put my mind at rest, Imm Mūsa, God put yours at rest. Oh, oh, damn
+    you, Azrael!
+- who: fin
+  ar: ما لْقيت إلّا ابو الاجْران تاخُدُه؟ كل شي في عالم مُفْسِدين بِالكَوْن، لا اعْتِراض لحُكْمك يا الله. آه يا
+    أمّ موسى دخْلِك رح بِقْتُل حالي.
+  tr: ma lʔīt ílla ábu -lajrān tēxdu? kill šī fī 3ālam mufsidīn bi-lkáwn, la i3tirāɖ la-ɧúkmak ya álla. āh ya imm
+    mūsa dáxlik raɧ bíʔtul ɧāli.
+  en: Was there no one but Abu l-Ajrān for you to take, with all the wicked people in the world? Not that I question
+    Your judgement, Lord. Oh, Imm Mūsa, this will be the death of me!
+- who: imm
+  ar: حاجة بقى يا مقْصوف العُمْر، بُكْرة بْتِسْخن.
+  tr: ɧēji báʔa ya maʔʂūf il3úmir, búkra btísxan.
+  en: That's enough now, you poor thing, you'll make yourself ill.
+notes:
+- line: 2
+  at: 8
+  text: '{خود|xūd} take!, from {أخد|áxad}. Written {خُد|xúd} today.'
+- line: 3
+  at: 8
+  text: '{بْموجِب|b-mūjib} according to: a lawyer''s word.'
+- line: 5
+  at: 8
+  text: '{تْضرَّع|tɖárra3} he implored, he interceded.'
+- line: 6
+  at: 4
+  text: '{ستر|sátar} he covered, he hid: the great Lebanese virtue is to hide other people''s faults.'
+- line: 6
+  at: 9
+  text: '{خاطِرْكُم|xāʈírkum}, {بْخاطِرْكُن|b-xāʈírkun} goodbye, "by your leave": the word you use on leaving a
+    shop is also the last one he says.'
+- line: 7
+  at: 9
+  text: '{بعْدْها بكِّرية|bá3da bakkiríyyi} it''s still early: what a host says when a guest gets up to go.'
+- line: 8
+  at: 11
+  text: '{طيِّب|ʈáyyib} alive, as well as good and tasty.'
+- line: 9
+  at: 1
+  text: '{عطاك عُمْرُه|3aʈāk 3úmru} "he gave you his life": he is dead. One never says it bluntly.'
+- line: 9
+  at: 5
+  text: '{فداك|fidēk} "your ransom": may his death count for yours.'
+- line: 10
+  at: 12
+  text: '{اسْتفْقد|stáfʔad} he missed someone, he noticed their absence.'
+- line: 12
+  at: 14
+  text: '{عالسّما بِتْيابُه|3a-ssáma b-tyēbu} "to Heaven in his clothes": straight to Heaven, without waiting.'
+- line: 14
+  at: 2
+  text: '{دعْوة هَيْك|dá3wi hēk}: a turn of phrase to agree; read from the context.'
+- line: 15
+  at: 19
+  text: '{عِزْرايل|3izrāyil} Azrael, the angel of death. He too gets {يُخْرب بَيْتك|yíxrab bētak}.'

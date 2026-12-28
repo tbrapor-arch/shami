@@ -1,0 +1,102 @@
+n: 24
+title:
+  en: The death of Finyānūs's aunt
+  ar: وَفاة عمّة فِنْيانوس
+  tr: wafēt 3ámmit finyānūs
+setting: 'News from the village: Imm Sakḥa is ill, and the old women are treating her.'
+dialogue:
+- who: fin
+  ar: ويَوْم مِن الأيّام كِنْت قاعِد هَيْك مْقبّعة معي وزعْلان مِن هالمُصيبة اللي صارِت لي،
+  tr: w yōm min ilʔiyyēm kínit ʔā3id hēk mʔább3a má3i w za3lēn min ha-lmuʂībi -lli ʂārit li,
+  en: One day I was sitting there, fed up and upset at the disaster that had befallen me,
+- who: fin
+  ar: 'إلّا ووصل شبّ مِن عِنْدْنا مِن الضَّيْعة وسلَّم عليَّ، وقال:'
+  tr: 'ílla w wáʂal šább min 3índna min iɖɖáy3a w sállam 3láyyi, w ʔāl:'
+  en: 'when a young man arrived from our village, greeted me and said:'
+- who: fin
+  ar: أنا جايي تا خبِّرك عن عمْتك، ساخْنة ومِنْضامة ولازِم تْروح حالًا حالًا.
+  tr: ána jēyi ta xábbrak 3an 3ámmtak, sēxni w minɖāmi w lēzim trūɧ ɧālan ɧālan.
+  en: '"I''ve come to tell you about your aunt. She has a fever, she''s in a bad way, and you must go right now."'
+- who: fin
+  ar: 'قُلْت الُّه: ما جِبْتوا لها حكيم؟ قال: عِنْدْها جمْعية حُكما: أمّ عبْدو، وأمّ شعْيا، وأمّ لُبَّة العَوْرا،
+    وأمّ روكُز.'
+  tr: 'ʔílt íllu: ma jíbtu la ɧakīm? ʔāl: 3índa jam3íyyit ɧúkama: imm 3ábdu, w imm šá3ya, w imm lúbbi il3áwra, w
+    imm rūkuz.'
+  en: '"Haven''t you fetched her a doctor?" I asked. "She has a whole society of doctors," he said: "Imm ʿAbdu,
+    Imm Shaʿya, one-eyed Imm Lubbi and Imm Rūkuz."'
+- who: fin
+  ar: 'لمَّن سْمِعْت هَيْك قُلْت: لْحاق يا صبي أحْسن يْمَوّْتوا لك ياها، مالك غَيْرْها.'
+  tr: 'lámman smí3t hēk ʔílit: lɧāʔ ya ʂábi áɧsan ymáwwtu lak yēha, mālak ɣáyra.'
+  en: When I heard that, I said, "Hurry, my boy, before they kill her. She's all you have."
+- who: fin
+  ar: وحالًا رْكِبْت ومْشيت مِن غَيْر ما شافْني حدا وبْوِجّي على كفْر شلَّح،
+  tr: w ɧālan rkíbt w mšīt min ɣēr ma šēfni ɧáda w b-wíjji 3ála káfr šállaɧ,
+  en: I mounted at once and left without anybody seeing me, straight for Kfar Shallaḥ.
+- who: fin
+  ar: ما لْحِقْت وْصِلْت لقُرْب الضَّيْعة إلّا وأسْمع الجرس بيدِقّ دقّة حِزْن،
+  tr: ma lɧíʔt wʂílt la-ʔúrb iɖɖáy3a ílla w ísma3 iljáras bidíʔʔ dáʔʔit ɧízn,
+  en: I'd barely come near the village when I heard the bell tolling for the dead.
+- who: fin
+  ar: 'قُلْت: مَأكَّد عمْتي ماتِت، قتلوها هالعجايِز النّحْس بْحُكْمِتْهُن.'
+  tr: 'ʔílit: maʔákkad 3ámmti mētit, ʔatalūwa ha-l3ajēyiz innáɧs b-ɧukmíthun.'
+  en: '"My aunt''s dead for sure," I said. "Those accursed old women have killed her with their medicine."'
+- who: fin
+  ar: الخُلاصة قول وْصِلْت عالبَيْت وقامِت الصّرْخة بْوِجّي،
+  tr: ilxulāʂa ʔūl wʂílt 3a-lbēt w ʔāmit iʂʂárxa b-wíjji,
+  en: So I reached the house, and a wail went up as I came in.
+- who: fin
+  ar: دْخلْت لْقيتْها مْلقّحة والنِّسْوان حوالَيْها،
+  tr: dxált lʔīta mláʔʔaɧa w inniswēn ɧawēláya,
+  en: I went in and found her laid out, with the women around her.
+- who: fin
+  ar: صِرْت أنا خبِّط حالي وأطّلَّع مِن هَوْن وهَوْن تا شوف شي عجوز أخْبُطْها شي نكْعة عا نيعْها، ما لْقيت ولا واحْدة،
+  tr: ʂírit ána xábbiʈ ɧāli w aʈʈálla3 min hawn w hawn ta šūf šī 3ajūz íxbuʈa šī nák3a 3a nī3a, ma lʔīt wála wáɧdi,
+  en: 'I beat my breast, and looked here and there for some old woman to give her a crack on the jaw. I found not
+    one:'
+- who: fin
+  ar: تاري خافوا وهِرْبوا بسّ عِرْفوا إنّي جيت.
+  tr: tēri xāfu w hírbu bass 3írfu ínni jīt.
+  en: it seems they'd taken fright and run away as soon as they knew I'd come.
+- who: fin
+  ar: 'قُلْت: شو جرى لها؟ بْعِلْمي كانِت طيّْبة. قالوا: ماتِت مِن الزّعل على حبْسْتك.'
+  tr: 'ʔílit: šū jára la? b-3ílmi kēnit ʈáyybi. ʔālu: mētit min izzá3al 3ála ɧabístak.'
+  en: '"What happened to her?" I asked. "She was well, as far as I knew." "She died of grief over your imprisonment,"
+    they said.'
+- who: fin
+  ar: فحشْت لك تفْحيشة ساعِتْها، يا لطيف.
+  tr: faɧášt lak tafɧīši sē3íta, ya laʈīf.
+  en: How I sobbed then, dear Lord.
+notes:
+- line: 1
+  at: 7
+  text: '{مْقبّعة معي|mʔább3a má3i} "it had come off with me": I was fed up. The workmen felt the same way in chapter
+    19.'
+- line: 2
+  at: 3
+  text: '{شبّ|šább} young man; plural {شباب|šabēb}.'
+- line: 3
+  at: 7
+  text: '{سِخِن|síxin} he fell ill with a fever; {سْخونة|sxūni} fever, the title of chapter 27.'
+- line: 4
+  at: 9
+  text: '{جمْعية|jam3íyyi} society, association: the joke of chapter 12 again, this time with nothing to laugh at.'
+- line: 5
+  at: 5
+  text: '{لْحاق|lɧāʔ} the strong old imperative: catch up, hurry!, like {سْماع|smē3} and {قْشاع|ʔšē3} in chapter
+    5.'
+- line: 7
+  at: 10
+  text: '{دقّة حِزْن|dáʔʔit ɧízn} the slow tolling for a death. Every village knew who was ill, and counted the
+    strokes.'
+- line: 11
+  at: 15
+  text: '{نكْعة|nák3a} a knock, a blow: the mysterious word of chapter 1 ("Abu l-Ajrān and a {نكْعة|nák3a}!").'
+- line: 11
+  at: 17
+  text: '{نيع|nī3} jaw, gums: a rude word for the mouth.'
+- line: 12
+  at: 1
+  text: '{تاري|tēri} it turned out, as in chapter 9.'
+- line: 14
+  at: 1
+  text: '{فحش|fáɧaš} he sobbed: read from the context; it returns in chapter 30.'

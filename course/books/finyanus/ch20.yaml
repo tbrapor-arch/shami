@@ -1,0 +1,139 @@
+n: 20
+title:
+  en: Not the act of decent people!
+  ar: موش شغْل أوادِم!
+  tr: mūš šíɣl awēdim!
+setting: 'The quarrel over the hen-coop goes too far. A warning: in this chapter Finyānūs strikes his aunt, and
+  the village judges him for it.'
+dialogue:
+- who: fin
+  ar: ولمَّن شِفْت إنُّه ما لْها دَوا قُلْت ما بقى بدّْها! المسْألة حِمْضِت!
+  tr: w lámman šift ínnu ma lá dáwa ʔílit ma báʔa báddha! ilmásʔali ɧímɖit!
+  en: When I saw there was no cure for her, I said, "That's the end! This has gone sour!"
+- who: fin
+  ar: ومِن غَيْر شي راحِت العروس مِن إيدي، راح أفْقع! وصايْرة الدّنْيا بْعَيْني سَوْدا مِتْل الزِّفْت،
+  tr: w min ɣēr šī rāɧit il3arūs min īdi, rāɧ ífʔa3! w ʂāyra iddíni b-3áyni sáwda mítl izzífit,
+  en: I'd already lost my bride, I was ready to burst, and the world was black as pitch before my eyes.
+- who: fin
+  ar: 'بزقْت عا كفّي وقُلْت: يا دايِم. ورُحْت ناسِفْها كفّ كانِت تِجي مْلقَّحة عالحْجار،'
+  tr: 'bazáʔt 3a káffi w ʔílit: ya dēyim. w rɧit nēsífa káff kēnit tíji mláʔʔaɧa 3a-liɧjār,'
+  en: I spat on my palm, said "God is eternal," and gave her a blow that sent her sprawling on the stones.
+- who: fin
+  ar: 'وصرْخِت: وْلِيّي! قتلْني فِنْيانوس، كسر لي إيدي. يْقاصرك ربّي مِن عِنْدُه،'
+  tr: 'w ʂárxit: wlíyyi! ʔatálni finyānūs, kásar li īdi. yʔāʂrak rábbi min 3índu,'
+  en: She screamed, "Help! Finyānūs has killed me, he's broken my arm! May my Lord punish you!
+- who: fin
+  ar: الغضب اللي نِزِل عا تينة الحِمَيْرية يِنْزل عليْك يا فِنْيانوس.
+  tr: ilɣáɖab -lli nízil 3a tīnit ilɧmayríyyi yínzal 3láyk ya finyānūs.
+  en: May the wrath that fell on the fig tree of Ḥmayriyye fall on you, Finyānūs!"
+- who: fin
+  ar: ركْدِت المْعلّْمين، ركْدوا هالنّاس، قرَّبْت أنا تاشوف، لْقيت لك إيدْها مكْسورة مِن الكوع،
+  tr: rákdit lim3allmīn, rákdu ha-nnēs, ʔarrábt ána ta-šūf, lʔīt lak īda maksūra min ilkū3,
+  en: The masons ran up, people ran up. I came closer to look, and found her arm broken at the elbow.
+- who: fin
+  ar: 'ضربْت كفّ عا كفّ وقُلْت: يا وَقْعة اللي ما لْها طِبّ! اجْتمعِت لك هالعالم والجيران،'
+  tr: 'ɖarábt káff 3a káff w ʔílit: ya wáʔ3a -lli ma lá ʈíbb! jtáma3it lak ha-l3ālam w iljīrān,'
+  en: I struck my hands together and said, "What a disaster, and no cure for it!" Everybody and all the neighbours
+    gathered,
+- who: fin
+  ar: 'وصار كِلْمن يِحْكي لُه كِلْمة، واحد يْقول: شو ها الشِّغْل هدا يا فِنْيانوس؟'
+  tr: 'w ʂār kílman yíɧki lu kílmi, wāɧad yʔūl: šū ha iššíɣl háda ya finyānūs?'
+  en: each with something to say. "What sort of behaviour is this, Finyānūs?" said one.
+- who: fin
+  ar: 'والتّاني يْقول: هدا موش شغْل أوادِم. واللي غاظْني أكْتر مِن الكل: الخوري توما، جايي لك مْهَوِّل ورافِع عصاتُه.'
+  tr: 'w ittēni yʔūl: háda mūš šíɣl awēdim. w -lli ɣāʐni áktar min ilkíll: ilxūri tūma, jēyi lak mháwwil w rāfi3
+    3aʂātu.'
+  en: '"Decent people don''t do such things," said another. What angered me most of all was Father Tūma, who came
+    threatening, with his stick raised.'
+- who: fin
+  ar: 'قُلْت لُه: شو باك يا ابونا؟ قال: شو بْني يا مغْضوب؟ كمان بِتْرِدّ بْوِجّي!'
+  tr: 'ʔílt lu: šū bāk ya būna? ʔāl: šū bni ya maɣɖūb? kamēn bitrídd b-wíjji!'
+  en: '"What''s wrong, Father?" I said. "What''s wrong with me, you cursed man?" he said. "And you answer me back,
+    too!'
+- who: fin
+  ar: ما بْيِكْفي ضربْت عمْتك وكسرْت لها إيدْها؟
+  tr: ma byíkfi ɖarábt 3ámmtak w kasárt la īda?
+  en: Isn't it enough that you hit your aunt and broke her arm?
+- who: fin
+  ar: يا محْلا بو أميرْكا اللي خلِّتْنا نِنْهان بْهالآخْرة وصار الفايِز يِظْهر براعْتُه!
+  tr: ya máɧla bu amērka -lli xallítna ninhēn b-ha-lʔēxra w ʂār ilfāyiz yíʐhar barā3tu!
+  en: A fine thing, that America, which gets us insulted in our old age, while every good-for-nothing shows off!"
+- who: fin
+  ar: لمَّن شِفْت لك المسْألة هَيْك طِلِع حليب النَّوَر بْراسي، وبلَّشْت كرْفِت لهالنّاس،
+  tr: lámman šift lak ilmásʔali hēk ʈíli3 ɧalīb innáwar b-rāsi, w ballášt kárfit la-ha-nnēs,
+  en: When I saw how things stood, I lost my head completely and began cursing those people.
+- who: fin
+  ar: أنا عيِّط مِن هَوْن والخوري يِتْغضِّب مِن هَوْن والنّاس تُصْرُخ مِن هَوْنيك،
+  tr: ána 3áyyiʈ min hawn w ilxūri yitɣáɖɖab min hawn w innēs tíʂrux min hawnīk,
+  en: I was shouting on this side, the priest was calling down wrath on that side, people were screaming over there,
+- who: fin
+  ar: 'وعمْتي حامْلينْها ومْدخّْلينْها عالبَيْت ومكْسورة إيدْها وهِي تُصْرُخ: القِنّ واليوك والطّاقة، وكانِت لك
+    ساعة ولا يَوْم القيامة.'
+  tr: 'w 3ámmti ɧāmlīna w mdaxxlīna 3a-lbēt w maksūra īda w híyyi tíʂrux: ilʔínn w ilyūk w iʈʈāʔa, w kēnit lak sē3a
+    wála yōm ilʔyēmi.'
+  en: and my aunt was being carried into the house with her arm broken, still screaming, "The hen-coop, the cupboard
+    and the hole!" It was worse than Judgement Day.
+- who: fin
+  ar: 'فتِّش يا فِنْيانوس على مْجبِّر! مين بْيَعْرِف مْجبِّر؟ قالوا: بو زعْتر السّكّاف.'
+  tr: 'fáttiš ya finyānūs 3ála mjábbir! mīn byá3rif mjábbir? ʔālu: bu zá3tar issikkēf.'
+  en: '"Now go and find a bone-setter, Finyānūs!" Who knows a bone-setter? "Abu Zaʿtar, the cobbler," they said.'
+- who: fin
+  ar: جِبْناه، صار يْدسْدِس، قال مِتْل الجرّاحين الكْبار اللي ما بْيِخْفى علَيْهُن شي،
+  tr: jibnē, ʂār ydásdis, ʔāl mítl iljarrāɧīn likbār -lli ma byíxfa 3láyhun šī,
+  en: We fetched him, and he started feeling the arm like some great surgeon from whom nothing is hidden,
+- who: fin
+  ar: والمُصيبة جايي ووَزْرِة الجِلْد بعْدْها معلَّقة بْرقِبْتُه والمخْرز بْيدُه!
+  tr: w ilmuʂībi jēyi w wázrit iljíld bá3da m3állaʔa b-raʔíbtu w ilmáxraz b-īdu!
+  en: and the worst of it was that he'd come with his leather apron still round his neck and his awl in his hand!
+- who: fin
+  ar: 'الخُلاصة ربط لها ايدْها وتركْها، قال: تا تاخِد حدّْها بِالوَرم،'
+  tr: 'ilxulāʂa rábaʈ la īda w táraka, ʔāl: ta tēxid ɧádda bi-lwáram,'
+  en: In short, he tied up her arm and left it. "Let the swelling run its course," he said.
+- who: fin
+  ar: وبعْد ما إجا عِمِل لها الجْبار، ارْتاحِت شْوَي على كل حال.
+  tr: w bá3d ma íja 3ímil la lijbār, rtēɧit šwáyy 3ála kill ɧāl.
+  en: And after he came back and set it in splints, she had some relief, at any rate.
+notes:
+- line: 1
+  at: 12
+  text: '{حِمِض|ɧímiɖ} it turned sour: it went too far, it became unbearable.'
+- line: 2
+  at: 9
+  text: '{فقع|fáʔa3} he burst. {رح إفْقع|raɧ ífʔa3}: said today for anger as well as laughter.'
+- line: 3
+  at: 6
+  text: '{يا دايِم|ya dēyim} "O Eternal One": said before a drastic act, or at the news of a death.'
+- line: 5
+  at: 6
+  text: 'The curse seems to refer to a local story that is lost to us: a fig tree struck by God''s anger.'
+- line: 7
+  at: 1
+  text: '{ضرب كفّ عا كفّ|ɖárab káff 3a káff} he struck palm on palm: the gesture of regret and helplessness.'
+- line: 8
+  at: 2
+  text: '{كِلْمن|kílman} everyone who; each one.'
+- line: 9
+  at: 6
+  text: '{آدمي|ēdami}, plural {أوادِم|awēdim}: decent people. The title of the chapter.'
+- line: 10
+  at: 4
+  text: '{شو باك|šū bāk} what''s the matter with you? Now {شو بِك|šū bik}, {شو بَك|šū bak}. {شو بْني|šū bni} what''s
+    wrong with me?'
+- line: 12
+  at: 10
+  text: '{الفايِز|ilfāyiz}: the reading "good-for-nothing" is taken from the priest''s tone.'
+- line: 13
+  at: 8
+  text: '{نَوَر|náwar} Gypsies. "The Gypsies'' milk rose to my head": I went mad with rage. A prejudiced old saying.'
+- line: 15
+  at: 15
+  text: '{ولا|wála} after a noun: "worse than, more than".'
+- line: 16
+  at: 5
+  text: '{مْجبِّر|mjábbir} the village bone-setter, from {جبر|jábar} he set a bone.'
+- line: 18
+  at: 8
+  text: '{مخْرز|máxraz} awl, the cobbler''s tool for piercing leather.'
+- line: 20
+  at: 6
+  text: '{جْبار|jbār} splints; today {جفْصين|jafʂīn}, plaster.'

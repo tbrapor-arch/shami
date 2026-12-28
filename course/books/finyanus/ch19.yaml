@@ -1,0 +1,138 @@
+n: 19
+title:
+  en: The hen-coop! The hen-coop!
+  ar: القِنّ! القِنّ!
+  tr: ilʔínn! ilʔínn!
+setting: The bride is lost, but the house goes on. Then the aunt notices that something is missing from the plan.
+dialogue:
+- who: fin
+  ar: 'أخيرُه: أنا لمَّن شِفْت مسْألة الزّواج مِتْصعّْبة بْهالمِقْدار: قُلْت: ريِّح فِكْرك يا صبي بْوَقْت الحاضِر'
+  tr: 'axīru: ána lámman šift másʔalit izzawēj mitʂá33bi b-ha-lmiʔdār: ʔílit: ráyyiɧ fíkrak ya ʂábi b-wáʔt ilɧāɖir'
+  en: Well, when I saw the matter of marriage becoming so difficult, I said, "Rest your mind for now, my boy,
+- who: fin
+  ar: وكفّي عمار البَيْت وبعْدُه بيدبّْرْها الله،
+  tr: w káffi 3amār ilbēt w bá3du bidabbíra álla,
+  en: finish building the house, and then God will arrange things."
+- who: fin
+  ar: 'وفِضْلِت المْعلّْمين تِشْتغِل، وبلَّشِت عمْتي تِجي تَوْقف عا إيدَيْهُن ساعة تْقول لهُم:'
+  tr: 'w fíɖlit lim3allmīn tištíɣil, w bállašit 3ámmti tíji táwʔaf 3a īdēhun sē3a tʔúl lhum:'
+  en: 'The masons went on working, and my aunt started coming to stand over them. She''d tell them:'
+- who: fin
+  ar: هالحجر بدُّه شِحْفة، وهدا بدُّه بغْرينة، وهدا ما بْيِسْوى زاوْية، وهالحجر بدُّه شطْف مِن راسُه،
+  tr: ha-lɧájar báddu šíɧfi, w háda báddu baɣrīni, w háda ma byíswa zēwyi, w ha-lɧájar báddu šáʈf min rāsu,
+  en: '"This stone needs a chip under it, this one needs a bit of grit, this one won''t do for a corner, and that
+    one wants trimming at the top,"'
+- who: fin
+  ar: حتّى ضِجْروا الشّغّيلة وعافوا دينْهُم.
+  tr: ɧátta ɖíjru iššaɣɣīli w 3ēfu dīnhum.
+  en: until the workmen were sick and tired of it.
+- who: fin
+  ar: 'وشْوَي ما شِفْت لك ياها إلّا وصرْخِت عا مدا صَوْتْها: القِنّ! مْبيَّن موش عامْلين قِنّ!'
+  tr: 'w šwáyy ma šift lak yēha ílla w ʂárxit 3a máda ʂáwta: ilʔínn! mbáyyan mūš 3āmlīn ʔínn!'
+  en: Presently she screamed at the top of her voice, "The hen-coop! It looks as if you haven't made a hen-coop!"
+- who: fin
+  ar: 'قُلْت الَّها: يا عمْتي شو القِنّ؟ هلَّق بعْد بيعْمْلوا قْنان؟ هالحكي كان عا أيّام بْواريد بو فْتيل!'
+  tr: 'ʔílt ílla: ya 3ámmti šū lʔínn? hállaʔ bá3d byá3mlu ʔnēn? ha-lɧáki kēn 3a iyyēm bwērīd bu ftīl!'
+  en: '"What hen-coop, aunt?" I said. "Do people still make hen-coops? That was in the days of matchlock guns!"'
+- who: fin
+  ar: 'يا لطيف، وقامِت فعْطِت فِيّي صَوْت طَوَشِتْني وقالِت:'
+  tr: 'ya laʈīf, w ʔāmit fá3ʈit fíyyi ʂáwt ʈawašítni w ʔālit:'
+  en: 'Lord! She let out such a yell at me that she deafened me, and said:'
+- who: fin
+  ar: البَيْت بيكون مِن غَيْر قِنّ ويوك وطاقة للبْسَيْنة؟
+  tr: ilbēt bikūn min ɣēr ʔínn w yūk w ʈāʔa la-libsáyni?
+  en: '"Can there be a house without a hen-coop, a bedding cupboard and a cat-hole?"'
+- who: fin
+  ar: 'قُلْت لها: مْبيَّن كِنّا بْواحد وصِرْنا بْتْلاتة. كِنّا بِالقِنّ، صِرْنا بِاليوك، وطاقِة البْسَيْنة.'
+  tr: 'ʔílt la: mbáyyan kínna b-wāɧad w ʂírna bi-tlēti. kínna bi-lʔínn, ʂírna bi-lyūk, w ʈāʔit libsáyni.'
+  en: '"I see," I said. "We had one problem, now we have three. First the hen-coop, now the cupboard and the cat-hole."'
+- who: fin
+  ar: 'وصِرْت أحْكي معْها بْرَواق وقول لها: يا روحي، رَيْتِك تُقْبُريني،'
+  tr: 'w ʂírit íɧki má3a b-rawēʔ w ʔúl la: ya rūɧi, ráytik tiʔbirīni,'
+  en: 'And I began speaking gently to her: "Darling, bless you,'
+- who: fin
+  ar: هالموضة بِطْلِت وما بقى دارِج لا اليوك ولا القِنّ، حاجة حكي، قنْقنْتي قلْبي! وكاعمْتي بْيِكْفيني مْصابي.
+  tr: ha-lmūɖa bíʈlit w ma báʔa dērij la lyūk wála lʔínn, ɧēji ɧáki, ʔanʔánti ʔálbi! w ka-3ámmti byikfīni mʂābi.
+  en: that fashion's over, nobody has cupboards or hen-coops any more. Stop talking, you've hen-cooped my heart!
+    Aunt, I have troubles enough."
+- who: fin
+  ar: 'قالِت: أبدًا، القِنّ واليوك قبْل كل شي، وإلّا يا أنا يا أنْت بْهالضَّيْعة.'
+  tr: 'ʔālit: ábadan, ilʔínn w ilyūk ʔábl kill šī, w ílla ya ána ya ínta b-ha-ɖɖáy3a.'
+  en: '"Never!" she said. "The hen-coop and the cupboard come before everything. Otherwise, in this village it''s
+    either you or me!"'
+- who: fin
+  ar: وحِرْجِت المِحْتِرِق ديبْها ووَقفَت بِالسّهْلة. وحْياتك بْها القُوّة بدّْها القِنّ واليوك والطّاقة،
+  tr: w ɧírjit ilmiɧtíriʔ dība w wáʔafit bi-ssáhli. w ɧyētak b-ha ilʔúwwi báddha lʔínn w ilyūk w iʈʈāʔa,
+  en: She dug in her heels, curse her, and stood there in the open. I swear, she wanted by sheer force her hen-coop,
+    her cupboard and her hole.
+- who: fin
+  ar: ساعِتْها صارِت مْرايْري تِغْلي، وأنا مِن غَيْر شي روحي طالْعة مِنْها كل هالمُدّة؛ لأنْها دَوَّقتْني المُرّ
+    تا يِحْلى،
+  tr: sē3íta ʂārit mrāyri tíɣli, w ána min ɣēr šī rūɧi ʈāl3a mínna kill ha-lmíddi; laʔánna dawwaʔítni ilmúrr ta
+    yíɧla,
+  en: By then my bile was boiling. I'd had enough of her all this time as it was, for she'd made me taste such bitterness
+    that gall seemed sweet.
+- who: fin
+  ar: ولمَّن بْشوف لك هالشّغّيلة مْقبّعة معْهُم مِنْها أتْظنْطر كِلّْني سَوا،
+  tr: w lámman bšūf lak ha-ššaɣɣīli mʔább3a má3hum mínna atʐánʈar kíllni sáwa,
+  en: When I saw how fed up the workmen were with her, I shook all over,
+- who: fin
+  ar: 'وهِي كل مالْها تْزيد بِالعْياط وتْقول: يه، يه، يه! فِنْيانوس بدُّه يعْمِل عالموضة!'
+  tr: 'w híyyi kill māla tzīd bi-l3yāʈ w tʔūl: yīh, yīh, yīh! finyānūs báddu yá3mil 3a-lmūɖa!'
+  en: 'while she shouted louder and louder: "Oh, oh, oh! Finyānūs wants to follow the fashion!'
+- who: fin
+  ar: عُمِرْكُن سْمِعْتوا يا ناس بَيْت مِن غَيْر قِنّ ومِن غَيْر يوك ومِن غَيْر طاقة للبْسَيْنة؟!
+  tr: 3umírkun smí3tu ya nēs bēt min ɣēr ʔínn w min ɣēr yūk w min ɣēr ʈāʔa la-libsáyni?!
+  en: Good people, have you ever heard of a house without a hen-coop, without a cupboard and without a cat-hole?
+- who: fin
+  ar: مِنَيْن بدّْها تِطْلع تِقْضي غرض الليْل؟ ما حدا بْزمانُه قال إن البَيْت بيكون مِن غَيْر قِنّ ويوك!
+  tr: mnēn báddha tíʈla3 tíʔɖi ɣáraɖ illēl? ma ɧáda b-zamēnu ʔāl inn ilbēt bikūn min ɣēr ʔínn w yūk!
+  en: How is she to go out about her business at night? No one has ever in his life said that a house can be without
+    a hen-coop and a cupboard!"
+notes:
+- line: 3
+  at: 9
+  text: '{وِقِف عا إيدَيْه|wíʔif 3a īdēh} "he stood at his hands": he supervised him.'
+- line: 4
+  at: 3
+  text: '{شِحْفة|šíɧfi} a stone chip used as a wedge, and {بغْرينة|baɣrīni}, as in chapter 17.'
+- line: 5
+  at: 4
+  text: '{عاف دينُه|3ēf dīnu} "he gave up his religion": he was utterly fed up.'
+- line: 6
+  at: 11
+  text: '{قِنّ|ʔínn}, plural {قْنان|ʔnēn}: the hen-coop, which old village houses had built into a wall.'
+- line: 7
+  at: 16
+  text: '{بارودِة بو فْتيل|bārūdit bu ftīl} the matchlock, "the gun with a wick": that is, long, long ago.'
+- line: 8
+  at: 7
+  text: '{طَوَش|ʈáwaš} he deafened with noise. Still said: {طَوَشْتني|ʈawášitni}.'
+- line: 9
+  at: 6
+  text: '{يوك|yūk}: the recess for the bedding, met in chapter 15.'
+- line: 9
+  at: 7
+  text: '{طاقة|ʈāʔa} a small opening. The cat needs her way in and out at night.'
+- line: 12
+  at: 5
+  text: '{دارِج|dērij} in fashion, current.'
+- line: 12
+  at: 12
+  text: '{قنْقن|ʔánʔan}: a verb he invents out of {قِنّ|ʔínn}.'
+- line: 13
+  at: 9
+  text: '{يا أنا يا أنْت|ya ána ya ínta} either me or you. {يا… يا|ya… ya}: either… or.'
+- line: 14
+  at: 5
+  text: '{سهْلة|sáhli} an open, level place in front of the houses. The start of the sentence is hard to read; the
+    sense comes from the scene.'
+- line: 15
+  at: 3
+  text: '{مْرارة|mrāra}, plural {مْرايِر|mrāyir}: gall bladder, the seat of anger.'
+- line: 16
+  at: 8
+  text: '{تْظنْطر|tʐánʈar} he shook, he shuddered: an old verb that comes back in chapter 22.'
+- line: 17
+  at: 7
+  text: '{يِه|yīh} the cry of shock or scandal of Lebanese women. As alive as ever.'

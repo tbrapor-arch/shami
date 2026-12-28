@@ -1,0 +1,191 @@
+n: 26
+title:
+  en: An opinion on bribery
+  ar: رأي في البُرْطيل
+  tr: ráʔi fi -lbirʈīl
+setting: The story of the journey is over. The two friends draw their conclusions.
+dialogue:
+- who: fin
+  ar: والله يا شَيْخ صْرفْت أكْتر مِن ٧٥ ليرة إنْكليز، ويارَيْت خْلُصْنا مِنْها بعْد.
+  tr: wálla ya šēx ʂráft áktar min xámsa-w-sab3īn līra inglīz, w yarēt xlíʂna mínna bá3d.
+  en: By God, old man, I spent more than 75 English pounds, and if only we were done with it!
+- who: fin
+  ar: عُمْرك سْمِعْت ولا شِفْت في الدّنْيا أنُّه مِنْشان توتة أتْخصّر أنا وَحْدي
+  tr: 3úmrak smí3t wála šift fi -ddíni ánnu minšēn tūti atxáʂʂar ána wáɧdi
+  en: Have you ever in your life heard or seen that over a mulberry tree I alone should lose
+- who: fin
+  ar: — بْقطْع النّظر عن خْسارة بو موسى — عشْرة آلاف قِرْش؟
+  tr: — b-ʔáʈ3 innáʐar 3an xsārit bu mūsa — 3ášrit ālēf ʔírš?
+  en: (not counting what Bu Mūsa lost) ten thousand piastres?
+- who: fin
+  ar: وكمان الدّعْوى بعْدْها معلَّقة بِالحْكومة، والله بْيَعْرِف قدَّيْش بعْد بْيِلْحقْها مِن المصاريف والمشاوير،
+  tr: w kamēn iddá3wa bá3da m3állaʔa bi-liɧkūmi, w álla byá3rif ʔaddēš bá3d byilɧáʔa min ilmaʂarīf w ilmašēwīr,
+  en: And the case is still pending before the authorities, and God knows how many more expenses and trips it will
+    bring.
+- who: fin
+  ar: واللي كان يْشيل ديني المشاوير أكْتر مِن الكل. أنا ما شِفْت مِتْل هالنِّظام يا شَيْخ!
+  tr: w -lli kēn yšīl dīni ilmašēwīr áktar min ilkíll. ána ma šift mítl ha-nniʐām ya šēx!
+  en: It was the trips that drove me mad, more than anything. I've never seen such a system!
+- who: fin
+  ar: مِنْشان دعْوى صْغيرة ياخْدونا عالمرْكز وعابْتِدّين، وبيكون الواحد ساكِن بْآخِر ما عمَّر الله.
+  tr: minšēn dá3wa zɣīri yēxdūna 3a-lmárkaz w 3a-btiddīn, w bikūn ilwāɧad sēkin b-ēxir ma 3ámmar álla.
+  en: For a little case, they take us to the district seat and to Beiteddine, when a man may live at the end of
+    God's earth.
+- who: fin
+  ar: بدّي أعْرِف ليْش عامْلين مْديريات طالما ما بْيِقْدروا يِنْهوا الدّعاوي اللي ما بِتْزيد عن تْلات مية قِرْش؟
+  tr: báddi á3rif lēš 3āmlīn mdīriyyēt ʈālama ma byíʔdaru yínhu idda3āwi -lli ma bitzīd 3an tlēt míyyit ʔírš?
+  en: I'd like to know why they've set up districts at all, if they can't settle cases of under three hundred piastres.
+- who: fin
+  ar: عامْلينْها بسّ مِنْشان كُتْر المصاريف عالخزينة.
+  tr: 3āmlīna báss minšēn kítr ilmaʂarīf 3a-lxazīni.
+  en: It's only to cost the treasury more.
+- who: abu
+  ar: تُقْبُر هاك المصاريف يا فِنْيانوس! ماهِيِّة المْدير تْلات مية قِرْش بِالشّهْر،
+  tr: tíʔbur hāk ilmaʂarīf ya finyānūs! mēhíyyit limdīr tlēt míyyit ʔírš bi-ššáhr,
+  en: To hell with those costs, Finyānūs! A district governor's salary is three hundred piastres a month,
+- who: abu
+  ar: ونِحْن الواحد مِنّا بيحُطّ عا قعِدْتُه خمْسين ألْف رَيْش ومية ألْف رَيْش كأنُّه ما حطّ شي. شو بِتْقول لي مصاريف؟
+  tr: w níɧn ilwāɧad mínna biɧíʈʈ 3a ʔa3ídtu xamsīn álf rēš w míyyit álf rēš kaʔánnu ma ɧáʈʈ šī. šū bitʔúl li maʂarīf?
+  en: and any of us puts down fifty or a hundred thousand reis at one sitting as if it were nothing. What are you
+    telling me about costs?
+- who: abu
+  ar: هُو ليْش بْتِكْتر الرّشْوة والبُرْطيل؟ لأن الماهِيّات ما بْتِكْفي؛ لذلِك الرّشْوة مَوْجودة بْكتْرة،
+  tr: húwwi lēš btíktar irrášwi w ilbirʈīl? laʔánn ilmēhiyyēt ma btíkfi; la-zēlik irrášwi mawjūdi b-kítra,
+  en: Why is there so much corruption and bribery? Because the salaries aren't enough. That's why bribes are everywhere.
+- who: abu
+  ar: حتّى إنّك بِتْجِد كل الوَظايِف في بْلادْنا بِتْنالْها النّاس بِالبُرْطيل،
+  tr: ɧátta ínnak bitjíd kill ilwaʐāyif fi blēdna bitnēla innēs bi-lbirʈīl,
+  en: You'll even find that every post in our country is obtained by bribery.
+- who: abu
+  ar: وهذا هُو المرض الوَحيد اللي بيقوِّض أرْكان الممالِك ويْثِلّ العُروش ويْخرِّب البْيوت وبْيِحْرُق ديبْها.
+  tr: w háza húwwi ilmáraɖ ilwaɧīd -lli biʔáwwiɖ arkēn ilmamēlik w ysíll il3urūš w yxárrib libyūt w byíɧruʔ dība.
+  en: And this is the one disease that undermines the pillars of kingdoms, topples thrones, ruins homes and burns
+    the lot, curse it!
+- who: abu
+  ar: ومِتِل ما قُلْت أنْت إن البُرْطيل ماشي مِن العسْكر لأكْبرْها مِتْوَظِّف، يعْني ددّي أخدْها مِن جِدّي،
+  tr: w mítil ma ʔílt ínta inn ilbirʈīl mēši min il3áskar la-akbára mitwáʐʐif, yá3ni dáddi axáda min jíddi,
+  en: As you said yourself, bribes go from the soldier up to the highest official. It's handed down from father
+    to son.
+- who: abu
+  ar: ومهْما كان الواحد عظيم وشايِف نفْسُه وما بْيِتْحاكى إلّا بْعرْض حال،
+  tr: w máhma kēn ilwāɧad 3aʐīm w šēyif náfsu w ma byitɧēka ílla b-3árɖ ɧāl,
+  en: However great a man may be, however full of himself, and to be spoken to only by written petition,
+- who: abu
+  ar: بِتْلاقيه ذليل عِنْد قضاء مصْلحْتُه، فخْفخة بِالخارِج وذِلّ بِالداخِل، وعلى هالطّريقة ماشْية الأُمور في بْلادْنا،
+    والله أعْلم بْعاقِبْة الأُمور.
+  tr: bitlēʔī zalīl 3ind ʔaɖāʔ maʂláɧtu, faxfáxa bi-lxārij w zíll bi-ddēxil, w 3ála ha-ʈʈarīʔa mēšyi ilʔumūr fi
+    blēdna, w álla á3lam b-3āʔíbit ilʔumūr.
+  en: 'you find him humble when he needs something done. Pomp on the outside, abasement on the inside: that''s how
+    things go in our country, and God knows how it will end.'
+- who: abu
+  ar: ولكِن ما بْتِخْلى الدّنْيا مِن الصّلاح، عِنْدك كْتيرين في بْلادْنا عْفاف النّْفوس، رْجال مِن صحيح، ولكِن أَيْديهُم
+    مغْلولة.
+  tr: wa-lēkin ma btíxla iddíni min iʂʂalēɧ, 3índak ktīrīn fi blēdna 3fēf linnfūs, rjēl min ʂaɧīɧ, wa-lēkin aydīhum
+    maɣlūli.
+  en: But the world isn't without goodness. There are many upright souls in our country, real men, but their hands
+    are tied.
+- who: abu
+  ar: الخُلاصة، شو عُدْت عْمِلْت بْعمار البَيْت؟
+  tr: ilxulāʂa, šū 3ídt 3mílt b-3amār ilbēt?
+  en: Anyway, what did you do about building the house?
+- who: fin
+  ar: شو بدّي أعْمِل؟ تُقْبُر اللي هُو لهُن! تركْتُه مِن غَيْر سقْف ومِن غَيْر قِنّ ومِن غَيْر يوك،
+  tr: šū báddi á3mil? tíʔbur -lli húwwi lhun! taráktu min ɣēr sáʔf w min ɣēr ʔínn w min ɣēr yūk,
+  en: What could I do? To hell with it! I left it without a roof, without a hen-coop and without a cupboard,
+- who: fin
+  ar: وأنا بْقيت مِن غَيْر زاجة وحطَّيْت كل مصْرِيّاتي اللي طِلِع مِسّيني وأنا جمّعْهُن،
+  tr: w ána bʔīt min ɣēr zēji w ɧaʈʈēt kill maʂriyyēti -lli ʈíli3 missīni w ána jammí3hun,
+  en: and I was left without a wife. I'd spent all the money that I'd sweated blood to save,
+- who: fin
+  ar: ومِتْل مانَّك شايِف هلَّق رْجِعْت إيد لخلْف وإيد لقِدّام.
+  tr: w mítl mánnak šēyif hállaʔ rjí3t īd la-xálf w īd la-ʔiddēm.
+  en: and as you can see, I've come back without a penny to my name.
+- who: abu
+  ar: أنا ما قُلْت لك يا مقْصوف العُمْر لا تْروح! لا تْروح، بْتِنْدم؟ ما كِنْت تِسْمع مِنّي.
+  tr: ána ma ʔílt lak ya maʔʂūf il3úmir la trūɧ! la trūɧ, btíndam? ma kínt tísma3 mínni.
+  en: Didn't I tell you, you wretch, "Don't go! Don't go, you'll be sorry"? You wouldn't listen to me.
+- who: abu
+  ar: أنا بْعرِف حالة بْلادْنا، وبْعرِف إن الواحد مِنّا ما بقى يِقْدر يِسْكُن هَوْنيك، تْعوَّدْنا عا حركة الشِّغْل
+    والحُرّية،
+  tr: ána bá3rif ɧālit blēdna, w bá3rif inn ilwāɧad mínna ma báʔa yíʔdar yískun hawnīk, t3awwádna 3a ɧárakit iššíɣl
+    w ilɧurríyyi,
+  en: I know the state of our country, and I know that none of us can live there any more. We've got used to the
+    bustle of work and to freedom.
+- who: abu
+  ar: مُسْتحيل الواحد يِقْدر يْعيش بعْد هَوْنيك إلّا إذا تْغيّْرِت الأحْوال.
+  tr: mustaɧīl ilwāɧad yíʔdar y3īš bá3d hawnīk ílla íza tɣáyyarit ilʔaɧwēl.
+  en: It's impossible to live there now, unless things change.
+- who: fin
+  ar: إي والله يا خيّي ابو الاجْران، لَوْ كِنْت سْمِعْت مِنّك ما كان صار لي كل هالمصايِب.
+  tr: ī wálla ya xáyyi ábu -lajrān, law kínit smí3t mínnak ma kēn ʂár li kill ha-lmaʂāyib.
+  en: Yes, by God, brother Abu l-Ajrān. If I'd listened to you, none of these disasters would have happened to me.
+- who: fin
+  ar: نصيبْنا هَيْك. فهدا اللي جرى لي، وهَيْ حْكايْتي حْكيتْها وبْعِبَّك حطَّيْتْها.
+  tr: naʂībna hēk. fa-háda -lli jára li, w háyy ɧkēyti ɧkīta w b-3íbbak ɧaʈʈáyta.
+  en: 'It was our lot. That''s what happened to me, and this is my tale: I''ve told it, and into your lap I''ve
+    rolled it.'
+- who: fin
+  ar: هلَّق جا دَوْرك، بدّك تْخبّْرْني شو صار بْغيبْتي في البْرازيل حرْف بْحرْف.
+  tr: hállaʔ jē dáwrak, báddak txabbírni šū ʂār b-ɣībti fi librāzīl ɧárf b-ɧárf.
+  en: Now it's your turn. You must tell me what happened in Brazil while I was away, word for word.
+- who: abu
+  ar: شو بدّي خبِّرك؟ البنانا رِخْصِت كْتير وصارِت كل عشْرة بْقِرْش، والبتِنْجان كِتِر، والبُرْغُل مْتلّي الدّنْيا.
+    والسّلام عليْك.
+  tr: šū báddi xábbrak? ilbanēna ríxʂit ktīr w ʂārit kill 3ášra b-ʔírš, w ilbatinjēn kítir, w ilbúrɣul mtálli iddíni.
+    w issalēm 3láyk.
+  en: What can I tell you? Bananas have got very cheap, ten for a piastre; there are plenty of aubergines; and the
+    world is full of bulgur. And good day to you.
+- who: fin
+  ar: هَدّ اللي عمَّال أسْألك عنُّه؟
+  tr: hádd -lli 3ammēl isʔálak 3ánnu?
+  en: Is that what I'm asking you about?
+notes:
+- line: 1
+  at: 8
+  text: 'The book prints the sum in figures: 75 English pounds, several years'' wages.'
+- line: 2
+  at: 10
+  text: '{خِسِر|xísir} he lost: the text writes it with a strong ص, as it is said in the mountains.'
+- line: 6
+  at: 12
+  text: '{آخِر ما عمَّر الله|ēxir ma 3ámmar álla} "the last place God built": the back of beyond. Still said.'
+- line: 9
+  at: 6
+  text: '{ماهِيّة|mēhíyyi} monthly salary, from Persian māh "month". An Ottoman word, today {معاش|ma3āš}.'
+- line: 10
+  at: 9
+  text: '{رَيْش|rēš} réis, the Brazilian money of the time. A thousand réis made one mil-réis, so the figures sound
+    enormous.'
+- line: 11
+  at: 4
+  text: '{رشْوة|rášwi} is the correct, written word; {بُرْطيل|birʈīl} is the one people use.'
+- line: 13
+  at: 14
+  text: '{يِحْرُق ديبْها|yíɧruʔ dība}: after a sentence worthy of a newspaper, the village comes back in the last
+    two words.'
+- line: 14
+  at: 13
+  text: '{ددّي أخدْها مِن جِدّي|dáddi axáda min jíddi} "my daddy took it from my grandfather": hereditary.'
+- line: 15
+  at: 10
+  text: '{عرْض حال|3árɖ ɧāl} written petition: he is too grand to be spoken to.'
+- line: 17
+  at: 18
+  text: '{أَيْديهُم مغْلولة|aydīhum maɣlūli} "their hands are chained".'
+- line: 20
+  at: 5
+  text: '{زاجة|zēji} marriage, a wife: for {زِواج|zawēj}, {زيجة|zīji}.'
+- line: 20
+  at: 11
+  text: '{طِلِع مِسّيني|ʈíli3 missīni} "my … came out": I wore myself out. The phrase is clear, the word itself
+    is not certain.'
+- line: 21
+  at: 4
+  text: '{إيد لخلْف وإيد لقِدّام|īd la-xálf w īd la-ʔiddēm}: the words of chapter 1. The circle is closed.'
+- line: 26
+  at: 8
+  text: '{هَيْ حْكايْتي حْكيتْها وبْعِبَّك حطَّيْتْها|háyy ɧkēyti ɧkīta w b-3íbbak ɧaʈʈáyta}: the rhyme that ends
+    every Lebanese folk tale. Learn it by heart.'
+- line: 28
+  at: 13
+  text: '{بُرْغُل|búrɣul} bulgur: so there was already bulgur enough for tabbouleh in São Paulo.'

@@ -1,0 +1,134 @@
+n: 27
+title:
+  en: Abu l-Ajrān's fever
+  ar: سْخونة أبو الأجْران
+  tr: sxūnit ábu -lajrān
+setting: Back in Brazil. Abu l-Ajrān feels a pain in his side, and Imm Mūsa, the neighbour, comes to help.
+dialogue:
+- who: abu
+  ar: انْت شو بيهِمّك غَيْر هدا بِالوَقْت الحاضِر؟ كِنْت بْحِبّ خبِّرك عن الأحْزاب والمُشاحنات اللي صارِت بْغيبْتك،
+  tr: ínta šū bihímmak ɣēr háda bi-lwáʔt ilɧāɖir? kínit bɧíbb xábbrak 3an ilʔaɧzēb w ilmušēɧanēt -lli ʂārit b-ɣībtak,
+  en: What else matters to you just now? I'd have liked to tell you about the parties and quarrels there were while
+    you were away,
+- who: abu
+  ar: والجرائِد اللي جدِّتْ، والجمْعِيّات اللي انْتشِت، وعن البيش وأحْوالُه،
+  tr: w iljarāʔid -lli jáddit, w iljam3iyyēt -lli ntášit, w 3an ilbīš w aɧwēlu,
+  en: the new newspapers, the societies that have sprung up, the bicho and how it's going,
+- who: abu
+  ar: لكِن مانّي مبْسوط أبدًا، حتّى إنّي هلَّق حاسِس بْوَجع تحْت خاصِرْتي اليمين ما بْيِنْطاق. آه دخْلك يا فِنْيانوس
+    مْبيَّن زاد الوَجع.
+  tr: lēkin mánni mabsūʈ ábadan, ɧátta ínni hállaʔ ɧāsis b-wája3 táɧt xāʂírti ilyamīn ma byinʈāʔ. āh dáxlak ya finyānūs
+    mbáyyan zēd ilwája3.
+  en: but I'm not at all well. Right now I feel an unbearable pain under my right side. Oh, please, Finyānūs, I
+    think it's getting worse.
+- who: fin
+  ar: سلامْتك يا ابو الاجْران، شو بِتْريد أعْمِل لك؟
+  tr: salēmtak ya ábu -lajrān, šū bitrīd á3mil lak?
+  en: Get well, Abu l-Ajrān! What do you want me to do for you?
+- who: abu
+  ar: آه دخْلك! مدْري شو بْني، روح عيِّط لي للحكيم وانْده لي لأمّ موسى جارِتْنا حالًا.
+  tr: āh dáxlak! mádri šū bni, rūɧ 3áyyiʈ li la-lɧakīm w índah li la-ímm mūsa jārítna ɧālan.
+  en: Oh, please! I don't know what's wrong with me. Go and call the doctor, and fetch our neighbour Imm Mūsa right
+    away.
+- who: fin
+  ar: آهي جات أمّ موسى.
+  tr: āhi jēt imm mūsa.
+  en: Here's Imm Mūsa now.
+- who: imm
+  ar: شو باك كابو الاجْران؟
+  tr: šū bāk ka-bu -lajrān?
+  en: What's wrong with you, Abu l-Ajrān?
+- who: abu
+  ar: آه يا أمّ موسى دْنيت! دخْل الله ودخْلِك!
+  tr: āh ya imm mūsa dnīt! dáxl álla w dáxlik!
+  en: Oh, Imm Mūsa, my time has come! For God's sake, help me!
+- who: imm
+  ar: حاجة تِحْكي هالحكي! ما عا قلْبك شرّ، بدّك تحْميلة دِه بِتْصِحّ، هات وكافِنْيانوس شقْفة صابون تا نعْمِل لُه
+    تحْميلة.
+  tr: ɧēji tíɧki ha-lɧáki! ma 3a ʔálbak šárr, báddak taɧmīli díh bitʂíɧɧ, hēt w ka-finyānūs šáʔfit ʂābūn ta ná3mil
+    lu taɧmīli.
+  en: Stop talking like that! Heaven forbid! You need a suppository, and quick, you'll be well. Finyānūs, bring
+    a piece of soap and we'll make him one.
+- who: abu
+  ar: ما في لْزوم. هلَّق بْيِجي الحكيم، بعتْنا وَراه.
+  tr: ma fī lzūm. hállaʔ byíji ilɧakīm, ba3átna warā.
+  en: There's no need. The doctor's coming, we've sent for him.
+- who: imm
+  ar: يا محْلا بوك عا بو الحُكما، أنا ما بدِّي مَوِّت الرّْجال، المسْألة بسيطة، هلَّق دِه بْيِرْتاح.
+  tr: ya máɧla būk 3a bu ilɧúkama, ána ma báddi máwwit lirjēl, ilmásʔali basīʈa, hállaʔ díh byirtāɧ.
+  en: Damn you and your doctors! I don't want the man to die. It's a simple matter, he'll feel better in no time.
+- who: abu
+  ar: آه، آه، دخْلك يا فِنْيانوس، دنّيت!
+  tr: āh, āh, dáxlak ya finyānūs, dannīt!
+  en: Oh, oh, help me, Finyānūs, I'm dying!
+- who: fin
+  ar: وَرَك سلامِة قلْبك! حاج تِحْكي هالحكي!
+  tr: wárak salēmit ʔálbak! ɧēj tíɧki ha-lɧáki!
+  en: Bless your heart, man! Stop talking like that!
+- who: abu
+  ar: وحْياتك دنّيت، اعْمِل معْروف اعْطيني الدّوايِة والقلم تا كفّي كْتابِة وَصيّْتي.
+  tr: w ɧyētak dannīt, í3mil ma3rūf a3ʈīni iddawēyi w ilʔálam ta káffi ktēbit waʂíyyti.
+  en: I swear, I'm dying. Do me a favour, give me the inkwell and the pen, so I can finish writing my will.
+- who: fin
+  ar: 'شو هالحكي يا ابو الاجْران؟ صلِّب إيدك عا وِجّك وقول: يا يسوع! ما حدا بْيِسْتغْني، الله مْجرِّب خايْفيه.'
+  tr: 'šū ha-lɧáki ya ábu -lajrān? ʂállib īdak 3a wíjjak w ʔūl: ya yasū3! ma ɧáda byistáɣni, álla mjárrib xāyfī.'
+  en: What talk is this, Abu l-Ajrān? Cross yourself and say, "Jesus!" We all need Him, and God tries those who
+    fear Him.
+- who: abu
+  ar: شو مْجرِّب خايْفيه؟ قرَّب الأجل، متى الواحد بيخْلص عُمْرُه راح. هات — الله يْخلّيك — الدّوايِة والقلم.
+  tr: šū mjárrib xāyfī? ʔárrab ilʔájal, máta ilwāɧad biyíxlaʂ 3úmru rāɧ. hēt — álla yxallīk — iddawēyi w ilʔálam.
+  en: What do you mean, tries? My hour is near. When a man's time is up, he goes. Give me the inkwell and the pen,
+    please.
+- who: fin
+  ar: حاضِر عا عَيْني.
+  tr: ɧāɖir 3a 3áyni.
+  en: At once, with pleasure.
+- who: abu
+  ar: دْخول هلَّق أنْت وأمّ موسى للأوضة التّانْية تا كِنْت خلِّص كْتيبِة الوَصية.
+  tr: dxūl hállaʔ ínta w imm mūsa la-lʔūɖa ittēnyi ta kínit xálliʂ ktībit ilwaʂíyyi.
+  en: Now go into the other room, you and Imm Mūsa, till I've finished writing the will.
+- who: fin
+  ar: تعي لْحقيني يا أمّ موسى، بلا معْنى.
+  tr: tá3i lɧaʔīni ya imm mūsa, bála má3na.
+  en: Come with me, Imm Mūsa. What nonsense.
+notes:
+- line: 2
+  at: 8
+  text: '{البيش|ilbīš} Portuguese bicho: the jogo do bicho, a popular lottery on twenty-five animals, invented in
+    Rio in 1892. Imm Mūsa is an expert, as the next chapter shows.'
+- line: 3
+  at: 3
+  text: '{مبْسوط|mabsūʈ} happy, and also "well" in health: here the second.'
+- line: 5
+  at: 5
+  text: '{شو بْني|šū bni} what''s wrong with me. {مدْري|mádri} who knows.'
+- line: 6
+  at: 1
+  text: '{آهي|āhi} here she is!'
+- line: 8
+  at: 5
+  text: '{دِني الأجل|díni ilʔájal} "the term has come near": I am dying. Lower down it is spelt {دنّيت|dannīt}.'
+- line: 9
+  at: 7
+  text: '{ما عا قلْبك شرّ|ma 3a ʔálbak šárr} "no harm on your heart": said to a sick person. Still very common.'
+- line: 9
+  at: 10
+  text: '{دِه|díh} in a flash: probably the noise of something quick. The sense comes from the line.'
+- line: 11
+  at: 3
+  text: '{يا محْلا بوك|ya máɧla būk} "how sweet is your father!": a curse turned into a compliment.'
+- line: 14
+  at: 6
+  text: '{دْواية|dwēyi} inkwell. Not to be confused with {دَوا|dáwa} medicine.'
+- line: 15
+  at: 18
+  text: '{مْجرِّب خايْفيه|mjárrib xāyfī} He tests those who fear Him: a saying to comfort the sick.'
+- line: 17
+  at: 3
+  text: '{عا عَيْني|3a 3áyni} "on my eye": with pleasure. Today mostly {عَ راسي|3a rāsi}, {مِن عْيوني|min 3yūni}.'
+- line: 18
+  at: 1
+  text: '{دْخول|dxūl} go in!: the long mountain imperative, like {قْعود|ʔ3ūd} sit down!'
+- line: 18
+  at: 6
+  text: '{أوضة|ūɖa} room: the word of your very first lessons.'

@@ -1,0 +1,170 @@
+n: 28
+title:
+  en: Finyānūs and Imm Mūsa talk while the will is being written
+  ar: حديث فِنْيانوس وأمّ موسى عِنْدما كان يِكْتُب أبو الأجْران وَصيّْتُه
+  tr: ɧadīs finyānūs w imm mūsa 3índama kēn yíktub ábu -lajrān waʂíyytu
+setting: In the next room. Imm Mūsa has firm opinions on medicine, and on the lottery.
+dialogue:
+- who: fin
+  ar: إلّا دخْلِك يا أمّ موسى، كيف شايِفْتي لي هالمْعتَّر أبو الاجْران؟ بيقوم مِن هالسّخْنة؟
+  tr: ílla dáxlik ya imm mūsa, kīf šēyífti li ha-lim3áttar ábu -lajrān? biʔūm min ha-ssáxni?
+  en: Tell me, Imm Mūsa, how does poor Abu l-Ajrān look to you? Will he get over this fever?
+- who: imm
+  ar: مِنَيْن القابِر أمُّه؟ مُوات! قدّ ما كان يْبَوْلِع عرق بْزمانُه اهْترِت قصِبْتُه السّوْدا والطّْحال،
+  tr: mnēn ilʔābir ímmu? muwēt! ʔádd ma kēn ybáwli3 3áraʔ b-zamēnu htárit ʔaʂíbtu issáwda w liʈɧāl,
+  en: How could he, poor dear? He's done for! He's swilled so much arak in his life that his liver and spleen have
+    worn out,
+- who: imm
+  ar: وامْتدّ المرض للكلاوي ولُقْمة اللحّام، ومِن زمان وهُو بيلاوِش.
+  tr: w mtádd ilmáraɖ la-lkalēwi w líʔmit illaɧɧām, w min zamēn w húwwi bilāwiš.
+  en: and the disease has spread to the kidneys and the pancreas. He's been struggling along for a long time.
+- who: fin
+  ar: إلّا دخْلِك، إيمْتِن طْلِعْتي مِن مدْرسة الطّبّ؟ مْبيَّن بْشوفِك بِتْوَصْفي وَصْفات وبِتْأشّْري أشايِر الحكيم
+    ما بْيَعْرِفْها.
+  tr: ílla dáxlik, áymtin ʈlí3ti min mádrasit iʈʈíbb? mbáyyan bšūfik bitwáʂʂfi waʂfēt w bitʔáššri ašēyir ilɧakīm
+    ma bya3rífa.
+  en: By the way, when did you come out of medical school? I see you giving prescriptions and showing signs that
+    the doctor himself doesn't know.
+- who: imm
+  ar: شو؟ كأن الحكيم أحْسن مِنّي؟
+  tr: šū? kaʔánn ilɧakīm áɧsan mínni?
+  en: What? As if the doctor were better than I am!
+- who: fin
+  ar: أسْتغْفِر الله! ما فشر. يا أمّ موسى، بدِّك الصّحيح؟ صعْبان عليَّ كْتير ابو الاجْران.
+  tr: astáɣfir álla! ma fášar. ya imm mūsa, báddik iʂʂaɧīɧ? ʂa3bēn 3láyyi ktīr ábu -lajrān.
+  en: God forbid, he wouldn't dare! Imm Mūsa, do you want the truth? I feel very sorry for Abu l-Ajrān.
+- who: imm
+  ar: وكابْني شو طالِع بِاليد؟ كلّْنا غلّة المَوْت، اللي ما بيموت اليَوْم بيموت غدي، هنيّال فاعِل الخَيْر!
+  tr: w ka-íbni šū ʈāli3 bi-lyád? kíllna ɣállit ilmáwt, -lli ma bimūt ilyōm bimūt ɣádi, hniyyēl fē3il ilxēr!
+  en: My son, what can one do? We're all death's harvest. He who doesn't die today dies tomorrow, and happy is he
+    who has done good!
+- who: fin
+  ar: إلّا يا أمّ موسى، مِن تِلْعبي بِالبيش بْهالأيّام؟
+  tr: ílla ya imm mūsa, min tíl3abi bi-lbīš b-ha-lʔiyyēm?
+  en: Say, Imm Mūsa, do you still play the bicho these days?
+- who: imm
+  ar: بِالأوَّل كِنْت ألْعب وما كِنْت حُطّ إلّا عالبغْل والسّعْدان والفرْفورة،
+  tr: bi-lʔáwwal kínit íl3ab w ma kínit ɧúʈʈ ílla 3a-lbáɣl w issa3dēn w ilfarfūra,
+  en: At first I played, and I only bet on the mule, the monkey and the butterfly
+- who: imm
+  ar: هِي تُقْبُر عْيون اللي هِي لهُن، اللي بيقولوا لها بربورة، ما بعْرِف بربولاتا.
+  tr: híyyi tíʔbur 3yūn -lli híyyi lhun, -lli biʔūlu la barbūra, ma bá3rif barbulēta.
+  en: (to hell with whoever invented her!), the one they call barbūra, or barbuleta, I don't know.
+- who: imm
+  ar: خْصِرْت مبْلغ لكِن بِالآخِر صِرْت ألْعب عالمْنامات،
+  tr: xʂírt máblaɣ lēkin bi-lʔēxir ʂírit íl3ab 3a-limnēmēt,
+  en: I lost a good sum, but in the end I began playing by my dreams.
+- who: imm
+  ar: يَوْم اللي شوف ابو الاجْران بْنَوْمي كِنْت ألْعب عالحيّة، ويَوْم اللي شوف عمَّك بو موسى ألْعب عالدِّبّ،
+  tr: yōm -lli šūf ábu -lajrān b-náwmi kínit íl3ab 3a-lɧáyyi, w yōm -lli šūf 3ámmak bu mūsa íl3ab 3a-ddíbb,
+  en: If I saw Abu l-Ajrān in my sleep, I'd bet on the snake; if I saw my dear Bu Mūsa, on the bear;
+- who: imm
+  ar: ويَوْم اللي شوف هدا الرِّجال اللي فاتِح لوكنْدة هَوْنيك ألْعب عالفيل، وأكْتر الأيّام يُصْدُق المنام،
+  tr: w yōm -lli šūf háda irrijjēl -lli fētiɧ lokánda hawnīk íl3ab 3a-lfīl, w áktar ilʔiyyēm yíʂduʔ ilmanēm,
+  en: and if I saw that man who keeps the hotel over there, on the elephant. Most days the dream came true.
+- who: imm
+  ar: ولَوْ كانوا النّاس بْيِتْرْكوا الواحد عا دينُه كِنْت كل يَوْم بِكْسب، ليْش كقَوْلك بْيِجيني إلْهامات؟
+  tr: w law kēnu innēs byítrku ilwāɧad 3a dīnu kínit kill yōm bíksab, lēš ka-ʔáwlak byijīni ilhēmēt?
+  en: If people would only leave one in peace, I'd win every day. Why? I get inspirations, as you might say.
+- who: imm
+  ar: 'مثلًا: اليَوْم جاني إلْهام إنُّه بدُّه يِطْلع الدِّبّ، بْصمِّم النّيّة عليْه،'
+  tr: 'másalan: ilyōm jēni ilhēm ínnu báddu yíʈla3 iddíbb, bʂámmim inníyyi 3láy,'
+  en: For instance, today I get an inspiration that the bear will come up, and I make up my mind to it.
+- who: imm
+  ar: 'شْوَيّة بْيِجوني وْلاد عَيْشة لعّابة البيش ويْقولوا: شو بدُّه يِطْلع اليَوْم يا أمّ موسى؟'
+  tr: 'šwáyyi byijūni wlēd 3áyši la33ābit ilbīš w yʔūlu: šū báddu yíʈla3 ilyōm ya imm mūsa?'
+  en: A little later those bicho-playing good-for-nothings come to me and say, "What's coming up today, Imm Mūsa?"
+- who: imm
+  ar: 'قول لهُن كقَوْلك حسب الإلْهام، يْصيروا هِنّ يْقولوا: لا، وأنا أقول لُن: آه. يْغيّْروا لي أفْكاري. وهلَّق
+    بعْدْني بِلْطُش شْوَيّة.'
+  tr: 'ʔúl lhun ka-ʔáwlak ɧásab ilʔilhēm, yʂīru hínn yʔūlu: la, w ána ʔúl lun: āh. yɣáyyru li afkāri. w hállaʔ bá3dni
+    bílʈuš šwáyyi.'
+  en: I tell them according to the inspiration. They say no, I say yes, and they change my mind. And even now I
+    still have a little flutter.
+- who: fin
+  ar: يعْني بعْد الإلْهامات عوَّضْتي مِن الخْسارة؟
+  tr: yá3ni bá3d ilʔilhēmēt 3awwáɖti min lixsāra?
+  en: So with the inspirations, you've made up your losses?
+- who: imm
+  ar: مِنَيْن التّعْتير؟ صِرْت حاطّة أكْتر مِن مية ليرة، وعالقبّار عْيونُه الدِّبّ وَحْدُه حطَّيْت خمْسين ليرة.
+  tr: mnēn itta3tīr? ʂírit ɧāʈʈa áktar min míyyit līra, w 3a-lʔabbār 3yūnu iddíbb wáɧdu ɧaʈʈēt xamsīn līra.
+  en: How could I? I've put in more than a hundred pounds by now, and on that wretched bear alone, fifty!
+- who: fin
+  ar: يعْطيكِ العافْية! مْنيحة والله تِجارة البْرازيل، صايْرة بِالإلْهامات.
+  tr: ya3ʈīki il3āfyi! mnīɧa wálla tijārit librāzīl, ʂāyra bi-lʔilhēmēt.
+  en: Well done! A fine business, the Brazil trade, now that it's run on inspirations.
+- who: imm
+  ar: وانْت كيف أُمورك؟ إنْشالله جِبْت لك شي بِنْت حلال معك؟
+  tr: w ínta kīf umūrak? nšálla jibt lak šī bínt ɧalēl má3ak?
+  en: And how are things with you? I hope you brought some nice girl back with you?
+- who: fin
+  ar: آه يا أمّ موسى، لا تْفوّْقيني. ما جِبْت شي. إن كان قْبالْتِك شي بِنْت حلال إيدي تحْت زِنّارِك.
+  tr: āh ya imm mūsa, la tfawwʔīni. ma jibt šī. in kēn ʔbēltik šī bínt ɧalēl īdi táɧt zinnārik.
+  en: Oh, Imm Mūsa, don't remind me. I brought nothing. If you know of some nice girl, I'm at your mercy.
+- who: imm
+  ar: تُقْبُر اللي خلَّفوك! كل شي في بنات بِالبْلاد ما عْرِفْت تاخُدْلك واحْدة، جاي هَوْن تِسْأل عا بنات؟ هَوْن
+    في بنات؟
+  tr: tíʔbur -lli xallafūk! kill šī fī banēt bi-liblēd ma 3ríft tēxídlak wáɧdi, jēy hawn tísʔal 3a banēt? hawn fī
+    banēt?
+  en: Bless you! With all the girls there are in the old country, you couldn't get yourself one, and you come here
+    asking for girls? Are there girls here?
+- who: fin
+  ar: إيْش بدّي أعْمِل؟ هَيْك النّصيب. فوتي تا نْشوف، يِمْكِن ابو الاجْران خلَّص الكْتيبة، صار لُه أكْتر مِن ساعة.
+  tr: ēš báddi á3mil? hēk innaʂīb. fūti ta nšūf, yímkin ábu -lajrān xállaʂ liktībi, ʂár lu áktar min sē3a.
+  en: What can I do? That's fate. Come in and let's see, perhaps Abu l-Ajrān has finished writing. It's been more
+    than an hour.
+notes:
+- line: 2
+  at: 2
+  text: '{القابِر أمُّه|ilʔābir ímmu} "the one who buries his mother": the poor dear.'
+- line: 2
+  at: 4
+  text: '{مُوات|muwēt} as good as dead.'
+- line: 3
+  at: 5
+  text: '{لُقْمة اللحّام|líʔmit illaɧɧām} "the butcher''s titbit": the pancreas, or sweetbread. Imm Mūsa learnt
+    anatomy at the butcher''s.'
+- line: 3
+  at: 9
+  text: '{لاوَش|lāwaš} he struggled along, not well and not quite ill: read from the context.'
+- line: 6
+  at: 4
+  text: '{فشر|fášar} "he talked nonsense": he isn''t up to it, he wouldn''t dare. A rough and lively word.'
+- line: 6
+  at: 10
+  text: '{صعْبان عليَّ|ʂa3bēn 3láyyi} I feel sorry for him.'
+- line: 7
+  at: 14
+  text: '{هنيّال|hniyyēl} how lucky is…, happy the one who…: {هنيّالك|hniyyēlak} lucky you! Used every day.'
+- line: 8
+  at: 5
+  text: '{مِن تِلْعبي|min tíl3abi}: here {مِن|min} seems to mean "still": the use is not certain.'
+- line: 9
+  at: 10
+  text: '{فرْفورة|farfūra} butterfly: a mountain word, today {فراشة|farāši}.'
+- line: 10
+  at: 13
+  text: Portuguese borboleta, butterfly, in Imm Mūsa's pronunciation.
+- line: 11
+  at: 1
+  text: '{خِسِر|xísir} he lost, again with ص.'
+- line: 13
+  at: 8
+  text: '{لوكنْدة|lokánda} inn, hotel, from Italian locanda.'
+- line: 16
+  at: 4
+  text: '{وْلاد عَيْشة|wlēd 3áyši}: a mild insult, read from the context.'
+- line: 17
+  at: 19
+  text: '{لطش|láʈaš} he snatched, he took a swipe: she still has a go now and then.'
+- line: 19
+  at: 4
+  text: '{حطّ|ɧaʈʈ} he put; of money, he staked, he paid.'
+- line: 22
+  at: 18
+  text: '{زِنّار|zinnār} belt, sash. {إيدي تحْت زِنّارِك|īdi táɧt zinnārik} "my hand is under your belt": I beg
+    you.'
+- line: 23
+  at: 3
+  text: '{تُقْبُر اللي خلَّفوك|tíʔbur -lli xallafūk} "may you bury those who begot you": may you outlive them, as
+    is natural. Affectionate.'

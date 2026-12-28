@@ -1,0 +1,196 @@
+n: 21
+title:
+  en: The confession of Finyānūs's aunt
+  ar: اعْتِراف عمّة فِنْيانوس
+  tr: i3tirāf 3ámmit finyānūs
+setting: Aunt and nephew are reconciled. She now fears that her curses may come true, and wants to confess every
+  single day.
+dialogue:
+- who: fin
+  ar: ولكِن بْعِلْمك كان فُجور ونبط قَوي، تْغيّْرِت الأحْوال وصارِت مِتْل غنْمِة القرْعا،
+  tr: wa-lēkin b-3ílmak kēn fujūr w nábaʈ ʔáwi, tɣáyyarit ilʔaɧwēl w ʂārit mítl ɣánmit ilʔár3a,
+  en: As you know, it had been a violent outburst. Then things changed, and she became as meek as a shorn ewe.
+- who: fin
+  ar: وصِرْت أنا راضيها وأجْبُر بْخاطِرْها وأسْتغْفِر مِنْها،
+  tr: w ʂírit ána rāɖīya w íjbur b-xāʈíra w astáɣfir mínna,
+  en: I made it up to her, comforted her and asked her forgiveness,
+- who: fin
+  ar: وهِي كمان يا حرام الشّوم صارِت ندْمانة على الدّعاوي اللي دْعيتُن عليَّ،
+  tr: w híyyi kamēn ya ɧarām iššūm ʂārit nadmēni 3ála idda3āwi -lli d3ītun 3láyyi,
+  en: and she too, poor dear, was sorry for the curses she had called down on me.
+- who: fin
+  ar: 'وكل يَوْم تْقول لي: عيِّط لي للخوري توما، بدّي أعْتِرِف!'
+  tr: 'w kill yōm tʔúl li: 3áyyiʈ li la-lxūri tūma, báddi i3tírif!'
+  en: Every day she'd tell me, "Call Father Tūma, I want to confess!"
+- who: fin
+  ar: روح أنا عيِّط لها للبونا، يِجي، تِرْكع هِي تحْت إيدُه وتْبلِّش بِالاعْتِراف،
+  tr: rūɧ ána 3áyyiʈ la la-lbūna, yíji, tírka3 híyyi táɧt īdu w tbálliš bi-lʔi3tirāf,
+  en: I go and call the Father for her, he comes, she kneels before him and starts confessing.
+- who: fin
+  ar: 'وبْزماني كلُّه ما شِفْت مِتْل هالاعْتِراف! صَوْتْها واصِل لبرّا، تْقول لُه للخوري:'
+  tr: 'w b-zamēni kíllu ma šift mítl ha-lʔi3tirāf! ʂáwta wāʂil la-bárra, tʔúl lu la-lxūri:'
+  en: 'In all my life I''ve never seen such a confession! You could hear her from outside, saying to the priest:'
+- who: fin
+  ar: دخْلك وكابونا توما، تاري بيصير لُه شي هالصّبي مِن دعاوِيّي؟ رَيْتْني تحْت الأرْض انْشالله!
+  tr: dáxlak w ka-būna tūma, tēri biʂír lu šī ha-ʂʂábi min da3āwíyyi? ráytni táɧt ilʔárɖ nšálla!
+  en: '"I beg you, Father Tūma, will something happen to the boy because of my curses? I''d rather be under the
+    ground!"'
+- who: fin
+  ar: 'يْقول لها هُو: لا، الله غفور لا تْخافي! عطاها الحِلّة وقام.'
+  tr: 'yʔúl la húwwi: la, álla ɣafūr la txāfi! 3aʈāha ilɧílli w ʔām.'
+  en: '"No," he tells her, "God is forgiving, don''t be afraid!" He gave her absolution and got up.'
+- who: fin
+  ar: 'وتاني يَوْم بِالمِتْل، تْقول لي: عيِّط لي للخوري، بدّي أعْتِرِف.'
+  tr: 'w tēni yōm bi-lmítil, tʔúl li: 3áyyiʈ li la-lxūri, báddi i3tírif.'
+  en: 'The next day, the same thing: "Call the priest for me, I want to confess."'
+- who: fin
+  ar: 'قول لها أنا: شو عْمِلْتي بْهالليْل؟ سْرقْتي؟ قْتلْتي قْتيل؟ خلَّيْتي القِنّ مِن غَيْر سْدادة؟'
+  tr: 'ʔúl la ána: šū 3mílti b-ha-llēl? sráʔti? ʔtálti ʔtīl? xallēti ilʔínn min ɣēr sdēdi?'
+  en: '"What did you do last night?" I say. "Did you steal? Did you murder somebody? Did you leave the hen-coop
+    unplugged?'
+- who: fin
+  ar: وَقَّعْتي المحْدلة عن السّطْح؟ بدّي أعْرِف شو عْمِلْتي تا بدِّك تِعْتِرْفي؟ مْبارِح اعْترفْتي.
+  tr: waʔʔá3ti ilmáɧdali 3an issáʈɧ? báddi á3rif šū 3mílti ta báddik ti3tírfi? mbēriɧ 3taráfti.
+  en: Did you push the roller off the roof? I want to know what you've done that needs confessing. You confessed
+    yesterday!"
+- who: fin
+  ar: 'تْقول لي: آه يا فِنْيانوس، خْطيّْتي عظيمة، بدّي أعْتِرِف.'
+  tr: 'tʔúl li: āh ya finyānūs, xʈíyyti 3aʐīmi, báddi i3tírif.'
+  en: '"Oh, Finyānūs," she tells me, "my sin is great, I want to confess."'
+- who: fin
+  ar: 'أخيرًا لمَّن شوفْها أنا هَيْك؛ روح أنا عيِّط لُه وقول لُه: عمْتي بدّْها تِعْتِرِف، قال خْطيّْتْها عظيمة.'
+  tr: 'axīran lámman šūfa ána hēk; rūɧ ána 3áyyiʈ lu w ʔúl lu: 3ámmti báddha ti3tírif, ʔāl xʈiyyíta 3aʐīmi.'
+  en: When I see her like that, I go and call him and say, "My aunt wants to confess. She says her sin is great."
+- who: fin
+  ar: 'يْقول لي: بدّك للصّحيح؟ هِي عمْتك خرّفِت، كل يَوْم رايِح جايي، لوَيْن؟ لعِنْد أمّ سكْحا، مِنَيْن جايي؟ مِن
+    عِنْد أمّ سكْحا.'
+  tr: 'yʔúl li: báddak la-ʂʂaɧīɧ? híyyi 3ámmtak xárrafit, kill yōm rāyiɧ jēyi, la-wēn? la-3índ imm sákɧa, mnēn jēyi?
+    min 3índ imm sákɧa.'
+  en: '"Do you want the truth?" he says. "Your aunt has gone senile. Every day, there and back! Where to? To Imm
+    Sakḥa''s. Where from? From Imm Sakḥa''s."'
+- who: fin
+  ar: 'قول جينا سَوا ودْخلْنا لعِنْدْها، ركْعِت وقالِت فِعْل النّدامة، وأوَّل كِلْمة قالِتْها: آه يا بونا توما،
+    خْطيّْتي عظيمة.'
+  tr: 'ʔūl jīna sáwa w dxálna la-3índa, rák3it w ʔālit fí3l innadēmi, w áwwal kílmi ʔālíta: āh ya būna tūma, xʈíyyti
+    3aʐīmi.'
+  en: So we came together and went in to her. She knelt, said the act of contrition, and her first words were, "Oh,
+    Father Tūma, my sin is great!"
+- who: fin
+  ar: 'قال لها: فْهِمْنا إنّْها خْطيّْتِك عظيمة، طحلْتينا وانْتي تْقولي خْطيّْتي عظيمة.'
+  tr: 'ʔál la: fhímna ínna xʈíyytik 3aʐīmi, ʈaɧaltīna w ínti tʔūli xʈíyyti 3aʐīmi.'
+  en: '"We''ve understood that your sin is great!" he said. "You''ve worn us out with your ''my sin is great''.'
+- who: fin
+  ar: إن كان في شي غَيْر الخْطية العظيمة قوليه.
+  tr: in kēn fī šī ɣēr lixʈíyyi il3aʐīmi ʔūlī.
+  en: If there's anything besides the great sin, say it."
+- who: fin
+  ar: 'تْقول لُه: تاري الله بْيِسْمع دعاوِيّي وتغضُّبي على هالصّبي فِنْيانوس؟'
+  tr: 'tʔúl lu: tēri álla byísma3 da3āwíyyi w taɣáɖɖubi 3ála ha-ʂʂábi finyānūs?'
+  en: '"Does God hear my curses, then," she says, "and my anger at the boy Finyānūs?"'
+- who: fin
+  ar: 'يْقول لها هُو: لاه، لاه ما قُلْنا لِك لاه، عليَّ إن صابُه شي، أنا بِضْمنُه، بسّ انْتي صلّي مِنْشانُه ولا
+    تْخافي.'
+  tr: 'yʔúl la húwwi: lah, lah ma ʔílna lik lah, 3láyyi in ʂābu šī, ána biɖmánu, bass ínti ʂálli minšēnu w la txāfi.'
+  en: '"No, no, haven''t we told you no?" he says. "If anything happens to him, blame me, I''ll answer for him.
+    Just pray for him, and don''t be afraid."'
+- who: fin
+  ar: 'تْقول لُه هِي: وكيف لكان؟ كل يَوْم بْصلّي مسْبحْتَيْن لبيلاطوس البُنْطي مِنْشانُه.'
+  tr: 'tʔúl lu híyyi: w kīf lakēn? kill yōm bʂálli masbaɧtēn la-bīlāʈūs ilbúnʈi minšēnu.'
+  en: '"But of course!" she says. "Every day I say two rosaries for him to Pontius Pilate."'
+- who: fin
+  ar: 'الْتفت لِيي الخوري وقال: سامِع عمْتك مِن تْصلّي لبيلاطوس مِن أجْلك. وقام محْموق،'
+  tr: 'ltáfat líyyi ilxūri w ʔāl: sēmi3 3ámmtak min tʂálli la-bīlāʈūs min ájlak. w ʔām maɧmūʔ,'
+  en: The priest turned to me and said, "Do you hear whom your aunt prays to for your sake? To Pilate!" And he got
+    up in a rage.
+- who: fin
+  ar: 'صارِت تْقول لُه هِي: الحلّة. وأنا أقول لُه: يا بونا، حِلّْها دخْل جْرَيَّك. ما كان يِلْتِفِت.'
+  tr: 'ʂārit tʔúl lu híyyi: ilɧálli. w ána ʔúl lu: ya būna, ɧílla dáxl jráyyak. ma kēn yiltífit.'
+  en: '"My absolution!" she kept saying. "Father," I said, "absolve her, I beg you on my knees." He wouldn''t even
+    turn round.'
+- who: abu
+  ar: الحقّ معُه يا فِنْيانوس. والله لَوْ كِنْت أنا مطْرحُه كِنْت حلَّيْتْها بْفرْد ضرْبة.
+  tr: ilɧáʔʔ má3u ya finyānūs. wálla law kínit ána maʈráɧu kínit ɧalláyta b-fárd ɖárbi.
+  en: He was right, Finyānūs. By God, in his place I'd have absolved her with one blow.
+- who: fin
+  ar: 'ومِن بعْد ما راح الخوري قُلْت الْها: يا عمْتي، مِن زمان بِتْصلّي لبيلاطوس؟'
+  tr: 'w min bá3d ma rāɧ ilxūri ʔílt íla: ya 3ámmti, min zamēn bitʂálli la-bīlāʈūs?'
+  en: After the priest had gone I said to her, "Aunt, have you been praying to Pilate for long?"
+- who: fin
+  ar: 'قالِت: مِن وَقْت اللي تْزوَّجْت. قُلْت الْها: مِن هَيْك اللي تْوَفّقْتي بْزاجْتِك.'
+  tr: 'ʔālit: min wáʔt -lli tzawwájt. ʔílt íla: min hēk -lli twaffáʔti b-zējtik.'
+  en: '"Ever since I got married," she said. "So that''s why you were so lucky in your marriage!" I told her.'
+- who: fin
+  ar: يِفْضح حْريشِك! ما بْتَعِرْفي إن بيلاطوس هدا اللي صلب المسيح؟
+  tr: yífɖaɧ ɧrīšik! ma bta3írfi inn bīlāʈūs háda -lli ʂálab ilmasīɧ?
+  en: '"Confound you! Don''t you know that Pilate''s the one who crucified Christ?"'
+- who: fin
+  ar: 'قالِت: حاج تِكْفُر! هدا مذْكور عنُّه في نومِن، ما سْمِعْت مطْرح اللي بيقول: نِقْبر وقام على عهْد بيلاطوس
+    البُنْطي؟'
+  tr: 'ʔālit: ɧēj tíkfur! háda mazkūr 3ánnu fi nūmin, ma smí3t máʈraɧ -lli biʔūl: níʔbar w ʔām 3ála 3áhd bīlāʈūs
+    ilbúnʈi?'
+  en: '"Stop blaspheming!" she said. "He''s mentioned in the Creed! Haven''t you heard the place where it says,
+    ''was buried and rose again under Pontius Pilate''?"'
+- who: fin
+  ar: 'قُلْت لها: صحيح، صحيح، الحقّ معِك. ضلّلي صلّي! رَيْتْني أنْقِبِر تا أسْترِيح مِنِّك.'
+  tr: 'ʔílt la: ʂaɧīɧ, ʂaɧīɧ, ilɧáʔʔ má3ik. ɖallíli ʂálli! ráytni inʔíbir ta astrīɧ mínnik.'
+  en: '"True, true, you''re right," I said. "Go on praying! I wish I were buried myself, to have some rest from
+    you."'
+- who: abu
+  ar: مصْلحة هِي اللي ذكر عنْها الهِلال يا فِنْيانوس؟
+  tr: máʂlaɧa híyyi -lli zákar 3ánna ilhilēl ya finyānūs?
+  en: Is she by any chance the one al-Hilāl wrote about, Finyānūs?
+- who: fin
+  ar: هِي بْعَيْنْها.
+  tr: híyyi b-3áyna.
+  en: The very same.
+- who: abu
+  ar: يُخْرب ذَوْقك على هالعمّة اللاهوتية!
+  tr: yíxrab záwʔak 3ála ha-l3ámmi illēhūtíyyi!
+  en: Damn your good taste, what a theologian of an aunt!
+notes:
+- line: 1
+  at: 11
+  text: '{مِتْل غنْمِة القرْعا|mítl ɣánmit ilʔár3a} "like the bald woman''s ewe": meek and quiet, read from the
+    context.'
+- line: 3
+  at: 9
+  text: '{دعى على|dá3a 3ála} he cursed someone, he called God''s anger on him; {دعى لـ|dá3a la-} he prayed for someone.
+    One small word makes all the difference.'
+- line: 4
+  at: 5
+  text: '{عيّط لـ|3áyyaʈ la-} he called someone. {عيّط على|3áyyaʈ 3ála} he shouted at someone.'
+- line: 7
+  at: 2
+  text: '{وكا|w ka-} before a name: the old way of calling out, as in {كافِنْيانوس|ka-finyānūs}.'
+- line: 8
+  at: 10
+  text: '{حِلّة|ɧílli} absolution, from {حلّ|ɧall} he untied.'
+- line: 10
+  at: 14
+  text: '{سْدادة|sdēdi} stopper, plug. The hen-coop is closed at night against foxes.'
+- line: 14
+  at: 7
+  text: '{خرّف|xárraf} he became senile. {خِرْفان|xirfēn} senile.'
+- line: 14
+  at: 10
+  text: '{رايِح جايي|rāyiɧ jēyi} coming and going, back and forth.'
+- line: 16
+  at: 7
+  text: '{طحل|ʈáɧal} he exhausted; literally, he hurt the spleen: read from the context.'
+- line: 19
+  at: 4
+  text: '{لاه|lah} a drawn-out, indignant "no", where {لأ|laʔ} would be dry.'
+- line: 20
+  at: 9
+  text: '{مسْبحة|másbaɧa} string of beads, rosary; the ending {ـتَيْن|-tēn} makes it two.'
+- line: 22
+  at: 13
+  text: '{دخْل جْرَيَّك|dáxl jráyyak} "I throw myself at your little feet", from {إجِر|íjir} foot.'
+- line: 27
+  at: 8
+  text: '{نومِن|nūmin} "we believe": the Creed, called after its first word. Its text says that Christ was crucified
+    {على عهْد بيلاطوس البُنْطي|3ála 3áhd bīlāʈūs ilbúnʈi} "in the time of Pontius Pilate". So she took him for a
+    saint.'
+- line: 29
+  at: 6
+  text: '{الهِلال|ilhilēl} the great Cairo magazine, founded in 1892 by Jurji Zaydan, from Beirut.'
