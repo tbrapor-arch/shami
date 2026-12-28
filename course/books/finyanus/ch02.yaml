@@ -1,0 +1,220 @@
+n: 2
+title:
+  en: In the port of Alexandria
+  ar: في مينة الإسْكنْدرية
+  tr: fi mīnit iliskandaríyyi
+setting: Finyānūs begins his story. On the way home from Brazil, the ship calls at Alexandria.
+dialogue:
+- who: fin
+  ar: 'تا أحْكي لك ياها مِن أوَّلِتْها:'
+  tr: 'ta íɧki lak yēha min awwalíta:'
+  en: Let me tell it to you from the beginning.
+- who: fin
+  ar: لمّا وْصِلْنا، يا سيِّدْنا مِلّا إنْت، إلى إسْكنْدرية
+  tr: lámma wʂílna, ya sáyyidna mílla ínta, íla iskandaríyyi
+  en: When we got to Alexandria, my dear sir,
+- who: fin
+  ar: طِلِع عبالي النّزول تا اتْفرَّج عالبلد،
+  tr: ʈíli3 3a-bēli innzūl ta tfárraj 3a-lbálad,
+  en: I felt like going ashore to have a look at the town.
+  lit: came-up on-my-mind the-going-down
+- who: fin
+  ar: قول، نْزِلْت أنا وواحد ابن عرب آدمي مِتْل حْكايْتك، ولكِن حْمار شْوَي.
+  tr: ʔūl, nzílit ána w wāɧad ibn 3árab ēdami mítl ɧkēytak, wa-lēkin ɧmār šwayy.
+  en: So I went ashore with a fellow Arab, a decent man like you, but a bit of a donkey.
+- who: abu
+  ar: مِتْل حْكايْتي آدمي ولطيف، ولكِن حْمار شْوَي!
+  tr: mítl ɧkēyti ēdami w laʈīf, wa-lēkin ɧmār šwayy!
+  en: Decent and nice like me, but a bit of a donkey!
+- who: abu
+  ar: مْنيح! كفّي حديثك، ما بيسايِل، بْيِجي لك دَوْر يا مضْروب الدّم. حْمار أنا، آه!
+  tr: mnīɧ! káffi ɧadīsak, ma bisēyil, byíji lak dawr ya maɖrūb iddámm. ɧmār ána, āh!
+  en: Fine! Go on with your story, never mind, your turn will come, you wretch. So I'm a donkey, am I!
+- who: fin
+  ar: أنا موش نيِّتي هَيْك، يا ابو الاجْران، لَيْش بِتْضلّ نيّتك سوْدا؟
+  tr: ána mūš níyyti hēk, ya ábu -lajrān, lēš bitɖáll níyytak sáwda?
+  en: That's not what I meant, Abu l-Ajrān. Why do you always think the worst?
+  lit: why stays your-intention black
+- who: abu
+  ar: مْنيح، خلِّصْنا، كفّي تا نْشوف.
+  tr: mnīɧ, xallíʂna, káffi ta nšūf.
+  en: All right, enough, go on and let's see.
+- who: fin
+  ar: قول، يا أفنْدُم، وبْوِجّي دُغْري عابيّاع الطّرابيش،
+  tr: ʔūl, ya afándim, w b-wíjji dúɣri 3a-bayyē3 iʈʈarābīš,
+  en: So, sir, I headed straight for the tarboosh seller,
+  lit: and-by-my-face straight to-the-seller-of the-tarbooshes
+- who: fin
+  ar: اشْتريْت طرْبوش ومْسِكْت لك البُرْنَيْطة مِن طرف
+  tr: štarēt ʈarbūš w msíkit lak ilburnáyʈa min ʈáraf
+  en: bought a tarboosh, took my hat by one edge,
+- who: fin
+  ar: ودْعسْت على طرفْها الثّاني وخزّقْتْها شقْفْتين.
+  tr: w d3ásit 3ála ʈaráfa ittēni w xazzáʔta šaʔiftēn.
+  en: stepped on the other edge and tore it in two.
+- who: fin
+  ar: 'قُلْت: الله لا يْرِدِّك. ولْبِسْت لك الطّرْبوش، يا ابو الاجْران، شو بدّي أحْكي لك؟'
+  tr: 'ʔílit: álla la yríddik. w lbísit lak iʈʈarbūš, ya ábu -lajrān, šū báddi íɧki lak?'
+  en: '"Good riddance!" I said. And I put on the tarboosh, Abu l-Ajrān, what can I tell you?'
+  lit: God not bring-you-back
+- who: fin
+  ar: وما بقى أبْدع مِن هَيْك ولا ألْطف مِن كِدا.
+  tr: w ma báʔa ábda3 min hēk wála álʈaf min kída.
+  en: There was nothing finer than that, nor nicer.
+- who: abu
+  ar: مْبيَّن صِرْت تِحْكي مصْري يا مضْروب.
+  tr: mbáyyan ʂírit tíɧki máʂri ya maɖrūb.
+  en: I see you've started talking Egyptian, you rascal.
+- who: fin
+  ar: 'أُمّال إيه؟ ياخي دنا مِن وَقْت اللي حطّيْت رِجْلي عالبرّ ما كِنْت أسْمع إلّا كِلْمِة:'
+  tr: 'ummāl ʔēh? yáxi dána min wáʔt -lli ɧaʈʈēt ríjli 3a-lbárr ma kínit ísma3 ílla kílmit:'
+  en: 'But of course! Brother, from the moment I set foot on land, all I heard was:'
+- who: fin
+  ar: كِدا، وكِداهُو، وكِدا أُمّال، وداهْية تْشيلك كِدا، والحالة كلّها كِدا بْكِدا.
+  tr: kída, w kidahū, w kída ummāl, w dáhya tšīlak kída, w ilɧāli kílla kída b-kída.
+  en: kida, and kida-hu, and kida ummāl, and "devil take you, kida"; the whole place was kida upon kida.
+- who: fin
+  ar: ولكِن بِالحقّ انْبسطْنا كْثير وكِنْت بِشْتْهيك.
+  tr: wa-lēkin bi-lɧáʔʔ nbasáʈna ktīr w kínit bištihīk.
+  en: But honestly, we had a great time, and I wished you were there.
+- who: abu
+  ar: كيف شِفْت البْلاد وأهْلْها؟
+  tr: kīf šift liblēd w áhla?
+  en: How did you find the country and its people?
+- who: fin
+  ar: أهاليها ألْطف مِن هَيْك ما بقى يْصير،
+  tr: ahalīya álʈaf min hēk ma báʔa yʂīr,
+  en: You couldn't find nicer people.
+  lit: its-people nicer than this no longer happens
+- who: fin
+  ar: وبِتْلاقي الأمان راخي عصاتُه،
+  tr: w bitlēʔi ilʔamēn rāxi 3aʂātu,
+  en: There's peace and safety everywhere,
+  lit: and-you-find the-safety loosening its-stick
+- who: fin
+  ar: لا بيْخاف الواحد مِن تْسطّي ولا مِن تْعدّي،
+  tr: la bixāf ilwāɧad min tsáʈʈi wála min t3áddi,
+  en: nobody is afraid of robbery or assault,
+- who: fin
+  ar: وكل واحد شايِف شُغْلُه بْحالُه،
+  tr: w kill wāɧad šēyif šíɣlu b-ɧālu,
+  en: and everyone minds his own business.
+- who: fin
+  ar: 'حتّى إن البحْرية مِن ألْطف ما يْكون، صاروا يْقولوا لنا وَقْت اللي وْصِلْنا:'
+  tr: 'ɧátta inn ilbaɧríyyi min álʈaf ma ykūn, ʂāru yʔūlu lána wáʔt -lli wʂílna:'
+  en: 'Even the boatmen are as nice as can be. When we arrived they kept saying to us:'
+- who: fin
+  ar: “موش راح تِنْزِلوا تِتْفسّحوا في البلد يا بو الشّام؟ الحمْد لله على سلامِتْكم.” فشو بدّك أحْسن مِن هَيْك؟
+  tr: '"mūš rāɧ tinzílu titfassáɧu fi -lbálad ya bu -ššām? ilɧámd illa 3ála salāmítkum." fa-šū báddak áɧsan min
+    hēk?'
+  en: '"Aren''t you going ashore for a stroll round the town, Syrian? Thank God you arrived safely." What more could
+    you want?'
+- who: abu
+  ar: ادْعي للحُكْم يا فِنْيانوس؛ لأن الحْكومة في مصْر مِن أحْسن ما وُجِد،
+  tr: íd3i la-lɧúkum ya finyānūs; laʔánn liɧkūmi fi máʂir min áɧsan ma wújid,
+  en: Bless those in charge, Finyānūs, for the government in Egypt is one of the best there is.
+- who: abu
+  ar: فمتى كان الحُكْم عادِل والمُساواة مَوْجودة بَيْن النّاس
+  tr: fa-máta kēn ilɧúkum 3ādil w ilmusēwēt mawjūdi bēn innēs
+  en: When rule is just and people are equal,
+- who: abu
+  ar: بْتِسْتقيم الأعْمال ويِمْشي الدّيب والغنم سَوا.
+  tr: btistaʔīm ilʔa3mēl w yímši iddīb w ilɣánam sáwa.
+  en: business runs straight, and the wolf walks with the sheep.
+- who: abu
+  ar: خبِّرْنا شو شِفْت وشو قْشعْت؟
+  tr: xabbírna šū šift w šū ʔšá3it?
+  en: Tell us, what did you see there?
+notes:
+- line: 2
+  at: 5
+  text: '{مِلّا|mílla} what a…!: {مِلّا إنْت|mílla ínta} what a man you are! A flattering aside to the listener.'
+- line: 3
+  at: 2
+  text: '{طِلِع عبالي|ʈíli3 3a-bēli} I felt like, I had a sudden wish to. {بال|bēl} mind.'
+- line: 4
+  at: 1
+  text: '{قول|ʔūl} "say": the storyteller''s "so then". It comes back all through the book.'
+- line: 4
+  at: 6
+  text: '{ابن عرب|ibn 3árab} "son of Arabs": what the emigrants called a fellow countryman.'
+- line: 4
+  at: 7
+  text: '{آدمي|ēdami} a decent, honest man, from {آدم|ādam} Adam.'
+- line: 4
+  at: 9
+  text: '{مِتْل حْكايْتك|mítl ɧkēytak} like you, literally "like your story": an old roundabout way of saying "you".'
+- line: 4
+  at: 11
+  text: '{حْمار|ɧmār} donkey: a fool.'
+- line: 6
+  at: 2
+  text: '{كفّي|káffi} go on!, from {كفّى|káffa} he went on, he finished.'
+- line: 6
+  at: 5
+  text: '{ما بيسايِل|ma bisēyil} it doesn''t matter, never mind.'
+- line: 6
+  at: 10
+  text: '{مضْروب الدّم|maɖrūb iddámm} "with stricken blood": another mock curse, like {مقْصوف|maʔʂūf} in chapter
+    1.'
+- line: 7
+  at: 3
+  text: '{نيّة|níyyi} intention. {نيّتك سوْدا|níyytak sáwda} "your intention is black": you always see bad intentions.'
+- line: 9
+  at: 5
+  text: '{دُغْري|dúɣri} straight, straight away: a Turkish word, still in daily use.'
+- line: 9
+  at: 7
+  text: '{طرْبوش|ʈarbūš}, plural {طرابيش|ʈarābīš}: the red felt cap of the Ottoman lands. With it, Finyānūs is a
+    man of the East again.'
+- line: 10
+  at: 5
+  text: '{بُرْنَيْطة|burnáyʈa} a European hat, from Italian berretta.'
+- line: 11
+  at: 1
+  text: '{دعس|dá3as} he stepped on.'
+- line: 11
+  at: 5
+  text: '{خزّق|xázzaʔ} he tore up.'
+- line: 12
+  at: 4
+  text: '{الله لا يْرِدِّك|álla la yríddik} may God not bring you back: good riddance. He says it to the hat (feminine).'
+- line: 13
+  at: 9
+  text: '{كِدا|kída} is the Egyptian for {هَيْك|hēk} "like this". He says both in the same breath, and gets caught.'
+- line: 15
+  at: 1
+  text: '{أُمّال إيه|ummāl ʔēh} Egyptian: but of course, what else? {دنا|dána} is Egyptian too: "why, I…".'
+- line: 16
+  at: 5
+  text: '{داهْية تْشيلك|dáhya tšīlak} Egyptian curse: may a calamity carry you off.'
+- line: 17
+  at: 6
+  text: '{بِشْتْهيك|bištihīk} literally "I crave you": said of someone missing from a good moment.'
+- line: 18
+  at: 3
+  text: '{البْلاد|liblēd}: in chapter 1 this was Lebanon. Here the question is about Egypt.'
+- line: 20
+  at: 3
+  text: '{راخي عصاتُه|rāxi 3aʂātu} "with its stick hanging loose": safety is so sure that the guard has nothing
+    to do.'
+- line: 23
+  at: 3
+  text: '{بحْرية|baɧríyyi} the harbour boatmen, who row passengers ashore. Remember how nice they are here.'
+- line: 24
+  at: 4
+  text: '{تْفسّح|tfássaɧ} he went for a stroll: Egyptian. In Lebanon, {تْمشّى|tmášša}.'
+- line: 24
+  at: 9
+  text: '{يا بو الشّام|ya bu -ššām} the Egyptians'' name for anyone from Syria or Lebanon. {الشّام|iššām} is Damascus
+    and, in the old sense, the whole region.'
+- line: 25
+  at: 6
+  text: '{الحْكومة|liɧkūmi} the government. Abu l-Ajrān now speaks like his newspaper: {عادِل|3ādil} just and {مُساواة|musēwēt}
+    equality are written words.'
+- line: 27
+  at: 4
+  text: '{الدّيب والغنم|iddīb w ilɣánam} the wolf and the sheep, side by side: the picture of perfect peace.'
+- line: 28
+  at: 5
+  text: '{قشع|ʔáša3} he saw: a mountain word, the twin of {شاف|šēf}.'

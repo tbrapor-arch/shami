@@ -109,6 +109,11 @@ def check_books(root):
                 if len(a) != len(t):
                     errors.append(f"{name}: line {i}: {len(a)} Arabic words but {len(t)} in the transcription: {ln['tr']}")
                 ln["w"] = [[x, y] for x, y in zip(a, t)]
+            src = os.path.join(os.path.dirname(f), "src", os.path.basename(f).replace(".yaml", ".txt"))
+            if os.path.exists(src):  # the text as published: only vowel marks and punctuation may differ
+                plain = lambda x: re.sub("[^ء-ي ]", "", re.sub("[أإآ]", "ا", re.sub("[ً-ْٰ]", "", " ".join(x.split())))).split()
+                if plain(open(src).read()) != plain(" ".join(ln["ar"] for ln in d["dialogue"])):
+                    errors.append(f"{name}: the Arabic is not the text of src/")
             for k, n in enumerate(d["notes"], 1):
                 if not 1 <= n["line"] <= len(d["dialogue"]) or not 1 <= n["at"] <= len(d["dialogue"][n["line"] - 1]["w"]):
                     errors.append(f"{name}: note {k}: no word {n['at']} in line {n['line']}")

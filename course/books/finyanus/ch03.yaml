@@ -1,0 +1,209 @@
+n: 3
+title:
+  en: In the streets of Alexandria
+  ar: في شَوارِع الإسْكنْدرية
+  tr: fi šawēri3 iliskandaríyyi
+setting: Finyānūs and his companion wander round the town before going back on board.
+dialogue:
+- who: fin
+  ar: والله يا سيدي تْفرَّجْنا على إشْيا كْتيرة وما خلَّيْنا مطْرح إلّا رُحْنالُه،
+  tr: wálla ya sīdi tfarrájna 3ála íšya ktīri w ma xallēna máʈraɧ ílla rɧnēlu,
+  en: Well, sir, we saw a lot of things, and there wasn't a place we didn't go to,
+- who: fin
+  ar: ولا فاتْنا ولا أكْلة، حتّى يوسف أفنْدي أكلْناه.
+  tr: wála fētna wála ákli, ɧátta yūsif afándi akalnē.
+  en: nor a dish we missed. We even ate Yūsif Afandi!
+- who: abu
+  ar: بعْدهُم بينادوا وبيغنّوا عالفاكْهة؟
+  tr: bá3dhum binēdu w biɣánnu 3a-lfēkha?
+  en: Do they still call out and sing to sell their fruit?
+- who: fin
+  ar: معْلوم! كل عشْر أفنْديّات بْقِرْش،
+  tr: ma3lūm! kill 3ášr afandiyyēt b-ʔírš,
+  en: Of course! Ten mandarins for a piastre.
+- who: fin
+  ar: لكِن في مسْألة ما كِنْت قدِر حلّها،
+  tr: lēkin fī másʔali ma kínit ʔdír ɧílla,
+  en: 'But there was one puzzle I couldn''t solve:'
+- who: fin
+  ar: 'وهي كل الخُضر بينادوا لها: يا “لوبْيا”؛'
+  tr: 'w híyyi kill ilxúɖar binēdū la: ya "lūbya";'
+  en: whatever the vegetable, they cry it as "beans!"
+- who: fin
+  ar: الخْيار لوبْيا، والبتِنْجان لوبْيا، والفِجْل لوبْيا، والفول الأخْضر لوبْيا،
+  tr: lixyār lūbya, w ilbatinjēn lūbya, w ilfíjil lūbya, w ilfūl ilʔáxɖar lūbya,
+  en: 'Cucumbers: beans. Aubergines: beans. Radishes: beans. Broad beans: beans.'
+- who: fin
+  ar: والقرْع لوبْيا، واللوبْيا لوبْيا. يِفْضح ديبْهم! كلُّه لوبْيا بْلوبْيا!
+  tr: w ilʔári3 lūbya, w illūbya lūbya. yífɖaɧ dībhum! kíllu lūbya b-lūbya!
+  en: 'Marrows: beans. And beans: beans. Confound them! It''s all beans and more beans!'
+- who: abu
+  ar: اللوبْيا يا فِنْيانوس بيعْنوا فيها الشّيء الطّري،
+  tr: illūbya ya finyānūs byí3nu fīya iššī iʈʈári,
+  en: By "beans", Finyānūs, they mean something tender.
+- who: abu
+  ar: وبدل ما يْقولوا طرية مِصْطِلْحين عا كِلْمِة لوبْيا.
+  tr: w bádal ma yʔūlu ʈaríyyi miʂʈílɧīn 3a kílmit lūbya.
+  en: Instead of saying "tender", they've settled on the word "beans".
+- who: fin
+  ar: والغْريب اللي مِتْل درْب حْكايْتي شو بيعرّْفُه؟ بيخمِّن إنّهم ما بْياكْلوا إلّا اللوبْيا.
+  tr: w liɣrīb -lli mítl dárb ɧkēyti šū bi3árrfu? bixámmin ínnhum ma byēklu ílla -llūbya.
+  en: And how is a stranger like me supposed to know? He'll think they eat nothing but beans.
+- who: fin
+  ar: 'وصارِت لك معْنا نهْفة يا ابو الاجْران شو بدّي أحْكي لك، بِتْمَوِّت مِن الضّحْك:'
+  tr: 'w ʂārit lak má3na náhfi ya ábu -lajrān šū báddi íɧki lak, bitmáwwit min iɖɖíɧik:'
+  en: And a funny thing happened to us, Abu l-Ajrān, how can I tell you, you'd die laughing.
+- who: fin
+  ar: لمّا وْصِلْنا عالمنْشية، وهَوْنيك في تِمْثال محمّد علي باشا
+  tr: lámma wʂílna 3a-lmanšíyyi, w hawnīk fī timsēl mɧámmad 3áli bāša
+  en: We got to Manshiyya, where there's a statue of Muhammad Ali Pasha,
+- who: fin
+  ar: جِدّ جِدّ الخْديوي عبّاس راكِب على حْصانُه،
+  tr: jídd jídd lixdēwi 3abbēs rākib 3ála ɧʂānu,
+  en: the great-great-grandfather of the Khedive Abbas, on his horse,
+  lit: grandfather-of grandfather-of the-Khedive
+- who: fin
+  ar: ما شِفْت لك إلّا وبْسلامْتُه اللي معي واللي قُلْت لك عنُّه حْمار،
+  tr: ma šift lak ílla w b-salēmtu -lli má3i w -lli ʔílt lak 3ánnu ɧmār,
+  en: and suddenly I see my companion, bless him, the one I told you was a donkey,
+- who: fin
+  ar: ركع قِدّام التِّمْثال وصار يْصلّي،
+  tr: ráka3 ʔiddēm ittimsēl w ʂār yʂálli,
+  en: kneel down before the statue and start praying!
+- who: fin
+  ar: 'أنا أخدِتْني الجمْدة، قُلْت الُّه: شو هذا؟'
+  tr: 'ána axadítni iljámdi, ʔílt íllu: šū háza?'
+  en: I froze on the spot. "What's this?" I asked him.
+  lit: me took-me the-freezing
+- who: fin
+  ar: 'قال: تْرُكْني تا كفّي الصّلاة لمار جْريوس.'
+  tr: 'ʔāl: trúkni ta káffi iʂʂalēt la-mār jriyūs.'
+  en: '"Let me finish my prayer to Saint George," he said.'
+- who: fin
+  ar: 'قُلْت الُّه: يُخْرب بَيْتك، شو؟ مار جِرْجِس لابِس عِمّة؟'
+  tr: 'ʔílt íllu: yíxrab bētak, šū? mār jírjis lēbis 3ímmi?'
+  en: '"Damn you!" I said. "What, Saint George in a turban?'
+  lit: be-ruined your-house
+- who: fin
+  ar: قوم أحْسن ما تْجمِّع النّاس علَيْنا. وحْياتك ما قام إلّا تا كفّى صلاتُه.
+  tr: ʔūm áɧsan ma tjámmi3 innēs 3láyna. w ɧyētak ma ʔām ílla ta káffa ʂalētu.
+  en: Get up, before you draw a crowd!" And I swear, he didn't get up until he'd finished his prayer.
+- who: abu
+  ar: بِالحْقيقة إنُّه حْمار.
+  tr: bi-lɧaʔīʔa ínnu ɧmār.
+  en: He really is a donkey.
+- who: fin
+  ar: 'الخُلاصة: رْجِعْنا عالبابور، وفي ذات الليْلة سافرْنا،'
+  tr: 'ilxulāʂa: rjí3na 3a-lbābūr, w fi zēt illēli sēfárna,'
+  en: To cut it short, we went back to the steamer and sailed that same night.
+- who: fin
+  ar: وكان مع محْسوبك شْوَيّة دُخّان مِن الغويانو اللي بْعِلْمك منُّه
+  tr: w kēn ma3 maɧsūbak šwáyyit dixxān min ilgoyāno -lli b-3ílmak mínnu
+  en: Now, yours truly had a little goyano tobacco on him, the kind you know,
+- who: fin
+  ar: الملْفوف مِتْل الحْبال بيوزْنوا عشْرة كيلو،
+  tr: ilmalfūf mítl liɧbēl byūzanu 3ášra kīlu,
+  en: rolled like rope, ten kilos of it.
+- who: fin
+  ar: وصِرْت حاير بامْري، كيف بدّي أعْمِل تا هرِّبُن عا مينة بَيْروت؟
+  tr: w ʂírit ɧāyir b-ámri, kīf báddi á3mil ta harríbun 3a mīnit bērūt?
+  en: 'I didn''t know what to do: how was I to smuggle it into the port of Beirut?'
+- who: fin
+  ar: أخيرًا افْتكرْت فِكْر بْغاية المُوافقة،
+  tr: axīran ftakárit fíkir b-ɣāyit ilmuwēfaʔa,
+  en: At last I had a perfect idea.
+- who: fin
+  ar: وقُمْت حالًا فكَّيْت الرّبْطة وكرّيْت حبْل الدُّخّان
+  tr: w ʔímit ɧālan fakkēt irrábʈa w karrēt ɧábl iddixxān
+  en: I got up at once, untied the bundle, unrolled the tobacco rope
+- who: fin
+  ar: وحزمْت فيه الفرْشة حزْمة تِعْجْبك،
+  tr: w ɧazámit fī -lfárši ɧázmi ti3íjbak,
+  en: and tied up my mattress with it, a knot you'd have admired.
+- who: fin
+  ar: 'وقُلْت: “مِش رح يَعْرْفوه، بيخمّْنوه حبْل شعر.”'
+  tr: 'w ʔílit: "miš raɧ ya3írfū, bixammnū ɧábl šá3ar."'
+  en: '"They won''t recognise it," I said. "They''ll take it for a rope of goat''s hair."'
+notes:
+- line: 2
+  at: 6
+  text: '{يوسف أفنْدي|yūsif afándi} "Mr Joseph" is the Egyptian name of the mandarin. In Lebanon too, {أفنْدي|afándi}
+    is a mandarin.'
+- line: 3
+  at: 1
+  text: '{بعْد|ba3d} + pronoun: still. {بعْدهُم|bá3dhum} they still; today {بعْدُن|bá3dun}.'
+- line: 4
+  at: 1
+  text: '{معْلوم|ma3lūm} "known": of course, certainly.'
+- line: 5
+  at: 3
+  text: '{مسْألة|másʔali} matter, question, problem.'
+- line: 7
+  at: 3
+  text: '{بتِنْجان|batinjēn} aubergine.'
+- line: 8
+  at: 1
+  text: '{قرْع|ʔári3} marrow, pumpkin.'
+- line: 8
+  at: 6
+  text: '{يِفْضح ديبْهم|yífɖaɧ dībhum} "may He shame their wolf": {ديب|dīb} wolf stands in for {دين|dīn} religion,
+    to swear without quite swearing.'
+- line: 9
+  at: 7
+  text: '{طري|ʈári} (f {طرية|ʈaríyyi}) soft, tender, fresh.'
+- line: 10
+  at: 5
+  text: '{مِصْطِلْحين عا|miʂʈílɧīn 3a} having agreed on: they use it by convention.'
+- line: 11
+  at: 4
+  text: '{مِتْل درْب حْكايْتي|mítl dárb ɧkēyti} like me: the roundabout expression of chapter 2 again.'
+- line: 11
+  at: 8
+  text: '{خمّن|xámman} he guessed, he supposed.'
+- line: 12
+  at: 4
+  text: '{نهْفة|náhfi} a funny incident, a good story. Still very common.'
+- line: 13
+  at: 3
+  text: '{المنْشية|ilmanšíyyi} the main square of Alexandria. The statue of Muhammad Ali on horseback still stands
+    there.'
+- line: 14
+  at: 3
+  text: '{الخْديوي|lixdēwi} the Khedive, title of the ruler of Egypt; Abbas Hilmi II reigned from 1892 to 1914.'
+- line: 15
+  at: 5
+  text: '{بْسلامْتُه|b-salēmtu} "in his safety": bless him, said with irony.'
+- line: 17
+  at: 3
+  text: '{الجمْدة|iljámdi} from {جمد|jámad} it froze: he went stiff with shame.'
+- line: 18
+  at: 6
+  text: '{مار جْريوس|mār jriyūs} Saint George, always shown on horseback with his lance. {مار|mār} Saint, from Syriac.
+    Hence the mistake.'
+- line: 19
+  at: 3
+  text: '{يُخْرب بَيْتك|yíxrab bētak} "may your house be ruined": damn you! Said in anger, surprise and even admiration.'
+- line: 19
+  at: 9
+  text: '{عِمّة|3ímmi} turban.'
+- line: 20
+  at: 7
+  text: '{وحْياتك|w ɧyētak} by your life: I swear.'
+- line: 22
+  at: 3
+  text: '{بابور|bābūr} steamship, from Italian vapore.'
+- line: 23
+  at: 3
+  text: '{محْسوبك|maɧsūbak} "your protégé": I, yours truly.'
+- line: 23
+  at: 7
+  text: '{الغويانو|ilgoyāno} Brazilian rope tobacco, probably goiano "from Goiás". The transcription is a guess.'
+- line: 25
+  at: 8
+  text: '{هرّب|hárrab} he smuggled. The ending {ـُن|-un} "them" is the one used today.'
+- line: 27
+  at: 5
+  text: '{كرّ|karr} he unwound (a rope, a thread).'
+- line: 29
+  at: 7
+  text: '{حبْل شعر|ɧábl šá3ar} a rope of hair: goat''s hair was the usual material.'

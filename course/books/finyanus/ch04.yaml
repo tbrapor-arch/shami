@@ -1,0 +1,198 @@
+n: 4
+title:
+  en: Going ashore in Hajj Shamṭu's boat
+  ar: النّزول إلى البرّ في شخْتورة الحجّ شمْطو
+  tr: innzūl íla -lbárr fi šaxtūrit ilɧájj šámʈu
+setting: Beirut at last. Big ships drop anchor off the port, and boatmen row the passengers ashore, at their price.
+dialogue:
+- who: fin
+  ar: قول يا أفنْدُم، بلا طول سيرة، تالِت يَوْم وْصِلْنا عا بَيْروت،
+  tr: ʔūl ya afándim, bála ʈūl sīri, tēlit yōm wʂílna 3a bērūt,
+  en: So, sir, to make a long story short, we reached Beirut on the third day.
+- who: fin
+  ar: وما لحِق البابور يِرْخي الياطِر إلّا وجو إلك البحْرية مِتْل الغضب! والعْياذ بِالله!
+  tr: w ma líɧiʔ ilbābūr yírxi ilyāʈir ílla w jū ílak ilbaɧríyyi mítl ilɣáɖab! w li3yēz bi-llēh!
+  en: The steamer had barely dropped anchor when the boatmen came at us like the wrath of God! Heaven help us!
+- who: fin
+  ar: وْجوه قافْطة وجُبه معقّدة وكلام خشِن وعْياط وضجّة، شي بيخوت الرّاس.
+  tr: wjūh ʔāfʈa w júbah m3áʔʔadi w kalēm xíšin w 3yāʈ w ɖájji, šī bixáwwit irrās.
+  en: Sour faces, knotted brows, rough words, shouting and din, enough to drive you mad.
+- who: fin
+  ar: 'الخُلاصة: قُمْنا قاوَلْنا بحْري اسْمُه الحجّ شمْطو بْرْيال مجيدي ونْزِلْنا،'
+  tr: 'ilxulāʂa: ʔímna ʔāwálna báɧri ísmu ilɧájj šámʈu b-ryēl majīdi w nzílna,'
+  en: In short, we agreed with a boatman called Hajj Shamṭu on one majīdi, and off we went.
+- who: fin
+  ar: 'ولمّا وْصِلْنا عالبرّ ناوَلْتُه المجيدي وانْتظرْت ليقول: “كتَّر خَيْرك، الحمْد لله عالسّلامة.”'
+  tr: 'w lámma wʂílna 3a-lbárr nēwáltu ilmajīdi w ntaʐárit la-yʔūl: "káttar xērak, ilɧámd illa 3a-ssalēmi."'
+  en: When we reached land I handed him his majīdi and waited for him to say "Thank you, and thank God you're safe."
+- who: fin
+  ar: 'ما لْقيت لك إيّاه إلّا مْفنْجِر عَيْنَيْه فيّ مِتْل الغضب، وقال لي:'
+  tr: 'ma lʔīt lak iyyē ílla mfánjir 3aynēh fíyyi mítl ilɣáɖab, w ʔāl li:'
+  en: 'Instead I found him glaring at me like fury itself. And he said to me:'
+- who: fin
+  ar: “انْتو جايين مِن أميرْكا، واللي بْيِجوا مِن أميرْكا مفْروض على كل راس مِنْهم ليرة انْكليز.”
+  tr: '"íntu jēyīn min amērka, w -lli byíju min amērka mafrūɖ 3ála kill rās mínhum līra inglīz."'
+  en: '"You''re coming from America, and those who come from America owe one English pound a head."'
+- who: fin
+  ar: 'قال: “على كل راس” ابن الحرام، ما كأنّا إلّا غنم.'
+  tr: 'ʔāl: "3ála kill rās" ibn ilɧarām, ma kaʔánna ílla ɣánam.'
+  en: '"A head", he said, the bastard, as if we were sheep!'
+- who: fin
+  ar: 'قُلْت الُّه: “نِحْنا جايين مِن برّ مصْر يا حجّ شمْطو،'
+  tr: 'ʔílt íllu: "níɧna jēyīn min bárr máʂir ya ɧájj šámʈu,'
+  en: '"We''re coming from Egypt, Hajj Shamṭu," I told him.'
+- who: fin
+  ar: موش سامِعْني ازاي اكلّْمك مصْري كِدا هو؟”
+  tr: mūš sēmí3ni izzāy akallímak máʂri kída hū?"
+  en: '"Can''t you hear how I''m speaking Egyptian to you, kida-hu?"'
+- who: fin
+  ar: 'قال: “لا كِدا هو ولا مِدا هو! كل هالحكي ما منُّه إفادة.'
+  tr: 'ʔāl: "la kída hū wála mída hū! kill ha-lɧáki ma mínnu ifēdi.'
+  en: '"Kida-hu, shmida-hu!" he said. "All this talk will get you nowhere.'
+- who: fin
+  ar: حُطّوا كل واحد ليرة مِن غَيْر طالِع ونازِل.”
+  tr: ɧúʈʈu kill wāɧad līra min ɣēr ʈāli3 w nēzil."
+  en: Put down a pound each, and no arguing."
+  lit: without going-up and-going-down
+- who: fin
+  ar: قام المحْروس اللي معي واللي قُلْت لك إنُّه حْمار
+  tr: ʔām ilmaɧrūs -lli má3i w -lli ʔílt lak ínnu ɧmār
+  en: Then up spoke my precious companion, the one I told you was a donkey,
+- who: fin
+  ar: 'واللي ركع وصلّى لمحمّد علي ظانُّه مار جْريوس، قال لُه:'
+  tr: 'w -lli ráka3 w ʂálla la-mɧámmad 3áli ʐānnu mār jriyūs, ʔāl lu:'
+  en: 'who had knelt and prayed to Muhammad Ali thinking he was Saint George, and he said to him:'
+- who: fin
+  ar: “نو سِنْيور، نِحْنا موش جايين مِن أميرْكا.”
+  tr: '"nō sinyōr, níɧna mūš jēyīn min amērka."'
+  en: '"No, senhor, we''re not coming from America."'
+- who: fin
+  ar: 'ولمّا سِمِع عمّك الحجّ شمْطو كِلْمِة نو سِنْيور قال:'
+  tr: 'w lámma sími3 3ámmak ilɧájj šámʈu kílmit nō sinyōr ʔāl:'
+  en: 'When our friend Hajj Shamṭu heard the words "no, senhor", he said:'
+- who: fin
+  ar: “ما دام المسْألة فيها نو سِنْيور دْفعوا كل واحد ليرْتَيْن” (مْنيحة والله!)
+  tr: '"ma dēm ilmásʔali fīya nō sinyōr dfá3u kill wāɧad lirtēn" (mnīɧa wálla!)'
+  en: '"Since there''s a ''no, senhor'' in it, pay two pounds each." (Well, that''s a good one!)'
+- who: fin
+  ar: 'قُلْت الُّه: “هَيْدا حْمار ما بْيَعْرِف يِحْكي، لا تْصدّْقُه.”'
+  tr: 'ʔílt íllu: "háyda ɧmār ma byá3rif yíɧki, la tʂáddʔu."'
+  en: '"He''s a donkey," I told him, "he can''t talk properly, don''t believe him."'
+- who: fin
+  ar: وصِرْت طلِّع ونزِّل معُه، لْقيت ما فيها فايْدة،
+  tr: w ʂírit ʈálli3 w názzil má3u, lʔīt ma fīya fēydi,
+  en: I argued and argued with him, and saw it was no use.
+- who: fin
+  ar: شاوَرْت عقْلي تا انْده شي بوليس، شي همْشري،
+  tr: šēwárit 3áʔli ta índah šī bolīs, šī hamšári,
+  en: I wondered whether to call a policeman, some officer or other,
+  lit: I-consulted my-mind
+- who: fin
+  ar: 'قُلْت بْفِكْري: “يِمْكِن مِتْل قِلّتْها، لا يا صبي سلِّكْها كيف ما كان الأمْر.”'
+  tr: 'ʔílit b-fíkri: "yímkin mítl ʔillíta, la ya ʂábi sallíka kīf ma kēn ilʔámir."'
+  en: 'and thought: "It would probably do no good. No, my boy, get it over with, whatever it takes."'
+- who: fin
+  ar: ودْفعْنا كل واحد ليرْتَيْن، وبعْدُه الْتفتّ لك لرْفيقي
+  tr: w dafá3na kill wāɧad lirtēn, w bá3du ltafátt lak la-rfīʔi
+  en: So we paid two pounds each. Then I turned to my companion
+- who: fin
+  ar: ورُحْت ناسْفُه كفّ طِلِع الشّرار مِن عَيْنَيْه،
+  tr: w rɧit nēsfu káff ʈíli3 iššarār min 3aynēh,
+  en: and gave him such a slap that sparks flew from his eyes.
+- who: fin
+  ar: شْفيت غِلّي منُّه المقْصوف العُمْر؛
+  tr: šfīt ɣílli mínnu ilmaʔʂūf il3úmir;
+  en: I got my own back on him, the wretch!
+  lit: I-cured my-rage from-him the-cut-off-of life
+- who: fin
+  ar: ما انْطلق لْسانُه بِالبُرْتوغاز إلّا عا بنْط بَيْروت قال نو سِنْيور!
+  tr: ma nʈálaʔ lsēnu bi-lburtugēz ílla 3a bánʈ bērūt ʔāl nō sinyōr!
+  en: 'His tongue never loosened in Portuguese until the quay of Beirut: "No, senhor"!'
+notes:
+- line: 1
+  at: 6
+  text: '{بلا طول سيرة|bála ʈūl sīri} without a long tale: to cut a long story short. Still said today.'
+- line: 2
+  at: 5
+  text: '{ياطِر|yāʈir} anchor.'
+- line: 2
+  at: 12
+  text: '{والعْياذ بِالله|w li3yēz bi-llēh} God protect us!, from written Arabic. Compare the charming boatmen of
+    Alexandria.'
+- line: 3
+  at: 2
+  text: '{قافْطة|ʔāfʈa} frowning, sour (of faces): an old word, read here from the context.'
+- line: 3
+  at: 7
+  text: '{عْياط|3yāʈ} shouting, from {عيّط|3áyyaʈ} he shouted.'
+- line: 3
+  at: 10
+  text: '{بيخوت الرّاس|bixáwwit irrās} it drives the head mad. {خَوْتان|xawtēn} crazy.'
+- line: 4
+  at: 3
+  text: '{قاوَل|ʔāwal} he agreed on a price with. Always settle it before getting into the boat!'
+- line: 4
+  at: 9
+  text: '{رْيال مجيدي|ryēl majīdi} the majīdi, the big Ottoman silver coin of 20 piastres.'
+- line: 5
+  at: 8
+  text: '{كتَّر خَيْرك|káttar xērak} "may He increase your goods": thank you.'
+- line: 6
+  at: 6
+  text: '{مْفنْجِر عَيْنَيْه|mfánjir 3aynēh} opening his eyes wide as cups, from {فِنْجان|finjēn} coffee cup.'
+- line: 7
+  at: 4
+  text: '{أميرْكا|amērka} America, North or South: for the villagers, a place where everybody gets rich.'
+- line: 7
+  at: 15
+  text: '{ليرة انْكليز|līra inglīz} an English gold sovereign: several times the price they had agreed.'
+- line: 8
+  at: 6
+  text: '{ابن الحرام|ibn ilɧarām} "son of sin": bastard, crook. A real insult; know it, don''t use it.'
+- line: 9
+  at: 6
+  text: '{برّ مصْر|bárr máʂir} the land of Egypt. {برّ|barr} dry land.'
+- line: 10
+  at: 3
+  text: '{ازاي|izzāy} Egyptian for {كيف|kīf} how.'
+- line: 11
+  at: 6
+  text: '{كِدا ومِدا|kída w mída}: the word is repeated with an m- to make fun of it, exactly like English "kida,
+    shmida".'
+- line: 12
+  at: 7
+  text: '{طالِع ونازِل|ʈāli3 w nēzil} going up and down: haggling. He says it again in line 19 with {طلِّع ونزِّل|ʈálli3
+    w názzil}.'
+- line: 13
+  at: 2
+  text: '{المحْروس|ilmaɧrūs} "the one God protects", normally said of someone''s son. Here, with irony.'
+- line: 15
+  at: 2
+  text: '{نو سِنْيور|nō sinyōr} Portuguese não, senhor. The denial is the proof: only someone from Brazil says that.'
+- line: 16
+  at: 3
+  text: '{عمّك|3ámmak} "your uncle": our man, our friend.'
+- line: 18
+  at: 3
+  text: '{هَيْدا|háyda} this (m), just as you learnt it: the most Lebanese of words.'
+- line: 20
+  at: 4
+  text: '{نده|nádah} he called (someone).'
+- line: 20
+  at: 8
+  text: '{همْشري|hamšári} from Turkish hemşeri "fellow countryman". Its exact sense in this line is not certain.'
+- line: 21
+  at: 5
+  text: '{مِتْل قِلّتْها|mítl ʔillíta} "like its lack": as good as nothing. {قِلّة|ʔílli} scarcity.'
+- line: 21
+  at: 9
+  text: '{سلّك|sállak} he got something through, he cleared a blocked way.'
+- line: 23
+  at: 2
+  text: '{كفّ|kaff} a slap; literally the palm of the hand.'
+- line: 24
+  at: 2
+  text: '{شفى غِلُّه|šáfa ɣíllu} he took his revenge, "he cured his rancour".'
+- line: 25
+  at: 7
+  text: '{بنْط|bánʈ} quay, landing stage, an old loan from Italian or Portuguese ponte "bridge".'
