@@ -1,0 +1,155 @@
+n: 17
+title:
+  en: Building the house
+  ar: عمار البَيْت
+  tr: 3amār ilbēt
+setting: Stung in his pride, Finyānūs decides to build the house the girl's parents asked for.
+dialogue:
+- who: fin
+  ar: قول يا افنْدُم، ما صار الغْروب إلّا ووْصِلْنا عالضَّيْعة،
+  tr: ʔūl ya afándim, ma ʂār liɣrūb ílla w wʂílna 3a-ɖɖáy3a,
+  en: So, sir, by sunset we were back in the village,
+- who: fin
+  ar: ورْجِعْت بعْدْها مِتْل الأوَّل عالدَّوّارة لأنُّه شِغْل عمل ما فيه،
+  tr: w rjí3t bá3da mítl ilʔáwwal 3a-ddawwāra laʔánnu šíɣl 3ámal ma fī,
+  en: and I went back to wandering about as before, since there was no work to do.
+- who: fin
+  ar: وشوف اللي بيكون دايِر مِن غَيْر شِغْل كيف بِتْكون حالْتُه؟
+  tr: w šūf -lli bikūn dāyir min ɣēr šíɣl kīf bitkūn ɧāltu?
+  en: You can imagine the state of a man who drifts about with nothing to do.
+- who: fin
+  ar: ومِن كُتْر زعلي صارِت تْعِنّ عا بالي العروس اللي تْشرَّطوا عليَّ أهِلْها على عمار البَيْت،
+  tr: w min kítr zá3ali ʂārit t3ínn 3a bēli il3arūs -lli tšárraʈu 3láyyi ahíla 3ála 3amār ilbēt,
+  en: I was so upset that I began thinking again of the bride whose parents had made building the house their condition.
+- who: fin
+  ar: 'ودبِّت لك فيِّي النّخْوة وقُلْت بْفِكْري: ما زال المانِع الوَحيد عن الزّيجة عدم عمار البَيْت'
+  tr: 'w dábbit lak fíyyi innáxwi w ʔílit b-fíkri: ma zēl ilmēni3 ilwaɧīd 3an izzīji 3ádam 3amār ilbēt'
+  en: 'My pride was roused, and I thought: "Since the only thing preventing the marriage is the house,'
+- who: fin
+  ar: عمِّر يا صبي وشو ما صار يْصير، يِتْزرَّق غدي المَوْت،
+  tr: 3ámmir ya ʂábi w šū ma ʂār yʂīr, yitzárraʔ ɣádi ilmáwt,
+  en: build, my boy, and come what may! Even if I die tomorrow!"
+- who: fin
+  ar: وحالًا لا شَوْر ولا دِسْتور، قاوَلْت عالحْجار والكِلْس والخْشاب وكافّة اللّوازِم،
+  tr: w ɧālan la šáwr wála distūr, ʔāwált 3a-liɧjār w ilkíls w lixšēb w kēffit illawēzim,
+  en: At once, asking nobody's advice, I ordered the stones, the lime, the timber and everything needed.
+- who: fin
+  ar: وما مضت مُدّة إلّا وتْحضَّر كل شي، ونبشْنا محْقان للكِلْس حدّ دُوّارة جارْنا بو موسى وصَوَّلْنا الكِلْس،
+  tr: w ma máɖat míddi ílla w tɧáɖɖar kill šī, w nabášna maɧʔān la-lkíls ɧádd duwwārit jārna bu mūsa w ʂawwálna
+    ilkíls,
+  en: Before long everything was ready. We dug a lime pit by our neighbour Abu Mūsa's yard and slaked the lime.
+- who: fin
+  ar: وبلَّشِت الفعّالة تِنْبُش الأساس والمْعلّْمين ابْتدوا بِالعمار،
+  tr: w bállašit ilfa33āli tínbuš ilʔasēs w lim3allmīn btádu bi-l3amār,
+  en: The labourers began digging the foundations and the masons started building.
+- who: fin
+  ar: 'ولمّا شِفْت العمار عالي عن سطْح الأرْض قدْر مِتْر قُلْت:'
+  tr: 'w lámma šift il3amār 3āli 3an sáʈɧ ilʔárɖ ʔádr mítr ʔílit:'
+  en: 'When I saw the walls a metre above the ground, I said:'
+- who: fin
+  ar: عْمل لك يا صبي زْيارة صَوْب بَيْت العروس وخُمّ المسْألة تا تْشوف شو بْيِظْهر مِنْهُم مِن بعْد ما تْبلّيشْنا
+    بِالعمار.
+  tr: 3míl lak ya ʂábi zyāra ʂáwb bēt il3arūs w xúmm ilmásʔali ta tšūf šū byíʐhar mínhum min bá3d ma tballīšna bi-l3amār.
+  en: '"Pay a visit to the bride''s house, my boy, and sniff things out, to see what they show now that we''ve begun
+    building."'
+- who: fin
+  ar: 'قول يا افنْدُم، تْمشَّيْت هَوْني ليْلة ودْخلْت: الله يْمسّيكُم بِالخَيْر.'
+  tr: 'ʔūl ya afándim, tmaššēt háwni láyli w dxált: álla ymassīkum bi-lxēr.'
+  en: So, sir, one evening I strolled over and went in. "Good evening to you!"
+- who: hosts
+  ar: يِسْعِد مْساكُم، تْفضَّل.
+  tr: yís3id masēkum, tfáɖɖal.
+  en: Good evening, come in.
+- who: fin
+  ar: وْصِلْنا للفضْل.
+  tr: wʂílna la-lfáɖl.
+  en: How kind of you.
+- who: fin
+  ar: قعدْت أكْتر مِن ساعْتَيْن، ما كِنْت شوف البِنْت، صِرْت ناطِر، هلَّق بِتْبيَّن، لْقيت لك ما في نتيجة.
+  tr: ʔ3ádt áktar min sē3tēn, ma kínit šūf ilbínt, ʂírit nāʈir, hállaʔ bitbáyyan, lʔīt lak ma fī natīji.
+  en: 'I sat there for more than two hours without seeing the girl. I kept waiting: "She''ll appear any moment."
+    Nothing came of it.'
+- who: fin
+  ar: صِرْت طُقّ حنك أنا وبيَّها لْشوف إذا كان بْيِذْكُر شي عن العمار، أبدًا،
+  tr: ʂírit ʈíʔʔ ɧának ána w báyya la-šūf íza kēn byízkur šī 3an il3amār, ábadan,
+  en: I chatted away with her father, to see whether he'd mention the building. Not a word.
+- who: fin
+  ar: إن كِنْت أنْت مِن هَوْن جِبْت لي سيرة هُو جاب لي سيرة.
+  tr: in kínt ínta min hawn jibt li sīri húwwi jēb li sīri.
+  en: If you, sitting there, had brought it up, then he'd have brought it up.
+- who: fin
+  ar: 'نِهايْتُه: قُمْت مسَّيْت وتْمشَّيْت وأفْكار تاخُدْني وتْجيبْني مِن هالبُرود اللي حصل!'
+  tr: 'nihēytu: ʔímt massēt w tmaššēt w afkār tēxídni w tjībni min ha-lburūd -lli ɧáʂal!'
+  en: In the end I said good night and left, my mind going back and forth over such coldness.
+- who: fin
+  ar: 'أخيرُه قُلْت بْفِكْري: لا تْزورْهُم قبْل ما يِعْلى العمار.'
+  tr: 'axīru ʔílit b-fíkri: la tzūrhum ʔábl ma yí3la il3amār.'
+  en: Finally I thought, "Don't visit them again till the building is higher."
+- who: fin
+  ar: وما مضى شهْر زمان إلّا وقايسْنا زَوايا البْواب والشّبابيك،
+  tr: w ma máɖa šáhr zamēn ílla w ʔāyásna zawēya libwēb w iššabēbīk,
+  en: Within a month we were measuring the corners of the doors and windows,
+- who: fin
+  ar: 'والنّاس تْروح وتِجي: “عْوافي، عْوافي.” وكل واحد يعْمِل رأي والعمل قايِم،'
+  tr: 'w innēs trūɧ w tíji: "3wēfi, 3wēfi." w kill wāɧad yá3mil ráʔi w il3ámal ʔāyim,'
+  en: 'and people were coming and going: "Good health to you! Good health!" Everyone gave his opinion, and the work
+    went on.'
+- who: fin
+  ar: 'شو بدِّي أحْكي لك؟ هدا بيعيِّط: كِلْس يا وَلد! وهدا حْجار، وهدا بغْرين، وهدا شحْف، والزّيْطة قايْمة.'
+  tr: 'šū báddi íɧki lak? háda bi3áyyiʈ: kíls ya wálad! w háda ɧjār, w háda baɣrīn, w háda šáɧf, w izzáyʈa ʔāymi.'
+  en: What can I tell you? One was shouting "Lime, boy!", another "Stones!", another "Grit!", another "Chips!",
+    and the din was tremendous.
+- who: fin
+  ar: 'وأنا عيِّط: صحّ بدن المْعلّْمين! يا الله سلِّم هالدّيّات. قال تا نشِّطْهُم يعْني.'
+  tr: 'w ána 3áyyiʈ: ʂáɧɧ bádan lim3allmīn! ya álla sállim ha-ddayyēt. ʔāl ta naššíʈhum yá3ni.'
+  en: And I shouted, "Good health to the masons! God bless those hands!" To spur them on, you see.
+notes:
+- line: 2
+  at: 5
+  text: '{دَوّارة|dawwāra} going round and round, from {دار|dār} he turned.'
+- line: 4
+  at: 5
+  text: '{عنّ عا بالُه|3ann 3a bēlu} it came nagging back into his mind.'
+- line: 5
+  at: 4
+  text: '{نخْوة|náxwi} pride, sense of honour.'
+- line: 6
+  at: 8
+  text: 'A dramatic oath: he will build even if it kills him. The first verb is not certain.'
+- line: 7
+  at: 5
+  text: '{لا شَوْر ولا دِسْتور|la šáwr wála distūr} without asking anyone''s advice or leave. Still said.'
+- line: 8
+  at: 9
+  text: '{محْقان|maɧʔān} a pit where quicklime is slaked with water for mortar.'
+- line: 8
+  at: 12
+  text: '{دُوّارة|duwwāra}: the open ground around a house.'
+- line: 9
+  at: 5
+  text: '{مْعلّم|m3állim} master craftsman, here the masons. Today it is also "boss" and "teacher".'
+- line: 11
+  at: 9
+  text: '{خمّ|xamm} he sniffed out, he sounded.'
+- line: 14
+  at: 2
+  text: '{وْصِلْنا للفضْل|wʂílna la-lfáɖl}: the graceful answer to {تْفضَّل|tfáɖɖal}: "we have reached the favour".'
+- line: 16
+  at: 3
+  text: '{طقّ حنك|ʈáʔʔ ɧának} "clacking of the jaw": small talk. Very much alive.'
+- line: 17
+  at: 8
+  text: '{جاب سيرة|jēb sīri} he brought up a subject.'
+- line: 18
+  at: 3
+  text: '{مسّى|mássa} he wished good evening, on arriving or on leaving.'
+- line: 22
+  at: 13
+  text: '{بغْرين|baɣrīn}: a building material, probably coarse sand or grit; the word is not certain. {شحْف|šáɧf}:
+    stone chips to wedge the blocks.'
+- line: 22
+  at: 16
+  text: '{زَيْطة|záyʈa} commotion.'
+- line: 23
+  at: 4
+  text: '{صحّ بدنك|ʂáɧɧ bádanak} may your body be healthy: to someone who works.'

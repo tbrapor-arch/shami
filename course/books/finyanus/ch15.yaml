@@ -1,0 +1,218 @@
+n: 15
+title:
+  en: Night incidents
+  ar: حَوادِث النَّوْم
+  tr: ɧawēdis innáwm
+setting: The aunt never sleeps in the same place twice, and there are rats in the house.
+dialogue:
+- who: fin
+  ar: والأغْرب مِن كل هالمسائِل تْخلّيني نايِم بْعِزّ نَوْمْتي وتِجي تْصير تْبشْبِش وتْصلّي فَوْق مُخّي،
+  tr: w ilʔáɣrab min kill ha-lmasēʔil txallīni nēyim b-3ízz náwmti w tíji tʂīr tbášbiš w tʂálli fáwʔ múxxi,
+  en: 'Stranger than all this: she waits till I''m fast asleep, then comes and mumbles prayers over my head,'
+- who: fin
+  ar: وتْصير تْحُكّ لي بْراسي، وتْمسِّد لي صدْري وضهْري، وتْفتِّل لي شَوارْبي،
+  tr: w tʂīr tɧíkk li b-rāsi, w tmássid li ʂádri w ɖáhri, w tfáttil li šawērbi,
+  en: scratches my scalp, strokes my chest and back, and twirls my moustache.
+- who: fin
+  ar: 'فتِّح عَيْني أنا هَيْك وقول: يِخْزيك يا ابْليس عنّا! وَرِك فِكّي عنّي، ترُكيني بدِّي نام،'
+  tr: 'fáttiɧ 3áyni ána hēk w ʔūl: yixzīk ya blīs 3ánna! wárik fíkki 3ánni, trikīni báddi nēm,'
+  en: I open my eyes and say, "Get behind us, Satan! Woman, let go of me, leave me, I want to sleep!
+- who: fin
+  ar: دخْل مار عبْدا المْشمَّر عيفيني وروحي نامي، بعْدْنا بْنُصّ الليْل.
+  tr: dáxl mār 3ábda limšámmar 3īfīni w rūɧi nēmi, bá3dna b-núʂʂ illēl.
+  en: For Saint ʿAbda al-Mushammar's sake, let me be and go to bed, it's still the middle of the night!"
+- who: fin
+  ar: 'ما صدَّقِت أيّا ساعة سمْعِت كِلْمة مار عبْدا المْشمَّر مِن تِمّي إلّا وقالِت: السّلام على اسْمُه!'
+  tr: 'ma ʂáddaʔit áyya sē3a sím3it kílmit mār 3ábda limšámmar min tímmi ílla w ʔālit: issalēm 3ála ísmu!'
+  en: 'She''d been waiting for just that: no sooner had she heard "Saint ʿAbda al-Mushammar" from my lips than she
+    said, "Blessed be his name!'
+- who: fin
+  ar: 'مِن بُكْرة بدّْنا نْروح نَوْفي النّدْر ونْقدِّم الشّمْعة اللي جِبْناها مِن بَيْروت. قُلْت لها: الصّباح رباح.'
+  tr: 'min búkra báddna nrūɧ náwfi innádir w nʔáddim iššám3a -lli jibnēha min bērūt. ʔílt la: iʂʂabāɧ rabāɧ.'
+  en: Tomorrow we must go and keep the vow, and offer the candle we brought from Beirut." "We'll see in the morning,"
+    I told her.
+- who: fin
+  ar: 'وللمحْروسة عمْتي أُمور وأحْوال بْمسْألة النَّوْم بْتِنْذكر بِالخَيْر:'
+  tr: 'w la-lmaɧrūsi 3ámmti umūr w aɧwēl b-másʔalit innáwm btinzákar bi-lxēr:'
+  en: As for sleeping, my dear aunt has ways that deserve to be recorded.
+- who: fin
+  ar: ليْلة بِتْنام حدّ الباب، وليْلة بِاليوك، وليْلة حدّ العامود، وليْلة حدّ مِنّي،
+  tr: láyli bitnēm ɧádd ilbēb, w láyli bi-lyūk, w láyli ɧádd il3āmūd, w láyli ɧádd mínni,
+  en: One night she sleeps by the door, one night in the bedding cupboard, one night by the pillar, one night next
+    to me,
+- who: fin
+  ar: بْتِتْنقَّل مِتْل البْسَيْنات المْخلّفين جْديد، وبْسبب تنقُّلْها هذا أكْلِت خبْطة مِنّي على وِجّْها عُمْرْها
+    ما بْتِنْسى طعْمِتْها.
+  tr: btitnáʔʔal mítl libsaynēt limxallifīn jdīd, w b-sábab tanáʔʔula háza áklit xábʈa mínni 3ála wíjja 3úmra ma
+    btínsa ʈa3míta.
+  en: moving about like a cat with new kittens. And because of that, she got a smack in the face from me that she'll
+    never forget as long as she lives.
+- who: fin
+  ar: عيرْني سمْعك شْوَيّة يا ابو الاجْران، معْلومك إن البْيوت ما بْتِخْلى مِن الفيران وَيْن ما كان،
+  tr: 3īrni sám3ak šwáyyi ya ábu -lajrān, ma3lūmak inn libyūt ma btíxla min ilfīrān wēn ma kēn,
+  en: Lend me your ear a moment, Abu l-Ajrān. You know that no house anywhere is free of mice.
+- who: fin
+  ar: وعِنْدْنا بِالبَيْت كم جرْدون (العْياذ بِالله) مِتْل الغْوال، طول الليْل يْقرْقْطوا بِالخشب والأواعي حتّى
+    اتّصلوا للثّْياب.
+  tr: w 3índna bi-lbēt kám jardūn (li3yēz bi-llēh) mítl liɣwēl, ʈūl illēl yʔárʔʈu bi-lxášab w ilʔawē3i ɧátta ttáʂalu
+    la-ssyēb.
+  en: We have a few rats at home, God help us, as big as ogres. All night they gnaw at the wood and the vessels,
+    and then they got to the clothes.
+- who: fin
+  ar: خطْرة كِنْت حاطِط بْجيبْتي قْضامة، إجوا بِالليْل خرْقوا جْياب البالْطو وأكلوا القْضامة،
+  tr: xáʈra kínit ɧāʈiʈ b-jībti ʔɖāmi, íju bi-llēl xárʔu jyēb ilbálʈo w ákalu liʔɖāmi,
+  en: Once I had roasted chickpeas in my pocket. They came in the night, made holes in my coat pockets and ate them.
+- who: fin
+  ar: ومِن وَقْتْها صِرْت محْروق تا أقْتُل لي شي جرْدون.
+  tr: w min wáʔta ʂírit maɧrūʔ ta íʔtul li šī jardūn.
+  en: Since then I'd been burning to kill myself a rat.
+- who: fin
+  ar: وفي ليْلة مِن الليالي البارْدة المْعتّْمة وْعيت تقْريبًا عِنْد نُصّ الليْل، شْوَيّة سْمِعْت تقرْقُط بِالقُرْب
+    مِنّي،
+  tr: w fi láyli min illayēli ilbērdi lim3áttmi w3īt taʔrīban 3ind núʂʂ illēl, šwáyyi smí3t taʔárʔuʈ bi-lʔúrb mínni,
+  en: One cold, dark night I woke around midnight, and presently I heard gnawing close to me.
+- who: fin
+  ar: 'قُلْت: مُأكَّد هذا فار عم بيقرْقِط التّْياب، كيف بدِّي أعْمِل؟'
+  tr: 'ʔílit: muʔákkad háza fār 3am biʔárʔiʈ littyēb, kīf báddi á3mil?'
+  en: '"That''s a mouse gnawing the clothes for sure," I said. "What shall I do?"'
+- who: fin
+  ar: شاوَرْت عقْلي تا قوم جيب شي صرْماية وأخْبُطُه. لا يا صبي، لا تعْمِل حركة، بْيِهْرُب.
+  tr: šēwárt 3áʔli ta ʔūm jīb šī ʂirmēyi w íxbuʈu. la ya ʂábi, la tá3mil ɧárki, byíhrub.
+  en: I thought of getting up for a shoe to hit it with. "No, my boy, don't move, it'll run away."
+- who: fin
+  ar: شو بدِّي أعْمِل؟ ما شو بدِّي سوّي؟ فَوْق راسي معلَّق فوطة كْبيرة للتّنْشيف،
+  tr: šū báddi á3mil? ma šū báddi sáwwi? fáwʔ rāsi m3állaʔ fūʈa kbīri la-ttanšīf,
+  en: What to do? What indeed? Above my head hung a big towel.
+- who: fin
+  ar: مدَّيْت إيدي عالسّكْت واسْتناوَلْتْها وصِرْت أبْرُمْها وأجْدُلْها وعْمِلْتْها مقْرعة،
+  tr: maddēt īdi 3a-ssákt w stanēwálta w ʂírit íbruma w íjdula w 3mílta máʔra3a,
+  en: I stretched out my hand in silence, took it, twisted it and plaited it into a whip,
+- who: fin
+  ar: وانْدرْت على مهْلي لجِهة صَوْت القرْقطة، ورْفعْت إيدي بِالمقْرعة بْعْياقة ونْزِلْت فيها بْقلْب محْروق. طعْق!
+  tr: w ndárt 3ála máhli la-jíhat ʂáwt ilʔárʔaʈa, w rfá3t īdi bi-lmáʔra3a b-3yēʔa w nzílt fīya b-ʔálb maɧrūʔ. ʈa3ʔ!
+  en: turned slowly towards the gnawing, raised the whip in style and brought it down with all my heart. Smack!
+- who: fin
+  ar: ما سْمِعْت إلّا صَوْت مِتْل صَوْت الجان، ساعِتْها عْرِفْت إن الخبْطة كانِت على مُخّ عمْتي،
+  tr: ma smí3t ílla ʂáwt mítl ʂáwt iljēn, sē3íta 3ríft inn ilxábʈa kēnit 3ála múxx 3ámmti,
+  en: What I heard was a voice like a demon's. Then I knew the blow had landed on my aunt's head.
+- who: fin
+  ar: حالًا أنا مِتْل لمْح البصر رْجِعْت عالفرْشة وتْغطَّيْت وصِرْت شنْخُر،
+  tr: ɧālan ána mítl lámɧ ilbáʂar rjí3t 3a-lfárši w tɣaʈʈēt w ʂírit šánxur,
+  en: In the blink of an eye I was back in bed under the covers, snoring.
+- who: fin
+  ar: 'قامِت حضْرِتْها مِتْل المجْنونة وتْصلَّب إيدْها عا وِجّْها وتْقول: بِالبَيْت شْياطين! وعِلْقِت الصّْريخ:'
+  tr: 'ʔāmit ɧaɖríta mítl ilmajnūni w tʂállab īda 3a wíjja w tʔūl: bi-lbēt šyēʈīn! w 3ílʔit liʂʂrīx:'
+  en: 'She got up like a madwoman, crossing herself and saying, "There are devils in the house!" And the shrieking
+    began:'
+- who: fin
+  ar: يا فِنْيانوس، قوم ضَوّي القنْديل، الشّْياطين ضربوني.
+  tr: ya finyānūs, ʔūm ɖáwwi ilʔandīl, liššyēʈīn ɖarabūni.
+  en: '"Finyānūs, get up and light the lamp! The devils have beaten me!"'
+- who: fin
+  ar: 'قُمْت أنا مِتْل المهْوج وضَوَّيْت القنْديل وصِرْت فرْفِك بْعَيْني مِتْل اللي بعْدُه ما وِعي مْنيح:'
+  tr: 'ʔímt ána mítl ilmáhwaj w ɖawwēt ilʔandīl w ʂírit fárfik b-3áyni mítl -lli bá3du ma wí3i mnīɧ:'
+  en: I got up as if in a daze, lit the lamp and rubbed my eyes like someone not yet properly awake.
+- who: fin
+  ar: 'وَرِك شو بِك؟ شو اللي جرى لِك؟ قالِت: الشّْياطين قتلوني!'
+  tr: 'wárik šū bik? šū -lli jára lik? ʔālit: liššyēʈīn ʔatalūni!'
+  en: '"What''s the matter with you? What happened?" "The devils have killed me!" she said.'
+- who: fin
+  ar: 'قُلْت الَّها: حاجة بقى! بلا شْياطين ولا مْياطين! غسّْلي وصلّْبي إيدِك عا وِجِّك هدا، مدْري شو كِنْتِ بْصرانة
+    بْنَوْمِك!'
+  tr: 'ʔílt ílla: ɧēji báʔa! bála šyēʈīn wála myēʈīn! ɣássli w ʂállbi īdik 3a wíjjik háda, mádri šū kínti baʂrāni
+    b-náwmik!'
+  en: '"That''s enough!" I said. "Devils-shmevils! Wash your face and cross yourself. Who knows what you were dreaming!"'
+- who: fin
+  ar: 'قالِت: كِنْت واعْية وعمَّال قرْقِش حُمُّص. قُلْت الَّها: ما بيسايِل، هدا اللي صابِك كان مِن تقرْقُط الحُمُّص.'
+  tr: 'ʔālit: kínit wē3yi w 3ammēl ʔárʔiš ɧúmmuʂ. ʔílt ílla: ma bisēyil, háda -lli ʂābik kēn min taʔárʔuʈ ilɧúmmuʂ.'
+  en: '"I was awake," she said, "crunching chickpeas." "Never mind," I told her, "then what hit you came from crunching
+    chickpeas."'
+- who: fin
+  ar: ساعِتْها أنا ما عُدْت فيني ضبْط مِن الضّحْك، ولمّا شافِتْني عمَّال أضْحك عِرْفِت الزّبونة إنّي أنا اللي ضارِبْها،
+  tr: sē3íta ána ma 3ídt fīni ɖábʈ min iɖɖíɧik, w lámma šēfítni 3ammēl íɖɧak 3írfit izzabūni ínni ána -lli ɖārba,
+  en: By then I couldn't hold back my laughter, and when she saw me laughing, the good lady realised that it was
+    I who had hit her.
+- who: fin
+  ar: وقبْل ما تِحْكي شي حْكيت لها الحْكاية مِتْل ما هِي، صارِت هِي تِضْحك مِن هالفصْل وتِبْكي مِن الوَجع.
+  tr: w ʔábl ma tíɧki šī ɧkīt la liɧkēyi mítl ma híyyi, ʂārit híyyi tíɖɧak min ha-lfáʂl w tíbki min ilwája3.
+  en: Before she could say a word, I told her the story just as it was, and she laughed at the farce and cried with
+    the pain.
+- who: fin
+  ar: الجهْد لها، هِي ضرْبي بْوَعي، مْنيح اللي ما ماتِت.
+  tr: iljáhd la, híyyi ɖárbi b-wá3i, mnīɧ -lli ma mētit.
+  en: Poor thing, it was a blow and a half. A good thing she didn't die.
+- who: fin
+  ar: 'أخيرًا قُلْت إلها: حدا بْيَعْمِل عمِلْتِك وكعمْتي؟ كل ليْلة بِتْنامي بْمطْرح؟'
+  tr: 'axīran ʔílt íla: ɧáda byá3mil 3amíltik w ka-3ámmti? kill láyli bitnēmi b-máʈraɧ?'
+  en: In the end I said to her, "Who does what you do, aunt? Sleeping in a different place every night?
+- who: fin
+  ar: بْعِلْمي نايْمة حدّ العمود، شو جابِك لحدّ مِنّي؟
+  tr: b-3ílmi nēymi ɧádd il3amūd, šū jēbik la-ɧádd mínni?
+  en: I thought you were asleep by the pillar. What brought you next to me?
+- who: fin
+  ar: وكمان شِفْتي بْزمانِك حدا بيقرْقِش حُمُّص وهُو نايِم؟ تُقْبُري طْحيشِك.
+  tr: w kamēn šífti b-zamēnik ɧáda biʔárʔiš ɧúmmuʂ w húwwi nēyim? tiʔbíri ʈɧīšik.
+  en: And have you ever in your life seen anyone crunch chickpeas in their sleep? Confound you!"
+notes:
+- line: 1
+  at: 11
+  text: '{بشْبش|bášbaš} he mumbled: read from the context.'
+- line: 3
+  at: 6
+  text: '{يِخْزيك يا ابْليس|yixzīk ya blīs} "shame on you, Devil!": said on being startled or tempted. Still very
+    common.'
+- line: 6
+  at: 16
+  text: '{الصّباح رباح|iʂʂabāɧ rabāɧ} "the morning is profit": let''s sleep on it. A living proverb.'
+- line: 8
+  at: 6
+  text: '{يوك|yūk} the wall recess where mattresses and quilts are stacked by day, from Turkish yük "load".'
+- line: 9
+  at: 3
+  text: '{بْسَيْنة|bsáyni} cat. A mother cat moves her kittens from place to place.'
+- line: 10
+  at: 1
+  text: '{عيرْني سمْعك|3īrni sám3ak} lend me your ear.'
+- line: 11
+  at: 4
+  text: '{جرْدون|jardūn} rat; {فار|fār} mouse, plural {فيران|fīrān}.'
+- line: 11
+  at: 11
+  text: '{قرْقط|ʔárʔaʈ} he gnawed; {قرْقش|ʔárʔaš} he crunched (line 27). The whole chapter plays on these two noises.'
+- line: 12
+  at: 10
+  text: '{بالْطو|bálʈo} coat, from French paletot.'
+- line: 13
+  at: 4
+  text: '{محْروق تا|maɧrūʔ ta} "burnt to": dying to.'
+- line: 16
+  at: 7
+  text: '{صرْماية|ʂirmēyi} a shoe, a rough word; hitting with a shoe is an insult as well as a blow.'
+- line: 17
+  at: 7
+  text: '{سَوّى|sáwwa} he did, he made: a twin of {عِمِل|3ímil}, more Syrian than Beiruti today.'
+- line: 18
+  at: 9
+  text: '{مقْرعة|máʔra3a} whip, cane.'
+- line: 19
+  at: 10
+  text: '{عْياقة|3yēʔa} elegance, from {عيّوق|3ayyūʔ} in chapter 11.'
+- line: 21
+  at: 10
+  text: '{شنْخر|šánxar} he snored; today {شخر|šáxar}.'
+- line: 24
+  at: 4
+  text: '{مهْوج|máhwaj} dazed, scatterbrained.'
+- line: 26
+  at: 8
+  text: '{شْياطين ومْياطين|šyēʈīn w myēʈīn}: devils and other nonsense, with the m- echo.'
+- line: 28
+  at: 14
+  text: '{زْبون|zbūn} customer: "the customer", our friend.'
+- line: 30
+  at: 5
+  text: '{بْوَعي|b-wá3i} is hard to read here: a blow that was felt, or a very good one. The translation goes by
+    the scene.'
+- line: 33
+  at: 10
+  text: '{طْحيش|ʈɧīš}: a mild curse whose exact sense is not certain.'

@@ -1,0 +1,214 @@
+n: 16
+title:
+  en: The walk to Saint ʿAbda al-Mushammar
+  ar: الرَّوْحة إلى مار عبْدا المْشمَّر
+  tr: irráwɧa íla mār 3ábda limšámmar
+setting: 'The vow must be kept: a day''s walk, barefoot, with a candle as tall as Finyānūs.'
+dialogue:
+- who: fin
+  ar: ومِن ساعِتْها ما عادِت فكَّت عنّي، قال بدِّها تْروح تَوْفي النّدْر لمار عبْدا المْشمَّر
+  tr: w min sē3íta ma 3ādit fákkit 3ánni, ʔāl báddha trūɧ táwfi innádir la-mār 3ábda limšámmar
+  en: 'From that moment she never let go of me: she wanted to go and keep the vow to Saint ʿAbda al-Mushammar'
+- who: fin
+  ar: وتْقدِّم الشّمْعة اللي مِتْل الرّْكازة، وحْزور قدِّيْش يِبْعُد عنّا ما عبْدا؟ حْزرْ لك حِزْر.
+  tr: w tʔáddim iššám3a -lli mítl lirkēzi, w ɧzūr ʔaddēš yíb3ud 3ánna mā 3ábda? ɧzár lak ɧízr.
+  en: and offer the candle, big as a pillar. And guess how far Saint ʿAbda is from us? Have a guess.
+- who: abu
+  ar: ساعْتَيْن؟
+  tr: sē3tēn?
+  en: Two hours?
+- who: fin
+  ar: شو بِتْقول؟ ساعْتَيْن؟ بْزوق مِن تِمَّك، يَوْم كامِل.
+  tr: šū bitʔūl? sē3tēn? bzūʔ min tímmak, yōm kēmil.
+  en: What are you saying? Two hours? Spit that out! A whole day.
+- who: fin
+  ar: 'قال كمان بدِّنا نْروح حافْيين، هَي المُصيبة، وغِلْبْت وأنا أقول لها:'
+  tr: 'ʔāl kamēn báddna nrūɧ ɧāfyīn, hayy ilmuʂībi, w ɣlíbt w ána ʔúl la:'
+  en: 'And we had to go barefoot, too, that was the calamity. I wore myself out telling her:'
+- who: fin
+  ar: يا عمْتي — عمى القْراق إنْشالله — سْمعي، قْشعي، بلا هالمِشْوار،
+  tr: ya 3ámmti — 3áma liʔrāʔ nšálla — smá3i, ʔšá3i, bála ha-lmišwār,
+  en: '"Aunt (drat her!), listen, look, let''s not make this trip.'
+- who: fin
+  ar: عِنْدْنا هَوْن مار عبْدا اللي مِن غَيْر تشْمير، خلّينا نْقضّيها بْلاش هالعذاب.
+  tr: 3índna hawn mār 3ábda -lli min ɣēr tašmīr, xallīna nʔaɖɖīya balēš ha-l3azēb.
+  en: We've got a Saint ʿAbda here, one without rolled-up sleeves. Let's do it there and spare ourselves the torment."
+- who: fin
+  ar: أبدًا، ما بْيِقْطع عقِلْها إلّا المْشمَّر، ووْقِعْت بْحَيْرة،
+  tr: ábadan, ma byíʔʈa3 3aʔíla ílla limšámmar, w wʔí3t b-ɧáyra,
+  en: 'Not at all: nothing would do but the Mushammar. I was in a fix.'
+- who: fin
+  ar: لا بِقْدر بِكْسُر بْخاطِرْها مِن جِهة، ومِن جِهة ثانْية رح تِرْكبْني وتْشيل ديني،
+  tr: la bíʔdar bíksur b-xāʈíra min jíha, w min jíha tēnyi raɧ tirkábni w tšīl dīni,
+  en: On the one hand I couldn't break her heart, and on the other she was going to ride me and drive me mad.
+- who: fin
+  ar: وحِرْت بْأمْري يا شَيْخ، غْلُبْت قدِّم وأخِّر معْها، ما كانِت تْريد إلّا إصْرار،
+  tr: w ɧírt b-ámri ya šēx, ɣlíbt ʔáddim w áxxir má3a, ma kēnit trīd ílla iʂrār,
+  en: I didn't know what to do, old man. I tried it every way with her, and she only insisted.
+- who: fin
+  ar: وحْياتك غصْبِتْني عالرَّوْحة على مار عبْدا المْشمَّر (السّلام لاسْمُه) حافي الأقْدام،
+  tr: w ɧyētak ɣaʂbítni 3a-rráwɧa 3ála mār 3ábda limšámmar (issalēm la-ísmu) ɧāfi ilʔaʔdēm,
+  en: I swear, she forced me to go to Saint ʿAbda al-Mushammar (blessed be his name) barefoot,
+- who: fin
+  ar: ونْتعْت الشّمْعة يا ربّي بلا كِذْب بْيِطْلع خمْسة أرْطال، وأخذْنا زوَّادة ومْشينا،
+  tr: w ntá3t iššám3a ya rábbi bála kízib byíʈla3 xámsi arʈāl, w axádna zuwwēdi w mšīna,
+  en: and I lugged that candle, Lord, five raṭls it weighed, and that's no lie. We took provisions and set off,
+- who: fin
+  ar: هَوْن نوقع وهَوْن نْقوم، وبِالآخِر شكَّتْها شَوْكة بْرِجْلْها وقصَّرِت، ما عاد فيها تِمْشي.
+  tr: hawn nūʔa3 w hawn nʔūm, w bi-lʔēxir šakkíta šáwki b-ríjla w ʔáʂʂarit, ma 3ād fīya tímši.
+  en: falling down here, getting up there. In the end a thorn went into her foot and she fell behind. She couldn't
+    walk any more.
+- who: fin
+  ar: كيف بدِّنا نعْمِل؟ ما كيف بدِّنا نعْمِل؟ قُمْت حْملْتْها عا ضهْري ومْشيت،
+  tr: kīf báddna ná3mil? ma kīf báddna ná3mil? ʔímt ɧmílta 3a ɖáhri w mšīt,
+  en: What were we to do? What indeed? I put her on my back and walked.
+- who: fin
+  ar: وكل فشْخْتَيْن تِقْشُط عن ضهْري وعود حصِّلْها وأكْبُس بِالدّين، أنا حصِّلْها وهِي تِقْشُط،
+  tr: w kill fašxtēn tíʔšuʈ 3an ɖáhri w 3ūd ɧaʂʂíla w íkbus bi-ddīn, ána ɧaʂʂíla w híyyi tíʔšuʈ,
+  en: Every two steps she slid off my back, and I'd hoist her up again, swearing. I hoisted, she slid,
+- who: fin
+  ar: بلآخِر ركَّبْتْها بَيْن كْتافي وتْمسَّكِتْ هِي بْمُخّي، ولْقى إن كان فيك تِلْقى يا فِنْيانوس.
+  tr: bi-lʔēxir rakkábta bēn ktēfi w tmássakit híyyi b-múxxi, w lʔā in kēn fīk tílʔa ya finyānūs.
+  en: until at last I sat her on my shoulders, and she held on to my head. And bear it if you can, Finyānūs!
+- who: fin
+  ar: وما لحَّقْنا وْصِلْنا عالدَّيْر إلّا وكانِت روحي صارِت بْمناخيري،
+  tr: w ma laɧɧáʔna wʂílna 3a-ddáyr ílla w kēnit rūɧi ʂārit b-manēxīri,
+  en: By the time we got to the monastery, I'd just about had it.
+- who: fin
+  ar: نزَّلْتْها قبْل ما نوصل بْشْوَي حتّى لا يْشوفونا النّاس ويِضْحكوا علَيْنا.
+  tr: nazzálta ʔábl ma nūʂal b-šwayy ɧátta la yšūfūna innēs w yíɖɧaku 3láyna.
+  en: I put her down just before we arrived, so that people wouldn't see us and laugh.
+- who: fin
+  ar: قول لمّا وْصِلْنا لحدّ الدَّيْر لْقينا عْياط وضجّة ومِبْتدْيين مِن هالأُخوخ العُتورة عمَّالين يِتْقاتلوا،
+  tr: ʔūl lámma wʂílna la-ɧádd iddáyr lʔīna 3yāʈ w ɖájji w mibtádyīn min ha-lʔuxūx il3utūra 3ammēlīn yitʔētalu,
+  en: 'At the monastery we found shouting and uproar: some novices, great lumps of brothers, were fighting,'
+- who: fin
+  ar: 'لكِن قال بيمَوِّت مِن الضّحْك، يْقول الواحد للتّاني: آه يا دقْن الخِبْز.'
+  tr: 'lēkin ʔāl bimáwwit min iɖɖíɧik, yʔūl ilwāɧad la-ttēni: āh ya dáʔn ilxíbiz.'
+  en: but so as to make you die laughing. One would say to the other, "Oh, you bread-beard!"
+- who: fin
+  ar: 'وهداك يْقول لُه: آه يا لِحْية المخْلوطة. يعْني ما خرجوا بْقْتالْهُن عن مَوْضوع المطْبخ، مخْلوطة، وخِبْز،
+    ومْجدَّرة.'
+  tr: 'w hadēk yʔúl lu: āh ya líɧyit ilmaxlūʈa. yá3ni ma xáraju b-ʔtēlhun 3an mawɖū3 ilmáʈbax, maxlūʈa, w xíbiz,
+    w mjáddara.'
+  en: 'And the other: "Oh, you bean-stew beard!" In short, their quarrel never left the subject of the kitchen:
+    stew, bread and mujaddara.'
+- who: fin
+  ar: أخيرًا صالحوهُم ودْخلْنا عالكْنيسة، وركْعِت عمْتي قِدّام صورة مار عبْدا وبلَّشِت تِلْبُد عاصِدْرْها،
+  tr: axīran ʂālaɧūhum w dxálna 3a-liknīsi, w rák3it 3ámmti ʔiddēm ʂūrit mār 3ábda w bállašit tílbud 3a-ʂádra,
+  en: At last they were reconciled and we went into the church. My aunt knelt before the picture of Saint ʿAbda
+    and began beating her breast.
+- who: fin
+  ar: ما لحْقِت وصلِّت كِلْمْتَيْن إلّا وقامِت عالقنْديل اللي قِدّام صورة مار عبْدا
+  tr: ma láɧʔit w ʂállit kilimtēn ílla w ʔāmit 3a-lʔandīl -lli ʔiddēm ʂūrit mār 3ábda
+  en: She'd barely prayed two words when she went to the lamp in front of the saint's picture,
+- who: fin
+  ar: وغطَّتْ إيدْها بِالزَّيْت ومرَّغِت لي وِجِّي وشَوارْبي وراسي، وزرْزب الزَّيْت عاتْيابي،
+  tr: w ɣáʈʈit īda bi-zzēt w márraɣit li wíjji w šawērbi w rāsi, w zárzab izzēt 3a-tyēbi,
+  en: dipped her hand in the oil and rubbed it over my face, my moustache and my head, and the oil dripped onto
+    my clothes.
+- who: fin
+  ar: ولمَّن شِفْت لك حالي مْمرْمغ بِالزَّيْت وحالْتي بِالوَيْل والنّاس بِالكْنيسة بْيِتْطلَّعوا فينا ويِضْحكوا
+  tr: w lámman šift lak ɧāli mmármaɣ bi-zzēt w ɧālti bi-lwáyl w innēs bi-liknīsi byitʈállá3u fīna w yíɖɧaku
+  en: When I saw myself smeared with oil and in that state, and the people in the church looking at us and laughing,
+- who: fin
+  ar: كلخْت لها بِالدّين، وما عُدْت قْشعْت بْعَيْني مِن كُتْر الزّعل،
+  tr: kaláxt la bi-ddīn, w ma 3ídt ʔšá3t b-3áyni min kítr izzá3al,
+  en: I swore at her. I was so angry I couldn't see straight.
+- who: fin
+  ar: 'عِمْلِتْني يا شَيْخ مِتْل الحْمار، بْعيد ما بْوِجُي: حا، حا، هِشّ، هِشّ. وشو ما قالِت بدُّه يْصير.'
+  tr: '3imlítni ya šēx mítl liɧmār, b3īd ma b-wíjji: ɧā, ɧā, hišš, hišš. w šū ma ʔālit báddu yʂīr.'
+  en: 'She''d made a donkey of me, old man, if you''ll pardon me: gee up, gee up, whoa, whoa! And whatever she said
+    had to be done.'
+- who: fin
+  ar: النّهاية زُرْنا مار عبْدا وتْمرْمغْنا بِالزَّيْت وحطَّيْت اللي فيه النّصيب،
+  tr: innihēyi zírna mār 3ábda w tmarmáɣna bi-zzēt w ɧaʈʈēt -lli fī innaʂīb,
+  en: In the end we paid our visit to Saint ʿAbda, were well smeared with oil, and I gave what I could.
+- who: fin
+  ar: 'وتاني يَوْم حْملْنا حالْنا ورْجِعْنا، وطول الطّريق لاحْقِتْني: خي خي، وَفَّيْنا النّدْر واسْتجاب طلبي مار
+    عبْدا (السّلام لاسْمُه).'
+  tr: 'w tēni yōm ɧmálna ɧālna w rjí3na, w ʈūl iʈʈarīʔ lēɧʔítni: xay xay, waffáyna innádir w stajēb ʈálabi mār 3ábda
+    (issalēm la-ísmu).'
+  en: 'The next day we took ourselves home, and the whole way she kept after me: "Ah, ah! We''ve kept the vow, and
+    Saint ʿAbda (blessed be his name) has granted my prayer."'
+- who: fin
+  ar: 'قُلْت الَّها: معْلوم خي! الله يْوَجِّه لك الخَيْر يا عمّي بو مرْعي،'
+  tr: 'ʔílt ílla: ma3lūm xay! álla ywájjih lak ilxēr ya 3ámmi bu már3i,'
+  en: '"Oh yes, ah!" I told her. God send you good fortune, Abu Marʿi,'
+- who: fin
+  ar: نُبوتك تمِّت، وهِي الخطْرة اللي قُلْت بدِّي اتْعذَّب فيها. صدَّقْت وآمنْت فيك.
+  tr: nubūtak támmit, w híyyi ilxáʈra -lli ʔílt báddi t3ázzab fīya. ʂaddáʔt w āmánt fīk.
+  en: your prophecy has come true! This was the journey you said I'd suffer on. I believe in you!
+notes:
+- line: 2
+  at: 5
+  text: '{رْكازة|rkēzi} post, prop. In chapter 7 he had the candle made to his own height.'
+- line: 2
+  at: 10
+  text: '{ما عبْدا|mā 3ábda}: {مار|mār} "Saint" swallowed in quick speech.'
+- line: 4
+  at: 4
+  text: '{بْزوق مِن تِمَّك|bzūʔ min tímmak} "spit it out of your mouth": don''t say such a thing, you''ll bring
+    bad luck.'
+- line: 6
+  at: 5
+  text: '{عمى القْراق|3áma liʔrāʔ}: a curse muttered between the lines. {عمى|3áma} is blindness; the second word
+    is not certain.'
+- line: 7
+  at: 8
+  text: '{شمَّر|šámmar} he rolled up his sleeves or his robe. {المْشمَّر|limšámmar} is "the one with his robe tucked
+    up", ready for work: hence the joke.'
+- line: 11
+  at: 2
+  text: '{غصب|ɣáʂab} he forced. {غصْبًا عنّي|ɣáʂban 3ánni} against my will.'
+- line: 12
+  at: 1
+  text: '{نتع|náta3} he lugged something heavy.'
+- line: 12
+  at: 9
+  text: '{رِطْل|ríʈl}, plural {أرْطال|arʈāl}: the old mountain weight, about two and a half kilos. The candle weighs
+    over twelve.'
+- line: 12
+  at: 11
+  text: '{زوّادة|zuwwēdi} food for the road. Still the word for a packed lunch.'
+- line: 13
+  at: 9
+  text: '{قصَّر|ʔáʂʂar} he fell short, he couldn''t keep up.'
+- line: 15
+  at: 2
+  text: '{فشْخة|fášxa} a stride.'
+- line: 16
+  at: 8
+  text: The last words are a way of saying "endure it if you can"; the exact form is not certain.
+- line: 17
+  at: 9
+  text: '{روحي صارِت بْمناخيري|rūɧi ʂārit b-manēxīri} "my soul had reached my nostrils": I was at the end of my
+    strength.'
+- line: 19
+  at: 11
+  text: '{أُخوخ|uxūx} the lay brothers of the monastery. {عُتورة|3utūra}: big fellows, read from the context.'
+- line: 20
+  at: 11
+  text: '{دقْن|daʔn} beard, chin. A curse on the beard is a grave one; this one stays in the kitchen.'
+- line: 21
+  at: 7
+  text: '{مخْلوطة|maxlūʈa} "mixed": a thick stew of beans, lentils and bulgur, a dish for Lent.'
+- line: 22
+  at: 12
+  text: '{لبد عا صِدْرُه|lábad 3a ʂádru} he beat his breast.'
+- line: 24
+  at: 9
+  text: '{زرْزب|zárzab} it dripped, from {زِرْب|zirb} a leak.'
+- line: 27
+  at: 6
+  text: '{بْعيد ما بْوِجُي|b3īd ma b-wíjji}: an apology to the listener for having said "donkey". The exact sense
+    is not certain.'
+- line: 27
+  at: 9
+  text: '{حا|ɧā} is the cry to make a donkey go, {هِشّ|hišš} the one to make it stop.'
+- line: 28
+  at: 10
+  text: '{اللي فيه النّصيب|-lli fī innaʂīb} "what was fated": whatever one can give.'
+- line: 31
+  at: 1
+  text: '{نُبوّة|nubúwwi} prophecy. The fortune told in chapter 9 is coming true, piece by piece.'

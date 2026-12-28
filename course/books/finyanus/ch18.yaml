@@ -1,0 +1,186 @@
+n: 18
+title:
+  en: Poor Finyānūs's hopes
+  ar: يا خَيْبة آمال فِنْيانوس
+  tr: ya xáybit āmēl finyānūs
+setting: The walls are up. Finyānūs pays another visit, and hears laughter from the back room.
+dialogue:
+- who: fin
+  ar: 'بعْدُه قُلْت: روح يا صبي تا تْشوف شو جدّ. الخُلاصة: رُحْت ودْخلْت: ليلِتْكُم سعيدة.'
+  tr: 'bá3du ʔílit: rūɧ ya ʂábi ta tšūf šū jadd. ilxulāʂa: rɧit w dxált: laylítkum sa3īdi.'
+  en: 'After that I said, "Go and see what''s new, my boy." So I went, and walked in: "Good evening!"'
+- who: hosts
+  ar: أهْلًا وسهْلًا، تْفضَّل.
+  tr: áhlan w sáhlan, tfáɖɖal.
+  en: Welcome, come in.
+- who: fin
+  ar: تْفضَّلْت. ولكِن مِتْل الخطْرة الماضْية، لا شِفْت بِنْت ولا مَن يبنِّتون.
+  tr: tfaɖɖált. wa-lēkin mítl ilxáʈra ilmāɖyi, la šift bínt wála man yubannitūn.
+  en: I came in. But like last time, I saw no girl, nor anything girl-like.
+- who: fin
+  ar: 'شْوَي سْمِعْت صهْجة ضِحْك مِن جُوّا البَيْت، قَوام لِعِب الفار بْعِبّي وقُلْت: المسْألة فيها ما فيها.'
+  tr: 'šwayy smí3t ʂáhjit ɖíɧik min júwwa ilbēt, ʔawēm lí3ib ilfār b-3íbbi w ʔílit: ilmásʔali fīya ma fīya.'
+  en: 'Presently I heard a peal of laughter from inside the house. I smelt a rat at once: "There''s something behind
+    this."'
+- who: fin
+  ar: 'حالًا طْلِعْت برّا وبْوِجِّي لعِنْد الخوري توما: بارِخْمور.'
+  tr: 'ɧālan ʈlí3t bárra w b-wíjji la-3índ ilxūri tūma: bārixmūr.'
+  en: I left immediately and went straight to Father Tūma. "Bless me, Father."
+- who: priest
+  ar: بارِخْمور.
+  tr: bārixmūr.
+  en: God bless you.
+- who: fin
+  ar: قبَّلْنا الأيادي، يا مُحْترم، مْبيَّن سلِّتْنا طِلْعِت فاضْية مِن عِنْد الجماعة؛
+  tr: ʔabbálna ilʔayēdi, ya muɧtáram, mbáyyan sallítna ʈíl3it fāɖyi min 3ind iljamē3a;
+  en: I kiss your hands, Reverend. It looks as if our basket has come back empty from those people.
+- who: fin
+  ar: رُحْنا الليْلة لهَوْنيك لْقيت لك طقْش وفقْش وصهْج ومهْج والقيامة قايْمة، كأنُّه في شي عريس جْديد!
+  tr: rɧína illáyli la-hawnīk lʔīt lak ʈáʔš w fáʔš w ʂáhj w máhj w ilʔyēmi ʔāymi, kaʔánnu fī šī 3arīs jdīd!
+  en: I went there tonight and found singing and dancing, laughing and carousing, all hell let loose, as if there
+    were a new bridegroom!
+- who: fin
+  ar: 'قال: لحدّ هلَّق بعْد ما عْرِفْت إن سرْكيس ابن روكُز بدُّه يِتْزوَّج البِنْت عالمرْفع؟'
+  tr: 'ʔāl: la-ɧádd hállaʔ bá3d ma 3ríft inn sarkīs ibn rūkuz báddu yitzáwwaj ilbínt 3a-lmárfa3?'
+  en: '"You mean you still don''t know," he said, "that Sarkīs, Rūkuz''s son, is going to marry the girl at Carnival?"'
+- who: fin
+  ar: 'قُلْت الُّه: كيف هالمسْألة؟ نِحْن ما أخذْنا قَوْل مِنْهُم عن يدَّك إنُّه بعْد ما نْعمِّر مْنِتْكلَّل؟'
+  tr: 'ʔílt íllu: kīf ha-lmásʔali? níɧn ma axádna ʔáwl mínhum 3an yáddak ínnu bá3d ma n3ámmir mnitkállal?'
+  en: '"How can that be?" I said. "Didn''t we have their word, through you, that once we''d built we''d be married?"'
+- who: fin
+  ar: 'قال: بْيِظْهر يا ابْني، ما لْهُم خاطِر مِن أوَّل الأمْر، ومسْألة البَيْت عِمْلوها حدْفة. وكمان أنْت تْعوَّقْت
+    بِالعمار.'
+  tr: 'ʔāl: byíʐhar ya íbni, ma lhum xāʈir min áwwal ilʔámr, w másʔalit ilbēt 3imlūwa ɧádfi. w kamēn ínta t3awwáʔt
+    bi-l3amār.'
+  en: '"It seems, my son, that they weren''t willing from the start," he said, "and used the house as a dodge. And
+    then, you took a long time building."'
+- who: fin
+  ar: 'قُلْت الُّه: هَيْك لكان؟ الله لا يِرْحم قْرامي جِدّْهُن العتيق، عِمْلوها بْهالدّقْن.'
+  tr: 'ʔílt íllu: hēk lakēn? álla la yírɧam ʔrāmi jíddhun il3atīʔ, 3imlūwa b-ha-ddáʔn.'
+  en: '"So that''s how it is?" I said. "Damn their old forefathers to the roots! They''ve made a fool of me.'
+- who: fin
+  ar: ما بيسايِل، الله بْيِفْرِجْها! مسَّيْناك يا بونا.
+  tr: ma bisēyil, álla byifríja! massaynēk ya būna.
+  en: Never mind, God will provide! Good night, Father."
+- who: priest
+  ar: يِسْعِد مْساك.
+  tr: yís3id masēk.
+  en: Good night.
+- who: fin
+  ar: وبْوِجِّي عالبَيْت لعِنْد عمْتي، خبَّرْتْها بِالمسْألة حرْف بْحرْف، وعَيْنك تْشوفْها.
+  tr: w b-wíjji 3a-lbēt la-3índ 3ámmti, xabbárta bi-lmásʔali ɧárf b-ɧárf, w 3áynak tšūfa.
+  en: I went straight home to my aunt and told her everything, word for word. You should have seen her!
+- who: fin
+  ar: ومين بعْد بْيِقْدر يْهدّيها؟ قامِت لك مِن طيز الضَّو واسْتعدَّت للوَصْف،
+  tr: w mīn bá3d byíʔdar yhaddīya? ʔāmit lak min ʈīz iɖɖáww w stá3addit la-lwáʂf,
+  en: Who could calm her down now? She was up at the crack of dawn and got ready to describe them.
+- who: fin
+  ar: 'وانْسحبِت مِتْل النِّمْس وراحِت عا بَيْت الجماعة وبلَّشِتْ: يا اللي طول عُمِرْكُن شحّادين!'
+  tr: 'w nsáɧabit mítl innímis w rāɧit 3a bēt iljamē3a w bállašit: ya -lli ʈūl 3umírkun šaɧɧādīn!'
+  en: 'She slipped out like a weasel, went to those people''s house and began: "You who''ve been beggars all your
+    lives!'
+- who: fin
+  ar: يا اللي بِتْناموا تْلات ليالي مِن غَيْر عشا! يا اللي بْتُطْبْخوا عالشّمْس!
+  tr: ya -lli bitnēmu tlēt layēli min ɣēr 3áša! ya -lli btíʈbxu 3a-ššámis!
+  en: You who go to bed three nights running without supper! You who cook in the sun!
+- who: fin
+  ar: يا اللي ما بِتْشمّوا ريحة اللحْم إلّا مِن السّنة للسّنة! يا حلّْكُن، يا ترْكْكُن، يا صِفِتْكُن، يا نعْتْكُن!
+  tr: ya -lli ma bitšímmu rīɧit illáɧm ílla min issíni la-ssíni! ya ɧállkun, ya tárkkun, ya ʂifítkun, ya ná3tkun!
+  en: You who smell meat only once a year! You this, you that, you so-and-sos!
+- who: fin
+  ar: ما زال ما بدّْكُن تعْطوا البِنْت لفِنْيانوس ليْش بِتْقولوا عمِّر البَيْت ونِحْن مْنعْطيك؟
+  tr: ma zēl ma báddkun tá3ʈu ilbínt la-finyānūs lēš bitʔūlu 3ámmir ilbēt w níɧn mna3ʈīk?
+  en: If you don't want to give your daughter to Finyānūs, why do you say 'Build the house and we'll give her to
+    you'?
+- who: fin
+  ar: خلَّيْتوه يِتْكلَّف ويُصْرُف مصْرِيّاتُه. ما بْتَعِرْفوا إن صِرْمايْتُه بْتِسْوى ألْف بِنْت مِتْل بِنْتْكُن؟
+  tr: xallaytū yitkállaf w yíʂruf maʂriyyētu. ma bta3írfu inn ʂirmēytu btíswa alf bínt mítl bíntkun?
+  en: You let him go to all that expense and spend his money. Don't you know his shoe is worth a thousand girls
+    like yours?
+- who: fin
+  ar: هدا اللي عُمِرْكُن ما بِتْشوفوا مِتْلُه، الشّبّ العيّوق اللي قيمْتُه ما بْتِنْقُص عن خمْسين رِطْل مْزنَّدة،
+  tr: háda -lli 3umírkun ma bitšūfu mítlu, iššább il3ayyūʔ -lli ʔīmtu ma btínʔuʂ 3an xamsīn ríʈl mzánnadi,
+  en: 'You''ll never in your lives see the like of him: that elegant young man, who weighs no less than fifty raṭls,'
+- who: fin
+  ar: واللي بْياكُل عا وَقِعْتُه عِشْرين محْشاية، واللي بْيِشْرب رِطْل عرق عا فرْد قعْدة!
+  tr: w -lli byēkul 3a waʔí3tu 3išrīn maɧšēyi, w -lli byíšrab ríʈl 3áraʔ 3a fárd ʔá3di!
+  en: who eats twenty stuffed courgettes at a meal, and drinks a raṭl of arak at one sitting!"
+- who: fin
+  ar: وبْألْف جهْد تا قْدِرْنا رجَّعْناها عالبَيْت، راحِت تا تَوْصِفْهُن كانِت تْبهْدِلْني،
+  tr: w b-alf jáhd ta ʔdírna rajja3nēha 3a-lbēt, rāɧit ta tawʂífhun kēnit tbahdílni,
+  en: 'It took a thousand efforts to get her back home. She went to tell them off, and disgraced me instead:'
+- who: fin
+  ar: قال باكُل عا وَقِعْتي عِشْرين محْشاية! يعْني قضت غرض الزّبونة!
+  tr: ʔāl bēkul 3a waʔí3ti 3išrīn maɧšēyi! yá3ni ʔáɖat ɣáraɖ izzabūni!
+  en: I eat twenty stuffed courgettes at a meal, she says! A fine job the good lady did!
+notes:
+- line: 3
+  at: 11
+  text: '{ولا مَن يبنِّتون|wála man yubannitūn}: he invents a verb from {بِنْت|bint} girl, in the solemn style of
+    {ولا مَن يِحْزنون|wála man yaɧzanūn} (chapter 14).'
+- line: 4
+  at: 3
+  text: '{صهْجة|ʂáhji} a burst of merry noise.'
+- line: 4
+  at: 10
+  text: '{لِعِب الفار بْعِبّي|lí3ib ilfār b-3íbbi} "the mouse played in my shirt": I got suspicious. An idiom everyone
+    still uses.'
+- line: 5
+  at: 8
+  text: '{بارِخْمور|bārixmūr} "bless, my lord", in Syriac: the Maronite greeting to a priest, who answers with the
+    same word.'
+- line: 7
+  at: 6
+  text: '{سلّة|sálli} basket: he has come back empty-handed.'
+- line: 8
+  at: 7
+  text: '{طقْش وفقْش|ʈáʔš w fáʔš} snapping and clicking: revelry. {صهْج ومهْج|ʂáhj w máhj} adds the m- echo.'
+- line: 8
+  at: 10
+  text: '{القيامة قايْمة|ilʔyēmi ʔāymi} "it is Judgement Day": a tremendous uproar.'
+- line: 9
+  at: 14
+  text: '{المرْفع|ilmárfa3} the days of feasting before Lent, a favourite time for weddings, since none are held
+    in Lent.'
+- line: 10
+  at: 16
+  text: '{تْكلَّل|tkállal} "he was crowned": he got married in church, where crowns are held over the couple.'
+- line: 11
+  at: 14
+  text: '{حدْفة|ɧádfi} a pretext to push him away: read from the context.'
+- line: 12
+  at: 8
+  text: '{قِرْمة|ʔírmi} tree stump, plural {قْرامي|ʔrāmi}: the curse goes down to the roots of the family tree.'
+- line: 12
+  at: 12
+  text: '{عِمْلوها بْهالدّقْن|3imlūwa b-ha-ddáʔn} "they did it on this beard": they tricked me.'
+- line: 13
+  at: 4
+  text: '{الله بْيِفْرِجْها|álla byifríja} God will ease it: said every day in hard times.'
+- line: 13
+  at: 7
+  text: '{بونا|būna} Father, from {أبونا|abūna}.'
+- line: 16
+  at: 8
+  text: '{مِن طيز الضَّو|min ʈīz iɖɖáww} "from the backside of the light": at first light. Coarse, and still said.'
+- line: 16
+  at: 11
+  text: '{وَصف|wáʂaf} he described: here, he told someone exactly what they are.'
+- line: 17
+  at: 3
+  text: '{نِمْس|nímis} mongoose, weasel: sly and quick.'
+- line: 19
+  at: 12
+  text: Three or four insults begun and left unsaid, as in chapter 9.
+- line: 21
+  at: 4
+  text: '{مصْرِيّات|maʂriyyēt} money: the word of chapter 1.'
+- line: 22
+  at: 16
+  text: '{مْزنَّدة|mzánnadi} full, well weighed. Fifty raṭls: some 125 kilos!'
+- line: 23
+  at: 9
+  text: '{رِطْل|ríʈl}: two and a half litres of arak. His aunt means it as praise.'
+- line: 24
+  at: 11
+  text: '{بهْدل|báhdal} he humiliated, he scolded: a verb you will hear every day.'

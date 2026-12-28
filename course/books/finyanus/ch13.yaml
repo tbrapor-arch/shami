@@ -1,0 +1,252 @@
+n: 13
+title:
+  en: Finyānūs recovers, and asks for the bride
+  ar: تْوَجُّه فِنْيانوس للصّحّة، طلب العروس تانْية
+  tr: twájjuh finyānūs la-ʂʂáɧɧa, ʈálab il3arūs tēnyi
+setting: A real doctor at last. Then Finyānūs sends the priest to ask for the girl he has hardly spoken to.
+dialogue:
+- who: fin
+  ar: قول يا أفنْدُم، بْقيت على حالي والوَجع زاد، وما عُدْت قْدِرْت قوم مِن الفرْشة،
+  tr: ʔūl ya afándim, bʔīt 3ála ɧāli w ilwája3 zēd, w ma 3ídt ʔdírt ʔūm min ilfárši,
+  en: So, sir, I stayed as I was, the pain got worse, and I could no longer get out of bed.
+- who: fin
+  ar: 'أخيرًا قُلْت: يا صبي ما بقى بدَّها. حالًا بعَت وَرا حكيم،'
+  tr: 'axīran ʔílit: ya ʂábi ma báʔa báddha. ɧālan ba3átt wára ɧakīm,'
+  en: At last I said to myself, "My boy, this can't go on." I sent for a doctor at once.
+- who: fin
+  ar: لمَّن إجا وسألْني شو المسْألة حْكيت لُه ياها مِن أوَّلِتْها، وقُلْت الُّه عن عِلاج البْخور اللي تْعالجْت فيه.
+  tr: lámman íja w saʔálni šū ilmásʔali ɧkīt lu yēha min awwalíta, w ʔílt íllu 3an 3ilēj libxūr -lli t3ēlájt fī.
+  en: When he came and asked what the matter was, I told him from the beginning, and about the smoke cure I'd been
+    given.
+- who: fin
+  ar: 'قال: مْنيح اللي ما مُتّ. الخُلاصة فحصْني فحْص مْدقَّق،'
+  tr: 'ʔāl: mnīɧ -lli ma mítt. ilxulāʂa faɧáʂni fáɧʂ mdáʔʔaʔ,'
+  en: '"It''s a good thing you didn''t die," he said. In short, he examined me thoroughly,'
+- who: fin
+  ar: وقال إن كِبْدي مُنْتفِخ شْوَيّة، وسببُه شِرْب العرق، ولكِن المسْألة بِتْزول،
+  tr: w ʔāl inn kíbdi muntáfix šwáyyi, w sábabu šírb il3áraʔ, wa-lēkin ilmásʔali bitzūl,
+  en: and said my liver was a little swollen, from drinking arak, but that it would pass.
+- who: fin
+  ar: ووَصف لي أدْوية ومنعْني عن كل شي إلّا الحليب، ووَصّاني أن لا دوق العرق بْزماني.
+  tr: w wáʂaf li ádwiyi w maná3ni 3an kill šī ílla ilɧalīb, w waʂʂāni an la dūʔ il3áraʔ b-zamēni.
+  en: He prescribed medicines, forbade me everything but milk, and ordered me never to taste arak again.
+- who: fin
+  ar: وما مضى عليَّ كم يَوْم إلّا وحسَّيْت بْراحة كُلّية،
+  tr: w ma máɖa 3láyyi kám yōm ílla w ɧassēt b-rāɧa killíyyi,
+  en: Within a few days I felt completely relieved,
+- who: fin
+  ar: 'ومِن وَقْتْها ما خلَّيْت عجوز تِدْخُل البَيْت، بسّ يْطِلّ مُخّ شي واحْدة مِنْهُم بْقول لها:'
+  tr: 'w min wáʔta ma xallēt 3ajūz tídxul ilbēt, bass yʈíll múxx šī wáɧdi mínhum bʔúl la:'
+  en: 'and since then I''ve let no old woman into the house. As soon as one of them shows her head, I tell her:'
+- who: fin
+  ar: عِنْدِك يا منْعولة، اوْعي تْقرّْبي! الله لا يِرْحم بَيِّ اللي علَّمْكُن الطّبّ.
+  tr: 3índik ya man3ūli, ū3i tʔárrbi! álla la yírɧam báyyi -lli 3allámkun iʈʈíbb.
+  en: '"Stop there, curse you, don''t come near! Damn the father of whoever taught you medicine!"'
+- who: fin
+  ar: ومِن بعْدُه صِرْت أتْقدَّم يَوْم عن يَوْم، إلى أن صحَّيْت مْنيح وحْمدْت الله.
+  tr: w min bá3du ʂírit atʔáddam yōm 3an yōm, íla an ʂaɧɧēt mnīɧ w ɧmádt álla.
+  en: After that I got better day by day until I was quite well, and I thanked God.
+- who: fin
+  ar: ثُم رِجْعِت الأفْكار تاخُذْني وتْجيبْني بْخُصوص القرْقورة
+  tr: súmma ríj3it ilʔafkār tēxídni w tjībni b-xuʂūʂ ilʔarʔūra
+  en: Then my thoughts began running this way and that again about my little lamb,
+- who: fin
+  ar: اللي ما كانِت تْروح مِن فِكْري لا ليْل ولا نْهار،
+  tr: -lli ma kēnit trūɧ min fíkri la lēl wála nhār,
+  en: who never left my mind, night or day.
+- who: fin
+  ar: أخيرُه وْجدْت إنُّه صار مِن اللازِم أبْعت حدا يِحْكي رسْمي بِالعروس؛ لأن ما عاد لي صبْر ولا طولِة روح،
+  tr: axīru wjádt ínnu ʂār min illēzim íb3at ɧáda yíɧki rásmi bi-l3arūs; laʔánn ma 3ād li ʂábr wála ʈūlit rūɧ,
+  en: Finally I saw that I had to send someone to ask for the bride formally, for I'd run out of patience.
+- who: fin
+  ar: حالًا قُمْت حْكيت مع خورينا واتْنَيْن تْلاتة مِن قْرايِبْنا مِنْشان تا يْروحوا يِحْكوا،
+  tr: ɧālan ʔímt ɧkīt ma3 xūrīna w tnēn tlēti min ʔrāyíbna minšēn ta yrūɧu yíɧku,
+  en: At once I spoke to our priest and two or three relatives, for them to go and talk,
+- who: fin
+  ar: 'وما مضت السّيرة يَوْمَيْن إلّا وحمّْلوا حالْهُم وتْمشّوا، شْوَي وبْسلامِتْهُم راجْعين:'
+  tr: 'w ma máɖat issīri yawmēn ílla w ɧámmlu ɧālhum w tmáššu, šwáyy w b-salēmíthum rāj3īn:'
+  en: and before two days were out they set off. A little later, there they were, back again.
+- who: fin
+  ar: خَيْر إنْشالله! شو صار؟ شو جرى؟
+  tr: xēr nšálla! šū ʂār? šū jára?
+  en: '"Good news, I hope! What happened? How did it go?"'
+- who: fin
+  ar: 'قالوا: جرى كل خَيْر، وقالوا إن فِنْيانوس ما عِنْدْنا حدا بْمْعزّْتُه، وقالوا يارَيْت يِحْصلوا على هالشّرف،'
+  tr: 'ʔālu: jára kill xēr, w ʔālu inn finyānūs ma 3índna ɧáda b-m3ázztu, w ʔālu yarēt yíɧʂalu 3ála ha-ššáraf,'
+  en: '"All went well," they said. "They said nobody is dearer to them than Finyānūs, and that they wished for nothing
+    better than such an honour,'
+- who: fin
+  ar: وإذا ما كان عِنْدْنا مِنْفتِّش لُه، ولكِن تْحجَّجوا بِالبَيْت قال إنُّه عتيق وصْغير وما بيوافِق للسّكن،
+  tr: w íza ma kēn 3índna minfáttiš lu, wa-lēkin tɧájjaju bi-lbēt ʔāl ínnu 3atīʔ w zɣīr w ma biwēfiʔ la-ssákan,
+  en: 'and if they had no girl themselves, they''d look for one for him. But they made an excuse of the house: old,
+    small and not fit to live in, it seems.'
+- who: fin
+  ar: فإذا عمَّر فِنْيانوس البَيْت وفرشُه نِحْن كلّْنا تحْت أمْرُه.
+  tr: fa-íza 3ámmar finyānūs ilbēt w fárašu níɧn kíllna táɧt ámru.
+  en: So if Finyānūs builds up the house and furnishes it, they're all at his command.
+- who: fin
+  ar: فهذا اللي جرى، والخاطِر خاطْرك على كل حال، فاللي بِتْلاقيه مْوافِق عمَلُه،
+  tr: fa-háza -lli jára, w ilxāʈir xāʈrak 3ála kill ɧāl, fa-lli bitlēʔī mwēfiʔ 3málu,
+  en: 'That''s what happened. It''s up to you in any case: do what you think is right."'
+- who: fin
+  ar: وما لحّقوا وخلَّصوا الحديث إلّا والمحْروسة عمْتي (رَيْتْها تُقْبُرْني إنْشالله)
+  tr: w ma láɧɧaʔu w xállaʂu ilɧadīs ílla w ilmaɧrūsi 3ámmti (ráyta tiʔbírni nšálla)
+  en: They'd hardly finished speaking when my precious aunt (may she live to bury me)
+- who: fin
+  ar: 'قرْطِت لك ظلْغوطة سِمْعِتْها كل الضَّيْعة، حالًا حطَّيْت إيدي عا تِمّْها قُلْت الَّها:'
+  tr: 'ʔárʈit lak zalɣūʈa sim3íta kill iɖɖáy3a, ɧālan ɧaʈʈēt īdi 3a tímma ʔílt ílla:'
+  en: 'let out a trill of joy that the whole village heard. I clapped my hand over her mouth and said:'
+- who: fin
+  ar: يُخْرب بَيْتِك فضحْتينا! الجماعة بعْد ما عْطَيونا قَوْل شافي، وأنا بعْد ما حْكيت مع البِنْت رسْمي،
+  tr: yíxrab bētik faɖaɧtīna! iljamē3a bá3d ma 3ʈyūna ʔáwl šēfi, w ána bá3d ma ɧkīt ma3 ilbínt rásmi,
+  en: '"Damn you, you''ll disgrace us! Those people haven''t given us a firm answer yet, and I haven''t yet spoken
+    properly to the girl!'
+- who: fin
+  ar: برْكي ما بْتاخُدْني! يِفْضح ديبِك، جرَّصْتينا!
+  tr: bárki ma btēxídni! yífɖaɧ dībik, jarraʂtīna!
+  en: Maybe she won't have me! Confound you, you've made fools of us!"
+- who: abu
+  ar: ضنّي يا فِنْيانوس، ما حْكيت مع البِنْت أبدًا؟
+  tr: ɖánni ya finyānūs, ma ɧkīt ma3 ilbínt ábadan?
+  en: My guess, Finyānūs, is that you've never spoken to the girl at all?
+- who: fin
+  ar: كيف لا، مرّة نقفْتْها بِالمْلبَّس مِن بْعيد مِن غَيْر ما خلَّيْتْها تْشوفْني.
+  tr: kīf la, márra naʔáfta bi-limlábbas min b3īd min ɣēr ma xalláyta tšūfni.
+  en: Of course I have! Once I flicked a sugared almond at her from a distance, without letting her see me.
+- who: fin
+  ar: 'وخطْرة كمان: كِنْت واقِف على سطْح بَيْتْنا وكانِت هِي مارْقة،'
+  tr: 'w xáʈra kamēn: kínit wēʔif 3ála sáʈɧ báytna w kēnit híyyi mārʔa,'
+  en: Another time, I was standing on our roof and she was passing by.
+- who: fin
+  ar: صِرْت أتْنحْنح ولبِّط بْرِجْلي حتّى تِطَّلَّع صَوْبي، ما كانِت حضْرِتْها تِلْتِفِت،
+  tr: ʂírit atnáɧnaɧ w lábbiʈ b-ríjli ɧátta tiʈʈálla3 ʂáwbi, ma kēnit ɧaɖríta tiltífit,
+  en: I started coughing and stamping my foot so she'd look my way, but Madam wouldn't turn.
+- who: fin
+  ar: أخيرًا لمَّن شِفْتْها هَيْك قُمْت وَقَّعْت المحْدلة عن السّطْح، ساعِتْها الْتفْتِت وخمَّنِت حدا وِقِع،
+  tr: axīran lámman šífta hēk ʔímt waʔʔá3t ilmáɧdali 3an issáʈɧ, sē3íta ltáftit w xámmanit ɧáda wíʔi3,
+  en: In the end, seeing that, I pushed the roller off the roof. Then she turned, thinking somebody had fallen,
+- who: fin
+  ar: حالًا محْسوبك ضرب لها سلام.
+  tr: ɧālan maɧsūbak ɖárab la salēm.
+  en: and yours truly at once threw her a greeting.
+- who: fin
+  ar: 'وخطْرة كمان: كانِت جاية مِن العَيْن هِي وتْلات أرْبع بنات مِن رفْقاتْها بِالليْل،'
+  tr: 'w xáʈra kamēn: kēnit jēyi min il3áyn híyyi w tlēt árba3 banēt min rafʔāta bi-llēl,'
+  en: And another time, she was coming from the spring at night with three or four of her friends.
+- who: fin
+  ar: قُمْت مسَّيْتْها على بغْتة، قبْطِت ووِقْعِت الجرَّة.
+  tr: ʔímt massáyta 3ála báɣta, ʔábʈit w wíʔ3it iljárra.
+  en: I said good evening to her all of a sudden, she jumped, and the jar fell.
+- who: abu
+  ar: هدا كل حكْيك معْها؟
+  tr: háda kill ɧákyak má3a?
+  en: And that's all you've ever said to her?
+- who: fin
+  ar: آه، شو بدّك أكْتر مِن هَيْك؟
+  tr: āh, šū báddak áktar min hēk?
+  en: Yes. What more do you want?
+- who: abu
+  ar: عافاك يا شاطِر! هَيْك يْكون الغرام والمُغازلة وَلّا بلاش! والله مجْنون ليْلى ما سبقك.
+  tr: 3afēk ya šāʈir! hēk ykūn ilɣarām w ilmuɣāzali wálla balēš! wálla majnūn láyla ma sábaʔak.
+  en: Bravo, clever boy! That's how to love and court, or not at all! By God, Layla's Madman never did better.
+- who: fin
+  ar: الله يْخلّيك يا ابو الاجْران، حاجة تِقْعُد تِتْهكَّم عليَّ،
+  tr: álla yxallīk ya ábu -lajrān, ɧēji tíʔ3ud tithákkam 3láyyi,
+  en: Please, Abu l-Ajrān, stop making fun of me.
+- who: fin
+  ar: أنا يا عمّي قلْبي ضعيف بْها المسائِل، والله بِهْجم على طابور عسْكر لَوْ لِزِم الأمْر،
+  tr: ána ya 3ámmi ʔálbi ɖa3īf b-ha ilmasēʔil, wálla bíhjum 3ála ʈābūr 3áskar law lízim ilʔámir,
+  en: My heart is weak in these matters. By God, I'd charge a battalion of soldiers if I had to,
+- who: fin
+  ar: ولكِن بْها المسائِل عدْمان العافْية، كِلْمة واحْدة ما بِقْدر بِحْكيها،
+  tr: wa-lēkin b-ha ilmasēʔil 3admēn il3āfyi, kílmi wáɧdi ma bíʔdar biɧkīya,
+  en: 'but in this I''m helpless. I can''t get a single word out:'
+- who: fin
+  ar: بِتْلاقيني صِرْت أرْجُف مِتْل الوَرْقة، وقلْبي صار يْدِقّ وبطّاتي صاروا يْلقّوا.
+  tr: bitlēʔīni ʂírit írjuf mítl ilwárʔa, w ʔálbi ʂār ydíʔʔ w baʈʈāti ʂāru yláʔʔu.
+  en: I start trembling like a leaf, my heart pounds and my calves go loose.
+- who: abu
+  ar: فإذًا على هالحال موش رح تِتْزوَّج. لازِم تْقوّي قلْبك يِفْضح حْريشك!
+  tr: fa-ízan 3ála ha-lɧāl mūš raɧ titzáwwaj. lēzim tʔáwwi ʔálbak yífɖaɧ ɧrīšak!
+  en: Well, at this rate you'll never marry. Take heart, confound you!
+- who: abu
+  ar: شوف المِعْزة ليْلة عيد مار سرْكيس كيف بيقيموا الأفْراح والليالي المْلاح، تْشبَّه على الأقلّ فيهُن.
+  tr: šūf ilmí3zi láylit 3īd mār sarkīs kīf biʔīmu ilʔafrāɧ w illayēli limlēɧ, tšábbah 3ála ilʔaʔáll fīhun.
+  en: Look at the goats on Saint Sergius's Eve, what feasts and merry nights they hold! At least take after them.
+- who: fin
+  ar: كتَّر خَيْرك يا عمّي يا ابو الاجْران. شو بدِّي قول لك؟ ما اسْمك إلَّا مِتْل خيّي الكْبير، ما بيسايِل عا سلامْتك.
+  tr: káttar xērak ya 3ámmi ya ábu -lajrān. šū báddi ʔúl lak? ma ísmak ílla mítl xáyyi likbīr, ma bisēyil 3a salēmtak.
+  en: Thank you very much, Abu l-Ajrān. What can I say? You're like a big brother to me, so never mind.
+- who: abu
+  ar: مْنيح! يا تُقْبُرْني، لا تاخِذ عا خاطْرك، أنا بدِّي مِنْشانك. وأخيرًا شو عْمِلْت؟
+  tr: mnīɧ! ya tiʔbírni, la tēxiz 3a xāʈrak, ána báddi minšēnak. w axīran šū 3mílt?
+  en: All right, my dear, don't take offence, it's for your own good. And in the end, what did you do?
+notes:
+- line: 2
+  at: 9
+  text: '{بعت وَرا|bá3at wára} he sent for: "he sent behind".'
+- line: 6
+  at: 15
+  text: '{بْزماني|b-zamēni} in all my life.'
+- line: 8
+  at: 9
+  text: '{طلّ|ʈall} he appeared, he looked in.'
+- line: 9
+  at: 3
+  text: '{منْعول|man3ūl} accursed: {ملْعون|mal3ūn} with its letters swapped, as people really say it.'
+- line: 13
+  at: 18
+  text: '{طولِة روح|ʈūlit rūɧ} "length of soul": patience.'
+- line: 17
+  at: 11
+  text: '{معزّة|m3ázzi} affection, esteem.'
+- line: 18
+  at: 8
+  text: '{حِجّة|ɧíjji} excuse, pretext; {تْحجَّج|tɧájjaj} he made excuses.'
+- line: 19
+  at: 2
+  text: '{عمَّر|3ámmar} he built. The whole story now turns on this verb.'
+- line: 21
+  at: 9
+  text: '{تُقْبُرْني|tiʔbírni} "may you bury me": may I die before you. The great Lebanese word of love, heard every
+    day.'
+- line: 22
+  at: 3
+  text: '{ظلْغوطة|zalɣūʈa} the trill of joy women give at weddings, usually {زلْغوطة|zalɣūʈa}. The text spells it
+    with ظ.'
+- line: 23
+  at: 9
+  text: '{قَوْل شافي|ʔáwl šēfi} "a healing word": a clear answer.'
+- line: 24
+  at: 1
+  text: '{برْكي|bárki} maybe, perhaps: from Turkish belki. Still used.'
+- line: 24
+  at: 6
+  text: '{جرَّص|járraʂ} he exposed to ridicule; {جِرْصة|jírʂa} a public disgrace.'
+- line: 25
+  at: 1
+  text: '{ضنّي|ɖánni} my guess, for {ظنّي|ʐánni}: the old mountain spelling.'
+- line: 26
+  at: 4
+  text: '{نقف|náʔaf} he flicked with his finger.'
+- line: 28
+  at: 10
+  text: '{حضْرِتْها|ɧaɖríta} "her presence": Her Ladyship. Polite in itself, ironic here.'
+- line: 29
+  at: 7
+  text: '{محْدلة|máɧdali} the heavy stone roller kept on every flat roof (chapter 12).'
+- line: 32
+  at: 5
+  text: '{قبْطِت|ʔábʈit} she gave a start: read from the context.'
+- line: 35
+  at: 12
+  text: '{مجْنون ليْلى|majnūn láyla} Qays, "the one mad for Layla", the great lover of Arabic poetry.'
+- line: 38
+  at: 4
+  text: '{عدْمان العافْية|3admēn il3āfyi} deprived of all strength.'
+- line: 39
+  at: 9
+  text: '{بطّة|báʈʈa} the calf of the leg, and also a duck.'
+- line: 41
+  at: 2
+  text: '{مِعْزة|mí3zi} goats. The autumn feast of Saints Sergius and Bacchus falls in their mating season.'

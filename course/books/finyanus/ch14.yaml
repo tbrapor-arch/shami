@@ -1,0 +1,228 @@
+n: 14
+title:
+  en: Finyānūs and his aunt Imm Sakḥa
+  ar: فِنْيانوس وعمْتُه أمّ سكْحا
+  tr: finyānūs w 3ámmtu imm sákɧa
+setting: No bride in sight, and an aunt who wakes him before dawn to talk about food.
+dialogue:
+- who: fin
+  ar: شو بدِّي أعْمِل؟ المسْألة منْحوسة، فيها عمار بْيوت ومصاريف مانيش قدّْها،
+  tr: šū báddi á3mil? ilmásʔali manɧūsi, fīya 3amār byūt w maʂarīf mēnīš ʔádda,
+  en: 'What was I to do? It was a bad business: building houses, and expenses I couldn''t meet.'
+- who: fin
+  ar: 'وبِالآخِر قُلْت: فتِّش يا صبي على شي بِنْت تْكون آدمية،'
+  tr: 'w bi-lʔēxir ʔílit: fáttiš ya ʂábi 3ála šī bínt tkūn ēdamíyyi,'
+  en: In the end I said, "Look for some decent girl, my boy.
+- who: fin
+  ar: برْكي بِتْسلّي القرْقورة وبْتِسْتغْني عن عمار البَيْت.
+  tr: bárki bitsálli ilʔarʔūra w btistáɣni 3an 3amār ilbēt.
+  en: Maybe you'll forget your little lamb and do without building the house."
+- who: fin
+  ar: وبلَّشْت يا أفنْدُم إلْفي على بنات، شي بِالضَّيْعة، شي برّاة الضَّيْعة،
+  tr: w ballášt ya afándim ílfi 3ála banēt, šī bi-ɖɖáy3a, šī barrāt iɖɖáy3a,
+  en: So, sir, I started calling on girls, some in the village, some outside it.
+- who: fin
+  ar: والبنات بْها الأيّام بحْر، لكِن خيَّك فِنْيانوس ما بْيِضْرُب إلّا بْحجر كْبير.
+  tr: w ilbanēt b-ha ilʔiyyēm báɧir, lēkin xáyyak finyānūs ma byíɖrub ílla b-ɧájar kbīr.
+  en: There's a sea of girls these days, but your brother Finyānūs only throws a big stone.
+- who: fin
+  ar: الخُلاصة قضَّيْت مُدّة طْويلة وأنا على هالحال،
+  tr: ilxulāʂa ʔaɖɖēt míddi ʈwīli w ána 3ála ha-lɧāl,
+  en: In short, I spent a long time like that.
+- who: fin
+  ar: ولا يِخْفاك المصاريف اللي بْيِتْكبَّدْها العازِب مِتْل حْكايْتي،
+  tr: w la yixfēk ilmaʂarīf -lli byitkabbáda il3ēzib mítl ɧkēyti,
+  en: 'You know the expenses a bachelor like me has to bear:'
+- who: fin
+  ar: ساعة فُوَط حرير، وساعة مناديل أُويا، وساعة مْلبَّس، ونْقولات وفَواكِه ومَواكِه وغَيْرُه وغَيْراتُه.
+  tr: sē3a fúwaʈ ɧarīr, w sē3a manēdīl ūya, w sē3a mlábbas, w nʔūlēt w fawēkih w mawēkih w ɣáyru w ɣayrātu.
+  en: now silk towels, now lace-edged scarves, now sugared almonds, nuts, fruit and suchlike, and so on and so forth.
+- who: fin
+  ar: وأخيرُه بعْد كل هالمسائِل نتج إن البِنْت اللي بْتِعْجِبْني أنا ما بِعْجِبْها، واللي أنا بِعْجِبْها هِي ما
+    بْتِعْجِبْني،
+  tr: w axīru bá3d kill ha-lmasēʔil nátaj inn ilbínt -lli bti3jíbni ána ma bi3jíba, w -lli ána bi3jíba híyyi ma
+    bti3jíbni,
+  en: 'And after all that, the result was: the girl I like doesn''t like me, and the one who likes me I don''t like.'
+- who: fin
+  ar: ومِن كُتْر ما طالِت المُدّة سْئمْت روحي وزِهْقِت نفْسي وكْرِهْت العيشة.
+  tr: w min kítr ma ʈālit ilmíddi sʔímt rūɧi w zíhʔit náfsi w kríht il3īši.
+  en: It dragged on so long that I grew sick of myself, fed up, and hated my life.
+- who: fin
+  ar: لمّا بِفْتِكِر هَيْك شابّ مِتْل الرّمْح
+  tr: lámma biftíkir hēk šēbb mítl irrímɧ
+  en: 'When I think: such a young man, straight as a spear,'
+- who: fin
+  ar: وموش قادِر يْشوف لُه شي بِنْت حلال يِنْسِتِر هُو وايَّاها بِجي تا أطُقّ.
+  tr: w mūš ʔādir yšúf lu šī bínt ɧalēl yinsítir húwwi w iyyēha bíji ta ʈíʔʔ.
+  en: and unable to find himself some good girl to settle down with, I could burst.
+- who: fin
+  ar: وفَوْق هَيْك عِنْدي هالعمّة بِالبَيْت شايْلة ديني بِالمقْلوب وعامْلِتْني لعّوبة؛
+  tr: w fáwʔ hēk 3índi ha-l3ámmi bi-lbēt šēyli dīni bi-lmaʔlūb w 3āmlítni la33ūbi;
+  en: On top of that, I have this aunt at home who drives me mad and has made me her toy.
+- who: fin
+  ar: 'تْخلّيني نايِم بْعزّ نَوْمْتي وتْجيني قبْل ما يَوْعى واوي العتيق بكّير وتُصْرُخ لي: كفِنْيانوس!'
+  tr: 'txallīni nēyim b-3ízz náwmti w tjīni ʔábl ma yáw3a wēwi il3atīʔ bakkīr w tíʂrux li: ka-finyānūs!'
+  en: She waits till I'm deep asleep, comes before the old jackal is awake, and shouts, "Oh, Finyānūs!"
+- who: fin
+  ar: 'قول لها أنا: شو بدِّك؟ تْقول لي: اوْعى، صار الضّهْر!'
+  tr: 'ʔúl la ána: šū báddik? tʔúl li: ū3a, ʂār iɖɖíhr!'
+  en: '"What do you want?" I say. "Wake up," she says, "it''s noon!"'
+- who: fin
+  ar: قوم أنا أفْتح عَيْني تاشوف هالضّهْر اللي صار، ما لاقي لا في ضَو ولا مَن يِحْزنون،
+  tr: ʔūm ána íftaɧ 3áyni ta-šūf ha-ɖɖíhr -lli ʂār, ma lēʔi la fī ɖaww wála man yaɧzanūn,
+  en: I open my eyes to see this noon that has come, and find no light, nor anything like it.
+- who: fin
+  ar: 'صير أنا كرْفت لها بِالدّين، قول لها: يا عمْتي ترْكيني، خلّيني نام! مْبارِح كِنْت سهْران.'
+  tr: 'ʂīr ána kárfit la bi-ddīn, ʔúl la: ya 3ámmti trikīni, xallīni nēm! mbēriɧ kínit sahrān.'
+  en: 'I start swearing at her: "Leave me alone, aunt, let me sleep! I was up late last night."'
+- who: fin
+  ar: 'تِتْرُكْني شْوَيّة وتِرْجع: وَلدي فِنْيانوس. قول لها أنا: نعم يا تُقْبُريني، شو بِتْريدي؟'
+  tr: 'titríkni šwáyyi w tírja3: wáladi finyānūs. ʔúl la ána: ná3am ya tiʔbirīni, šū bitrīdi?'
+  en: 'She leaves me for a bit and comes back: "Finyānūs, my boy." "Yes, my dear," I say, "what do you want?"'
+- who: fin
+  ar: 'تْقول لي: مصْلحة يْكون طالِع عابالك شي أكْلة محْشي بتِنْجان؟'
+  tr: 'tʔúl li: máʂlaɧa ykūn ʈāli3 3a-bēlak šī ákli máɧši batinjēn?'
+  en: '"Do you by any chance fancy a dish of stuffed aubergines?" she says.'
+- who: fin
+  ar: 'أتْطلّع فيها هَيْك وقول لها: يا صبْر القِرْد على هالعبْكرة هُو المحْشي بتِنْجان؟'
+  tr: 'atʈálla3 fīya hēk w ʔúl la: ya ʂábr ilʔírd 3ála ha-l3ábkra húwwi ilmáɧši batinjēn?'
+  en: I look at her like this and say, "Lord give me the patience of a monkey! Stuffed aubergines, at dawn?
+- who: fin
+  ar: فِنْجان شاي مع الحليب جايْبة لي. فِكّي عنّي بْجاه مار طاميش، بْتَعِرْفيني هالقدّ بْحِبّ المحْشي؟
+  tr: finjēn šēy ma3 ilɧalīb jēybit li. fíkki 3ánni b-jēh mār ʈāmīš, bta3irfīni ha-lʔádd bɧíbb ilmáɧši?
+  en: As if it were a cup of tea with milk! Let go of me, for Saint Artemius's sake. Do you think I love stuffed
+    vegetables that much?
+- who: fin
+  ar: يُقْبُر اللي هُو محْشيُّون إنْشالله. ما في فكّة، يَوْم تْجيني تِعْرُض عليَّ محْشي يبْرق،
+  tr: yíʔbur -lli húwwi maɧšíyyun nšálla. ma fī fákki, yōm tjīni tí3ruɖ 3láyyi máɧši yábraʔ,
+  en: To hell with stuffed things!" There was no escape. One day she comes offering stuffed vine leaves,
+- who: fin
+  ar: ويَوْم كْروش، ويَوْم ببا غنّوج، ويَوْم مْجدَّرة، ويَوْم رشْتة،
+  tr: w yōm krūš, w yōm bába ɣannūj, w yōm mjáddara, w yōm ríšta,
+  en: another day tripe, another baba ghannouj, another mujaddara, another lentils with noodles.
+- who: fin
+  ar: وعُدّ معي مِن هالأكْلات اللي ربّوا عاقلْبْنا علّة.
+  tr: w 3ídd má3i min ha-lʔaklēt -lli rábbu 3a-ʔálbna 3ílli.
+  en: Count with me all those dishes that have made me ill.
+- who: fin
+  ar: وخطْرات بْتْجيني ومتلّاية جْيابْها زْبيب وقْضامة وتين مْطبَّع،
+  tr: w xaʈrāt btjīni w mtallēyi jyēba zbīb w ʔɖāmi w tīn mʈábba3,
+  en: Sometimes she comes with her pockets full of raisins, roasted chickpeas and pressed figs.
+- who: fin
+  ar: 'قال إيش ما إيش؟ قال بْيِنْفع عالرّيق! ويَوْم تْجيب لي شقْفة كْماج ورْغيف مرْقوق وتْقول لي:'
+  tr: 'ʔāl ēš ma ēš? ʔāl byínfa3 3a-rrīʔ! w yōm tjíb li šáʔfit kmēj w rɣīf marʔūʔ w tʔúl li:'
+  en: 'And why? It''s good for you on an empty stomach, it seems! One day she brings me a piece of thick bread and
+    a sheet of mountain bread, and says:'
+- who: fin
+  ar: وقوم كول خِبْز بْطُلْم.
+  tr: w ʔūm kūl xíbiz b-ʈúlm.
+  en: '"Up you get, eat some bread with bread!"'
+- who: abu
+  ar: عمى! شو هدا؟ كمان الخِبْز بْطُلْم!
+  tr: 3áma! šū háda? kamēn ilxíbiz b-ʈúlm!
+  en: Good grief! What's that? Bread with bread now!
+- who: fin
+  ar: هدا يا افنْدُم لمّا نِزْلِت حضْرِتْها عابَيْروت تا تْلاقيني أخْدِت معْها خِبْز مرْقوق،
+  tr: háda ya afándim lámma nízlit ɧaɖríta 3a-bērūt ta tlēʔīni áxdit má3a xíbiz marʔūʔ,
+  en: Well, sir, when Madam came down to Beirut to meet me, she brought mountain bread with her.
+- who: fin
+  ar: ولمّا كِنّا نِقْعُد تا ناكُل تْقوم تْشيل شقْفة مِن خِبْز الكْماج وتْحُطّْها فَوْق لُقْمة مِن خِبْز المرْقوق
+    وتاكُل،
+  tr: w lámma kínna níʔ3ud ta nēkul tʔūm tšīl šáʔfi min xíbz likmēj w tɧíʈʈa fáwʔ líʔmi min xíbz ilmarʔūʔ w tēkul,
+  en: When we sat down to eat, she'd take a piece of thick town bread, put it on a mouthful of mountain bread, and
+    eat it.
+- who: fin
+  ar: 'قول لها أنا: شو عمَّال تاكْلي كاعمْتي؟ تْقول: خِبْز بْطُلْم.'
+  tr: 'ʔúl la ána: šū 3ammēl tēkli ka-3ámmti? tʔūl: xíbiz b-ʈúlm.'
+  en: '"What are you eating, aunt?" I ask. "Bread with bread," she says.'
+- who: fin
+  ar: 'أتْطلَّع فيها أنا وهِزّ بْراسي وقول لها: شو الخِبْز وشو الطُّلْم؟ الله سُبْحانُه يِطْلُم لي إيّاكي.'
+  tr: 'atʈálla3 fīya ána w hízz b-rāsi w ʔúl la: šū ilxíbiz w šū iʈʈúlm? álla subɧānu yíʈlum li iyyēki.'
+  en: I look at her, shake my head and say, "Bread and bread, what's the difference? God Almighty bake you for me!
+- who: fin
+  ar: هُو الطُّلْم جِبْن قشْقَوان! ومِن وَقْت اللي طْلِعْنا مِن بَيْروت وهِي كل يَوْم تِتْرَوَّق خِبْز بْطُلْم،
+  tr: húwwi iʈʈúlm jíbin ʔašʔawēn! w min wáʔt -lli ʈlí3na min bērūt w híyyi kill yōm titráwwaʔ xíbiz b-ʈúlm,
+  en: Is this loaf kashkaval cheese?" And ever since we left Beirut, she's had bread with bread for breakfast every
+    day.
+- who: fin
+  ar: والأنْكى أنّْها بْتِعْزِمْني، كأنُّه خروف محْشي!
+  tr: w ilʔánka ínna bti3zímni, kaʔánnu xarūf máɧši!
+  en: And the worst of it is, she invites me to join her, as if it were stuffed lamb!
+notes:
+- line: 1
+  at: 11
+  text: '{قدّ|ʔadd} the size of; {قدّْها|ʔádda} up to it. {مانيش|mēnīš} "I am not", an older form of {ماني|mēni}
+    or {مِش|miš}.'
+- line: 4
+  at: 4
+  text: '{إلْفي|ílfi} I turn up at, I drop in on, from {لفى|láfa}.'
+- line: 5
+  at: 12
+  text: '"A big stone": he aims high. The proverb says the opposite: the one who picks up a big stone will not throw
+    it.'
+- line: 7
+  at: 2
+  text: '{لا يِخْفاك|la yixfēk} "it is not hidden from you": as you well know.'
+- line: 8
+  at: 6
+  text: '{أُويا|ūya} Turkish oya: the needle lace that edges women''s scarves.'
+- line: 8
+  at: 11
+  text: '{فَواكِه ومَواكِه|fawēkih w mawēkih}: the m- echo once more: fruit and all that.'
+- line: 12
+  at: 8
+  text: '{انْستر|nsátar} "he was covered, sheltered": he settled down in a decent life.'
+- line: 13
+  at: 8
+  text: '{شايْلة ديني|šēyli dīni} "carrying my religion upside down": tormenting me.'
+- line: 14
+  at: 3
+  text: '{بْعزّ نَوْمْتي|b-3ízz náwmti} at the height of my sleep.'
+- line: 14
+  at: 9
+  text: '{واوي|wēwi} jackal: the first animal heard before daybreak.'
+- line: 14
+  at: 14
+  text: The {كـ|ka-} before the name (also {كاعمْتي|ka-3ámmti} below) is an old mountain way of calling someone.
+    It is no longer used.
+- line: 16
+  at: 16
+  text: '{ولا مَن يِحْزنون|wála man yaɧzanūn} "nor those who grieve": words of the Qur''an, used by everyone, Christians
+    too, for "nor anything of the kind".'
+- line: 17
+  at: 3
+  text: '{كرْفت|kárfit} he heaped (insults) on: read from the context.'
+- line: 19
+  at: 3
+  text: '{مصْلحة|máʂlaɧa} here: perhaps, by any chance. The sense is taken from the context.'
+- line: 20
+  at: 10
+  text: '{عبْكرة|3ábkra} early in the morning.'
+- line: 21
+  at: 11
+  text: '{مار طاميش|mār ʈāmīš}: Saint Artemius, honoured in a monastery above the Nahr el-Kalb.'
+- line: 22
+  at: 14
+  text: '{يبْرق|yábraʔ} stuffed vine leaves, from Turkish yaprak "leaf".'
+- line: 23
+  at: 9
+  text: '{رِشْتة|ríšta} noodles cooked with lentils. {مْجدَّرة|mjáddara}: Tēta''s dish in the course!'
+- line: 25
+  at: 8
+  text: '{مْطبَّع|mʈábba3} dried figs pressed into a block.'
+- line: 26
+  at: 7
+  text: '{عالرّيق|3a-rrīʔ} on an empty stomach. Still said for medicines.'
+- line: 26
+  at: 12
+  text: '{كْماج|kmēj} thick, soft pocket bread; {مرْقوق|marʔūʔ} is the thin mountain sheet.'
+- line: 27
+  at: 4
+  text: '{طُلْم|ʈúlm} an old word for a loaf. So the aunt puts bread on her bread: for a mountain woman, town bread
+    was a treat to go with the ordinary one.'
+- line: 33
+  at: 4
+  text: '{قشْقَوان|ʔašʔawēn} the yellow cheese called kashkaval in the Balkans.'
+- line: 34
+  at: 1
+  text: '{الأنْكى|ilʔánka} what is worse.'
