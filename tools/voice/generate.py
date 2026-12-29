@@ -65,29 +65,28 @@ def judge(ar, heard, dur):
     odd = pace < .045 or (pace > .16 and dur > 2.5)               # cut short, or a long stray sound
     return round(cer, 3), tail, cer + .12 * min(tail, 4) + (.5 if odd else 0)
 
-def last_gap(w, sr=24000):
-    """Where to cut if the take ends with a short separate sound (under 0.9 s, after a pause of at least 0.12 s), else None."""
+def gaps(w, sr=24000):
+    """Where the take could be cut: the pauses of at least 0.12 s, last one first."""
     import numpy as np
     n = sr // 100
     loud = np.sqrt((w[:len(w) // n * n].reshape(-1, n) ** 2).mean(1)) > .0126   # -38 dB
     on = np.flatnonzero(loud)
-    if not len(on): return None
-    end = j = on[-1]
-    while j > 0 and end - j < 90:
-        g = j
-        while g > 0 and not loud[g - 1]: g -= 1
-        if j - g >= 12: return (g + 4) * n if g > 30 else None
-        j = g - 1 if g < j else j - 1
-    return None
+    return [(a + 4) * n for a, b in zip(on[:-1], on[1:]) if b - a > 12 and a > 15][::-1]
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", default="0/1"); ap.add_argument("--only", default=""); ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--retake", type=float, default=0, help="record again the lines whose score in audio/report.json is above this")
     ap.add_argument("--out", default=os.path.join(ROOT, "audio")); ap.add_argument("--cache", default=os.path.expanduser("~/.cache/shami-voice"))
     o = ap.parse_args()
     i, n = map(int, o.shard.split("/"))
     have = os.path.join(ROOT, "audio")
     todo = [x for x in lines(set(filter(None, o.only.split(",")))) if not os.path.exists(os.path.join(have, x["k"] + ".mp3"))][i::n]
+    old = {}
+    if o.retake:
+        old = {k: v for k, v in json.load(open(os.path.join(have, "report.json"), encoding="utf-8")).items()
+               if v["score"] > o.retake and v["cer"] + v["tail"] > .1}      # a slow pace alone is fine
+        todo = [x for x in lines() if x["k"] in old][i::n]
     if o.limit: todo = todo[:o.limit]
     print(len(todo), "lines to record", flush=True)
     if not todo: return
@@ -129,17 +128,20 @@ def main():
     report = {}
     for x in todo:
         t0 = time.time(); v, pitch = VOICES[x["who"]]; best = None
-        for seed in range(1, TRIES + 1):
+        for seed in range(1, TRIES + 1) if not old else range(101, 121):
             torch.manual_seed(seed)
             w = np.asarray(m.inference(x["ar"], "ar", *voice(v), temperature=.65)["wav"], dtype=np.float32)
             h = heard(w); cer, tail, score = judge(x["ar"], h, len(w) / 24000)
-            g = last_gap(w)                              # a stray sound at the end? keep the cut only if no word is lost
-            if g:
+            end = len(w)                                 # a stray sound at the end? cut it, only if no word is lost
+            for g in gaps(w)[:4]:
+                if tail == 0 and end - g > 21600: break  # nothing extra was heard: only a short last sound is suspect
                 h2 = heard(w[:g]); c2, t2, s2 = judge(x["ar"], h2, g / 24000)
-                if c2 <= cer: w, h, cer, tail, score = w[:g], h2, c2, t2, s2
+                if c2 > cer: break
+                w, h, cer, tail, score = w[:g], h2, c2, t2, s2
             if best is None or score < best[0]: best = (score, cer, tail, seed, h, w)
             if score <= .08: break
         score, cer, tail, seed, h, w = best
+        if old and score >= old[x["k"]]["score"]: print(x["at"], "no better take", round(score, 2), h, flush=True); continue
         with tempfile.TemporaryDirectory() as t:
             f = os.path.join(t, "l.wav"); sf.write(f, w, 24000)
             af = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
