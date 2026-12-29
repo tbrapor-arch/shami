@@ -9,6 +9,8 @@ import yaml
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lint
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice"))
+import voices
 
 FONTS = [  # family, weight, style, file, unicode-range
     ("Naskh", 400, "normal", "noto-naskh-arabic-arabic-400-normal.woff2", "U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF"),
@@ -42,6 +44,12 @@ def main():
         sys.exit("lint failed: fix the lessons first")
     plan = lint.load_plan(ROOT)
     cast = yaml.safe_load(open(os.path.join(ROOT, "course", "cast.yaml")))
+    spoken = 0
+    for l in lessons:
+        if l["n"] <= 100: continue   # only the Perfectionnement has a voice so far
+        for ln in l["dialogue"]:
+            k = voices.find(ROOT, ln)
+            if k: ln["au"] = k; spoken += 1
     data = {"plan": plan, "cast": cast, "lessons": lessons, "books": books}
     js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = open(os.path.join(ROOT, "app", "index.template.html")).read()
@@ -49,7 +57,7 @@ def main():
     os.makedirs(os.path.join(ROOT, "app", "dist"), exist_ok=True)
     out = os.path.join(ROOT, "app", "dist", "index.html")
     open(out, "w").write(page)
-    print(f"{out}: {len(lessons)} lessons, {len(page) // 1024} KB")
+    print(f"{out}: {len(lessons)} lessons, {spoken} spoken lines, {len(page) // 1024} KB")
 
 if __name__ == "__main__":
     main()
