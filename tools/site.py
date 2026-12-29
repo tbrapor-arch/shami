@@ -38,5 +38,12 @@ for f in os.listdir(os.path.join(ROOT, "app", "pwa")):
         open(os.path.join(out, f), "w").write(open(src).read().replace("__BUILD__", build))
     else:
         shutil.copy(src, out)
+# the recordings the page uses (audio/<key>.mp3), fetched when played
+used = sorted(set(re.findall(r'"au":"([0-9a-f]{12})"', page)))
+if used:
+    os.makedirs(os.path.join(out, "audio"), exist_ok=True)
+    for k in used + ["LICENSE"]:
+        f = k + (".md" if k == "LICENSE" else ".mp3")
+        shutil.copy(os.path.join(ROOT, "audio", f), os.path.join(out, "audio", f))
 open(os.path.join(out, ".nojekyll"), "w").close()
-print(f"{out}: installable site, build {build}")
+print(f"{out}: installable site, build {build}, {len(used)} recordings")

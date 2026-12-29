@@ -8,3 +8,5 @@ __pycache__/
 *.epub
 *.mp3
 *.m4a
+# the synthetic voice of the lessons (tools/voice/)
+!/audio/*.mp3

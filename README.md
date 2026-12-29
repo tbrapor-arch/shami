@@ -9,7 +9,7 @@ lessons, each a dialogue with notes, new words and practice, and a revision ever
   dialogues, notes and exercises are written from scratch for this course.
 - The story: Adam grew up in Paris and comes to Beirut for the first time, to his uncle's family and his grandmother.
 
-**Status (3 December 2026):** weeks 1–7 written (lessons 1–49). No audio for now.
+**Status (3 December 2026):** weeks 1–7 written (lessons 1–49). Synthetic voice (Leva-TTS) for the Perfectionnement.
 
 ## The app
 `make app` writes `app/dist/index.html`, one self-contained page that works offline (progress kept in the browser).
@@ -42,6 +42,8 @@ scripts; network only to GitHub's API), so neither the page nor a module may use
 | `course/lessons/NNN.yaml` | one lesson: dialogue (Arabic, transcription, English), notes, new words, practice |
 | `course/perfectionnement/` | the second course (B1 → B2): `PLAN.md`, `syllabus.yaml`, `lessons/pNNN.yaml` (numbered 101–170 inside, shown as P1–P70) |
 | `course/books/<id>/` | old Lebanese texts free of rights (Lessons › Books): `book.yaml`, `chNN.yaml` in the lesson line format |
+| `audio/` | the synthetic voice of the Perfectionnement, one mp3 per line (non-commercial: `audio/LICENSE.md`) |
+| `tools/voice/` | how the voice is made and checked; `.github/workflows/voice.yml` runs it |
 | `app/index.template.html` | the app; `tools/build_app.py` fills it with the lessons and fonts |
 | `tools/lint.py` | checks the lessons (every Arabic word has its transcription word, notes point at a real word) |
 | `tools/smoke.py` | clicks through every lesson in a phone-sized browser |
@@ -50,4 +52,4 @@ scripts; network only to GitHub's API), so neither the page nor a module may use
 Read `course/STYLE.md` first: the spirit of the method, the conventions, the fields of a lesson file and the story
 so far. Then `python3 tools/lint.py` (or `make lint`) checks the lesson and `make smoke` clicks through the app.
 
-Licences: code MIT (`LICENSE`), course text CC BY-SA 4.0 (`LICENSE-CONTENT.md`), fonts OFL.
+Licences: code MIT (`LICENSE`), course text CC BY-SA 4.0 (`LICENSE-CONTENT.md`), recordings non-commercial (`audio/LICENSE.md`), fonts OFL.

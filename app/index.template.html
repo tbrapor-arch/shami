@@ -76,6 +76,10 @@ h2.sec{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--m
 .line{padding:14px 0 12px;border-bottom:1px solid var(--line)}
 .who{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--clay);display:flex;gap:8px;align-items:baseline}
 .who .ar{font-size:15px;letter-spacing:0;text-transform:none;font-weight:400;color:var(--mut)}
+.pl{border:1px solid var(--line);background:var(--card);color:var(--cedar);border-radius:999px;width:34px;height:34px;padding:0;margin-left:auto;align-self:center;display:inline-flex;align-items:center;justify-content:center;position:relative}
+.pl::after{content:"";position:absolute;inset:-6px}
+.pl svg{width:14px;height:14px;fill:currentColor}.pl .st,.pl.on .go{display:none}.pl.on .st{display:block}
+.pl.on{background:var(--cedar);border-color:var(--cedar);color:#fff}
 .stage{font-size:13px;font-style:italic;color:var(--mut);margin:2px 0}
 .sent{display:flex;flex-wrap:wrap;direction:rtl;gap:2px 11px;margin-top:4px;align-items:flex-start}
 .wd{display:inline-flex;flex-direction:column;align-items:center;cursor:pointer;border-radius:8px;padding:0 1px}
@@ -280,14 +284,25 @@ function sentHtml(ln,l,li){
   const marks={};(l.notes||[]).forEach((n,k)=>{if(n.line===li+1)(marks[n.at-1]=marks[n.at-1]||[]).push(k)});
   return `<div class="sent">${ln.w.map((w,i)=>`<span class="wd" data-a="${esc(w[0])}" data-t="${esc(w[1])}"><span class="a">${esc(arTxt(w[0]))}${(marks[i]||[]).map(k=>`<sup class="nm" data-k="${k}">${k+1}</sup>`).join("")}</span><span class="t">${trHtml(w[1])}</span></span>`).join("")}</div>`;
 }
+/* ---------- the synthetic voice: one recording per line, or the whole dialogue ---------- */
+const playBtn=k=>`<button class="pl" data-au="${k}" aria-label="Listen to this line"><svg class="go" viewBox="0 0 14 14"><path d="M3 1l10 6-10 6z"/></svg><svg class="st" viewBox="0 0 14 14"><path d="M2 2h10v10H2z"/></svg></button>`;
+const Snd={a:new Audio(),q:[],all:false,t:0,
+  mark(k){document.querySelectorAll(".pl.on").forEach(b=>b.classList.remove("on"));const b=k&&document.querySelector(`.pl[data-au="${k}"]`);
+    if(b){b.classList.add("on");if(Snd.all){const r=b.closest(".line").getBoundingClientRect();if(r.top<110||r.bottom>innerHeight)window.scrollTo({top:r.top+scrollY-130,behavior:"smooth"})}}
+    const p=$("#playall");if(p){p.classList.toggle("on",Snd.all&&!!k);p.textContent=Snd.all&&k?"Stop":"Listen to all"}},
+  stop(){clearTimeout(Snd.t);Snd.a.pause();Snd.q=[];Snd.all=false;Snd.mark()},
+  next(){const k=Snd.q.shift();if(!k)return Snd.stop();Snd.mark(k);Snd.a.src="audio/"+k+".mp3";Snd.a.defaultPlaybackRate=Snd.a.playbackRate=S.prefs.slow?.8:1;Snd.a.play().catch(e=>{if(e.name!=="AbortError")Snd.stop()})},
+  play(ks,all){Snd.stop();Snd.q=ks;Snd.all=all;Snd.next()}};
+Snd.a.onended=()=>{Snd.t=setTimeout(Snd.next,Snd.all?450:0)};Snd.a.onerror=()=>Snd.stop();
 function lesson(n){
   const l=L[n];if(!l){location.hash="#home";return}
   tabsOn("home");S.last=n;save();
   const ns=DATA.lessons.map(x=>x.n).sort((a,b)=>a-b),i=ns.indexOf(n),prev=ns[i-1],next=ns[i+1];
   const P=S.prefs;
   const dlg=l.dialogue.map((ln,li)=>{const c=CAST[ln.who]||{};
-    return `<div class="line"><div class="who">${trHtml(c.tr||ln.who)}<span class="ar">${esc(c.ar||"")}</span></div>${ln.stage?`<div class="stage">${esc(ln.stage)}</div>`:""}
+    return `<div class="line"><div class="who">${trHtml(c.tr||ln.who)}<span class="ar">${esc(c.ar||"")}</span>${ln.au?playBtn(ln.au):""}</div>${ln.stage?`<div class="stage">${esc(ln.stage)}</div>`:""}
       ${sentHtml(ln,l,li)}<div class="en">${esc(ln.en)}${ln.lit?`<div class="lit">literally: ${esc(ln.lit)}</div>`:""}</div></div>`}).join("");
+  const spoken=l.dialogue.some(x=>x.au);
   const notes=(l.notes||[]).map((n,k)=>`<div class="note"><span class="nm">${k+1}</span>${rich(n.text)}</div>`).join("");
   const words=`<table class="words">${(l.words||[]).map(w=>`<tr><td class="a"><button class="word-open" data-ar="${esc(w.ar)}" data-tr="${esc(w.tr)}">${esc(arTxt(w.ar))}</button></td><td class="t">${trHtml(w.tr)}</td><td class="e">${esc(w.en)}</td></tr>`).join("")}</table>`;
   // exercise 1: read the Arabic, translate; exercise 2: fill in the missing words (one dot per letter, as in Assimil)
@@ -310,7 +325,7 @@ function lesson(n){
     ${l.intro?`<div class="intro">${rich(l.intro)}</div>`:""}
     ${n>=50&&L[n-49]?`<div class="intro wave">Second wave: after this lesson, go back to <a href="#lesson-${n-49}">lesson ${lab(n-49)}</a>, cover the Arabic and say it from the English.</div>`:""}
     ${l.setting?`<div class="setting">${esc(l.setting)}</div>`:""}
-    <div class="tools"><button class="tg ${P.tr?"on":""}" data-p="tr">Transcription</button><button class="tg ${P.vowels?"on":""}" data-p="vowels">Vowel marks</button><button class="tg ${P.en?"on":""}" data-p="en">English</button></div>
+    <div class="tools"><button class="tg ${P.tr?"on":""}" data-p="tr">Transcription</button><button class="tg ${P.vowels?"on":""}" data-p="vowels">Vowel marks</button><button class="tg ${P.en?"on":""}" data-p="en">English</button>${spoken?`<button class="tg" id="playall">Listen to all</button><button class="tg ${P.slow?"on":""}" id="slow">Slower</button>`:""}</div>
     <div id="s-dlg">${dlg}</div>
     <p class="muted" style="margin-top:10px">Tap a word for its meaning, a number for its note.</p>
     <div class="blk" id="s-not"><h3>Notes</h3><details class="notes"><summary>All ${l.notes.length} notes</summary>${notes}</details></div>
@@ -325,12 +340,16 @@ function lesson(n){
       ${next?`<div style="margin-top:12px"><button class="btn ${done?"":"light"}" data-href="#lesson-${next}">Next lesson →</button></div>`:""}</div></div>`;
   window.scrollTo(0,0);
   view.querySelectorAll(".chips button").forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.go);if(t.querySelector("details"))t.querySelector("details").open=true;window.scrollTo({top:t.getBoundingClientRect().top+scrollY-110,behavior:"smooth"})});
-  view.querySelectorAll(".tg").forEach(b=>b.onclick=()=>{S.prefs[b.dataset.p]=!S.prefs[b.dataset.p];save();const y=scrollY;lesson(n);window.scrollTo(0,y)});
+  if(spoken){
+    $("#playall").onclick=()=>Snd.all?Snd.stop():Snd.play(l.dialogue.map(x=>x.au).filter(Boolean),true);
+    $("#slow").onclick=e=>{S.prefs.slow=!S.prefs.slow;save();e.target.classList.toggle("on",S.prefs.slow);Snd.a.playbackRate=S.prefs.slow?.8:1};
+  }
+  view.querySelectorAll(".tg[data-p]").forEach(b=>b.onclick=()=>{Snd.stop();S.prefs[b.dataset.p]=!S.prefs[b.dataset.p];save();const y=scrollY;lesson(n);window.scrollTo(0,y)});
   $("#s-wds").onclick=e=>{
     const button=e.target.closest(".word-open");
     if(button)wordSheet(button.dataset.ar,button.dataset.tr);
   };
-  $("#s-dlg").onclick=e=>{const m=e.target.closest(".nm");if(m){noteSheet(l,+m.dataset.k);return}const w=e.target.closest(".wd");if(w)wordSheet(w.dataset.a,w.dataset.t)};
+  $("#s-dlg").onclick=e=>{const pb=e.target.closest(".pl");if(pb){pb.classList.contains("on")?Snd.stop():Snd.play([pb.dataset.au],false);return}const m=e.target.closest(".nm");if(m){noteSheet(l,+m.dataset.k);return}const w=e.target.closest(".wd");if(w)wordSheet(w.dataset.a,w.dataset.t)};
   if($("#mk"))$("#mk").onclick=()=>{S.done[n]=today();S.marks[n]=Date.now();(l.words||[]).forEach(w=>{const k=n+"|"+w.ar;if(!S.deck[k])S.deck[k]={box:0,due:today(),t:Date.now()}});S.journal.unshift([today(),n]);save();lesson(n)};
   if($("#undo"))$("#undo").onclick=()=>{delete S.done[n];S.marks[n]=Date.now();save();lesson(n)};
   // the owner's private module may add a block (what to read in the books with this lesson)
@@ -432,6 +451,7 @@ function settings(){
       <p class="muted" style="margin:8px 0 0;font-size:12px">The token is kept in this browser only and sent only to GitHub.</p></div>`}</div>`:""}
    <h2 class="sec">About</h2>
    <p class="muted">Shami is a free course in the Lebanese Arabic of Beirut, in the spirit of the classic "one lesson a day" method. Spelling, word choice and transcription follow Lingualism's Lebanese Arabic books as the reference standard; the dialogues, notes and exercises are written from scratch for this course. Progress is kept on this device only.</p>
+   <p class="muted">The voice of the Perfectionnement is synthetic (Leva-TTS): a guide to rhythm and melody, not a native speaker. Recordings: non-commercial use only (CC BY-NC 4.0, and the Coqui licence of the XTTS model underneath).</p>
    <p class="muted">Transcription: ē ā ī ō ū long vowels · á í ú stressed syllable · 3 = ع · ʔ = ء / ق · ɧ = ح · x = خ · ɣ = غ · š = ش · j = ج · ʂ ɖ ʈ ʐ = ص ض ط ظ · <sup class="F">F</sup> a French word said the French way.</p></div>`;
   view.querySelectorAll("input[data-p]").forEach(c=>c.onchange=()=>{S.prefs[c.dataset.p]=c.checked;save()});
   if($("#sfm"))$("#sfm").onsubmit=async e=>{e.preventDefault();const t=$("#stk").value.trim();if(!t)return;ls.set("token",t);ls.set("gist","");await Sync.run();if(ls.get("syncErr",""))ls.set("token","");await Priv.check();showLibTab();settings()};
@@ -520,7 +540,7 @@ document.addEventListener("click",e=>{
   const sh=e.target.closest("[data-show]");if(sh){const p=sh.parentNode;p.classList.toggle("open");sh.textContent=p.classList.contains("open")?"Hide":(sh.dataset.show||"Show")}
 });
 function route(){
-  closeSheet();const h=location.hash||"#home";
+  closeSheet();Snd.stop();const h=location.hash||"#home";
   if(location.hash!=="#review")RV=null;
   if(h.startsWith("#lesson-"))lesson(+h.slice(8));
   else if(h==="#books")books();

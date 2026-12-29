@@ -10,5 +10,7 @@ same licence.
 Source code (`tools/`, `app/`) is under the MIT licence in `LICENSE`. The fonts in `app/fonts/` (Noto Naskh Arabic,
 Noto Sans, Atkinson Hyperlegible) are under the SIL Open Font License 1.1 (`app/fonts/OFL.txt`).
 
+Exception: the recordings in `audio/` are synthetic and for **non-commercial use only**: see `audio/LICENSE.md`.
+
 Exception: the Arabic text of the old books in `course/books/` is in the public domain (each `book.yaml` names its author and
 source). Their vowel marks, transcription, translation and notes were made for this project and are CC BY-SA 4.0.
